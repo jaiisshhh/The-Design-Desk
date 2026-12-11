@@ -13,3 +13,6 @@ public/downloads/
 # The primer's root .gitignore ignores every "lib/" folder (a Python packaging rule);
 # the content pipeline's helpers live in scripts/lib, so re-include them.
 !scripts/lib/
+
+# Vercel CLI project link (if `vercel` is ever run locally)
+.vercel/

@@ -132,7 +132,7 @@ Documents are versioned and validated on load; malformed fields are repaired, co
 
 **Phase 3 — accounts & database (needs approval).** Implement an `ApiAdapter` exposing the same `load/save/subscribe` contract (or move to per-entity endpoints behind the same `ProgressRepository` methods). Proposed backend: Node + Express with SQLite/PostgreSQL or MongoDB, username + password (Argon2id/bcrypt), HTTP-only session cookies, per-user authorization, unique `(userId, itemId)` constraints. On first sign-in, upload the local export (`exportProgress()`) and merge it server-side using the same rules as `importProgress(…, { mode: 'merge' })`. Configure the API with `VITE_API_BASE_URL` (see `.env.example`).
 
-**Phase 4 — deployment (needs approval).** `npm run build` produces a static, portable `dist/` (no absolute paths). SPA fallback is pre-configured for Netlify/Cloudflare Pages (`public/_redirects`) and Vercel (`vercel.json`).
+**Deployment.** The site is hosted on **Vercel** (import the GitHub repository, set **Root Directory = `web`**, keep "Include source files outside of the Root Directory" enabled; everything else comes from `vercel.json`: Node 22, `npm ci`, `npm run build`, output `dist`). Every push to `main` redeploys. `/api/*` is proxied to the sync backend on Cloudflare (`npm run deploy` deploys backend changes). See `planning/sync.md` and D-024.
 
 ## Known limitations
 

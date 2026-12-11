@@ -66,3 +66,15 @@ After the group has registered, set `ALLOW_SIGNUP = "false"` in `wrangler.toml` 
 
 - URL: https://system-design-academy-5yh.pages.dev (Cloudflare Pages project `system-design-academy`, D1 database `sda-sync`, region APAC), first deployed 2026-12-11.
 - Redeploy after changes: `cd web && npm run deploy`.
+
+## Hosting the site on Vercel (2026-12-11, owner's choice)
+
+The owner chose Vercel for the site while **keeping the sync backend on Cloudflare** (no backend changes, same accounts and data):
+
+- `web/vercel.json` rewrites `/api/:path*` to `https://system-design-academy-5yh.pages.dev/api/:path*`. Vercel proxies the request server-side, so the browser only ever talks to the Vercel domain: the session cookie is set for that domain (`Path=/api`, `SameSite=Lax`, `HttpOnly`, `Secure`), and the CSRF check still passes because the browser sends `Sec-Fetch-Site: same-origin`.
+- Every other path falls back to `index.html` (SPA); `/assets/*` is cached immutably; `sw.js`, the web manifest and `offline-manifest.json` are `no-cache`; `/api/*` is `no-store`.
+- Build on Vercel: Root Directory `web`, Node 22.x (`engines`), `npm ci`, `npm run build` (content pipeline + validate + Vite + offline manifest), output `dist`. The pipeline reads the primer from the repository root, so **"Include source files outside of the Root Directory in the Build Step" must stay enabled** (Vercel's default).
+- Verified: a fresh clone of the repository builds with exactly these commands (140 items, validate 0 problems).
+- **Trade-off:** behind the proxy, Cloudflare sees Vercel's servers as the client address, so the login limiter (10 failures per 15 min per IP + username) effectively becomes per username: someone could temporarily lock out a known username. Acceptable for a small group; the fix would be a signed shared-secret header from a Vercel function, or moving the API to Vercel.
+- The Cloudflare deployment keeps serving the API (and its own copy of the site). Backend changes are still deployed with `npm run deploy` (Cloudflare); site changes deploy automatically when `main` is pushed to GitHub (Vercel).
+
