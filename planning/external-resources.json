@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T14:25:55.183Z",
+  "generatedAt": "2026-12-11T14:52:57.737Z",
   "note": "Link status is \"not-checked\": no automated link checking has been performed.",
   "totalLinkOccurrences": 405,
   "supplementaryLinkOccurrences": 354,
@@ -27,7 +27,7 @@
       "priority": "essential",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "getting-started"
@@ -49,7 +49,7 @@
       "priority": "essential",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "getting-started"
@@ -71,7 +71,7 @@
       "priority": "essential",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "getting-started",
@@ -99,7 +99,7 @@
       "priority": "essential",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "getting-started",
@@ -127,7 +127,7 @@
       "priority": "essential",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "getting-started",
@@ -155,7 +155,7 @@
       "priority": "essential",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "getting-started"
@@ -177,7 +177,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "core-tradeoffs"
@@ -204,7 +204,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "core-tradeoffs",
@@ -263,7 +263,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "core-tradeoffs"
@@ -285,7 +285,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/consistency-models-and-pacelc.md"
       ],
       "associatedTopics": [
@@ -319,7 +319,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "core-tradeoffs"
@@ -341,7 +341,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "core-tradeoffs"
@@ -363,7 +363,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "core-tradeoffs"
@@ -385,7 +385,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "core-tradeoffs"
@@ -411,7 +411,7 @@
       "priority": "diagram-credit",
       "status": "not-found",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -433,7 +433,7 @@
       "priority": "further-reading",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -455,7 +455,7 @@
       "priority": "further-reading",
       "status": "blocked",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -477,7 +477,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -499,7 +499,7 @@
       "priority": "diagram-credit",
       "status": "blocked",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -526,7 +526,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -548,7 +548,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -570,7 +570,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -592,7 +592,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -614,7 +614,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -636,7 +636,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -658,7 +658,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking",
@@ -686,7 +686,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "solutions/system_design/web_crawler/README.md"
       ],
       "associatedTopics": [
@@ -715,7 +715,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -737,7 +737,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -759,7 +759,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -781,7 +781,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -803,7 +803,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -825,7 +825,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -847,7 +847,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/cache-eviction-and-failures.md"
       ],
       "associatedTopics": [
@@ -876,7 +876,7 @@
       "priority": "diagram-credit",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -898,7 +898,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -925,7 +925,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -952,7 +952,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -974,7 +974,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -996,7 +996,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -1018,7 +1018,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -1040,7 +1040,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -1062,7 +1062,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -1084,7 +1084,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -1106,7 +1106,7 @@
       "priority": "further-reading",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -1128,7 +1128,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -1150,7 +1150,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -1176,7 +1176,7 @@
       "priority": "diagram-credit",
       "status": "not-found",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -1198,7 +1198,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking",
@@ -1226,7 +1226,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -1248,7 +1248,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking"
@@ -1469,7 +1469,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/lessons-extra/url-to-page.md",
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "networking",
@@ -1503,7 +1503,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/scatter-gather.md"
       ],
       "associatedTopics": [
@@ -1543,7 +1543,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -1574,7 +1574,7 @@
       "priority": "inline-reference",
       "status": "unreachable",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -1596,7 +1596,7 @@
       "priority": "further-reading",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -1623,7 +1623,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -1650,7 +1650,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -1672,7 +1672,7 @@
       "priority": "further-reading",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -1694,7 +1694,7 @@
       "priority": "further-reading",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -1716,7 +1716,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -1738,7 +1738,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -1760,7 +1760,7 @@
       "priority": "diagram-credit",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -1782,7 +1782,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -1804,7 +1804,7 @@
       "priority": "further-reading",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -1826,7 +1826,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -1848,7 +1848,7 @@
       "priority": "diagram-credit",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier",
@@ -1876,7 +1876,7 @@
       "priority": "further-reading",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier",
@@ -1915,7 +1915,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -1937,7 +1937,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier",
@@ -1970,7 +1970,7 @@
       "priority": "further-reading",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -1992,7 +1992,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -2018,7 +2018,7 @@
       "priority": "inline-reference",
       "status": "not-found",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -2040,7 +2040,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -2062,7 +2062,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -2084,7 +2084,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -2106,7 +2106,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases",
@@ -2144,7 +2144,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2166,7 +2166,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2188,7 +2188,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2210,7 +2210,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/consistent-hashing.md"
       ],
       "associatedTopics": [
@@ -2243,7 +2243,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2265,7 +2265,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2310,7 +2310,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/consistent-hashing.md",
-        "README.md",
+        "PRIMER.md",
         "supplementary/consensus-and-quorums.md",
         "supplementary/conflict-resolution.md",
         "supplementary/papers/4-dynamo.md",
@@ -2570,7 +2570,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/scatter-gather.md",
-        "README.md",
+        "PRIMER.md",
         "supplementary/storage-engines-and-indexes.md"
       ],
       "associatedTopics": [
@@ -2626,7 +2626,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2648,7 +2648,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2670,7 +2670,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2692,7 +2692,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2714,7 +2714,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2736,7 +2736,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2763,7 +2763,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2790,7 +2790,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/storage-engines-and-indexes.md"
       ],
       "associatedTopics": [
@@ -2823,7 +2823,7 @@
       "priority": "inline-reference",
       "status": "not-found",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2845,7 +2845,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2867,7 +2867,7 @@
       "priority": "further-reading",
       "status": "blocked",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2889,7 +2889,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2911,7 +2911,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -2933,7 +2933,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -2955,7 +2955,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -2977,7 +2977,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -2999,7 +2999,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -3021,7 +3021,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -3043,7 +3043,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -3069,7 +3069,7 @@
       "priority": "further-reading",
       "status": "not-found",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -3091,7 +3091,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -3113,7 +3113,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -3140,7 +3140,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -3167,7 +3167,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -3189,7 +3189,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -3216,7 +3216,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/storage-engines-and-indexes.md",
         "supplementary/papers/3-bigtable.md"
       ],
@@ -3262,7 +3262,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -3289,7 +3289,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/papers/5-cassandra.md"
       ],
       "associatedTopics": [
@@ -3323,7 +3323,7 @@
       "priority": "diagram-credit",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -3345,7 +3345,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -3367,7 +3367,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "solutions/system_design/social_graph/README.md"
       ],
       "associatedTopics": [
@@ -3405,7 +3405,7 @@
       "priority": "further-reading",
       "status": "moved",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -3427,7 +3427,7 @@
       "priority": "diagram-credit",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -3449,7 +3449,7 @@
       "priority": "further-reading",
       "status": "blocked",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql"
@@ -3582,7 +3582,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/blob-and-object-storage.md",
-        "README.md",
+        "PRIMER.md",
         "supplementary/papers/1-gfs.md"
       ],
       "associatedTopics": [
@@ -3618,7 +3618,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/blob-and-object-storage.md",
-        "README.md",
+        "PRIMER.md",
         "supplementary/papers/1-gfs.md"
       ],
       "associatedTopics": [
@@ -3654,7 +3654,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/blob-and-object-storage.md",
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "nosql",
@@ -3929,7 +3929,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/geospatial-indexing.md",
-        "README.md",
+        "PRIMER.md",
         "supplementary/problems/ride-hailing.md"
       ],
       "associatedTopics": [
@@ -4066,7 +4066,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/probabilistic-data-structures.md",
-        "README.md",
+        "PRIMER.md",
         "supplementary/problems/leaderboard-top-k.md"
       ],
       "associatedTopics": [
@@ -4100,7 +4100,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "caching"
@@ -4127,7 +4127,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "caching"
@@ -4159,7 +4159,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "caching"
@@ -4181,7 +4181,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "caching"
@@ -4203,7 +4203,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "caching"
@@ -4225,7 +4225,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "caching"
@@ -4379,7 +4379,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "asynchronism"
@@ -4401,7 +4401,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/resilience-patterns.md"
       ],
       "associatedTopics": [
@@ -4435,7 +4435,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/problems/job-scheduler.md"
       ],
       "associatedTopics": [
@@ -4464,7 +4464,7 @@
       "priority": "further-reading",
       "status": "blocked",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "asynchronism"
@@ -4486,7 +4486,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "solutions/system_design/web_crawler/README.md"
       ],
       "associatedTopics": [
@@ -4515,7 +4515,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "solutions/system_design/mint/README.md"
       ],
       "associatedTopics": [
@@ -4544,7 +4544,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "solutions/system_design/mint/README.md"
       ],
       "associatedTopics": [
@@ -4573,7 +4573,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "asynchronism"
@@ -4595,7 +4595,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "asynchronism"
@@ -4683,7 +4683,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/event-driven-architecture.md",
-        "README.md",
+        "PRIMER.md",
         "supplementary/papers/6-kafka.md"
       ],
       "associatedTopics": [
@@ -4785,7 +4785,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/batch-and-stream-processing.md",
-        "README.md",
+        "PRIMER.md",
         "supplementary/papers/2-mapreduce.md",
         "supplementary/problems/typeahead-autocomplete.md"
       ],
@@ -4828,7 +4828,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/batch-and-stream-processing.md",
-        "README.md",
+        "PRIMER.md",
         "supplementary/papers/2-mapreduce.md"
       ],
       "associatedTopics": [
@@ -4864,7 +4864,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/batch-and-stream-processing.md",
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "asynchronism",
@@ -5017,7 +5017,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/consensus-and-quorums.md",
-        "README.md",
+        "PRIMER.md",
         "supplementary/papers/3-bigtable.md"
       ],
       "associatedTopics": [
@@ -5428,7 +5428,7 @@
         "supplementary/distributed-transactions-and-idempotency.md",
         "supplementary/conflict-resolution.md",
         "supplementary/multi-region-and-disaster-recovery.md",
-        "README.md",
+        "PRIMER.md",
         "supplementary/papers/7-spanner.md"
       ],
       "associatedTopics": [
@@ -5584,7 +5584,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/conflict-resolution.md",
-        "README.md",
+        "PRIMER.md",
         "supplementary/problems/collaborative-editor.md"
       ],
       "associatedTopics": [
@@ -5618,7 +5618,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -5640,7 +5640,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -5662,7 +5662,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -5684,7 +5684,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -5711,7 +5711,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -5737,7 +5737,7 @@
       "priority": "inline-reference",
       "status": "not-found",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -5759,7 +5759,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -5781,7 +5781,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/api-design-practices.md"
       ],
       "associatedTopics": [
@@ -5814,7 +5814,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -5836,7 +5836,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -5858,7 +5858,7 @@
       "priority": "further-reading",
       "status": "blocked",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -5880,7 +5880,7 @@
       "priority": "further-reading",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -5906,7 +5906,7 @@
       "priority": "further-reading",
       "status": "error",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -6178,7 +6178,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/real-time-communication.md",
-        "README.md",
+        "PRIMER.md",
         "supplementary/problems/chat-system.md"
       ],
       "associatedTopics": [
@@ -6219,7 +6219,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/real-time-communication.md",
-        "README.md",
+        "PRIMER.md",
         "supplementary/problems/chat-system.md"
       ],
       "associatedTopics": [
@@ -6253,7 +6253,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -6275,7 +6275,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -6297,7 +6297,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -6319,7 +6319,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/authentication-and-authorization.md"
       ],
       "associatedTopics": [
@@ -6347,7 +6347,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -6369,7 +6369,7 @@
       "priority": "further-reading",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -6546,7 +6546,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/rate-limiting.md",
-        "README.md",
+        "PRIMER.md",
         "supplementary/problems/api-rate-limiter.md",
         "supplementary/ood/rate-limiter-lld.md"
       ],
@@ -6858,7 +6858,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/observability.md",
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "reliability-operations",
@@ -7246,7 +7246,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/multi-region-and-disaster-recovery.md",
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "reliability-operations",
@@ -7274,7 +7274,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/lessons-extra/interview-strategy.md"
       ],
       "associatedTopics": [
@@ -7302,7 +7302,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/lessons-extra/interview-strategy.md"
       ],
       "associatedTopics": [
@@ -7330,7 +7330,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "interview-method"
@@ -7352,7 +7352,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "interview-method"
@@ -7375,7 +7375,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/lessons-extra/interview-strategy.md",
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "interview-method"
@@ -7402,7 +7402,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "interview-method"
@@ -7424,7 +7424,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "interview-method"
@@ -7446,7 +7446,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "interview-method"
@@ -7468,7 +7468,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "interview-method"
@@ -7490,7 +7490,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "interview-method"
@@ -7512,7 +7512,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/problems/file-sync.md"
       ],
       "associatedTopics": [
@@ -7546,7 +7546,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -7568,7 +7568,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -7590,7 +7590,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -7616,7 +7616,7 @@
       "priority": "inline-reference",
       "status": "unreachable",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -7638,7 +7638,7 @@
       "priority": "inline-reference",
       "status": "blocked",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -7660,7 +7660,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -7682,7 +7682,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -7704,7 +7704,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -7726,7 +7726,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems",
@@ -7754,7 +7754,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -7776,7 +7776,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -7798,7 +7798,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -7820,7 +7820,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems",
@@ -7848,7 +7848,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems",
@@ -7876,7 +7876,7 @@
       "priority": "inline-reference",
       "status": "blocked",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -7898,7 +7898,7 @@
       "priority": "inline-reference",
       "status": "blocked",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -7920,7 +7920,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -7942,7 +7942,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -7964,7 +7964,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -7986,7 +7986,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -8008,7 +8008,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -8030,7 +8030,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -8052,7 +8052,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -8074,7 +8074,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -8100,7 +8100,7 @@
       "priority": "inline-reference",
       "status": "moved",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -8122,7 +8122,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -8144,7 +8144,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -8166,7 +8166,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -8188,7 +8188,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -8210,7 +8210,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -8232,7 +8232,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -8254,7 +8254,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -8276,7 +8276,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -8298,7 +8298,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -8320,7 +8320,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -9168,7 +9168,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9195,7 +9195,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9217,7 +9217,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9239,7 +9239,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9261,7 +9261,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9283,7 +9283,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9305,7 +9305,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9327,7 +9327,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9349,7 +9349,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9371,7 +9371,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9393,7 +9393,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9415,7 +9415,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9437,7 +9437,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9459,7 +9459,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9481,7 +9481,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9503,7 +9503,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9525,7 +9525,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9547,7 +9547,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/problems/video-streaming.md"
       ],
       "associatedTopics": [
@@ -9576,7 +9576,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9598,7 +9598,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9620,7 +9620,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9642,7 +9642,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9664,7 +9664,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9686,7 +9686,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9708,7 +9708,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9730,7 +9730,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9752,7 +9752,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9774,7 +9774,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9796,7 +9796,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9818,7 +9818,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9840,7 +9840,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9862,7 +9862,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9884,7 +9884,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9906,7 +9906,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9928,7 +9928,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/problems/video-streaming.md"
       ],
       "associatedTopics": [
@@ -9961,7 +9961,7 @@
       "priority": "inline-reference",
       "status": "moved",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -9983,7 +9983,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10005,7 +10005,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10027,7 +10027,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10049,7 +10049,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10071,7 +10071,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10093,7 +10093,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10115,7 +10115,7 @@
       "priority": "inline-reference",
       "status": "blocked",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10137,7 +10137,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10159,7 +10159,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10185,7 +10185,7 @@
       "priority": "inline-reference",
       "status": "moved",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10207,7 +10207,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10229,7 +10229,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10251,7 +10251,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10273,7 +10273,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10295,7 +10295,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10321,7 +10321,7 @@
       "priority": "inline-reference",
       "status": "moved",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10343,7 +10343,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10365,7 +10365,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10387,7 +10387,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world",
@@ -10415,7 +10415,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10437,7 +10437,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10459,7 +10459,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10481,7 +10481,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10503,7 +10503,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10525,7 +10525,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10547,7 +10547,7 @@
       "priority": "inline-reference",
       "status": "blocked",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10569,7 +10569,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10591,7 +10591,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10613,7 +10613,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10639,7 +10639,7 @@
       "priority": "inline-reference",
       "status": "not-found",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10661,7 +10661,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10683,7 +10683,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10705,7 +10705,7 @@
       "priority": "inline-reference",
       "status": "redirected",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10727,7 +10727,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10749,7 +10749,7 @@
       "priority": "inline-reference",
       "status": "blocked",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10771,7 +10771,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/problems/ride-hailing.md"
       ],
       "associatedTopics": [
@@ -10800,7 +10800,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10822,7 +10822,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "supplementary/problems/nearby-places.md"
       ],
       "associatedTopics": [
@@ -10851,7 +10851,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -10873,7 +10873,7 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "real-world"
@@ -11157,7 +11157,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "reference"
@@ -11179,7 +11179,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "reference"
@@ -11206,7 +11206,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "reference"
@@ -11228,7 +11228,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "reference"
@@ -11255,7 +11255,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "reference"
@@ -11277,7 +11277,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "reference"
@@ -11299,7 +11299,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "reference"
@@ -11321,7 +11321,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "reference"
@@ -11343,7 +11343,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "reference"
@@ -11365,7 +11365,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "reference"
@@ -11387,7 +11387,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "reference"
@@ -11409,7 +11409,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md",
+        "PRIMER.md",
         "solutions/object_oriented_design/hash_table/hash_map.ipynb",
         "solutions/object_oriented_design/lru_cache/lru_cache.ipynb",
         "solutions/object_oriented_design/deck_of_cards/deck_of_cards.ipynb",
@@ -13445,7 +13445,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [],
       "occurrences": [
@@ -13465,7 +13465,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [],
       "occurrences": [
@@ -13485,7 +13485,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [],
       "occurrences": [
@@ -13505,7 +13505,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [],
       "occurrences": [
@@ -13525,7 +13525,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [],
       "occurrences": [
@@ -13545,7 +13545,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [],
       "occurrences": [
@@ -13565,7 +13565,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [],
       "occurrences": [
@@ -13585,7 +13585,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [],
       "occurrences": [
@@ -13605,7 +13605,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [],
       "occurrences": [
@@ -13625,7 +13625,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [],
       "occurrences": [
@@ -13645,7 +13645,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [],
       "occurrences": [
@@ -13665,7 +13665,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [],
       "occurrences": [
@@ -13685,7 +13685,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [],
       "occurrences": [
@@ -13705,7 +13705,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [],
       "occurrences": [
@@ -13725,7 +13725,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [],
       "occurrences": [
@@ -13745,7 +13745,7 @@
       "priority": "inline-reference",
       "status": "ok",
       "sourceFile": [
-        "README.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [],
       "occurrences": [

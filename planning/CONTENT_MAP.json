@@ -1,1561 +1,1561 @@
 {
-  "generatedAt": "2026-12-11T14:25:55.191Z",
+  "generatedAt": "2026-12-11T14:52:57.746Z",
   "description": "Mapping from every original source section/file to its website destination. Hashes allow change detection on re-ingest.",
   "sections": [
     {
-      "key": "README.md#_preamble",
+      "key": "PRIMER.md#_preamble",
       "title": "(preamble before first heading)",
       "anchor": "_preamble",
       "line": 1,
-      "hash": "4f07f38d5975",
+      "hash": "93ef51c62171",
       "owner": "page:about-translations",
       "destination": "/about#_preamble"
     },
     {
-      "key": "README.md#the-system-design-primer",
+      "key": "PRIMER.md#the-system-design-primer",
       "title": "The System Design Primer",
       "anchor": "the-system-design-primer",
       "line": 5,
-      "hash": "852f5f049dba",
+      "hash": "50d63473e1bb",
       "owner": "welcome",
       "destination": "/learn/getting-started/welcome#the-system-design-primer"
     },
     {
-      "key": "README.md#the-system-design-primer/motivation",
+      "key": "PRIMER.md#the-system-design-primer/motivation",
       "title": "Motivation",
       "anchor": "motivation",
       "line": 12,
-      "hash": "f96072da613c",
+      "hash": "54abbdc3898c",
       "owner": "welcome",
       "destination": "/learn/getting-started/welcome#motivation"
     },
     {
-      "key": "README.md#the-system-design-primer/motivation/learn-how-to-design-large-scale-systems",
+      "key": "PRIMER.md#the-system-design-primer/motivation/learn-how-to-design-large-scale-systems",
       "title": "Learn how to design large-scale systems",
       "anchor": "learn-how-to-design-large-scale-systems",
       "line": 18,
-      "hash": "3a4714b29ec7",
+      "hash": "4800d99bf146",
       "owner": "welcome",
       "destination": "/learn/getting-started/welcome#learn-how-to-design-large-scale-systems"
     },
     {
-      "key": "README.md#the-system-design-primer/motivation/learn-from-the-open-source-community",
+      "key": "PRIMER.md#the-system-design-primer/motivation/learn-from-the-open-source-community",
       "title": "Learn from the open source community",
       "anchor": "learn-from-the-open-source-community",
       "line": 26,
-      "hash": "b992dbc3cb9a",
+      "hash": "59869fc9e8c0",
       "owner": "welcome",
       "destination": "/learn/getting-started/welcome#learn-from-the-open-source-community"
     },
     {
-      "key": "README.md#the-system-design-primer/motivation/prep-for-the-system-design-interview",
+      "key": "PRIMER.md#the-system-design-primer/motivation/prep-for-the-system-design-interview",
       "title": "Prep for the system design interview",
       "anchor": "prep-for-the-system-design-interview",
       "line": 32,
-      "hash": "d5b262a36dcf",
+      "hash": "99919401e1e7",
       "owner": "welcome",
       "destination": "/learn/getting-started/welcome#prep-for-the-system-design-interview"
     },
     {
-      "key": "README.md#the-system-design-primer/anki-flashcards",
+      "key": "PRIMER.md#the-system-design-primer/anki-flashcards",
       "title": "Anki flashcards",
       "anchor": "anki-flashcards",
       "line": 46,
-      "hash": "ac54e8cb4919",
+      "hash": "894a4e3f507b",
       "owner": "anki-flashcards",
       "destination": "/learn/revision-and-reference/anki-flashcards#anki-flashcards"
     },
     {
-      "key": "README.md#the-system-design-primer/anki-flashcards/coding-resource-interactive-coding-challenges",
+      "key": "PRIMER.md#the-system-design-primer/anki-flashcards/coding-resource-interactive-coding-challenges",
       "title": "Coding Resource: Interactive Coding Challenges",
       "anchor": "coding-resource-interactive-coding-challenges",
       "line": 61,
-      "hash": "2406d382ef8a",
+      "hash": "f4a6f61ccf3d",
       "owner": "anki-flashcards",
       "destination": "/learn/revision-and-reference/anki-flashcards#coding-resource-interactive-coding-challenges"
     },
     {
-      "key": "README.md#the-system-design-primer/contributing",
+      "key": "PRIMER.md#the-system-design-primer/contributing",
       "title": "Contributing",
       "anchor": "contributing",
       "line": 74,
-      "hash": "4816f51d7063",
+      "hash": "37764acc6c18",
       "owner": "contributing",
       "destination": "/learn/revision-and-reference/contributing#contributing"
     },
     {
-      "key": "README.md#the-system-design-primer/index-of-system-design-topics",
+      "key": "PRIMER.md#the-system-design-primer/index-of-system-design-topics",
       "title": "Index of system design topics",
       "anchor": "index-of-system-design-topics",
       "line": 89,
-      "hash": "289e7d115ba0",
+      "hash": "c3a7455c87aa",
       "owner": "topic-index",
       "destination": "/learn/getting-started/index-of-topics#index-of-system-design-topics"
     },
     {
-      "key": "README.md#the-system-design-primer/study-guide",
+      "key": "PRIMER.md#the-system-design-primer/study-guide",
       "title": "Study guide",
       "anchor": "study-guide",
       "line": 182,
-      "hash": "01b92d7f99d3",
+      "hash": "9d040466cffa",
       "owner": "study-guide",
       "destination": "/learn/getting-started/study-guide#study-guide"
     },
     {
-      "key": "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question",
+      "key": "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question",
       "title": "How to approach a system design interview question",
       "anchor": "how-to-approach-a-system-design-interview-question",
       "line": 218,
-      "hash": "1f51c0366e17",
+      "hash": "cb0b9299f27d",
       "owner": "interview-approach",
       "destination": "/learn/interview-methodology/how-to-approach-a-design-question#how-to-approach-a-system-design-interview-question"
     },
     {
-      "key": "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-1-outline-use-cases-constraints-and-assumptions",
+      "key": "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-1-outline-use-cases-constraints-and-assumptions",
       "title": "Step 1: Outline use cases, constraints, and assumptions",
       "anchor": "step-1-outline-use-cases-constraints-and-assumptions",
       "line": 226,
-      "hash": "b49ebcea5229",
+      "hash": "b8428e4fe7cc",
       "owner": "interview-approach",
       "destination": "/learn/interview-methodology/how-to-approach-a-design-question#step-1-outline-use-cases-constraints-and-assumptions"
     },
     {
-      "key": "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-2-create-a-high-level-design",
+      "key": "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-2-create-a-high-level-design",
       "title": "Step 2: Create a high level design",
       "anchor": "step-2-create-a-high-level-design",
       "line": 239,
-      "hash": "5e804f9d78d5",
+      "hash": "de43e1ef02f2",
       "owner": "interview-design-steps",
       "destination": "/learn/interview-methodology/design-core-components-and-scale#step-2-create-a-high-level-design"
     },
     {
-      "key": "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-3-design-core-components",
+      "key": "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-3-design-core-components",
       "title": "Step 3: Design core components",
       "anchor": "step-3-design-core-components",
       "line": 246,
-      "hash": "1f867e0a01a7",
+      "hash": "acbece93cd3b",
       "owner": "interview-design-steps",
       "destination": "/learn/interview-methodology/design-core-components-and-scale#step-3-design-core-components"
     },
     {
-      "key": "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-4-scale-the-design",
+      "key": "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-4-scale-the-design",
       "title": "Step 4: Scale the design",
       "anchor": "step-4-scale-the-design",
       "line": 259,
-      "hash": "c8317526566c",
+      "hash": "e926a3c3605c",
       "owner": "interview-design-steps",
       "destination": "/learn/interview-methodology/design-core-components-and-scale#step-4-scale-the-design"
     },
     {
-      "key": "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/back-of-the-envelope-calculations",
+      "key": "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/back-of-the-envelope-calculations",
       "title": "Back-of-the-envelope calculations",
       "anchor": "back-of-the-envelope-calculations",
       "line": 270,
-      "hash": "190561982343",
+      "hash": "cb88728336e5",
       "owner": "back-of-the-envelope",
       "destination": "/learn/interview-methodology/back-of-the-envelope-calculations#back-of-the-envelope-calculations"
     },
     {
-      "key": "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/sources-and-further-reading",
+      "key": "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/sources-and-further-reading",
       "title": "Source(s) and further reading",
       "anchor": "sources-and-further-reading",
       "line": 278,
-      "hash": "0265358278c8",
+      "hash": "60a08d4aeb9e",
       "owner": "interview-design-steps",
       "destination": "/learn/interview-methodology/design-core-components-and-scale#sources-and-further-reading"
     },
     {
-      "key": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions",
+      "key": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions",
       "title": "System design interview questions with solutions",
       "anchor": "system-design-interview-questions-with-solutions",
       "line": 287,
-      "hash": "197c5a0eff9f",
+      "hash": "92cc44348480",
       "owner": "sd-questions-overview",
       "destination": "/learn/system-design-problems/system-design-questions-overview#system-design-interview-questions-with-solutions"
     },
     {
-      "key": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-pastebincom-or-bitly",
+      "key": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-pastebincom-or-bitly",
       "title": "Design Pastebin.com (or Bit.ly)",
       "anchor": "design-pastebincom-or-bitly",
       "line": 305,
-      "hash": "91f3f4bb1505",
+      "hash": "0e0833fb99d6",
       "owner": "sd-questions-overview",
       "destination": "/learn/system-design-problems/system-design-questions-overview#design-pastebincom-or-bitly"
     },
     {
-      "key": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-twitter-timeline-and-search-or-facebook-feed-and-search",
+      "key": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-twitter-timeline-and-search-or-facebook-feed-and-search",
       "title": "Design the Twitter timeline and search (or Facebook feed and search)",
       "anchor": "design-the-twitter-timeline-and-search-or-facebook-feed-and-search",
       "line": 311,
-      "hash": "074acf1daacc",
+      "hash": "2e12dfc59003",
       "owner": "sd-questions-overview",
       "destination": "/learn/system-design-problems/system-design-questions-overview#design-the-twitter-timeline-and-search-or-facebook-feed-and-search"
     },
     {
-      "key": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-web-crawler",
+      "key": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-web-crawler",
       "title": "Design a web crawler",
       "anchor": "design-a-web-crawler",
       "line": 317,
-      "hash": "9043c2edd220",
+      "hash": "6ec8a7979640",
       "owner": "sd-questions-overview",
       "destination": "/learn/system-design-problems/system-design-questions-overview#design-a-web-crawler"
     },
     {
-      "key": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-mintcom",
+      "key": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-mintcom",
       "title": "Design Mint.com",
       "anchor": "design-mintcom",
       "line": 323,
-      "hash": "ba76a852e8d2",
+      "hash": "52189063c2e3",
       "owner": "sd-questions-overview",
       "destination": "/learn/system-design-problems/system-design-questions-overview#design-mintcom"
     },
     {
-      "key": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-data-structures-for-a-social-network",
+      "key": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-data-structures-for-a-social-network",
       "title": "Design the data structures for a social network",
       "anchor": "design-the-data-structures-for-a-social-network",
       "line": 329,
-      "hash": "125b8feb5d2b",
+      "hash": "3fd6306494e7",
       "owner": "sd-questions-overview",
       "destination": "/learn/system-design-problems/system-design-questions-overview#design-the-data-structures-for-a-social-network"
     },
     {
-      "key": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-key-value-store-for-a-search-engine",
+      "key": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-key-value-store-for-a-search-engine",
       "title": "Design a key-value store for a search engine",
       "anchor": "design-a-key-value-store-for-a-search-engine",
       "line": 335,
-      "hash": "19ca4ed2297b",
+      "hash": "e38367751dd9",
       "owner": "sd-questions-overview",
       "destination": "/learn/system-design-problems/system-design-questions-overview#design-a-key-value-store-for-a-search-engine"
     },
     {
-      "key": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-amazons-sales-ranking-by-category-feature",
+      "key": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-amazons-sales-ranking-by-category-feature",
       "title": "Design Amazon's sales ranking by category feature",
       "anchor": "design-amazons-sales-ranking-by-category-feature",
       "line": 341,
-      "hash": "bd2909aea333",
+      "hash": "47b973ac1297",
       "owner": "sd-questions-overview",
       "destination": "/learn/system-design-problems/system-design-questions-overview#design-amazons-sales-ranking-by-category-feature"
     },
     {
-      "key": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-system-that-scales-to-millions-of-users-on-aws",
+      "key": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-system-that-scales-to-millions-of-users-on-aws",
       "title": "Design a system that scales to millions of users on AWS",
       "anchor": "design-a-system-that-scales-to-millions-of-users-on-aws",
       "line": 347,
-      "hash": "61b5473d0a85",
+      "hash": "1e7c7e5b02e8",
       "owner": "sd-questions-overview",
       "destination": "/learn/system-design-problems/system-design-questions-overview#design-a-system-that-scales-to-millions-of-users-on-aws"
     },
     {
-      "key": "README.md#the-system-design-primer/object-oriented-design-interview-questions-with-solutions",
+      "key": "PRIMER.md#the-system-design-primer/object-oriented-design-interview-questions-with-solutions",
       "title": "Object-oriented design interview questions with solutions",
       "anchor": "object-oriented-design-interview-questions-with-solutions",
       "line": 353,
-      "hash": "d5dbbc0c44b4",
+      "hash": "bbced6d89768",
       "owner": "ood-overview",
       "destination": "/learn/object-oriented-design/object-oriented-design-overview#object-oriented-design-interview-questions-with-solutions"
     },
     {
-      "key": "README.md#the-system-design-primer/system-design-topics-start-here",
+      "key": "PRIMER.md#the-system-design-primer/system-design-topics-start-here",
       "title": "System design topics: start here",
       "anchor": "system-design-topics-start-here",
       "line": 372,
-      "hash": "1561541a2803",
+      "hash": "cd418c2c7800",
       "owner": "start-here",
       "destination": "/learn/getting-started/start-here#system-design-topics-start-here"
     },
     {
-      "key": "README.md#the-system-design-primer/system-design-topics-start-here/step-1-review-the-scalability-video-lecture",
+      "key": "PRIMER.md#the-system-design-primer/system-design-topics-start-here/step-1-review-the-scalability-video-lecture",
       "title": "Step 1: Review the scalability video lecture",
       "anchor": "step-1-review-the-scalability-video-lecture",
       "line": 378,
-      "hash": "42219e4055ae",
+      "hash": "c7068ddd991e",
       "owner": "start-here",
       "destination": "/learn/getting-started/start-here#step-1-review-the-scalability-video-lecture"
     },
     {
-      "key": "README.md#the-system-design-primer/system-design-topics-start-here/step-2-review-the-scalability-article",
+      "key": "PRIMER.md#the-system-design-primer/system-design-topics-start-here/step-2-review-the-scalability-article",
       "title": "Step 2: Review the scalability article",
       "anchor": "step-2-review-the-scalability-article",
       "line": 390,
-      "hash": "b456e5af1864",
+      "hash": "5919d118b42e",
       "owner": "start-here",
       "destination": "/learn/getting-started/start-here#step-2-review-the-scalability-article"
     },
     {
-      "key": "README.md#the-system-design-primer/system-design-topics-start-here/next-steps",
+      "key": "PRIMER.md#the-system-design-primer/system-design-topics-start-here/next-steps",
       "title": "Next steps",
       "anchor": "next-steps",
       "line": 400,
-      "hash": "d233cbd58e28",
+      "hash": "394ce9408039",
       "owner": "start-here",
       "destination": "/learn/getting-started/start-here#next-steps"
     },
     {
-      "key": "README.md#the-system-design-primer/performance-vs-scalability",
+      "key": "PRIMER.md#the-system-design-primer/performance-vs-scalability",
       "title": "Performance vs scalability",
       "anchor": "performance-vs-scalability",
       "line": 412,
-      "hash": "1fe7e9965b83",
+      "hash": "ba9c4a9c3662",
       "owner": "performance-vs-scalability",
       "destination": "/learn/core-trade-offs/performance-vs-scalability#performance-vs-scalability"
     },
     {
-      "key": "README.md#the-system-design-primer/performance-vs-scalability/sources-and-further-reading",
+      "key": "PRIMER.md#the-system-design-primer/performance-vs-scalability/sources-and-further-reading",
       "title": "Source(s) and further reading",
       "anchor": "sources-and-further-reading-1",
       "line": 421,
-      "hash": "4b1092d33db2",
+      "hash": "e285dfb62645",
       "owner": "performance-vs-scalability",
       "destination": "/learn/core-trade-offs/performance-vs-scalability#sources-and-further-reading-1"
     },
     {
-      "key": "README.md#the-system-design-primer/latency-vs-throughput",
+      "key": "PRIMER.md#the-system-design-primer/latency-vs-throughput",
       "title": "Latency vs throughput",
       "anchor": "latency-vs-throughput",
       "line": 426,
-      "hash": "4fb7ccbec8f8",
+      "hash": "9484b6c1652a",
       "owner": "latency-vs-throughput",
       "destination": "/learn/core-trade-offs/latency-vs-throughput#latency-vs-throughput"
     },
     {
-      "key": "README.md#the-system-design-primer/latency-vs-throughput/sources-and-further-reading",
+      "key": "PRIMER.md#the-system-design-primer/latency-vs-throughput/sources-and-further-reading",
       "title": "Source(s) and further reading",
       "anchor": "sources-and-further-reading-2",
       "line": 434,
-      "hash": "9fefbca1fc32",
+      "hash": "8dc864967120",
       "owner": "latency-vs-throughput",
       "destination": "/learn/core-trade-offs/latency-vs-throughput#sources-and-further-reading-2"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-vs-consistency",
+      "key": "PRIMER.md#the-system-design-primer/availability-vs-consistency",
       "title": "Availability vs consistency",
       "anchor": "availability-vs-consistency",
       "line": 438,
-      "hash": "55c718c9e979",
+      "hash": "9a5f71577a05",
       "owner": "cap-theorem",
       "destination": "/learn/core-trade-offs/cap-theorem#availability-vs-consistency"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-vs-consistency/cap-theorem",
+      "key": "PRIMER.md#the-system-design-primer/availability-vs-consistency/cap-theorem",
       "title": "CAP theorem",
       "anchor": "cap-theorem",
       "line": 440,
-      "hash": "973ef5caf837",
+      "hash": "8b86e8422030",
       "owner": "cap-theorem",
       "destination": "/learn/core-trade-offs/cap-theorem#cap-theorem"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-vs-consistency/cap-theorem/cp---consistency-and-partition-tolerance",
+      "key": "PRIMER.md#the-system-design-primer/availability-vs-consistency/cap-theorem/cp---consistency-and-partition-tolerance",
       "title": "CP - consistency and partition tolerance",
       "anchor": "cp---consistency-and-partition-tolerance",
       "line": 456,
-      "hash": "c8716fa50849",
+      "hash": "aab73a73a053",
       "owner": "cap-theorem",
       "destination": "/learn/core-trade-offs/cap-theorem#cp---consistency-and-partition-tolerance"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-vs-consistency/cap-theorem/ap---availability-and-partition-tolerance",
+      "key": "PRIMER.md#the-system-design-primer/availability-vs-consistency/cap-theorem/ap---availability-and-partition-tolerance",
       "title": "AP - availability and partition tolerance",
       "anchor": "ap---availability-and-partition-tolerance",
       "line": 460,
-      "hash": "9c6be5d3f028",
+      "hash": "74bec06ea48f",
       "owner": "cap-theorem",
       "destination": "/learn/core-trade-offs/cap-theorem#ap---availability-and-partition-tolerance"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-vs-consistency/sources-and-further-reading",
+      "key": "PRIMER.md#the-system-design-primer/availability-vs-consistency/sources-and-further-reading",
       "title": "Source(s) and further reading",
       "anchor": "sources-and-further-reading-3",
       "line": 466,
-      "hash": "8045941ad1d2",
+      "hash": "e0bebec4f7f8",
       "owner": "cap-theorem",
       "destination": "/learn/core-trade-offs/cap-theorem#sources-and-further-reading-3"
     },
     {
-      "key": "README.md#the-system-design-primer/consistency-patterns",
+      "key": "PRIMER.md#the-system-design-primer/consistency-patterns",
       "title": "Consistency patterns",
       "anchor": "consistency-patterns",
       "line": 473,
-      "hash": "c01268fd588f",
+      "hash": "9b3adad993e4",
       "owner": "consistency-patterns",
       "destination": "/learn/core-trade-offs/consistency-patterns#consistency-patterns"
     },
     {
-      "key": "README.md#the-system-design-primer/consistency-patterns/weak-consistency",
+      "key": "PRIMER.md#the-system-design-primer/consistency-patterns/weak-consistency",
       "title": "Weak consistency",
       "anchor": "weak-consistency",
       "line": 477,
-      "hash": "fff680f9e3d8",
+      "hash": "5c3dade722e8",
       "owner": "consistency-patterns",
       "destination": "/learn/core-trade-offs/consistency-patterns#weak-consistency"
     },
     {
-      "key": "README.md#the-system-design-primer/consistency-patterns/eventual-consistency",
+      "key": "PRIMER.md#the-system-design-primer/consistency-patterns/eventual-consistency",
       "title": "Eventual consistency",
       "anchor": "eventual-consistency",
       "line": 483,
-      "hash": "094654368614",
+      "hash": "f3d664acae92",
       "owner": "consistency-patterns",
       "destination": "/learn/core-trade-offs/consistency-patterns#eventual-consistency"
     },
     {
-      "key": "README.md#the-system-design-primer/consistency-patterns/strong-consistency",
+      "key": "PRIMER.md#the-system-design-primer/consistency-patterns/strong-consistency",
       "title": "Strong consistency",
       "anchor": "strong-consistency",
       "line": 489,
-      "hash": "4e39cedd79bf",
+      "hash": "4cb0cdce3bc6",
       "owner": "consistency-patterns",
       "destination": "/learn/core-trade-offs/consistency-patterns#strong-consistency"
     },
     {
-      "key": "README.md#the-system-design-primer/consistency-patterns/sources-and-further-reading",
+      "key": "PRIMER.md#the-system-design-primer/consistency-patterns/sources-and-further-reading",
       "title": "Source(s) and further reading",
       "anchor": "sources-and-further-reading-4",
       "line": 495,
-      "hash": "505952c05c70",
+      "hash": "82a4fa601f54",
       "owner": "consistency-patterns",
       "destination": "/learn/core-trade-offs/consistency-patterns#sources-and-further-reading-4"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-patterns",
+      "key": "PRIMER.md#the-system-design-primer/availability-patterns",
       "title": "Availability patterns",
       "anchor": "availability-patterns",
       "line": 499,
-      "hash": "5f9800bf040b",
+      "hash": "44f1e8c561ac",
       "owner": "availability-patterns",
       "destination": "/learn/core-trade-offs/availability-patterns#availability-patterns"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-patterns/fail-over",
+      "key": "PRIMER.md#the-system-design-primer/availability-patterns/fail-over",
       "title": "Fail-over",
       "anchor": "fail-over",
       "line": 503,
-      "hash": "ddfd78c37134",
+      "hash": "f89f509a90f7",
       "owner": "availability-patterns",
       "destination": "/learn/core-trade-offs/availability-patterns#fail-over"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-patterns/fail-over/active-passive",
+      "key": "PRIMER.md#the-system-design-primer/availability-patterns/fail-over/active-passive",
       "title": "Active-passive",
       "anchor": "active-passive",
       "line": 505,
-      "hash": "fe9f5e64b793",
+      "hash": "f5998953b0c2",
       "owner": "availability-patterns",
       "destination": "/learn/core-trade-offs/availability-patterns#active-passive"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-patterns/fail-over/active-active",
+      "key": "PRIMER.md#the-system-design-primer/availability-patterns/fail-over/active-active",
       "title": "Active-active",
       "anchor": "active-active",
       "line": 513,
-      "hash": "d83d452097f8",
+      "hash": "612b37e9cc98",
       "owner": "availability-patterns",
       "destination": "/learn/core-trade-offs/availability-patterns#active-active"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-patterns/disadvantages-failover",
+      "key": "PRIMER.md#the-system-design-primer/availability-patterns/disadvantages-failover",
       "title": "Disadvantage(s): failover",
       "anchor": "disadvantages-failover",
       "line": 521,
-      "hash": "69394e4faa63",
+      "hash": "d57704ce2266",
       "owner": "availability-patterns",
       "destination": "/learn/core-trade-offs/availability-patterns#disadvantages-failover"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-patterns/replication",
+      "key": "PRIMER.md#the-system-design-primer/availability-patterns/replication",
       "title": "Replication",
       "anchor": "replication",
       "line": 526,
-      "hash": "c264c8a4937e",
+      "hash": "294880eb7ce8",
       "owner": "availability-patterns",
       "destination": "/learn/core-trade-offs/availability-patterns#replication"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-patterns/replication/master-slave-and-master-master",
+      "key": "PRIMER.md#the-system-design-primer/availability-patterns/replication/master-slave-and-master-master",
       "title": "Master-slave and master-master",
       "anchor": "master-slave-and-master-master",
       "line": 528,
-      "hash": "03cf6f875497",
+      "hash": "0e8d64748b23",
       "owner": "availability-patterns",
       "destination": "/learn/core-trade-offs/availability-patterns#master-slave-and-master-master"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-patterns/availability-in-numbers",
+      "key": "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers",
       "title": "Availability in numbers",
       "anchor": "availability-in-numbers",
       "line": 535,
-      "hash": "08655af58c0c",
+      "hash": "d990ad2833bc",
       "owner": "availability-in-numbers",
       "destination": "/learn/core-trade-offs/availability-in-numbers#availability-in-numbers"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-patterns/availability-in-numbers/999-availability---three-9s",
+      "key": "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers/999-availability---three-9s",
       "title": "99.9% availability - three 9s",
       "anchor": "999-availability---three-9s",
       "line": 539,
-      "hash": "5f1a9af824b6",
+      "hash": "34a60740a1f3",
       "owner": "availability-in-numbers",
       "destination": "/learn/core-trade-offs/availability-in-numbers#999-availability---three-9s"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-patterns/availability-in-numbers/9999-availability---four-9s",
+      "key": "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers/9999-availability---four-9s",
       "title": "99.99% availability - four 9s",
       "anchor": "9999-availability---four-9s",
       "line": 548,
-      "hash": "9faba2bde6a6",
+      "hash": "4f7eb503a66d",
       "owner": "availability-in-numbers",
       "destination": "/learn/core-trade-offs/availability-in-numbers#9999-availability---four-9s"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence",
+      "key": "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence",
       "title": "Availability in parallel vs in sequence",
       "anchor": "availability-in-parallel-vs-in-sequence",
       "line": 557,
-      "hash": "7b562a6dea2b",
+      "hash": "d6ffdcca0ef4",
       "owner": "availability-in-numbers",
       "destination": "/learn/core-trade-offs/availability-in-numbers#availability-in-parallel-vs-in-sequence"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence/in-sequence",
+      "key": "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence/in-sequence",
       "title": "In sequence",
       "anchor": "in-sequence",
       "line": 561,
-      "hash": "21cb5ad0bae0",
+      "hash": "95ec0f950333",
       "owner": "availability-in-numbers",
       "destination": "/learn/core-trade-offs/availability-in-numbers#in-sequence"
     },
     {
-      "key": "README.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence/in-parallel",
+      "key": "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence/in-parallel",
       "title": "In parallel",
       "anchor": "in-parallel",
       "line": 571,
-      "hash": "ea13a34f603d",
+      "hash": "6a71685aa7b8",
       "owner": "availability-in-numbers",
       "destination": "/learn/core-trade-offs/availability-in-numbers#in-parallel"
     },
     {
-      "key": "README.md#the-system-design-primer/domain-name-system",
+      "key": "PRIMER.md#the-system-design-primer/domain-name-system",
       "title": "Domain name system",
       "anchor": "domain-name-system",
       "line": 581,
-      "hash": "1d1c11a9055f",
+      "hash": "7dc5a383b8a1",
       "owner": "dns",
       "destination": "/learn/networking/domain-name-system#domain-name-system"
     },
     {
-      "key": "README.md#the-system-design-primer/domain-name-system/disadvantages-dns",
+      "key": "PRIMER.md#the-system-design-primer/domain-name-system/disadvantages-dns",
       "title": "Disadvantage(s): DNS",
       "anchor": "disadvantages-dns",
       "line": 607,
-      "hash": "4ececfddac97",
+      "hash": "a2362c3771d2",
       "owner": "dns",
       "destination": "/learn/networking/domain-name-system#disadvantages-dns"
     },
     {
-      "key": "README.md#the-system-design-primer/domain-name-system/sources-and-further-reading",
+      "key": "PRIMER.md#the-system-design-primer/domain-name-system/sources-and-further-reading",
       "title": "Source(s) and further reading",
       "anchor": "sources-and-further-reading-5",
       "line": 613,
-      "hash": "8ea32a677173",
+      "hash": "1255935409b5",
       "owner": "dns",
       "destination": "/learn/networking/domain-name-system#sources-and-further-reading-5"
     },
     {
-      "key": "README.md#the-system-design-primer/content-delivery-network",
+      "key": "PRIMER.md#the-system-design-primer/content-delivery-network",
       "title": "Content delivery network",
       "anchor": "content-delivery-network",
       "line": 619,
-      "hash": "1776471c42b6",
+      "hash": "6cd659d88a91",
       "owner": "cdn",
       "destination": "/learn/networking/content-delivery-network#content-delivery-network"
     },
     {
-      "key": "README.md#the-system-design-primer/content-delivery-network/push-cdns",
+      "key": "PRIMER.md#the-system-design-primer/content-delivery-network/push-cdns",
       "title": "Push CDNs",
       "anchor": "push-cdns",
       "line": 634,
-      "hash": "e705bbe0e607",
+      "hash": "25a376ddf15c",
       "owner": "cdn",
       "destination": "/learn/networking/content-delivery-network#push-cdns"
     },
     {
-      "key": "README.md#the-system-design-primer/content-delivery-network/pull-cdns",
+      "key": "PRIMER.md#the-system-design-primer/content-delivery-network/pull-cdns",
       "title": "Pull CDNs",
       "anchor": "pull-cdns",
       "line": 640,
-      "hash": "b504db608598",
+      "hash": "9a09dab7e7f9",
       "owner": "cdn",
       "destination": "/learn/networking/content-delivery-network#pull-cdns"
     },
     {
-      "key": "README.md#the-system-design-primer/content-delivery-network/disadvantages-cdn",
+      "key": "PRIMER.md#the-system-design-primer/content-delivery-network/disadvantages-cdn",
       "title": "Disadvantage(s): CDN",
       "anchor": "disadvantages-cdn",
       "line": 648,
-      "hash": "7fded958de9a",
+      "hash": "1dbbd3099bdf",
       "owner": "cdn",
       "destination": "/learn/networking/content-delivery-network#disadvantages-cdn"
     },
     {
-      "key": "README.md#the-system-design-primer/content-delivery-network/sources-and-further-reading",
+      "key": "PRIMER.md#the-system-design-primer/content-delivery-network/sources-and-further-reading",
       "title": "Source(s) and further reading",
       "anchor": "sources-and-further-reading-6",
       "line": 654,
-      "hash": "942016007a80",
+      "hash": "71c226992c1f",
       "owner": "cdn",
       "destination": "/learn/networking/content-delivery-network#sources-and-further-reading-6"
     },
     {
-      "key": "README.md#the-system-design-primer/load-balancer",
+      "key": "PRIMER.md#the-system-design-primer/load-balancer",
       "title": "Load balancer",
       "anchor": "load-balancer",
       "line": 660,
-      "hash": "2aa0fc0ba1d1",
+      "hash": "2cd78d861a19",
       "owner": "load-balancer",
       "destination": "/learn/load-balancing-and-application-layer/load-balancer#load-balancer"
     },
     {
-      "key": "README.md#the-system-design-primer/load-balancer/layer-4-load-balancing",
+      "key": "PRIMER.md#the-system-design-primer/load-balancer/layer-4-load-balancing",
       "title": "Layer 4 load balancing",
       "anchor": "layer-4-load-balancing",
       "line": 693,
-      "hash": "0ab9297c7507",
+      "hash": "3330e5082df3",
       "owner": "lb-layer-4-7",
       "destination": "/learn/load-balancing-and-application-layer/layer-4-vs-layer-7#layer-4-load-balancing"
     },
     {
-      "key": "README.md#the-system-design-primer/load-balancer/layer-7-load-balancing",
+      "key": "PRIMER.md#the-system-design-primer/load-balancer/layer-7-load-balancing",
       "title": "Layer 7 load balancing",
       "anchor": "layer-7-load-balancing",
       "line": 697,
-      "hash": "97ac911a9628",
+      "hash": "4bd542c184a9",
       "owner": "lb-layer-4-7",
       "destination": "/learn/load-balancing-and-application-layer/layer-4-vs-layer-7#layer-7-load-balancing"
     },
     {
-      "key": "README.md#the-system-design-primer/load-balancer/horizontal-scaling",
+      "key": "PRIMER.md#the-system-design-primer/load-balancer/horizontal-scaling",
       "title": "Horizontal scaling",
       "anchor": "horizontal-scaling",
       "line": 703,
-      "hash": "170a6354f028",
+      "hash": "0356934e2a2f",
       "owner": "horizontal-scaling",
       "destination": "/learn/load-balancing-and-application-layer/horizontal-scaling#horizontal-scaling"
     },
     {
-      "key": "README.md#the-system-design-primer/load-balancer/horizontal-scaling/disadvantages-horizontal-scaling",
+      "key": "PRIMER.md#the-system-design-primer/load-balancer/horizontal-scaling/disadvantages-horizontal-scaling",
       "title": "Disadvantage(s): horizontal scaling",
       "anchor": "disadvantages-horizontal-scaling",
       "line": 707,
-      "hash": "7fbc29403edd",
+      "hash": "7a0f1c7ac9e3",
       "owner": "horizontal-scaling",
       "destination": "/learn/load-balancing-and-application-layer/horizontal-scaling#disadvantages-horizontal-scaling"
     },
     {
-      "key": "README.md#the-system-design-primer/load-balancer/disadvantages-load-balancer",
+      "key": "PRIMER.md#the-system-design-primer/load-balancer/disadvantages-load-balancer",
       "title": "Disadvantage(s): load balancer",
       "anchor": "disadvantages-load-balancer",
       "line": 714,
-      "hash": "8cac2ab7899b",
+      "hash": "ad2b735e396a",
       "owner": "load-balancer",
       "destination": "/learn/load-balancing-and-application-layer/load-balancer#disadvantages-load-balancer"
     },
     {
-      "key": "README.md#the-system-design-primer/load-balancer/sources-and-further-reading",
+      "key": "PRIMER.md#the-system-design-primer/load-balancer/sources-and-further-reading",
       "title": "Source(s) and further reading",
       "anchor": "sources-and-further-reading-7",
       "line": 720,
-      "hash": "addab36b1c00",
+      "hash": "8fc0c0158314",
       "owner": "load-balancer",
       "destination": "/learn/load-balancing-and-application-layer/load-balancer#sources-and-further-reading-7"
     },
     {
-      "key": "README.md#the-system-design-primer/reverse-proxy-web-server",
+      "key": "PRIMER.md#the-system-design-primer/reverse-proxy-web-server",
       "title": "Reverse proxy (web server)",
       "anchor": "reverse-proxy-web-server",
       "line": 730,
-      "hash": "4767df7de921",
+      "hash": "c7f3129fe247",
       "owner": "reverse-proxy",
       "destination": "/learn/load-balancing-and-application-layer/reverse-proxy#reverse-proxy-web-server"
     },
     {
-      "key": "README.md#the-system-design-primer/reverse-proxy-web-server/load-balancer-vs-reverse-proxy",
+      "key": "PRIMER.md#the-system-design-primer/reverse-proxy-web-server/load-balancer-vs-reverse-proxy",
       "title": "Load balancer vs reverse proxy",
       "anchor": "load-balancer-vs-reverse-proxy",
       "line": 755,
-      "hash": "cfb4f80867c6",
+      "hash": "df1c884986a6",
       "owner": "reverse-proxy",
       "destination": "/learn/load-balancing-and-application-layer/reverse-proxy#load-balancer-vs-reverse-proxy"
     },
     {
-      "key": "README.md#the-system-design-primer/reverse-proxy-web-server/disadvantages-reverse-proxy",
+      "key": "PRIMER.md#the-system-design-primer/reverse-proxy-web-server/disadvantages-reverse-proxy",
       "title": "Disadvantage(s): reverse proxy",
       "anchor": "disadvantages-reverse-proxy",
       "line": 761,
-      "hash": "60021366704d",
+      "hash": "6b5836e08b17",
       "owner": "reverse-proxy",
       "destination": "/learn/load-balancing-and-application-layer/reverse-proxy#disadvantages-reverse-proxy"
     },
     {
-      "key": "README.md#the-system-design-primer/reverse-proxy-web-server/sources-and-further-reading",
+      "key": "PRIMER.md#the-system-design-primer/reverse-proxy-web-server/sources-and-further-reading",
       "title": "Source(s) and further reading",
       "anchor": "sources-and-further-reading-8",
       "line": 766,
-      "hash": "50c2b6695674",
+      "hash": "1ee33f836959",
       "owner": "reverse-proxy",
       "destination": "/learn/load-balancing-and-application-layer/reverse-proxy#sources-and-further-reading-8"
     },
     {
-      "key": "README.md#the-system-design-primer/application-layer",
+      "key": "PRIMER.md#the-system-design-primer/application-layer",
       "title": "Application layer",
       "anchor": "application-layer",
       "line": 773,
-      "hash": "ef724b270b78",
+      "hash": "e13e9388580f",
       "owner": "application-layer",
       "destination": "/learn/load-balancing-and-application-layer/application-layer#application-layer"
     },
     {
-      "key": "README.md#the-system-design-primer/application-layer/microservices",
+      "key": "PRIMER.md#the-system-design-primer/application-layer/microservices",
       "title": "Microservices",
       "anchor": "microservices",
       "line": 785,
-      "hash": "048d54a9a2b8",
+      "hash": "577a25f8d8b9",
       "owner": "microservices",
       "destination": "/learn/load-balancing-and-application-layer/microservices-and-service-discovery#microservices"
     },
     {
-      "key": "README.md#the-system-design-primer/application-layer/service-discovery",
+      "key": "PRIMER.md#the-system-design-primer/application-layer/service-discovery",
       "title": "Service Discovery",
       "anchor": "service-discovery",
       "line": 791,
-      "hash": "72c492ed4419",
+      "hash": "53239068bcc1",
       "owner": "microservices",
       "destination": "/learn/load-balancing-and-application-layer/microservices-and-service-discovery#service-discovery"
     },
     {
-      "key": "README.md#the-system-design-primer/application-layer/disadvantages-application-layer",
+      "key": "PRIMER.md#the-system-design-primer/application-layer/disadvantages-application-layer",
       "title": "Disadvantage(s): application layer",
       "anchor": "disadvantages-application-layer",
       "line": 795,
-      "hash": "320853129b9a",
+      "hash": "75e2b9dc137c",
       "owner": "application-layer",
       "destination": "/learn/load-balancing-and-application-layer/application-layer#disadvantages-application-layer"
     },
     {
-      "key": "README.md#the-system-design-primer/application-layer/sources-and-further-reading",
+      "key": "PRIMER.md#the-system-design-primer/application-layer/sources-and-further-reading",
       "title": "Source(s) and further reading",
       "anchor": "sources-and-further-reading-9",
       "line": 800,
-      "hash": "5baff531491e",
+      "hash": "70142ea252b6",
       "owner": "application-layer",
       "destination": "/learn/load-balancing-and-application-layer/application-layer#sources-and-further-reading-9"
     },
     {
-      "key": "README.md#the-system-design-primer/database",
+      "key": "PRIMER.md#the-system-design-primer/database",
       "title": "Database",
       "anchor": "database",
       "line": 808,
-      "hash": "51ea0738ac64",
+      "hash": "be9ef6ea3648",
       "owner": "rdbms-acid",
       "destination": "/learn/relational-databases/relational-databases-and-acid#database"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms",
       "title": "Relational database management system (RDBMS)",
       "anchor": "relational-database-management-system-rdbms",
       "line": 816,
-      "hash": "d4c225b90611",
+      "hash": "ffc6f9c41434",
       "owner": "rdbms-acid",
       "destination": "/learn/relational-databases/relational-databases-and-acid#relational-database-management-system-rdbms"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-slave-replication",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-slave-replication",
       "title": "Master-slave replication",
       "anchor": "master-slave-replication",
       "line": 829,
-      "hash": "578445c3bb48",
+      "hash": "87e1476bad01",
       "owner": "master-slave-replication",
       "destination": "/learn/relational-databases/master-slave-replication#master-slave-replication"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-slave-replication/disadvantages-master-slave-replication",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-slave-replication/disadvantages-master-slave-replication",
       "title": "Disadvantage(s): master-slave replication",
       "anchor": "disadvantages-master-slave-replication",
       "line": 839,
-      "hash": "449a91897081",
+      "hash": "9274260cfd9f",
       "owner": "master-slave-replication",
       "destination": "/learn/relational-databases/master-slave-replication#disadvantages-master-slave-replication"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication",
       "title": "Master-master replication",
       "anchor": "master-master-replication",
       "line": 844,
-      "hash": "1a08151afb90",
+      "hash": "79918be60344",
       "owner": "master-master-replication",
       "destination": "/learn/relational-databases/master-master-replication#master-master-replication"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/disadvantages-master-master-replication",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/disadvantages-master-master-replication",
       "title": "Disadvantage(s): master-master replication",
       "anchor": "disadvantages-master-master-replication",
       "line": 854,
-      "hash": "33d3345f374b",
+      "hash": "0ffdaeab6717",
       "owner": "master-master-replication",
       "destination": "/learn/relational-databases/master-master-replication#disadvantages-master-master-replication"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/disadvantages-replication",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/disadvantages-replication",
       "title": "Disadvantage(s): replication",
       "anchor": "disadvantages-replication",
       "line": 861,
-      "hash": "32a26c816b3e",
+      "hash": "8e89f88f9889",
       "owner": "replication-tradeoffs",
       "destination": "/learn/relational-databases/replication-trade-offs#disadvantages-replication"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/sources-and-further-reading-replication",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/sources-and-further-reading-replication",
       "title": "Source(s) and further reading: replication",
       "anchor": "sources-and-further-reading-replication",
       "line": 869,
-      "hash": "acd054629881",
+      "hash": "9d95fc3b5abb",
       "owner": "replication-tradeoffs",
       "destination": "/learn/relational-databases/replication-trade-offs#sources-and-further-reading-replication"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation",
       "title": "Federation",
       "anchor": "federation",
       "line": 874,
-      "hash": "921af75cf2b5",
+      "hash": "f460e1e86566",
       "owner": "federation",
       "destination": "/learn/relational-databases/federation#federation"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation/disadvantages-federation",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation/disadvantages-federation",
       "title": "Disadvantage(s): federation",
       "anchor": "disadvantages-federation",
       "line": 884,
-      "hash": "fccda296ec40",
+      "hash": "50cf03f26fd1",
       "owner": "federation",
       "destination": "/learn/relational-databases/federation#disadvantages-federation"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation/sources-and-further-reading-federation",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation/sources-and-further-reading-federation",
       "title": "Source(s) and further reading: federation",
       "anchor": "sources-and-further-reading-federation",
       "line": 891,
-      "hash": "10fe1bc431ca",
+      "hash": "c66b835c4ade",
       "owner": "federation",
       "destination": "/learn/relational-databases/federation#sources-and-further-reading-federation"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding",
       "title": "Sharding",
       "anchor": "sharding",
       "line": 895,
-      "hash": "6bb729b865c5",
+      "hash": "8f629b7d1b41",
       "owner": "sharding",
       "destination": "/learn/relational-databases/sharding#sharding"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding/disadvantages-sharding",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding/disadvantages-sharding",
       "title": "Disadvantage(s): sharding",
       "anchor": "disadvantages-sharding",
       "line": 909,
-      "hash": "a96e709c4b9d",
+      "hash": "cac41bf33dbb",
       "owner": "sharding",
       "destination": "/learn/relational-databases/sharding#disadvantages-sharding"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding/sources-and-further-reading-sharding",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding/sources-and-further-reading-sharding",
       "title": "Source(s) and further reading: sharding",
       "anchor": "sources-and-further-reading-sharding",
       "line": 917,
-      "hash": "9728edb158f7",
+      "hash": "2c64ba8db22c",
       "owner": "sharding",
       "destination": "/learn/relational-databases/sharding#sources-and-further-reading-sharding"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization",
       "title": "Denormalization",
       "anchor": "denormalization",
       "line": 923,
-      "hash": "6b4b00256e2d",
+      "hash": "6843f3de1171",
       "owner": "denormalization",
       "destination": "/learn/relational-databases/denormalization#denormalization"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization/disadvantages-denormalization",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization/disadvantages-denormalization",
       "title": "Disadvantage(s): denormalization",
       "anchor": "disadvantages-denormalization",
       "line": 931,
-      "hash": "81a2ac5fe69b",
+      "hash": "68747236679e",
       "owner": "denormalization",
       "destination": "/learn/relational-databases/denormalization#disadvantages-denormalization"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization/disadvantages-denormalization/sources-and-further-reading-denormalization",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization/disadvantages-denormalization/sources-and-further-reading-denormalization",
       "title": "Source(s) and further reading: denormalization",
       "anchor": "sources-and-further-reading-denormalization",
       "line": 937,
-      "hash": "0488ef5af66e",
+      "hash": "86f68beb2743",
       "owner": "denormalization",
       "destination": "/learn/relational-databases/denormalization#sources-and-further-reading-denormalization"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning",
       "title": "SQL tuning",
       "anchor": "sql-tuning",
       "line": 941,
-      "hash": "c8dd89dcd79e",
+      "hash": "65c2604a8edf",
       "owner": "sql-tuning",
       "destination": "/learn/relational-databases/sql-tuning#sql-tuning"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/tighten-up-the-schema",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/tighten-up-the-schema",
       "title": "Tighten up the schema",
       "anchor": "tighten-up-the-schema",
       "line": 952,
-      "hash": "8f77b2c5cdb7",
+      "hash": "488ce4ba32d2",
       "owner": "sql-tuning",
       "destination": "/learn/relational-databases/sql-tuning#tighten-up-the-schema"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/use-good-indices",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/use-good-indices",
       "title": "Use good indices",
       "anchor": "use-good-indices",
       "line": 964,
-      "hash": "440c400784b8",
+      "hash": "9ef7296044a9",
       "owner": "sql-tuning",
       "destination": "/learn/relational-databases/sql-tuning#use-good-indices"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/avoid-expensive-joins",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/avoid-expensive-joins",
       "title": "Avoid expensive joins",
       "anchor": "avoid-expensive-joins",
       "line": 972,
-      "hash": "91b64539ca8d",
+      "hash": "4c3379a11e59",
       "owner": "sql-tuning",
       "destination": "/learn/relational-databases/sql-tuning#avoid-expensive-joins"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/partition-tables",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/partition-tables",
       "title": "Partition tables",
       "anchor": "partition-tables",
       "line": 976,
-      "hash": "ca9766e90cce",
+      "hash": "0201bf21e920",
       "owner": "sql-tuning",
       "destination": "/learn/relational-databases/sql-tuning#partition-tables"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/tune-the-query-cache",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/tune-the-query-cache",
       "title": "Tune the query cache",
       "anchor": "tune-the-query-cache",
       "line": 980,
-      "hash": "570646c5eab8",
+      "hash": "09e35ddb6486",
       "owner": "sql-tuning",
       "destination": "/learn/relational-databases/sql-tuning#tune-the-query-cache"
     },
     {
-      "key": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/sources-and-further-reading-sql-tuning",
+      "key": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/sources-and-further-reading-sql-tuning",
       "title": "Source(s) and further reading: SQL tuning",
       "anchor": "sources-and-further-reading-sql-tuning",
       "line": 984,
-      "hash": "1b761d2b3f7b",
+      "hash": "4bc0758a5169",
       "owner": "sql-tuning",
       "destination": "/learn/relational-databases/sql-tuning#sources-and-further-reading-sql-tuning"
     },
     {
-      "key": "README.md#the-system-design-primer/database/nosql",
+      "key": "PRIMER.md#the-system-design-primer/database/nosql",
       "title": "NoSQL",
       "anchor": "nosql",
       "line": 991,
-      "hash": "09e8d795a3f4",
+      "hash": "7ad1de9fa0d7",
       "owner": "nosql-basics",
       "destination": "/learn/nosql/nosql-and-base#nosql"
     },
     {
-      "key": "README.md#the-system-design-primer/database/nosql/key-value-store",
+      "key": "PRIMER.md#the-system-design-primer/database/nosql/key-value-store",
       "title": "Key-value store",
       "anchor": "key-value-store",
       "line": 1003,
-      "hash": "20192de805e8",
+      "hash": "ead7156bf87f",
       "owner": "key-value-store",
       "destination": "/learn/nosql/key-value-store#key-value-store"
     },
     {
-      "key": "README.md#the-system-design-primer/database/nosql/key-value-store/sources-and-further-reading-key-value-store",
+      "key": "PRIMER.md#the-system-design-primer/database/nosql/key-value-store/sources-and-further-reading-key-value-store",
       "title": "Source(s) and further reading: key-value store",
       "anchor": "sources-and-further-reading-key-value-store",
       "line": 1013,
-      "hash": "2e5dce5f29c7",
+      "hash": "6e9337c284d7",
       "owner": "key-value-store",
       "destination": "/learn/nosql/key-value-store#sources-and-further-reading-key-value-store"
     },
     {
-      "key": "README.md#the-system-design-primer/database/nosql/document-store",
+      "key": "PRIMER.md#the-system-design-primer/database/nosql/document-store",
       "title": "Document store",
       "anchor": "document-store",
       "line": 1020,
-      "hash": "e66c281f6dd5",
+      "hash": "5750ed3ef2e9",
       "owner": "document-store",
       "destination": "/learn/nosql/document-store#document-store"
     },
     {
-      "key": "README.md#the-system-design-primer/database/nosql/document-store/sources-and-further-reading-document-store",
+      "key": "PRIMER.md#the-system-design-primer/database/nosql/document-store/sources-and-further-reading-document-store",
       "title": "Source(s) and further reading: document store",
       "anchor": "sources-and-further-reading-document-store",
       "line": 1032,
-      "hash": "d897e4cd74f6",
+      "hash": "4d7476247446",
       "owner": "document-store",
       "destination": "/learn/nosql/document-store#sources-and-further-reading-document-store"
     },
     {
-      "key": "README.md#the-system-design-primer/database/nosql/wide-column-store",
+      "key": "PRIMER.md#the-system-design-primer/database/nosql/wide-column-store",
       "title": "Wide column store",
       "anchor": "wide-column-store",
       "line": 1039,
-      "hash": "9b3fc08b87f2",
+      "hash": "c68547407905",
       "owner": "wide-column-store",
       "destination": "/learn/nosql/wide-column-store#wide-column-store"
     },
     {
-      "key": "README.md#the-system-design-primer/database/nosql/wide-column-store/sources-and-further-reading-wide-column-store",
+      "key": "PRIMER.md#the-system-design-primer/database/nosql/wide-column-store/sources-and-further-reading-wide-column-store",
       "title": "Source(s) and further reading: wide column store",
       "anchor": "sources-and-further-reading-wide-column-store",
       "line": 1055,
-      "hash": "ca4c2d989f80",
+      "hash": "a3143aa7b62a",
       "owner": "wide-column-store",
       "destination": "/learn/nosql/wide-column-store#sources-and-further-reading-wide-column-store"
     },
     {
-      "key": "README.md#the-system-design-primer/database/nosql/graph-database",
+      "key": "PRIMER.md#the-system-design-primer/database/nosql/graph-database",
       "title": "Graph database",
       "anchor": "graph-database",
       "line": 1062,
-      "hash": "99fe18a9b08a",
+      "hash": "7a4dc3475373",
       "owner": "graph-database",
       "destination": "/learn/nosql/graph-database#graph-database"
     },
     {
-      "key": "README.md#the-system-design-primer/database/nosql/graph-database/sources-and-further-reading-graph",
+      "key": "PRIMER.md#the-system-design-primer/database/nosql/graph-database/sources-and-further-reading-graph",
       "title": "Source(s) and further reading: graph",
       "anchor": "sources-and-further-reading-graph",
       "line": 1076,
-      "hash": "a8ca674f8431",
+      "hash": "ff7f3fc5b939",
       "owner": "graph-database",
       "destination": "/learn/nosql/graph-database#sources-and-further-reading-graph"
     },
     {
-      "key": "README.md#the-system-design-primer/database/nosql/sources-and-further-reading-nosql",
+      "key": "PRIMER.md#the-system-design-primer/database/nosql/sources-and-further-reading-nosql",
       "title": "Source(s) and further reading: NoSQL",
       "anchor": "sources-and-further-reading-nosql",
       "line": 1082,
-      "hash": "ec0446f22ce1",
+      "hash": "b13e101977dc",
       "owner": "nosql-basics",
       "destination": "/learn/nosql/nosql-and-base#sources-and-further-reading-nosql"
     },
     {
-      "key": "README.md#the-system-design-primer/database/sql-or-nosql",
+      "key": "PRIMER.md#the-system-design-primer/database/sql-or-nosql",
       "title": "SQL or NoSQL",
       "anchor": "sql-or-nosql",
       "line": 1090,
-      "hash": "0579f8546f76",
+      "hash": "4ea2c79c0c68",
       "owner": "sql-or-nosql",
       "destination": "/learn/nosql/sql-or-nosql#sql-or-nosql"
     },
     {
-      "key": "README.md#the-system-design-primer/database/sql-or-nosql/sources-and-further-reading-sql-or-nosql",
+      "key": "PRIMER.md#the-system-design-primer/database/sql-or-nosql/sources-and-further-reading-sql-or-nosql",
       "title": "Source(s) and further reading: SQL or NoSQL",
       "anchor": "sources-and-further-reading-sql-or-nosql",
       "line": 1127,
-      "hash": "93078cbc8b65",
+      "hash": "6e1c549edd30",
       "owner": "sql-or-nosql",
       "destination": "/learn/nosql/sql-or-nosql#sources-and-further-reading-sql-or-nosql"
     },
     {
-      "key": "README.md#the-system-design-primer/cache",
+      "key": "PRIMER.md#the-system-design-primer/cache",
       "title": "Cache",
       "anchor": "cache",
       "line": 1132,
-      "hash": "2f9b91c14505",
+      "hash": "0b34bdf73994",
       "owner": "cache-fundamentals",
       "destination": "/learn/caching/cache-fundamentals#cache"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/client-caching",
+      "key": "PRIMER.md#the-system-design-primer/cache/client-caching",
       "title": "Client caching",
       "anchor": "client-caching",
       "line": 1144,
-      "hash": "c5a9dcc6ef27",
+      "hash": "8e9d1ef7368a",
       "owner": "cache-locations",
       "destination": "/learn/caching/where-to-cache#client-caching"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/cdn-caching",
+      "key": "PRIMER.md#the-system-design-primer/cache/cdn-caching",
       "title": "CDN caching",
       "anchor": "cdn-caching",
       "line": 1148,
-      "hash": "157bd5f13431",
+      "hash": "1bc2bdf53de9",
       "owner": "cache-locations",
       "destination": "/learn/caching/where-to-cache#cdn-caching"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/web-server-caching",
+      "key": "PRIMER.md#the-system-design-primer/cache/web-server-caching",
       "title": "Web server caching",
       "anchor": "web-server-caching",
       "line": 1152,
-      "hash": "9ca3d22c280d",
+      "hash": "bca68cad4e19",
       "owner": "cache-locations",
       "destination": "/learn/caching/where-to-cache#web-server-caching"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/database-caching",
+      "key": "PRIMER.md#the-system-design-primer/cache/database-caching",
       "title": "Database caching",
       "anchor": "database-caching",
       "line": 1156,
-      "hash": "c68bbf1d334f",
+      "hash": "0830058e8c95",
       "owner": "cache-locations",
       "destination": "/learn/caching/where-to-cache#database-caching"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/application-caching",
+      "key": "PRIMER.md#the-system-design-primer/cache/application-caching",
       "title": "Application caching",
       "anchor": "application-caching",
       "line": 1160,
-      "hash": "855907590048",
+      "hash": "ac49d2c6bc15",
       "owner": "cache-locations",
       "destination": "/learn/caching/where-to-cache#application-caching"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/caching-at-the-database-query-level",
+      "key": "PRIMER.md#the-system-design-primer/cache/caching-at-the-database-query-level",
       "title": "Caching at the database query level",
       "anchor": "caching-at-the-database-query-level",
       "line": 1178,
-      "hash": "f07f42d8bdbd",
+      "hash": "c5ffd84dc4b8",
       "owner": "cache-what-to-cache",
       "destination": "/learn/caching/what-to-cache#caching-at-the-database-query-level"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/caching-at-the-object-level",
+      "key": "PRIMER.md#the-system-design-primer/cache/caching-at-the-object-level",
       "title": "Caching at the object level",
       "anchor": "caching-at-the-object-level",
       "line": 1185,
-      "hash": "567de5874060",
+      "hash": "e0603930c3ed",
       "owner": "cache-what-to-cache",
       "destination": "/learn/caching/what-to-cache#caching-at-the-object-level"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/when-to-update-the-cache",
+      "key": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache",
       "title": "When to update the cache",
       "anchor": "when-to-update-the-cache",
       "line": 1199,
-      "hash": "629483748880",
+      "hash": "6b674c5cb7d8",
       "owner": "cache-aside",
       "destination": "/learn/caching/cache-aside#when-to-update-the-cache"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/when-to-update-the-cache/cache-aside",
+      "key": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/cache-aside",
       "title": "Cache-aside",
       "anchor": "cache-aside",
       "line": 1203,
-      "hash": "5749cce1dc99",
+      "hash": "5afaf7d002ec",
       "owner": "cache-aside",
       "destination": "/learn/caching/cache-aside#cache-aside"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/when-to-update-the-cache/cache-aside/disadvantages-cache-aside",
+      "key": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/cache-aside/disadvantages-cache-aside",
       "title": "Disadvantage(s): cache-aside",
       "anchor": "disadvantages-cache-aside",
       "line": 1233,
-      "hash": "6badc1e3b389",
+      "hash": "89112a971e43",
       "owner": "cache-aside",
       "destination": "/learn/caching/cache-aside#disadvantages-cache-aside"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/when-to-update-the-cache/write-through",
+      "key": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/write-through",
       "title": "Write-through",
       "anchor": "write-through",
       "line": 1239,
-      "hash": "0871b0f58989",
+      "hash": "e3d6aac52077",
       "owner": "write-through",
       "destination": "/learn/caching/write-through#write-through"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/when-to-update-the-cache/write-through/disadvantages-write-through",
+      "key": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/write-through/disadvantages-write-through",
       "title": "Disadvantage(s): write through",
       "anchor": "disadvantages-write-through",
       "line": 1269,
-      "hash": "d2554d477b25",
+      "hash": "c6a5cc60e963",
       "owner": "write-through",
       "destination": "/learn/caching/write-through#disadvantages-write-through"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/when-to-update-the-cache/write-behind-write-back",
+      "key": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/write-behind-write-back",
       "title": "Write-behind (write-back)",
       "anchor": "write-behind-write-back",
       "line": 1274,
-      "hash": "a49a937cd8bd",
+      "hash": "dd8c2884aadd",
       "owner": "write-behind",
       "destination": "/learn/caching/write-behind#write-behind-write-back"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/when-to-update-the-cache/write-behind-write-back/disadvantages-write-behind",
+      "key": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/write-behind-write-back/disadvantages-write-behind",
       "title": "Disadvantage(s): write-behind",
       "anchor": "disadvantages-write-behind",
       "line": 1287,
-      "hash": "9efcc9ce683a",
+      "hash": "a8db468ad33f",
       "owner": "write-behind",
       "destination": "/learn/caching/write-behind#disadvantages-write-behind"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/when-to-update-the-cache/refresh-ahead",
+      "key": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/refresh-ahead",
       "title": "Refresh-ahead",
       "anchor": "refresh-ahead",
       "line": 1292,
-      "hash": "970874f83271",
+      "hash": "4728eab7d297",
       "owner": "refresh-ahead",
       "destination": "/learn/caching/refresh-ahead#refresh-ahead"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/when-to-update-the-cache/refresh-ahead/disadvantages-refresh-ahead",
+      "key": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/refresh-ahead/disadvantages-refresh-ahead",
       "title": "Disadvantage(s): refresh-ahead",
       "anchor": "disadvantages-refresh-ahead",
       "line": 1304,
-      "hash": "7f85e13d051c",
+      "hash": "c05ae841bd9a",
       "owner": "refresh-ahead",
       "destination": "/learn/caching/refresh-ahead#disadvantages-refresh-ahead"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/disadvantages-cache",
+      "key": "PRIMER.md#the-system-design-primer/cache/disadvantages-cache",
       "title": "Disadvantage(s): cache",
       "anchor": "disadvantages-cache",
       "line": 1308,
-      "hash": "f5390fbbdd09",
+      "hash": "9eeb9b08b683",
       "owner": "cache-fundamentals",
       "destination": "/learn/caching/cache-fundamentals#disadvantages-cache"
     },
     {
-      "key": "README.md#the-system-design-primer/cache/sources-and-further-reading",
+      "key": "PRIMER.md#the-system-design-primer/cache/sources-and-further-reading",
       "title": "Source(s) and further reading",
       "anchor": "sources-and-further-reading-10",
       "line": 1314,
-      "hash": "e1f4e907cb95",
+      "hash": "938e0db22946",
       "owner": "cache-fundamentals",
       "destination": "/learn/caching/cache-fundamentals#sources-and-further-reading-10"
     },
     {
-      "key": "README.md#the-system-design-primer/asynchronism",
+      "key": "PRIMER.md#the-system-design-primer/asynchronism",
       "title": "Asynchronism",
       "anchor": "asynchronism",
       "line": 1324,
-      "hash": "583117196b67",
+      "hash": "d803fc6d0ae4",
       "owner": "asynchronism-overview",
       "destination": "/learn/asynchronism/asynchronism-overview#asynchronism"
     },
     {
-      "key": "README.md#the-system-design-primer/asynchronism/message-queues",
+      "key": "PRIMER.md#the-system-design-primer/asynchronism/message-queues",
       "title": "Message queues",
       "anchor": "message-queues",
       "line": 1334,
-      "hash": "550e476b18bd",
+      "hash": "4021c617ce4e",
       "owner": "message-task-queues",
       "destination": "/learn/asynchronism/message-and-task-queues#message-queues"
     },
     {
-      "key": "README.md#the-system-design-primer/asynchronism/task-queues",
+      "key": "PRIMER.md#the-system-design-primer/asynchronism/task-queues",
       "title": "Task queues",
       "anchor": "task-queues",
       "line": 1349,
-      "hash": "d45c63c3e22f",
+      "hash": "c16a7098d047",
       "owner": "message-task-queues",
       "destination": "/learn/asynchronism/message-and-task-queues#task-queues"
     },
     {
-      "key": "README.md#the-system-design-primer/asynchronism/back-pressure",
+      "key": "PRIMER.md#the-system-design-primer/asynchronism/back-pressure",
       "title": "Back pressure",
       "anchor": "back-pressure",
       "line": 1355,
-      "hash": "94b640c333de",
+      "hash": "16d44e97aa5d",
       "owner": "back-pressure",
       "destination": "/learn/asynchronism/back-pressure#back-pressure"
     },
     {
-      "key": "README.md#the-system-design-primer/asynchronism/disadvantages-asynchronism",
+      "key": "PRIMER.md#the-system-design-primer/asynchronism/disadvantages-asynchronism",
       "title": "Disadvantage(s): asynchronism",
       "anchor": "disadvantages-asynchronism",
       "line": 1359,
-      "hash": "922283e7cfb1",
+      "hash": "f1d1277b618b",
       "owner": "asynchronism-overview",
       "destination": "/learn/asynchronism/asynchronism-overview#disadvantages-asynchronism"
     },
     {
-      "key": "README.md#the-system-design-primer/asynchronism/sources-and-further-reading",
+      "key": "PRIMER.md#the-system-design-primer/asynchronism/sources-and-further-reading",
       "title": "Source(s) and further reading",
       "anchor": "sources-and-further-reading-11",
       "line": 1363,
-      "hash": "1f99c8f96ef6",
+      "hash": "8d40b6c92aea",
       "owner": "asynchronism-overview",
       "destination": "/learn/asynchronism/asynchronism-overview#sources-and-further-reading-11"
     },
     {
-      "key": "README.md#the-system-design-primer/communication",
+      "key": "PRIMER.md#the-system-design-primer/communication",
       "title": "Communication",
       "anchor": "communication",
       "line": 1370,
-      "hash": "174e0b40a70e",
+      "hash": "ce3134f09eaf",
       "owner": "communication-osi",
       "destination": "/learn/networking/communication-osi-model#communication"
     },
     {
-      "key": "README.md#the-system-design-primer/communication/hypertext-transfer-protocol-http",
+      "key": "PRIMER.md#the-system-design-primer/communication/hypertext-transfer-protocol-http",
       "title": "Hypertext transfer protocol (HTTP)",
       "anchor": "hypertext-transfer-protocol-http",
       "line": 1378,
-      "hash": "833ebc01cead",
+      "hash": "3e56e4fb55e0",
       "owner": "http",
       "destination": "/learn/networking/http#hypertext-transfer-protocol-http"
     },
     {
-      "key": "README.md#the-system-design-primer/communication/hypertext-transfer-protocol-http/sources-and-further-reading-http",
+      "key": "PRIMER.md#the-system-design-primer/communication/hypertext-transfer-protocol-http/sources-and-further-reading-http",
       "title": "Source(s) and further reading: HTTP",
       "anchor": "sources-and-further-reading-http",
       "line": 1396,
-      "hash": "1373da55ab50",
+      "hash": "ed4c5aeb7a13",
       "owner": "http",
       "destination": "/learn/networking/http#sources-and-further-reading-http"
     },
     {
-      "key": "README.md#the-system-design-primer/communication/transmission-control-protocol-tcp",
+      "key": "PRIMER.md#the-system-design-primer/communication/transmission-control-protocol-tcp",
       "title": "Transmission control protocol (TCP)",
       "anchor": "transmission-control-protocol-tcp",
       "line": 1402,
-      "hash": "a01fe5359747",
+      "hash": "916ab8ce3f67",
       "owner": "tcp",
       "destination": "/learn/networking/tcp#transmission-control-protocol-tcp"
     },
     {
-      "key": "README.md#the-system-design-primer/communication/user-datagram-protocol-udp",
+      "key": "PRIMER.md#the-system-design-primer/communication/user-datagram-protocol-udp",
       "title": "User datagram protocol (UDP)",
       "anchor": "user-datagram-protocol-udp",
       "line": 1426,
-      "hash": "b09f29ec769b",
+      "hash": "1c9d459f4034",
       "owner": "udp",
       "destination": "/learn/networking/udp#user-datagram-protocol-udp"
     },
     {
-      "key": "README.md#the-system-design-primer/communication/user-datagram-protocol-udp/sources-and-further-reading-tcp-and-udp",
+      "key": "PRIMER.md#the-system-design-primer/communication/user-datagram-protocol-udp/sources-and-further-reading-tcp-and-udp",
       "title": "Source(s) and further reading: TCP and UDP",
       "anchor": "sources-and-further-reading-tcp-and-udp",
       "line": 1446,
-      "hash": "c8626d959bf7",
+      "hash": "be607f0206cd",
       "owner": "udp",
       "destination": "/learn/networking/udp#sources-and-further-reading-tcp-and-udp"
     },
     {
-      "key": "README.md#the-system-design-primer/communication/remote-procedure-call-rpc",
+      "key": "PRIMER.md#the-system-design-primer/communication/remote-procedure-call-rpc",
       "title": "Remote procedure call (RPC)",
       "anchor": "remote-procedure-call-rpc",
       "line": 1455,
-      "hash": "c00078e06620",
+      "hash": "3e149d8d0df3",
       "owner": "rpc",
       "destination": "/learn/apis-and-security/rpc#remote-procedure-call-rpc"
     },
     {
-      "key": "README.md#the-system-design-primer/communication/remote-procedure-call-rpc/disadvantages-rpc",
+      "key": "PRIMER.md#the-system-design-primer/communication/remote-procedure-call-rpc/disadvantages-rpc",
       "title": "Disadvantage(s): RPC",
       "anchor": "disadvantages-rpc",
       "line": 1497,
-      "hash": "144ff9ed76b7",
+      "hash": "ad19f149e6d5",
       "owner": "rpc",
       "destination": "/learn/apis-and-security/rpc#disadvantages-rpc"
     },
     {
-      "key": "README.md#the-system-design-primer/communication/representational-state-transfer-rest",
+      "key": "PRIMER.md#the-system-design-primer/communication/representational-state-transfer-rest",
       "title": "Representational state transfer (REST)",
       "anchor": "representational-state-transfer-rest",
       "line": 1504,
-      "hash": "6b129ce9b190",
+      "hash": "06a363c61c58",
       "owner": "rest",
       "destination": "/learn/apis-and-security/rest#representational-state-transfer-rest"
     },
     {
-      "key": "README.md#the-system-design-primer/communication/representational-state-transfer-rest/disadvantages-rest",
+      "key": "PRIMER.md#the-system-design-primer/communication/representational-state-transfer-rest/disadvantages-rest",
       "title": "Disadvantage(s): REST",
       "anchor": "disadvantages-rest",
       "line": 1526,
-      "hash": "b77c2b139208",
+      "hash": "117a9128750f",
       "owner": "rest",
       "destination": "/learn/apis-and-security/rest#disadvantages-rest"
     },
     {
-      "key": "README.md#the-system-design-primer/communication/rpc-and-rest-calls-comparison",
+      "key": "PRIMER.md#the-system-design-primer/communication/rpc-and-rest-calls-comparison",
       "title": "RPC and REST calls comparison",
       "anchor": "rpc-and-rest-calls-comparison",
       "line": 1533,
-      "hash": "ef4c9125c713",
+      "hash": "b5a01ac14275",
       "owner": "rpc-vs-rest",
       "destination": "/learn/apis-and-security/rpc-vs-rest#rpc-and-rest-calls-comparison"
     },
     {
-      "key": "README.md#the-system-design-primer/communication/rpc-and-rest-calls-comparison/sources-and-further-reading-rest-and-rpc",
+      "key": "PRIMER.md#the-system-design-primer/communication/rpc-and-rest-calls-comparison/sources-and-further-reading-rest-and-rpc",
       "title": "Source(s) and further reading: REST and RPC",
       "anchor": "sources-and-further-reading-rest-and-rpc",
       "line": 1549,
-      "hash": "e9ce52b1453a",
+      "hash": "8552ad6c32e5",
       "owner": "rpc-vs-rest",
       "destination": "/learn/apis-and-security/rpc-vs-rest#sources-and-further-reading-rest-and-rpc"
     },
     {
-      "key": "README.md#the-system-design-primer/security",
+      "key": "PRIMER.md#the-system-design-primer/security",
       "title": "Security",
       "anchor": "security",
       "line": 1560,
-      "hash": "09fc4fceec02",
+      "hash": "1cd2eb480022",
       "owner": "security",
       "destination": "/learn/apis-and-security/security#security"
     },
     {
-      "key": "README.md#the-system-design-primer/security/sources-and-further-reading",
+      "key": "PRIMER.md#the-system-design-primer/security/sources-and-further-reading",
       "title": "Source(s) and further reading",
       "anchor": "sources-and-further-reading-12",
       "line": 1571,
-      "hash": "cacdb2f422a4",
+      "hash": "10f10727784a",
       "owner": "security",
       "destination": "/learn/apis-and-security/security#sources-and-further-reading-12"
     },
     {
-      "key": "README.md#the-system-design-primer/appendix",
+      "key": "PRIMER.md#the-system-design-primer/appendix",
       "title": "Appendix",
       "anchor": "appendix",
       "line": 1577,
-      "hash": "85d04838aa4d",
+      "hash": "39860db8af83",
       "owner": "back-of-the-envelope",
       "destination": "/learn/interview-methodology/back-of-the-envelope-calculations#appendix"
     },
     {
-      "key": "README.md#the-system-design-primer/appendix/powers-of-two-table",
+      "key": "PRIMER.md#the-system-design-primer/appendix/powers-of-two-table",
       "title": "Powers of two table",
       "anchor": "powers-of-two-table",
       "line": 1581,
-      "hash": "8f53a62c631b",
+      "hash": "2e5691bc9705",
       "owner": "powers-of-two",
       "destination": "/learn/interview-methodology/powers-of-two#powers-of-two-table"
     },
     {
-      "key": "README.md#the-system-design-primer/appendix/powers-of-two-table/sources-and-further-reading",
+      "key": "PRIMER.md#the-system-design-primer/appendix/powers-of-two-table/sources-and-further-reading",
       "title": "Source(s) and further reading",
       "anchor": "sources-and-further-reading-13",
       "line": 1596,
-      "hash": "b89e3d47d961",
+      "hash": "5e3af91d0e5e",
       "owner": "powers-of-two",
       "destination": "/learn/interview-methodology/powers-of-two#sources-and-further-reading-13"
     },
     {
-      "key": "README.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know",
+      "key": "PRIMER.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know",
       "title": "Latency numbers every programmer should know",
       "anchor": "latency-numbers-every-programmer-should-know",
       "line": 1600,
-      "hash": "20fc7bc3d7b1",
+      "hash": "be889b2ffcbc",
       "owner": "latency-numbers",
       "destination": "/learn/interview-methodology/latency-numbers#latency-numbers-every-programmer-should-know"
     },
     {
-      "key": "README.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know/latency-numbers-visualized",
+      "key": "PRIMER.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know/latency-numbers-visualized",
       "title": "Latency numbers visualized",
       "anchor": "latency-numbers-visualized",
       "line": 1637,
-      "hash": "ae5ba30dd078",
+      "hash": "77b868f472b7",
       "owner": "latency-numbers",
       "destination": "/learn/interview-methodology/latency-numbers#latency-numbers-visualized"
     },
     {
-      "key": "README.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know/sources-and-further-reading",
+      "key": "PRIMER.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know/sources-and-further-reading",
       "title": "Source(s) and further reading",
       "anchor": "sources-and-further-reading-14",
       "line": 1641,
-      "hash": "272783caacdc",
+      "hash": "d37bf6f30214",
       "owner": "latency-numbers",
       "destination": "/learn/interview-methodology/latency-numbers#sources-and-further-reading-14"
     },
     {
-      "key": "README.md#the-system-design-primer/appendix/additional-system-design-interview-questions",
+      "key": "PRIMER.md#the-system-design-primer/appendix/additional-system-design-interview-questions",
       "title": "Additional system design interview questions",
       "anchor": "additional-system-design-interview-questions",
       "line": 1648,
-      "hash": "066ab4e2ce08",
+      "hash": "b996f8ea1b08",
       "owner": "additional-questions",
       "destination": "/learn/system-design-problems/additional-interview-questions#additional-system-design-interview-questions"
     },
     {
-      "key": "README.md#the-system-design-primer/appendix/real-world-architectures",
+      "key": "PRIMER.md#the-system-design-primer/appendix/real-world-architectures",
       "title": "Real world architectures",
       "anchor": "real-world-architectures",
       "line": 1679,
-      "hash": "b01dd17893cc",
+      "hash": "8f29d0e16486",
       "owner": "real-world-architectures",
       "destination": "/learn/real-world-architectures/real-world-systems#real-world-architectures"
     },
     {
-      "key": "README.md#the-system-design-primer/appendix/company-architectures",
+      "key": "PRIMER.md#the-system-design-primer/appendix/company-architectures",
       "title": "Company architectures",
       "anchor": "company-architectures",
       "line": 1719,
-      "hash": "4580eaf550aa",
+      "hash": "965a3fc22913",
       "owner": "company-architectures",
       "destination": "/learn/real-world-architectures/company-architectures#company-architectures"
     },
     {
-      "key": "README.md#the-system-design-primer/appendix/company-engineering-blogs",
+      "key": "PRIMER.md#the-system-design-primer/appendix/company-engineering-blogs",
       "title": "Company engineering blogs",
       "anchor": "company-engineering-blogs",
       "line": 1747,
-      "hash": "c0aa2793f984",
+      "hash": "bea4fdf3585d",
       "owner": "company-engineering-blogs",
       "destination": "/learn/real-world-architectures/company-engineering-blogs#company-engineering-blogs"
     },
     {
-      "key": "README.md#the-system-design-primer/appendix/company-engineering-blogs/sources-and-further-reading",
+      "key": "PRIMER.md#the-system-design-primer/appendix/company-engineering-blogs/sources-and-further-reading",
       "title": "Source(s) and further reading",
       "anchor": "sources-and-further-reading-15",
       "line": 1794,
-      "hash": "f0d28b834b9f",
+      "hash": "73766438234a",
       "owner": "company-engineering-blogs",
       "destination": "/learn/real-world-architectures/company-engineering-blogs#sources-and-further-reading-15"
     },
     {
-      "key": "README.md#the-system-design-primer/under-development",
+      "key": "PRIMER.md#the-system-design-primer/under-development",
       "title": "Under development",
       "anchor": "under-development",
       "line": 1800,
-      "hash": "b4c4be145192",
+      "hash": "085b51ca9d4d",
       "owner": "under-development",
       "destination": "/learn/revision-and-reference/under-development#under-development"
     },
     {
-      "key": "README.md#the-system-design-primer/credits",
+      "key": "PRIMER.md#the-system-design-primer/credits",
       "title": "Credits",
       "anchor": "credits",
       "line": 1809,
-      "hash": "6d5d6bcd4bc5",
+      "hash": "1b8f40e4114c",
       "owner": "credits-license",
       "destination": "/learn/revision-and-reference/credits-and-license#credits"
     },
     {
-      "key": "README.md#the-system-design-primer/contact-info",
+      "key": "PRIMER.md#the-system-design-primer/contact-info",
       "title": "Contact info",
       "anchor": "contact-info",
       "line": 1825,
-      "hash": "8b09266389a6",
+      "hash": "61d09f98c04e",
       "owner": "credits-license",
       "destination": "/learn/revision-and-reference/credits-and-license#contact-info"
     },
     {
-      "key": "README.md#the-system-design-primer/license",
+      "key": "PRIMER.md#the-system-design-primer/license",
       "title": "License",
       "anchor": "license",
       "line": 1831,
-      "hash": "0aad353ad31f",
+      "hash": "25264b178600",
       "owner": "credits-license",
       "destination": "/learn/revision-and-reference/credits-and-license#license"
     },
@@ -1564,7 +1564,7 @@
       "title": "Design a system that scales to millions of users on AWS",
       "anchor": "design-a-system-that-scales-to-millions-of-users-on-aws",
       "line": 1,
-      "hash": "f132f0b36dca",
+      "hash": "9b2332b52862",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#design-a-system-that-scales-to-millions-of-users-on-aws"
     },
@@ -1573,7 +1573,7 @@
       "title": "Step 1: Outline use cases and constraints",
       "anchor": "step-1-outline-use-cases-and-constraints",
       "line": 5,
-      "hash": "88f68308870d",
+      "hash": "ae3bd41d939b",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#step-1-outline-use-cases-and-constraints"
     },
@@ -1582,7 +1582,7 @@
       "title": "Use cases",
       "anchor": "use-cases",
       "line": 13,
-      "hash": "b51484b6af31",
+      "hash": "3cebba1b39d1",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#use-cases"
     },
@@ -1591,7 +1591,7 @@
       "title": "We'll scope the problem to handle only the following use cases",
       "anchor": "well-scope-the-problem-to-handle-only-the-following-use-cases",
       "line": 19,
-      "hash": "b3278cdf6882",
+      "hash": "d39d4f3fee2a",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#well-scope-the-problem-to-handle-only-the-following-use-cases"
     },
@@ -1600,7 +1600,7 @@
       "title": "Constraints and assumptions",
       "anchor": "constraints-and-assumptions",
       "line": 27,
-      "hash": "a836ad17cc1d",
+      "hash": "fc5940ab9a53",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#constraints-and-assumptions"
     },
@@ -1609,7 +1609,7 @@
       "title": "State assumptions",
       "anchor": "state-assumptions",
       "line": 29,
-      "hash": "eb4228191cb7",
+      "hash": "1535e3e8ee0c",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#state-assumptions"
     },
@@ -1618,7 +1618,7 @@
       "title": "Calculate usage",
       "anchor": "calculate-usage",
       "line": 45,
-      "hash": "6f65724a0348",
+      "hash": "b2af0f86f210",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#calculate-usage"
     },
@@ -1627,7 +1627,7 @@
       "title": "Step 2: Create a high level design",
       "anchor": "step-2-create-a-high-level-design",
       "line": 63,
-      "hash": "1e3c7fa25ded",
+      "hash": "dcd802c507a2",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#step-2-create-a-high-level-design"
     },
@@ -1636,7 +1636,7 @@
       "title": "Step 3: Design core components",
       "anchor": "step-3-design-core-components",
       "line": 69,
-      "hash": "aa4d71012a62",
+      "hash": "5d7f68016511",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#step-3-design-core-components"
     },
@@ -1645,7 +1645,7 @@
       "title": "Use case: User makes a read or write request",
       "anchor": "use-case-user-makes-a-read-or-write-request",
       "line": 73,
-      "hash": "df3110c8c2b6",
+      "hash": "a7ff51b32f64",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#use-case-user-makes-a-read-or-write-request"
     },
@@ -1654,7 +1654,7 @@
       "title": "Goals",
       "anchor": "goals",
       "line": 75,
-      "hash": "cc11062d186f",
+      "hash": "bb677757b41e",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#goals"
     },
@@ -1663,7 +1663,7 @@
       "title": "Start with a single box",
       "anchor": "start-with-a-single-box",
       "line": 82,
-      "hash": "2275e57d5dcf",
+      "hash": "71aea86cb755",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#start-with-a-single-box"
     },
@@ -1672,7 +1672,7 @@
       "title": "Start with SQL, consider NoSQL",
       "anchor": "start-with-sql-consider-nosql",
       "line": 101,
-      "hash": "eab82323db31",
+      "hash": "65d75fe973e7",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#start-with-sql-consider-nosql"
     },
@@ -1681,7 +1681,7 @@
       "title": "Assign a public static IP",
       "anchor": "assign-a-public-static-ip",
       "line": 110,
-      "hash": "dff45c9c695f",
+      "hash": "27df17057c9b",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#assign-a-public-static-ip"
     },
@@ -1690,7 +1690,7 @@
       "title": "Use a DNS",
       "anchor": "use-a-dns",
       "line": 115,
-      "hash": "c33a72b7abb5",
+      "hash": "a045a7abe1ff",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#use-a-dns"
     },
@@ -1699,7 +1699,7 @@
       "title": "Secure the web server",
       "anchor": "secure-the-web-server",
       "line": 123,
-      "hash": "66c1768ec91b",
+      "hash": "2e8347fb676f",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#secure-the-web-server"
     },
@@ -1708,7 +1708,7 @@
       "title": "Step 4: Scale the design",
       "anchor": "step-4-scale-the-design",
       "line": 136,
-      "hash": "17cd99cc0379",
+      "hash": "1ddb78ceece1",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#step-4-scale-the-design"
     },
@@ -1717,7 +1717,7 @@
       "title": "Users+",
       "anchor": "users",
       "line": 140,
-      "hash": "e678dcde210c",
+      "hash": "44e9cc73c1a2",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#users"
     },
@@ -1726,7 +1726,7 @@
       "title": "Assumptions",
       "anchor": "assumptions",
       "line": 144,
-      "hash": "266887756cee",
+      "hash": "289ee9a77a71",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#assumptions"
     },
@@ -1735,7 +1735,7 @@
       "title": "Goals",
       "anchor": "goals-1",
       "line": 150,
-      "hash": "e39000710f2f",
+      "hash": "07f784d58cc0",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#goals-1"
     },
@@ -1744,7 +1744,7 @@
       "title": "Store static content separately",
       "anchor": "store-static-content-separately",
       "line": 160,
-      "hash": "0e78544e8c09",
+      "hash": "c001f1d28ceb",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#store-static-content-separately"
     },
@@ -1753,7 +1753,7 @@
       "title": "Move the MySQL database to a separate box",
       "anchor": "move-the-mysql-database-to-a-separate-box",
       "line": 172,
-      "hash": "e3c9f7efff19",
+      "hash": "17455fa6aba5",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#move-the-mysql-database-to-a-separate-box"
     },
@@ -1762,7 +1762,7 @@
       "title": "Secure the system",
       "anchor": "secure-the-system",
       "line": 179,
-      "hash": "4706eab73690",
+      "hash": "745db40528fa",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#secure-the-system"
     },
@@ -1771,7 +1771,7 @@
       "title": "Users++",
       "anchor": "users-1",
       "line": 192,
-      "hash": "fbc7193779cb",
+      "hash": "95900e3dd016",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#users-1"
     },
@@ -1780,7 +1780,7 @@
       "title": "Assumptions",
       "anchor": "assumptions-1",
       "line": 196,
-      "hash": "afa929a23a1e",
+      "hash": "99aec75f2b79",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#assumptions-1"
     },
@@ -1789,7 +1789,7 @@
       "title": "Goals",
       "anchor": "goals-2",
       "line": 200,
-      "hash": "7872e4d778b6",
+      "hash": "bb361053ddd8",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#goals-2"
     },
@@ -1798,7 +1798,7 @@
       "title": "Users+++",
       "anchor": "users-2",
       "line": 221,
-      "hash": "63305eac0e18",
+      "hash": "d2a05606f2bb",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#users-2"
     },
@@ -1807,7 +1807,7 @@
       "title": "Assumptions",
       "anchor": "assumptions-2",
       "line": 227,
-      "hash": "24ffc7bd74e8",
+      "hash": "b246a1ff5b11",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#assumptions-2"
     },
@@ -1816,7 +1816,7 @@
       "title": "Goals",
       "anchor": "goals-3",
       "line": 231,
-      "hash": "56c97de8b2fa",
+      "hash": "23bfa6d40411",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#goals-3"
     },
@@ -1825,7 +1825,7 @@
       "title": "Add MySQL read replicas",
       "anchor": "add-mysql-read-replicas",
       "line": 248,
-      "hash": "4c68f88940c1",
+      "hash": "cf0915c1b497",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#add-mysql-read-replicas"
     },
@@ -1834,7 +1834,7 @@
       "title": "Users++++",
       "anchor": "users-3",
       "line": 259,
-      "hash": "1b68a6c8312b",
+      "hash": "21e6965c6091",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#users-3"
     },
@@ -1843,7 +1843,7 @@
       "title": "Assumptions",
       "anchor": "assumptions-3",
       "line": 263,
-      "hash": "84274d81e662",
+      "hash": "4531eba8e08a",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#assumptions-3"
     },
@@ -1852,7 +1852,7 @@
       "title": "Goals",
       "anchor": "goals-4",
       "line": 267,
-      "hash": "cfc298d52117",
+      "hash": "6f071f21e943",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#goals-4"
     },
@@ -1861,7 +1861,7 @@
       "title": "Add autoscaling",
       "anchor": "add-autoscaling",
       "line": 282,
-      "hash": "7415b2c8d231",
+      "hash": "c5ee07847be4",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#add-autoscaling"
     },
@@ -1870,7 +1870,7 @@
       "title": "Users+++++",
       "anchor": "users-4",
       "line": 298,
-      "hash": "b22440d84d7d",
+      "hash": "192324ab8143",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#users-4"
     },
@@ -1879,7 +1879,7 @@
       "title": "Assumptions",
       "anchor": "assumptions-4",
       "line": 304,
-      "hash": "4fce7de18845",
+      "hash": "8d9ad6c1e9a8",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#assumptions-4"
     },
@@ -1888,7 +1888,7 @@
       "title": "Goals",
       "anchor": "goals-5",
       "line": 308,
-      "hash": "1b5804a238d4",
+      "hash": "0d056c5ae52e",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#goals-5"
     },
@@ -1897,7 +1897,7 @@
       "title": "Additional talking points",
       "anchor": "additional-talking-points",
       "line": 341,
-      "hash": "c902f3681c55",
+      "hash": "86915a948621",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#additional-talking-points"
     },
@@ -1906,7 +1906,7 @@
       "title": "SQL scaling patterns",
       "anchor": "sql-scaling-patterns",
       "line": 345,
-      "hash": "bea161838639",
+      "hash": "7c7d63c8224c",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#sql-scaling-patterns"
     },
@@ -1915,7 +1915,7 @@
       "title": "NoSQL",
       "anchor": "nosql",
       "line": 353,
-      "hash": "f23040f6ed63",
+      "hash": "c5e06480926b",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#nosql"
     },
@@ -1924,7 +1924,7 @@
       "title": "Caching",
       "anchor": "caching",
       "line": 361,
-      "hash": "4d98cad44052",
+      "hash": "6ebf224f5678",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#caching"
     },
@@ -1933,7 +1933,7 @@
       "title": "Asynchronism and microservices",
       "anchor": "asynchronism-and-microservices",
       "line": 378,
-      "hash": "e9c3da5a0c5c",
+      "hash": "a1ce209141ee",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#asynchronism-and-microservices"
     },
@@ -1942,7 +1942,7 @@
       "title": "Communications",
       "anchor": "communications",
       "line": 385,
-      "hash": "b8179e990066",
+      "hash": "927727a33ef3",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#communications"
     },
@@ -1951,7 +1951,7 @@
       "title": "Security",
       "anchor": "security",
       "line": 392,
-      "hash": "1b2d30964488",
+      "hash": "d550e4625a2d",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#security"
     },
@@ -1960,7 +1960,7 @@
       "title": "Latency numbers",
       "anchor": "latency-numbers",
       "line": 396,
-      "hash": "c9f7555f27c2",
+      "hash": "6e8e99cf1261",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#latency-numbers"
     },
@@ -1969,7 +1969,7 @@
       "title": "Ongoing",
       "anchor": "ongoing",
       "line": 400,
-      "hash": "723c79a7a456",
+      "hash": "13920c434d10",
       "owner": "sd-scaling-aws",
       "destination": "/interview/scaling-aws#ongoing"
     },
@@ -1978,7 +1978,7 @@
       "title": "Design Pastebin.com (or Bit.ly)",
       "anchor": "design-pastebincom-or-bitly",
       "line": 1,
-      "hash": "2e6345be331d",
+      "hash": "20c785cc5601",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#design-pastebincom-or-bitly"
     },
@@ -1987,7 +1987,7 @@
       "title": "Step 1: Outline use cases and constraints",
       "anchor": "step-1-outline-use-cases-and-constraints",
       "line": 7,
-      "hash": "88f68308870d",
+      "hash": "ae3bd41d939b",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#step-1-outline-use-cases-and-constraints"
     },
@@ -1996,7 +1996,7 @@
       "title": "Use cases",
       "anchor": "use-cases",
       "line": 15,
-      "hash": "2e410c9e1a47",
+      "hash": "53078ed2ffeb",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#use-cases"
     },
@@ -2005,7 +2005,7 @@
       "title": "We'll scope the problem to handle only the following use cases",
       "anchor": "well-scope-the-problem-to-handle-only-the-following-use-cases",
       "line": 17,
-      "hash": "a96c4d77c223",
+      "hash": "b6841dcb08eb",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#well-scope-the-problem-to-handle-only-the-following-use-cases"
     },
@@ -2014,7 +2014,7 @@
       "title": "Out of scope",
       "anchor": "out-of-scope",
       "line": 30,
-      "hash": "56af7cd826c2",
+      "hash": "81a141d9e34a",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#out-of-scope"
     },
@@ -2023,7 +2023,7 @@
       "title": "Constraints and assumptions",
       "anchor": "constraints-and-assumptions",
       "line": 39,
-      "hash": "a836ad17cc1d",
+      "hash": "fc5940ab9a53",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#constraints-and-assumptions"
     },
@@ -2032,7 +2032,7 @@
       "title": "State assumptions",
       "anchor": "state-assumptions",
       "line": 41,
-      "hash": "37d0f655a262",
+      "hash": "4a58ec24d944",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#state-assumptions"
     },
@@ -2041,7 +2041,7 @@
       "title": "Calculate usage",
       "anchor": "calculate-usage",
       "line": 52,
-      "hash": "878738ee8f87",
+      "hash": "59245da2d48c",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#calculate-usage"
     },
@@ -2050,7 +2050,7 @@
       "title": "Step 2: Create a high level design",
       "anchor": "step-2-create-a-high-level-design",
       "line": 78,
-      "hash": "e9ece8e054f3",
+      "hash": "9bcd24713502",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#step-2-create-a-high-level-design"
     },
@@ -2059,7 +2059,7 @@
       "title": "Step 3: Design core components",
       "anchor": "step-3-design-core-components",
       "line": 84,
-      "hash": "aa4d71012a62",
+      "hash": "5d7f68016511",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#step-3-design-core-components"
     },
@@ -2068,7 +2068,7 @@
       "title": "Use case: User enters a block of text and gets a randomly generated link",
       "anchor": "use-case-user-enters-a-block-of-text-and-gets-a-randomly-generated-link",
       "line": 88,
-      "hash": "2a773045181e",
+      "hash": "1f325cadfffe",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#use-case-user-enters-a-block-of-text-and-gets-a-randomly-generated-link"
     },
@@ -2077,7 +2077,7 @@
       "title": "Use case: User enters a paste's url and views the contents",
       "anchor": "use-case-user-enters-a-pastes-url-and-views-the-contents",
       "line": 166,
-      "hash": "121b5cb36c9e",
+      "hash": "03920908e30c",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#use-case-user-enters-a-pastes-url-and-views-the-contents"
     },
@@ -2086,7 +2086,7 @@
       "title": "Use case: Service tracks analytics of pages",
       "anchor": "use-case-service-tracks-analytics-of-pages",
       "line": 191,
-      "hash": "a81d333340af",
+      "hash": "9c52f78afccf",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#use-case-service-tracks-analytics-of-pages"
     },
@@ -2095,7 +2095,7 @@
       "title": "Use case: Service deletes expired pastes",
       "anchor": "use-case-service-deletes-expired-pastes",
       "line": 230,
-      "hash": "df31f5f86bc9",
+      "hash": "6f4f3a3177b5",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#use-case-service-deletes-expired-pastes"
     },
@@ -2104,7 +2104,7 @@
       "title": "Step 4: Scale the design",
       "anchor": "step-4-scale-the-design",
       "line": 234,
-      "hash": "0bd5e115bfb0",
+      "hash": "145208237f02",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#step-4-scale-the-design"
     },
@@ -2113,7 +2113,7 @@
       "title": "Additional talking points",
       "anchor": "additional-talking-points",
       "line": 278,
-      "hash": "c902f3681c55",
+      "hash": "86915a948621",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#additional-talking-points"
     },
@@ -2122,7 +2122,7 @@
       "title": "NoSQL",
       "anchor": "nosql",
       "line": 282,
-      "hash": "f23040f6ed63",
+      "hash": "c5e06480926b",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#nosql"
     },
@@ -2131,7 +2131,7 @@
       "title": "Caching",
       "anchor": "caching",
       "line": 290,
-      "hash": "4d98cad44052",
+      "hash": "6ebf224f5678",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#caching"
     },
@@ -2140,7 +2140,7 @@
       "title": "Asynchronism and microservices",
       "anchor": "asynchronism-and-microservices",
       "line": 307,
-      "hash": "e9c3da5a0c5c",
+      "hash": "a1ce209141ee",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#asynchronism-and-microservices"
     },
@@ -2149,7 +2149,7 @@
       "title": "Communications",
       "anchor": "communications",
       "line": 314,
-      "hash": "b8179e990066",
+      "hash": "927727a33ef3",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#communications"
     },
@@ -2158,7 +2158,7 @@
       "title": "Security",
       "anchor": "security",
       "line": 321,
-      "hash": "1b2d30964488",
+      "hash": "d550e4625a2d",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#security"
     },
@@ -2167,7 +2167,7 @@
       "title": "Latency numbers",
       "anchor": "latency-numbers",
       "line": 325,
-      "hash": "c9f7555f27c2",
+      "hash": "6e8e99cf1261",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#latency-numbers"
     },
@@ -2176,7 +2176,7 @@
       "title": "Ongoing",
       "anchor": "ongoing",
       "line": 329,
-      "hash": "723c79a7a456",
+      "hash": "13920c434d10",
       "owner": "sd-pastebin",
       "destination": "/interview/pastebin#ongoing"
     },
@@ -2185,7 +2185,7 @@
       "title": "Design a key-value cache to save the results of the most recent web server queries",
       "anchor": "design-a-key-value-cache-to-save-the-results-of-the-most-recent-web-server-queries",
       "line": 1,
-      "hash": "0beef9e7f2ed",
+      "hash": "3e42799c1953",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#design-a-key-value-cache-to-save-the-results-of-the-most-recent-web-server-queries"
     },
@@ -2194,7 +2194,7 @@
       "title": "Step 1: Outline use cases and constraints",
       "anchor": "step-1-outline-use-cases-and-constraints",
       "line": 5,
-      "hash": "88f68308870d",
+      "hash": "ae3bd41d939b",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#step-1-outline-use-cases-and-constraints"
     },
@@ -2203,7 +2203,7 @@
       "title": "Use cases",
       "anchor": "use-cases",
       "line": 13,
-      "hash": "2e410c9e1a47",
+      "hash": "53078ed2ffeb",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#use-cases"
     },
@@ -2212,7 +2212,7 @@
       "title": "We'll scope the problem to handle only the following use cases",
       "anchor": "well-scope-the-problem-to-handle-only-the-following-use-cases",
       "line": 15,
-      "hash": "649ebde38230",
+      "hash": "ade8ec5910f7",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#well-scope-the-problem-to-handle-only-the-following-use-cases"
     },
@@ -2221,7 +2221,7 @@
       "title": "Constraints and assumptions",
       "anchor": "constraints-and-assumptions",
       "line": 21,
-      "hash": "a836ad17cc1d",
+      "hash": "fc5940ab9a53",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#constraints-and-assumptions"
     },
@@ -2230,7 +2230,7 @@
       "title": "State assumptions",
       "anchor": "state-assumptions",
       "line": 23,
-      "hash": "120441a6930c",
+      "hash": "f23b85f341c2",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#state-assumptions"
     },
@@ -2239,7 +2239,7 @@
       "title": "Calculate usage",
       "anchor": "calculate-usage",
       "line": 36,
-      "hash": "0d0f3605b56a",
+      "hash": "9a8930ef192f",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#calculate-usage"
     },
@@ -2248,7 +2248,7 @@
       "title": "Step 2: Create a high level design",
       "anchor": "step-2-create-a-high-level-design",
       "line": 57,
-      "hash": "7328601c0026",
+      "hash": "1e11e712672f",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#step-2-create-a-high-level-design"
     },
@@ -2257,7 +2257,7 @@
       "title": "Step 3: Design core components",
       "anchor": "step-3-design-core-components",
       "line": 63,
-      "hash": "aa4d71012a62",
+      "hash": "5d7f68016511",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#step-3-design-core-components"
     },
@@ -2266,7 +2266,7 @@
       "title": "Use case: User sends a request resulting in a cache hit",
       "anchor": "use-case-user-sends-a-request-resulting-in-a-cache-hit",
       "line": 67,
-      "hash": "3954f89d3845",
+      "hash": "a2aa1d203e0f",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#use-case-user-sends-a-request-resulting-in-a-cache-hit"
     },
@@ -2275,7 +2275,7 @@
       "title": "Cache implementation",
       "anchor": "cache-implementation",
       "line": 92,
-      "hash": "fded8807284a",
+      "hash": "baf41490ff39",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#cache-implementation"
     },
@@ -2284,7 +2284,7 @@
       "title": "When to update the cache",
       "anchor": "when-to-update-the-cache",
       "line": 199,
-      "hash": "b6d8ade0a3cb",
+      "hash": "06f1bb92293c",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#when-to-update-the-cache"
     },
@@ -2293,7 +2293,7 @@
       "title": "Step 4: Scale the design",
       "anchor": "step-4-scale-the-design",
       "line": 211,
-      "hash": "b8bf2e6f2283",
+      "hash": "983316366910",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#step-4-scale-the-design"
     },
@@ -2302,7 +2302,7 @@
       "title": "Expanding the Memory Cache to many machines",
       "anchor": "expanding-the-memory-cache-to-many-machines",
       "line": 236,
-      "hash": "cd54c801dd74",
+      "hash": "20c7b89dc43a",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#expanding-the-memory-cache-to-many-machines"
     },
@@ -2311,7 +2311,7 @@
       "title": "Additional talking points",
       "anchor": "additional-talking-points",
       "line": 244,
-      "hash": "c902f3681c55",
+      "hash": "86915a948621",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#additional-talking-points"
     },
@@ -2320,7 +2320,7 @@
       "title": "SQL scaling patterns",
       "anchor": "sql-scaling-patterns",
       "line": 248,
-      "hash": "bea161838639",
+      "hash": "7c7d63c8224c",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#sql-scaling-patterns"
     },
@@ -2329,7 +2329,7 @@
       "title": "NoSQL",
       "anchor": "nosql",
       "line": 256,
-      "hash": "f23040f6ed63",
+      "hash": "c5e06480926b",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#nosql"
     },
@@ -2338,7 +2338,7 @@
       "title": "Caching",
       "anchor": "caching",
       "line": 264,
-      "hash": "4d98cad44052",
+      "hash": "6ebf224f5678",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#caching"
     },
@@ -2347,7 +2347,7 @@
       "title": "Asynchronism and microservices",
       "anchor": "asynchronism-and-microservices",
       "line": 281,
-      "hash": "e9c3da5a0c5c",
+      "hash": "a1ce209141ee",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#asynchronism-and-microservices"
     },
@@ -2356,7 +2356,7 @@
       "title": "Communications",
       "anchor": "communications",
       "line": 288,
-      "hash": "b8179e990066",
+      "hash": "927727a33ef3",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#communications"
     },
@@ -2365,7 +2365,7 @@
       "title": "Security",
       "anchor": "security",
       "line": 295,
-      "hash": "1b2d30964488",
+      "hash": "d550e4625a2d",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#security"
     },
@@ -2374,7 +2374,7 @@
       "title": "Latency numbers",
       "anchor": "latency-numbers",
       "line": 299,
-      "hash": "c9f7555f27c2",
+      "hash": "6e8e99cf1261",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#latency-numbers"
     },
@@ -2383,7 +2383,7 @@
       "title": "Ongoing",
       "anchor": "ongoing",
       "line": 303,
-      "hash": "723c79a7a456",
+      "hash": "13920c434d10",
       "owner": "sd-query-cache",
       "destination": "/interview/search-engine-query-cache#ongoing"
     },
@@ -2392,7 +2392,7 @@
       "title": "Design the data structures for a social network",
       "anchor": "design-the-data-structures-for-a-social-network",
       "line": 1,
-      "hash": "bbba545d2830",
+      "hash": "8ae8513b26c8",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#design-the-data-structures-for-a-social-network"
     },
@@ -2401,7 +2401,7 @@
       "title": "Step 1: Outline use cases and constraints",
       "anchor": "step-1-outline-use-cases-and-constraints",
       "line": 5,
-      "hash": "88f68308870d",
+      "hash": "ae3bd41d939b",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#step-1-outline-use-cases-and-constraints"
     },
@@ -2410,7 +2410,7 @@
       "title": "Use cases",
       "anchor": "use-cases",
       "line": 13,
-      "hash": "2e410c9e1a47",
+      "hash": "53078ed2ffeb",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#use-cases"
     },
@@ -2419,7 +2419,7 @@
       "title": "We'll scope the problem to handle only the following use cases",
       "anchor": "well-scope-the-problem-to-handle-only-the-following-use-cases",
       "line": 15,
-      "hash": "f6f5857c1274",
+      "hash": "221637c840ac",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#well-scope-the-problem-to-handle-only-the-following-use-cases"
     },
@@ -2428,7 +2428,7 @@
       "title": "Constraints and assumptions",
       "anchor": "constraints-and-assumptions",
       "line": 20,
-      "hash": "a836ad17cc1d",
+      "hash": "fc5940ab9a53",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#constraints-and-assumptions"
     },
@@ -2437,7 +2437,7 @@
       "title": "State assumptions",
       "anchor": "state-assumptions",
       "line": 22,
-      "hash": "ea6d4ecbcecb",
+      "hash": "58cbff4a6a9e",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#state-assumptions"
     },
@@ -2446,7 +2446,7 @@
       "title": "Calculate usage",
       "anchor": "calculate-usage",
       "line": 34,
-      "hash": "f5501abc6050",
+      "hash": "5378c17e8d3c",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#calculate-usage"
     },
@@ -2455,7 +2455,7 @@
       "title": "Step 2: Create a high level design",
       "anchor": "step-2-create-a-high-level-design",
       "line": 49,
-      "hash": "38d65bc59b39",
+      "hash": "94bf0620f13e",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#step-2-create-a-high-level-design"
     },
@@ -2464,7 +2464,7 @@
       "title": "Step 3: Design core components",
       "anchor": "step-3-design-core-components",
       "line": 55,
-      "hash": "aa4d71012a62",
+      "hash": "5d7f68016511",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#step-3-design-core-components"
     },
@@ -2473,7 +2473,7 @@
       "title": "Use case: User searches for someone and sees the shortest path to the searched person",
       "anchor": "use-case-user-searches-for-someone-and-sees-the-shortest-path-to-the-searched-person",
       "line": 59,
-      "hash": "85a4decbc9d6",
+      "hash": "01f47fd73691",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#use-case-user-searches-for-someone-and-sees-the-shortest-path-to-the-searched-person"
     },
@@ -2482,7 +2482,7 @@
       "title": "Step 4: Scale the design",
       "anchor": "step-4-scale-the-design",
       "line": 249,
-      "hash": "517132513e0f",
+      "hash": "46d6129e1b11",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#step-4-scale-the-design"
     },
@@ -2491,7 +2491,7 @@
       "title": "Additional talking points",
       "anchor": "additional-talking-points",
       "line": 287,
-      "hash": "c902f3681c55",
+      "hash": "86915a948621",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#additional-talking-points"
     },
@@ -2500,7 +2500,7 @@
       "title": "SQL scaling patterns",
       "anchor": "sql-scaling-patterns",
       "line": 291,
-      "hash": "bea161838639",
+      "hash": "7c7d63c8224c",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#sql-scaling-patterns"
     },
@@ -2509,7 +2509,7 @@
       "title": "NoSQL",
       "anchor": "nosql",
       "line": 299,
-      "hash": "f23040f6ed63",
+      "hash": "c5e06480926b",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#nosql"
     },
@@ -2518,7 +2518,7 @@
       "title": "Caching",
       "anchor": "caching",
       "line": 307,
-      "hash": "4d98cad44052",
+      "hash": "6ebf224f5678",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#caching"
     },
@@ -2527,7 +2527,7 @@
       "title": "Asynchronism and microservices",
       "anchor": "asynchronism-and-microservices",
       "line": 324,
-      "hash": "e9c3da5a0c5c",
+      "hash": "a1ce209141ee",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#asynchronism-and-microservices"
     },
@@ -2536,7 +2536,7 @@
       "title": "Communications",
       "anchor": "communications",
       "line": 331,
-      "hash": "b8179e990066",
+      "hash": "927727a33ef3",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#communications"
     },
@@ -2545,7 +2545,7 @@
       "title": "Security",
       "anchor": "security",
       "line": 338,
-      "hash": "1b2d30964488",
+      "hash": "d550e4625a2d",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#security"
     },
@@ -2554,7 +2554,7 @@
       "title": "Latency numbers",
       "anchor": "latency-numbers",
       "line": 342,
-      "hash": "c9f7555f27c2",
+      "hash": "6e8e99cf1261",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#latency-numbers"
     },
@@ -2563,7 +2563,7 @@
       "title": "Ongoing",
       "anchor": "ongoing",
       "line": 346,
-      "hash": "723c79a7a456",
+      "hash": "13920c434d10",
       "owner": "sd-social-graph",
       "destination": "/interview/social-network-data-structures#ongoing"
     },
@@ -2572,7 +2572,7 @@
       "title": "Design a web crawler",
       "anchor": "design-a-web-crawler",
       "line": 1,
-      "hash": "9c3e42ebca48",
+      "hash": "c92b39e5dd3e",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#design-a-web-crawler"
     },
@@ -2581,7 +2581,7 @@
       "title": "Step 1: Outline use cases and constraints",
       "anchor": "step-1-outline-use-cases-and-constraints",
       "line": 5,
-      "hash": "88f68308870d",
+      "hash": "ae3bd41d939b",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#step-1-outline-use-cases-and-constraints"
     },
@@ -2590,7 +2590,7 @@
       "title": "Use cases",
       "anchor": "use-cases",
       "line": 13,
-      "hash": "2e410c9e1a47",
+      "hash": "53078ed2ffeb",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#use-cases"
     },
@@ -2599,7 +2599,7 @@
       "title": "We'll scope the problem to handle only the following use cases",
       "anchor": "well-scope-the-problem-to-handle-only-the-following-use-cases",
       "line": 15,
-      "hash": "c128b9a0e43e",
+      "hash": "59af49918913",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#well-scope-the-problem-to-handle-only-the-following-use-cases"
     },
@@ -2608,7 +2608,7 @@
       "title": "Out of scope",
       "anchor": "out-of-scope",
       "line": 25,
-      "hash": "725756bdaf7a",
+      "hash": "0fb369a82ef1",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#out-of-scope"
     },
@@ -2617,7 +2617,7 @@
       "title": "Constraints and assumptions",
       "anchor": "constraints-and-assumptions",
       "line": 31,
-      "hash": "a836ad17cc1d",
+      "hash": "fc5940ab9a53",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#constraints-and-assumptions"
     },
@@ -2626,7 +2626,7 @@
       "title": "State assumptions",
       "anchor": "state-assumptions",
       "line": 33,
-      "hash": "afeb1913ac77",
+      "hash": "fd81a84a4a77",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#state-assumptions"
     },
@@ -2635,7 +2635,7 @@
       "title": "Calculate usage",
       "anchor": "calculate-usage",
       "line": 51,
-      "hash": "c29fb9a08929",
+      "hash": "ed3ab1c1bdfb",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#calculate-usage"
     },
@@ -2644,7 +2644,7 @@
       "title": "Step 2: Create a high level design",
       "anchor": "step-2-create-a-high-level-design",
       "line": 68,
-      "hash": "32ba301a326a",
+      "hash": "ea295c834f9f",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#step-2-create-a-high-level-design"
     },
@@ -2653,7 +2653,7 @@
       "title": "Step 3: Design core components",
       "anchor": "step-3-design-core-components",
       "line": 74,
-      "hash": "aa4d71012a62",
+      "hash": "5d7f68016511",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#step-3-design-core-components"
     },
@@ -2662,7 +2662,7 @@
       "title": "Use case: Service crawls a list of urls",
       "anchor": "use-case-service-crawls-a-list-of-urls",
       "line": 78,
-      "hash": "0d13e3da4ea2",
+      "hash": "8699e6c18b0c",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#use-case-service-crawls-a-list-of-urls"
     },
@@ -2671,7 +2671,7 @@
       "title": "Handling duplicates",
       "anchor": "handling-duplicates",
       "line": 179,
-      "hash": "9c7d6111d8e8",
+      "hash": "95a927b46460",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#handling-duplicates"
     },
@@ -2680,7 +2680,7 @@
       "title": "Determining when to update the crawl results",
       "anchor": "determining-when-to-update-the-crawl-results",
       "line": 204,
-      "hash": "82b72c80d7d3",
+      "hash": "76b83eb799c3",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#determining-when-to-update-the-crawl-results"
     },
@@ -2689,7 +2689,7 @@
       "title": "Use case: User inputs a search term and sees a list of relevant pages with titles and snippets",
       "anchor": "use-case-user-inputs-a-search-term-and-sees-a-list-of-relevant-pages-with-titles-and-snippets",
       "line": 212,
-      "hash": "9b9ebc5f8ce1",
+      "hash": "b92ea9d54df7",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#use-case-user-inputs-a-search-term-and-sees-a-list-of-relevant-pages-with-titles-and-snippets"
     },
@@ -2698,7 +2698,7 @@
       "title": "Step 4: Scale the design",
       "anchor": "step-4-scale-the-design",
       "line": 255,
-      "hash": "29fbacea383b",
+      "hash": "dfaaff92a402",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#step-4-scale-the-design"
     },
@@ -2707,7 +2707,7 @@
       "title": "Additional talking points",
       "anchor": "additional-talking-points",
       "line": 291,
-      "hash": "c902f3681c55",
+      "hash": "86915a948621",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#additional-talking-points"
     },
@@ -2716,7 +2716,7 @@
       "title": "SQL scaling patterns",
       "anchor": "sql-scaling-patterns",
       "line": 295,
-      "hash": "bea161838639",
+      "hash": "7c7d63c8224c",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#sql-scaling-patterns"
     },
@@ -2725,7 +2725,7 @@
       "title": "NoSQL",
       "anchor": "nosql",
       "line": 303,
-      "hash": "f23040f6ed63",
+      "hash": "c5e06480926b",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#nosql"
     },
@@ -2734,7 +2734,7 @@
       "title": "Caching",
       "anchor": "caching",
       "line": 311,
-      "hash": "4d98cad44052",
+      "hash": "6ebf224f5678",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#caching"
     },
@@ -2743,7 +2743,7 @@
       "title": "Asynchronism and microservices",
       "anchor": "asynchronism-and-microservices",
       "line": 328,
-      "hash": "e9c3da5a0c5c",
+      "hash": "a1ce209141ee",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#asynchronism-and-microservices"
     },
@@ -2752,7 +2752,7 @@
       "title": "Communications",
       "anchor": "communications",
       "line": 335,
-      "hash": "b8179e990066",
+      "hash": "927727a33ef3",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#communications"
     },
@@ -2761,7 +2761,7 @@
       "title": "Security",
       "anchor": "security",
       "line": 342,
-      "hash": "1b2d30964488",
+      "hash": "d550e4625a2d",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#security"
     },
@@ -2770,7 +2770,7 @@
       "title": "Latency numbers",
       "anchor": "latency-numbers",
       "line": 346,
-      "hash": "c9f7555f27c2",
+      "hash": "6e8e99cf1261",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#latency-numbers"
     },
@@ -2779,7 +2779,7 @@
       "title": "Ongoing",
       "anchor": "ongoing",
       "line": 350,
-      "hash": "723c79a7a456",
+      "hash": "13920c434d10",
       "owner": "sd-web-crawler",
       "destination": "/interview/web-crawler#ongoing"
     },
@@ -2788,7 +2788,7 @@
       "title": "Design the Twitter timeline and search",
       "anchor": "design-the-twitter-timeline-and-search",
       "line": 1,
-      "hash": "3ff65c31fd55",
+      "hash": "510340d50667",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#design-the-twitter-timeline-and-search"
     },
@@ -2797,7 +2797,7 @@
       "title": "Step 1: Outline use cases and constraints",
       "anchor": "step-1-outline-use-cases-and-constraints",
       "line": 7,
-      "hash": "88f68308870d",
+      "hash": "ae3bd41d939b",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#step-1-outline-use-cases-and-constraints"
     },
@@ -2806,7 +2806,7 @@
       "title": "Use cases",
       "anchor": "use-cases",
       "line": 15,
-      "hash": "2e410c9e1a47",
+      "hash": "53078ed2ffeb",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#use-cases"
     },
@@ -2815,7 +2815,7 @@
       "title": "We'll scope the problem to handle only the following use cases",
       "anchor": "well-scope-the-problem-to-handle-only-the-following-use-cases",
       "line": 17,
-      "hash": "0a45f424d7d4",
+      "hash": "26f4a3be3377",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#well-scope-the-problem-to-handle-only-the-following-use-cases"
     },
@@ -2824,7 +2824,7 @@
       "title": "Out of scope",
       "anchor": "out-of-scope",
       "line": 26,
-      "hash": "58fc91700879",
+      "hash": "b371a5e4c826",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#out-of-scope"
     },
@@ -2833,7 +2833,7 @@
       "title": "Constraints and assumptions",
       "anchor": "constraints-and-assumptions",
       "line": 34,
-      "hash": "a836ad17cc1d",
+      "hash": "fc5940ab9a53",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#constraints-and-assumptions"
     },
@@ -2842,7 +2842,7 @@
       "title": "State assumptions",
       "anchor": "state-assumptions",
       "line": 36,
-      "hash": "a17f475a9555",
+      "hash": "0f5f6e7f4a42",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#state-assumptions"
     },
@@ -2851,7 +2851,7 @@
       "title": "Calculate usage",
       "anchor": "calculate-usage",
       "line": 63,
-      "hash": "fb48faf8172c",
+      "hash": "fa9ece182b60",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#calculate-usage"
     },
@@ -2860,7 +2860,7 @@
       "title": "Step 2: Create a high level design",
       "anchor": "step-2-create-a-high-level-design",
       "line": 92,
-      "hash": "8a1f57020d05",
+      "hash": "00b1edc2d23b",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#step-2-create-a-high-level-design"
     },
@@ -2869,7 +2869,7 @@
       "title": "Step 3: Design core components",
       "anchor": "step-3-design-core-components",
       "line": 98,
-      "hash": "aa4d71012a62",
+      "hash": "5d7f68016511",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#step-3-design-core-components"
     },
@@ -2878,7 +2878,7 @@
       "title": "Use case: User posts a tweet",
       "anchor": "use-case-user-posts-a-tweet",
       "line": 102,
-      "hash": "03c737af3683",
+      "hash": "5d6ce7908f2d",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#use-case-user-posts-a-tweet"
     },
@@ -2887,7 +2887,7 @@
       "title": "Use case: User views the home timeline",
       "anchor": "use-case-user-views-the-home-timeline",
       "line": 156,
-      "hash": "6f6cc93be0bd",
+      "hash": "4fbe4f2f92af",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#use-case-user-views-the-home-timeline"
     },
@@ -2896,7 +2896,7 @@
       "title": "Use case: User views the user timeline",
       "anchor": "use-case-user-views-the-user-timeline",
       "line": 191,
-      "hash": "7b7d00b38333",
+      "hash": "06c1d5edfce2",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#use-case-user-views-the-user-timeline"
     },
@@ -2905,7 +2905,7 @@
       "title": "Use case: User searches keywords",
       "anchor": "use-case-user-searches-keywords",
       "line": 199,
-      "hash": "fb94c420091d",
+      "hash": "80136402f4e2",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#use-case-user-searches-keywords"
     },
@@ -2914,7 +2914,7 @@
       "title": "Step 4: Scale the design",
       "anchor": "step-4-scale-the-design",
       "line": 222,
-      "hash": "7f096674852c",
+      "hash": "fa3c5d6ed18d",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#step-4-scale-the-design"
     },
@@ -2923,7 +2923,7 @@
       "title": "Additional talking points",
       "anchor": "additional-talking-points",
       "line": 279,
-      "hash": "c902f3681c55",
+      "hash": "86915a948621",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#additional-talking-points"
     },
@@ -2932,7 +2932,7 @@
       "title": "NoSQL",
       "anchor": "nosql",
       "line": 283,
-      "hash": "f23040f6ed63",
+      "hash": "c5e06480926b",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#nosql"
     },
@@ -2941,7 +2941,7 @@
       "title": "Caching",
       "anchor": "caching",
       "line": 291,
-      "hash": "4d98cad44052",
+      "hash": "6ebf224f5678",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#caching"
     },
@@ -2950,7 +2950,7 @@
       "title": "Asynchronism and microservices",
       "anchor": "asynchronism-and-microservices",
       "line": 308,
-      "hash": "e9c3da5a0c5c",
+      "hash": "a1ce209141ee",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#asynchronism-and-microservices"
     },
@@ -2959,7 +2959,7 @@
       "title": "Communications",
       "anchor": "communications",
       "line": 315,
-      "hash": "b8179e990066",
+      "hash": "927727a33ef3",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#communications"
     },
@@ -2968,7 +2968,7 @@
       "title": "Security",
       "anchor": "security",
       "line": 322,
-      "hash": "1b2d30964488",
+      "hash": "d550e4625a2d",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#security"
     },
@@ -2977,7 +2977,7 @@
       "title": "Latency numbers",
       "anchor": "latency-numbers",
       "line": 326,
-      "hash": "c9f7555f27c2",
+      "hash": "6e8e99cf1261",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#latency-numbers"
     },
@@ -2986,7 +2986,7 @@
       "title": "Ongoing",
       "anchor": "ongoing",
       "line": 330,
-      "hash": "723c79a7a456",
+      "hash": "13920c434d10",
       "owner": "sd-twitter",
       "destination": "/interview/twitter-timeline-and-search#ongoing"
     },
@@ -2995,7 +2995,7 @@
       "title": "Design Mint.com",
       "anchor": "design-mintcom",
       "line": 1,
-      "hash": "05d78e28065e",
+      "hash": "89272f56b160",
       "owner": "sd-mint",
       "destination": "/interview/mint#design-mintcom"
     },
@@ -3004,7 +3004,7 @@
       "title": "Step 1: Outline use cases and constraints",
       "anchor": "step-1-outline-use-cases-and-constraints",
       "line": 5,
-      "hash": "88f68308870d",
+      "hash": "ae3bd41d939b",
       "owner": "sd-mint",
       "destination": "/interview/mint#step-1-outline-use-cases-and-constraints"
     },
@@ -3013,7 +3013,7 @@
       "title": "Use cases",
       "anchor": "use-cases",
       "line": 13,
-      "hash": "2e410c9e1a47",
+      "hash": "53078ed2ffeb",
       "owner": "sd-mint",
       "destination": "/interview/mint#use-cases"
     },
@@ -3022,7 +3022,7 @@
       "title": "We'll scope the problem to handle only the following use cases",
       "anchor": "well-scope-the-problem-to-handle-only-the-following-use-cases",
       "line": 15,
-      "hash": "160472960342",
+      "hash": "b8f15c6a453a",
       "owner": "sd-mint",
       "destination": "/interview/mint#well-scope-the-problem-to-handle-only-the-following-use-cases"
     },
@@ -3031,7 +3031,7 @@
       "title": "Out of scope",
       "anchor": "out-of-scope",
       "line": 29,
-      "hash": "a488dce65182",
+      "hash": "8d47b3c873cc",
       "owner": "sd-mint",
       "destination": "/interview/mint#out-of-scope"
     },
@@ -3040,7 +3040,7 @@
       "title": "Constraints and assumptions",
       "anchor": "constraints-and-assumptions",
       "line": 33,
-      "hash": "a836ad17cc1d",
+      "hash": "fc5940ab9a53",
       "owner": "sd-mint",
       "destination": "/interview/mint#constraints-and-assumptions"
     },
@@ -3049,7 +3049,7 @@
       "title": "State assumptions",
       "anchor": "state-assumptions",
       "line": 35,
-      "hash": "3e55cfedf82d",
+      "hash": "4dfe76182c05",
       "owner": "sd-mint",
       "destination": "/interview/mint#state-assumptions"
     },
@@ -3058,7 +3058,7 @@
       "title": "Calculate usage",
       "anchor": "calculate-usage",
       "line": 55,
-      "hash": "062c4a39aeaf",
+      "hash": "18200e429d0b",
       "owner": "sd-mint",
       "destination": "/interview/mint#calculate-usage"
     },
@@ -3067,7 +3067,7 @@
       "title": "Step 2: Create a high level design",
       "anchor": "step-2-create-a-high-level-design",
       "line": 79,
-      "hash": "a7c316696c39",
+      "hash": "fe19a9b125d7",
       "owner": "sd-mint",
       "destination": "/interview/mint#step-2-create-a-high-level-design"
     },
@@ -3076,7 +3076,7 @@
       "title": "Step 3: Design core components",
       "anchor": "step-3-design-core-components",
       "line": 85,
-      "hash": "aa4d71012a62",
+      "hash": "5d7f68016511",
       "owner": "sd-mint",
       "destination": "/interview/mint#step-3-design-core-components"
     },
@@ -3085,7 +3085,7 @@
       "title": "Use case: User connects to a financial account",
       "anchor": "use-case-user-connects-to-a-financial-account",
       "line": 89,
-      "hash": "fb6e8fbed477",
+      "hash": "db8120ffd647",
       "owner": "sd-mint",
       "destination": "/interview/mint#use-case-user-connects-to-a-financial-account"
     },
@@ -3094,7 +3094,7 @@
       "title": "Use case: Service extracts transactions from the account",
       "anchor": "use-case-service-extracts-transactions-from-the-account",
       "line": 127,
-      "hash": "605b77be9f87",
+      "hash": "fcec6fcb01d3",
       "owner": "sd-mint",
       "destination": "/interview/mint#use-case-service-extracts-transactions-from-the-account"
     },
@@ -3103,7 +3103,7 @@
       "title": "Category service",
       "anchor": "category-service",
       "line": 179,
-      "hash": "2a295cd4ead5",
+      "hash": "c990552a6e25",
       "owner": "sd-mint",
       "destination": "/interview/mint#category-service"
     },
@@ -3112,7 +3112,7 @@
       "title": "Use case: Service recommends a budget",
       "anchor": "use-case-service-recommends-a-budget",
       "line": 231,
-      "hash": "110df2d5f486",
+      "hash": "5f1322f5e23b",
       "owner": "sd-mint",
       "destination": "/interview/mint#use-case-service-recommends-a-budget"
     },
@@ -3121,7 +3121,7 @@
       "title": "Step 4: Scale the design",
       "anchor": "step-4-scale-the-design",
       "line": 326,
-      "hash": "6e9f61076219",
+      "hash": "6b6e683fe6f8",
       "owner": "sd-mint",
       "destination": "/interview/mint#step-4-scale-the-design"
     },
@@ -3130,7 +3130,7 @@
       "title": "Additional talking points",
       "anchor": "additional-talking-points",
       "line": 387,
-      "hash": "c902f3681c55",
+      "hash": "86915a948621",
       "owner": "sd-mint",
       "destination": "/interview/mint#additional-talking-points"
     },
@@ -3139,7 +3139,7 @@
       "title": "NoSQL",
       "anchor": "nosql",
       "line": 391,
-      "hash": "f23040f6ed63",
+      "hash": "c5e06480926b",
       "owner": "sd-mint",
       "destination": "/interview/mint#nosql"
     },
@@ -3148,7 +3148,7 @@
       "title": "Caching",
       "anchor": "caching",
       "line": 399,
-      "hash": "4d98cad44052",
+      "hash": "6ebf224f5678",
       "owner": "sd-mint",
       "destination": "/interview/mint#caching"
     },
@@ -3157,7 +3157,7 @@
       "title": "Asynchronism and microservices",
       "anchor": "asynchronism-and-microservices",
       "line": 416,
-      "hash": "e9c3da5a0c5c",
+      "hash": "a1ce209141ee",
       "owner": "sd-mint",
       "destination": "/interview/mint#asynchronism-and-microservices"
     },
@@ -3166,7 +3166,7 @@
       "title": "Communications",
       "anchor": "communications",
       "line": 423,
-      "hash": "b8179e990066",
+      "hash": "927727a33ef3",
       "owner": "sd-mint",
       "destination": "/interview/mint#communications"
     },
@@ -3175,7 +3175,7 @@
       "title": "Security",
       "anchor": "security",
       "line": 430,
-      "hash": "1b2d30964488",
+      "hash": "d550e4625a2d",
       "owner": "sd-mint",
       "destination": "/interview/mint#security"
     },
@@ -3184,7 +3184,7 @@
       "title": "Latency numbers",
       "anchor": "latency-numbers",
       "line": 434,
-      "hash": "c9f7555f27c2",
+      "hash": "6e8e99cf1261",
       "owner": "sd-mint",
       "destination": "/interview/mint#latency-numbers"
     },
@@ -3193,7 +3193,7 @@
       "title": "Ongoing",
       "anchor": "ongoing",
       "line": 438,
-      "hash": "723c79a7a456",
+      "hash": "13920c434d10",
       "owner": "sd-mint",
       "destination": "/interview/mint#ongoing"
     },
@@ -3202,7 +3202,7 @@
       "title": "Design Amazon's sales rank by category feature",
       "anchor": "design-amazons-sales-rank-by-category-feature",
       "line": 1,
-      "hash": "e65f6d18aaed",
+      "hash": "cea4b9ca9c37",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#design-amazons-sales-rank-by-category-feature"
     },
@@ -3211,7 +3211,7 @@
       "title": "Step 1: Outline use cases and constraints",
       "anchor": "step-1-outline-use-cases-and-constraints",
       "line": 5,
-      "hash": "88f68308870d",
+      "hash": "ae3bd41d939b",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#step-1-outline-use-cases-and-constraints"
     },
@@ -3220,7 +3220,7 @@
       "title": "Use cases",
       "anchor": "use-cases",
       "line": 13,
-      "hash": "2e410c9e1a47",
+      "hash": "53078ed2ffeb",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#use-cases"
     },
@@ -3229,7 +3229,7 @@
       "title": "We'll scope the problem to handle only the following use case",
       "anchor": "well-scope-the-problem-to-handle-only-the-following-use-case",
       "line": 15,
-      "hash": "9885ae307835",
+      "hash": "d998935f6912",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#well-scope-the-problem-to-handle-only-the-following-use-case"
     },
@@ -3238,7 +3238,7 @@
       "title": "Out of scope",
       "anchor": "out-of-scope",
       "line": 21,
-      "hash": "1b367a1d9f78",
+      "hash": "84e00f4ada3b",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#out-of-scope"
     },
@@ -3247,7 +3247,7 @@
       "title": "Constraints and assumptions",
       "anchor": "constraints-and-assumptions",
       "line": 26,
-      "hash": "a836ad17cc1d",
+      "hash": "fc5940ab9a53",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#constraints-and-assumptions"
     },
@@ -3256,7 +3256,7 @@
       "title": "State assumptions",
       "anchor": "state-assumptions",
       "line": 28,
-      "hash": "a58d065b92b6",
+      "hash": "1b621c4a83b1",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#state-assumptions"
     },
@@ -3265,7 +3265,7 @@
       "title": "Calculate usage",
       "anchor": "calculate-usage",
       "line": 42,
-      "hash": "7d16e94d5a9b",
+      "hash": "9915c7be3fa2",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#calculate-usage"
     },
@@ -3274,7 +3274,7 @@
       "title": "Step 2: Create a high level design",
       "anchor": "step-2-create-a-high-level-design",
       "line": 69,
-      "hash": "84076613ddf6",
+      "hash": "2bd68dd24083",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#step-2-create-a-high-level-design"
     },
@@ -3283,7 +3283,7 @@
       "title": "Step 3: Design core components",
       "anchor": "step-3-design-core-components",
       "line": 75,
-      "hash": "aa4d71012a62",
+      "hash": "5d7f68016511",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#step-3-design-core-components"
     },
@@ -3292,7 +3292,7 @@
       "title": "Use case: Service calculates the past week's most popular products by category",
       "anchor": "use-case-service-calculates-the-past-weeks-most-popular-products-by-category",
       "line": 79,
-      "hash": "0fababa7e58e",
+      "hash": "00a2b913e195",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#use-case-service-calculates-the-past-weeks-most-popular-products-by-category"
     },
@@ -3301,7 +3301,7 @@
       "title": "Use case: User views the past week's most popular products by category",
       "anchor": "use-case-user-views-the-past-weeks-most-popular-products-by-category",
       "line": 201,
-      "hash": "976c9106ae0b",
+      "hash": "9301c7ec8927",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#use-case-user-views-the-past-weeks-most-popular-products-by-category"
     },
@@ -3310,7 +3310,7 @@
       "title": "Step 4: Scale the design",
       "anchor": "step-4-scale-the-design",
       "line": 238,
-      "hash": "61c25afb0057",
+      "hash": "ae4c4042b468",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#step-4-scale-the-design"
     },
@@ -3319,7 +3319,7 @@
       "title": "Additional talking points",
       "anchor": "additional-talking-points",
       "line": 284,
-      "hash": "c902f3681c55",
+      "hash": "86915a948621",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#additional-talking-points"
     },
@@ -3328,7 +3328,7 @@
       "title": "NoSQL",
       "anchor": "nosql",
       "line": 288,
-      "hash": "f23040f6ed63",
+      "hash": "c5e06480926b",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#nosql"
     },
@@ -3337,7 +3337,7 @@
       "title": "Caching",
       "anchor": "caching",
       "line": 296,
-      "hash": "4d98cad44052",
+      "hash": "6ebf224f5678",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#caching"
     },
@@ -3346,7 +3346,7 @@
       "title": "Asynchronism and microservices",
       "anchor": "asynchronism-and-microservices",
       "line": 313,
-      "hash": "e9c3da5a0c5c",
+      "hash": "a1ce209141ee",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#asynchronism-and-microservices"
     },
@@ -3355,7 +3355,7 @@
       "title": "Communications",
       "anchor": "communications",
       "line": 320,
-      "hash": "b8179e990066",
+      "hash": "927727a33ef3",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#communications"
     },
@@ -3364,7 +3364,7 @@
       "title": "Security",
       "anchor": "security",
       "line": 327,
-      "hash": "1b2d30964488",
+      "hash": "d550e4625a2d",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#security"
     },
@@ -3373,7 +3373,7 @@
       "title": "Latency numbers",
       "anchor": "latency-numbers",
       "line": 331,
-      "hash": "c9f7555f27c2",
+      "hash": "6e8e99cf1261",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#latency-numbers"
     },
@@ -3382,7 +3382,7 @@
       "title": "Ongoing",
       "anchor": "ongoing",
       "line": 335,
-      "hash": "723c79a7a456",
+      "hash": "13920c434d10",
       "owner": "sd-sales-rank",
       "destination": "/interview/amazon-sales-rank#ongoing"
     }
@@ -3393,11 +3393,11 @@
       "type": "lesson",
       "route": "/learn/getting-started/welcome",
       "sources": [
-        "README.md#the-system-design-primer",
-        "README.md#the-system-design-primer/motivation",
-        "README.md#the-system-design-primer/motivation/learn-how-to-design-large-scale-systems",
-        "README.md#the-system-design-primer/motivation/learn-from-the-open-source-community",
-        "README.md#the-system-design-primer/motivation/prep-for-the-system-design-interview"
+        "PRIMER.md#the-system-design-primer",
+        "PRIMER.md#the-system-design-primer/motivation",
+        "PRIMER.md#the-system-design-primer/motivation/learn-how-to-design-large-scale-systems",
+        "PRIMER.md#the-system-design-primer/motivation/learn-from-the-open-source-community",
+        "PRIMER.md#the-system-design-primer/motivation/prep-for-the-system-design-interview"
       ]
     },
     {
@@ -3405,7 +3405,7 @@
       "type": "lesson",
       "route": "/learn/getting-started/index-of-topics",
       "sources": [
-        "README.md#the-system-design-primer/index-of-system-design-topics"
+        "PRIMER.md#the-system-design-primer/index-of-system-design-topics"
       ]
     },
     {
@@ -3413,7 +3413,7 @@
       "type": "lesson",
       "route": "/learn/getting-started/study-guide",
       "sources": [
-        "README.md#the-system-design-primer/study-guide"
+        "PRIMER.md#the-system-design-primer/study-guide"
       ]
     },
     {
@@ -3421,10 +3421,10 @@
       "type": "lesson",
       "route": "/learn/getting-started/start-here",
       "sources": [
-        "README.md#the-system-design-primer/system-design-topics-start-here",
-        "README.md#the-system-design-primer/system-design-topics-start-here/step-1-review-the-scalability-video-lecture",
-        "README.md#the-system-design-primer/system-design-topics-start-here/step-2-review-the-scalability-article",
-        "README.md#the-system-design-primer/system-design-topics-start-here/next-steps"
+        "PRIMER.md#the-system-design-primer/system-design-topics-start-here",
+        "PRIMER.md#the-system-design-primer/system-design-topics-start-here/step-1-review-the-scalability-video-lecture",
+        "PRIMER.md#the-system-design-primer/system-design-topics-start-here/step-2-review-the-scalability-article",
+        "PRIMER.md#the-system-design-primer/system-design-topics-start-here/next-steps"
       ]
     },
     {
@@ -3432,8 +3432,8 @@
       "type": "lesson",
       "route": "/learn/core-trade-offs/performance-vs-scalability",
       "sources": [
-        "README.md#the-system-design-primer/performance-vs-scalability",
-        "README.md#the-system-design-primer/performance-vs-scalability/sources-and-further-reading"
+        "PRIMER.md#the-system-design-primer/performance-vs-scalability",
+        "PRIMER.md#the-system-design-primer/performance-vs-scalability/sources-and-further-reading"
       ]
     },
     {
@@ -3441,8 +3441,8 @@
       "type": "lesson",
       "route": "/learn/core-trade-offs/latency-vs-throughput",
       "sources": [
-        "README.md#the-system-design-primer/latency-vs-throughput",
-        "README.md#the-system-design-primer/latency-vs-throughput/sources-and-further-reading"
+        "PRIMER.md#the-system-design-primer/latency-vs-throughput",
+        "PRIMER.md#the-system-design-primer/latency-vs-throughput/sources-and-further-reading"
       ]
     },
     {
@@ -3450,11 +3450,11 @@
       "type": "lesson",
       "route": "/learn/core-trade-offs/cap-theorem",
       "sources": [
-        "README.md#the-system-design-primer/availability-vs-consistency",
-        "README.md#the-system-design-primer/availability-vs-consistency/cap-theorem",
-        "README.md#the-system-design-primer/availability-vs-consistency/cap-theorem/cp---consistency-and-partition-tolerance",
-        "README.md#the-system-design-primer/availability-vs-consistency/cap-theorem/ap---availability-and-partition-tolerance",
-        "README.md#the-system-design-primer/availability-vs-consistency/sources-and-further-reading"
+        "PRIMER.md#the-system-design-primer/availability-vs-consistency",
+        "PRIMER.md#the-system-design-primer/availability-vs-consistency/cap-theorem",
+        "PRIMER.md#the-system-design-primer/availability-vs-consistency/cap-theorem/cp---consistency-and-partition-tolerance",
+        "PRIMER.md#the-system-design-primer/availability-vs-consistency/cap-theorem/ap---availability-and-partition-tolerance",
+        "PRIMER.md#the-system-design-primer/availability-vs-consistency/sources-and-further-reading"
       ]
     },
     {
@@ -3462,11 +3462,11 @@
       "type": "lesson",
       "route": "/learn/core-trade-offs/consistency-patterns",
       "sources": [
-        "README.md#the-system-design-primer/consistency-patterns",
-        "README.md#the-system-design-primer/consistency-patterns/weak-consistency",
-        "README.md#the-system-design-primer/consistency-patterns/eventual-consistency",
-        "README.md#the-system-design-primer/consistency-patterns/strong-consistency",
-        "README.md#the-system-design-primer/consistency-patterns/sources-and-further-reading"
+        "PRIMER.md#the-system-design-primer/consistency-patterns",
+        "PRIMER.md#the-system-design-primer/consistency-patterns/weak-consistency",
+        "PRIMER.md#the-system-design-primer/consistency-patterns/eventual-consistency",
+        "PRIMER.md#the-system-design-primer/consistency-patterns/strong-consistency",
+        "PRIMER.md#the-system-design-primer/consistency-patterns/sources-and-further-reading"
       ]
     },
     {
@@ -3474,13 +3474,13 @@
       "type": "lesson",
       "route": "/learn/core-trade-offs/availability-patterns",
       "sources": [
-        "README.md#the-system-design-primer/availability-patterns",
-        "README.md#the-system-design-primer/availability-patterns/fail-over",
-        "README.md#the-system-design-primer/availability-patterns/fail-over/active-passive",
-        "README.md#the-system-design-primer/availability-patterns/fail-over/active-active",
-        "README.md#the-system-design-primer/availability-patterns/disadvantages-failover",
-        "README.md#the-system-design-primer/availability-patterns/replication",
-        "README.md#the-system-design-primer/availability-patterns/replication/master-slave-and-master-master"
+        "PRIMER.md#the-system-design-primer/availability-patterns",
+        "PRIMER.md#the-system-design-primer/availability-patterns/fail-over",
+        "PRIMER.md#the-system-design-primer/availability-patterns/fail-over/active-passive",
+        "PRIMER.md#the-system-design-primer/availability-patterns/fail-over/active-active",
+        "PRIMER.md#the-system-design-primer/availability-patterns/disadvantages-failover",
+        "PRIMER.md#the-system-design-primer/availability-patterns/replication",
+        "PRIMER.md#the-system-design-primer/availability-patterns/replication/master-slave-and-master-master"
       ]
     },
     {
@@ -3488,12 +3488,12 @@
       "type": "lesson",
       "route": "/learn/core-trade-offs/availability-in-numbers",
       "sources": [
-        "README.md#the-system-design-primer/availability-patterns/availability-in-numbers",
-        "README.md#the-system-design-primer/availability-patterns/availability-in-numbers/999-availability---three-9s",
-        "README.md#the-system-design-primer/availability-patterns/availability-in-numbers/9999-availability---four-9s",
-        "README.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence",
-        "README.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence/in-sequence",
-        "README.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence/in-parallel"
+        "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers",
+        "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers/999-availability---three-9s",
+        "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers/9999-availability---four-9s",
+        "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence",
+        "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence/in-sequence",
+        "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence/in-parallel"
       ]
     },
     {
@@ -3501,7 +3501,7 @@
       "type": "lesson",
       "route": "/learn/networking/communication-osi-model",
       "sources": [
-        "README.md#the-system-design-primer/communication"
+        "PRIMER.md#the-system-design-primer/communication"
       ]
     },
     {
@@ -3509,8 +3509,8 @@
       "type": "lesson",
       "route": "/learn/networking/http",
       "sources": [
-        "README.md#the-system-design-primer/communication/hypertext-transfer-protocol-http",
-        "README.md#the-system-design-primer/communication/hypertext-transfer-protocol-http/sources-and-further-reading-http"
+        "PRIMER.md#the-system-design-primer/communication/hypertext-transfer-protocol-http",
+        "PRIMER.md#the-system-design-primer/communication/hypertext-transfer-protocol-http/sources-and-further-reading-http"
       ]
     },
     {
@@ -3518,7 +3518,7 @@
       "type": "lesson",
       "route": "/learn/networking/tcp",
       "sources": [
-        "README.md#the-system-design-primer/communication/transmission-control-protocol-tcp"
+        "PRIMER.md#the-system-design-primer/communication/transmission-control-protocol-tcp"
       ]
     },
     {
@@ -3526,8 +3526,8 @@
       "type": "lesson",
       "route": "/learn/networking/udp",
       "sources": [
-        "README.md#the-system-design-primer/communication/user-datagram-protocol-udp",
-        "README.md#the-system-design-primer/communication/user-datagram-protocol-udp/sources-and-further-reading-tcp-and-udp"
+        "PRIMER.md#the-system-design-primer/communication/user-datagram-protocol-udp",
+        "PRIMER.md#the-system-design-primer/communication/user-datagram-protocol-udp/sources-and-further-reading-tcp-and-udp"
       ]
     },
     {
@@ -3535,9 +3535,9 @@
       "type": "lesson",
       "route": "/learn/networking/domain-name-system",
       "sources": [
-        "README.md#the-system-design-primer/domain-name-system",
-        "README.md#the-system-design-primer/domain-name-system/disadvantages-dns",
-        "README.md#the-system-design-primer/domain-name-system/sources-and-further-reading"
+        "PRIMER.md#the-system-design-primer/domain-name-system",
+        "PRIMER.md#the-system-design-primer/domain-name-system/disadvantages-dns",
+        "PRIMER.md#the-system-design-primer/domain-name-system/sources-and-further-reading"
       ]
     },
     {
@@ -3545,11 +3545,11 @@
       "type": "lesson",
       "route": "/learn/networking/content-delivery-network",
       "sources": [
-        "README.md#the-system-design-primer/content-delivery-network",
-        "README.md#the-system-design-primer/content-delivery-network/push-cdns",
-        "README.md#the-system-design-primer/content-delivery-network/pull-cdns",
-        "README.md#the-system-design-primer/content-delivery-network/disadvantages-cdn",
-        "README.md#the-system-design-primer/content-delivery-network/sources-and-further-reading"
+        "PRIMER.md#the-system-design-primer/content-delivery-network",
+        "PRIMER.md#the-system-design-primer/content-delivery-network/push-cdns",
+        "PRIMER.md#the-system-design-primer/content-delivery-network/pull-cdns",
+        "PRIMER.md#the-system-design-primer/content-delivery-network/disadvantages-cdn",
+        "PRIMER.md#the-system-design-primer/content-delivery-network/sources-and-further-reading"
       ]
     },
     {
@@ -3580,9 +3580,9 @@
       "type": "lesson",
       "route": "/learn/load-balancing-and-application-layer/load-balancer",
       "sources": [
-        "README.md#the-system-design-primer/load-balancer",
-        "README.md#the-system-design-primer/load-balancer/disadvantages-load-balancer",
-        "README.md#the-system-design-primer/load-balancer/sources-and-further-reading"
+        "PRIMER.md#the-system-design-primer/load-balancer",
+        "PRIMER.md#the-system-design-primer/load-balancer/disadvantages-load-balancer",
+        "PRIMER.md#the-system-design-primer/load-balancer/sources-and-further-reading"
       ]
     },
     {
@@ -3590,8 +3590,8 @@
       "type": "lesson",
       "route": "/learn/load-balancing-and-application-layer/layer-4-vs-layer-7",
       "sources": [
-        "README.md#the-system-design-primer/load-balancer/layer-4-load-balancing",
-        "README.md#the-system-design-primer/load-balancer/layer-7-load-balancing"
+        "PRIMER.md#the-system-design-primer/load-balancer/layer-4-load-balancing",
+        "PRIMER.md#the-system-design-primer/load-balancer/layer-7-load-balancing"
       ]
     },
     {
@@ -3599,8 +3599,8 @@
       "type": "lesson",
       "route": "/learn/load-balancing-and-application-layer/horizontal-scaling",
       "sources": [
-        "README.md#the-system-design-primer/load-balancer/horizontal-scaling",
-        "README.md#the-system-design-primer/load-balancer/horizontal-scaling/disadvantages-horizontal-scaling"
+        "PRIMER.md#the-system-design-primer/load-balancer/horizontal-scaling",
+        "PRIMER.md#the-system-design-primer/load-balancer/horizontal-scaling/disadvantages-horizontal-scaling"
       ]
     },
     {
@@ -3608,10 +3608,10 @@
       "type": "lesson",
       "route": "/learn/load-balancing-and-application-layer/reverse-proxy",
       "sources": [
-        "README.md#the-system-design-primer/reverse-proxy-web-server",
-        "README.md#the-system-design-primer/reverse-proxy-web-server/load-balancer-vs-reverse-proxy",
-        "README.md#the-system-design-primer/reverse-proxy-web-server/disadvantages-reverse-proxy",
-        "README.md#the-system-design-primer/reverse-proxy-web-server/sources-and-further-reading"
+        "PRIMER.md#the-system-design-primer/reverse-proxy-web-server",
+        "PRIMER.md#the-system-design-primer/reverse-proxy-web-server/load-balancer-vs-reverse-proxy",
+        "PRIMER.md#the-system-design-primer/reverse-proxy-web-server/disadvantages-reverse-proxy",
+        "PRIMER.md#the-system-design-primer/reverse-proxy-web-server/sources-and-further-reading"
       ]
     },
     {
@@ -3619,9 +3619,9 @@
       "type": "lesson",
       "route": "/learn/load-balancing-and-application-layer/application-layer",
       "sources": [
-        "README.md#the-system-design-primer/application-layer",
-        "README.md#the-system-design-primer/application-layer/disadvantages-application-layer",
-        "README.md#the-system-design-primer/application-layer/sources-and-further-reading"
+        "PRIMER.md#the-system-design-primer/application-layer",
+        "PRIMER.md#the-system-design-primer/application-layer/disadvantages-application-layer",
+        "PRIMER.md#the-system-design-primer/application-layer/sources-and-further-reading"
       ]
     },
     {
@@ -3629,8 +3629,8 @@
       "type": "lesson",
       "route": "/learn/load-balancing-and-application-layer/microservices-and-service-discovery",
       "sources": [
-        "README.md#the-system-design-primer/application-layer/microservices",
-        "README.md#the-system-design-primer/application-layer/service-discovery"
+        "PRIMER.md#the-system-design-primer/application-layer/microservices",
+        "PRIMER.md#the-system-design-primer/application-layer/service-discovery"
       ]
     },
     {
@@ -3638,8 +3638,8 @@
       "type": "lesson",
       "route": "/learn/relational-databases/relational-databases-and-acid",
       "sources": [
-        "README.md#the-system-design-primer/database",
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms"
+        "PRIMER.md#the-system-design-primer/database",
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms"
       ]
     },
     {
@@ -3647,8 +3647,8 @@
       "type": "lesson",
       "route": "/learn/relational-databases/master-slave-replication",
       "sources": [
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-slave-replication",
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-slave-replication/disadvantages-master-slave-replication"
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-slave-replication",
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-slave-replication/disadvantages-master-slave-replication"
       ]
     },
     {
@@ -3656,8 +3656,8 @@
       "type": "lesson",
       "route": "/learn/relational-databases/master-master-replication",
       "sources": [
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication",
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/disadvantages-master-master-replication"
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication",
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/disadvantages-master-master-replication"
       ]
     },
     {
@@ -3665,8 +3665,8 @@
       "type": "lesson",
       "route": "/learn/relational-databases/replication-trade-offs",
       "sources": [
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/disadvantages-replication",
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/sources-and-further-reading-replication"
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/disadvantages-replication",
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/sources-and-further-reading-replication"
       ]
     },
     {
@@ -3674,9 +3674,9 @@
       "type": "lesson",
       "route": "/learn/relational-databases/federation",
       "sources": [
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation",
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation/disadvantages-federation",
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation/sources-and-further-reading-federation"
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation",
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation/disadvantages-federation",
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation/sources-and-further-reading-federation"
       ]
     },
     {
@@ -3684,9 +3684,9 @@
       "type": "lesson",
       "route": "/learn/relational-databases/sharding",
       "sources": [
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding",
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding/disadvantages-sharding",
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding/sources-and-further-reading-sharding"
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding",
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding/disadvantages-sharding",
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding/sources-and-further-reading-sharding"
       ]
     },
     {
@@ -3745,9 +3745,9 @@
       "type": "lesson",
       "route": "/learn/relational-databases/denormalization",
       "sources": [
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization",
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization/disadvantages-denormalization",
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization/disadvantages-denormalization/sources-and-further-reading-denormalization"
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization",
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization/disadvantages-denormalization",
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization/disadvantages-denormalization/sources-and-further-reading-denormalization"
       ]
     },
     {
@@ -3755,13 +3755,13 @@
       "type": "lesson",
       "route": "/learn/relational-databases/sql-tuning",
       "sources": [
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning",
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/tighten-up-the-schema",
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/use-good-indices",
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/avoid-expensive-joins",
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/partition-tables",
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/tune-the-query-cache",
-        "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/sources-and-further-reading-sql-tuning"
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning",
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/tighten-up-the-schema",
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/use-good-indices",
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/avoid-expensive-joins",
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/partition-tables",
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/tune-the-query-cache",
+        "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/sources-and-further-reading-sql-tuning"
       ]
     },
     {
@@ -3769,8 +3769,8 @@
       "type": "lesson",
       "route": "/learn/nosql/nosql-and-base",
       "sources": [
-        "README.md#the-system-design-primer/database/nosql",
-        "README.md#the-system-design-primer/database/nosql/sources-and-further-reading-nosql"
+        "PRIMER.md#the-system-design-primer/database/nosql",
+        "PRIMER.md#the-system-design-primer/database/nosql/sources-and-further-reading-nosql"
       ]
     },
     {
@@ -3778,8 +3778,8 @@
       "type": "lesson",
       "route": "/learn/nosql/key-value-store",
       "sources": [
-        "README.md#the-system-design-primer/database/nosql/key-value-store",
-        "README.md#the-system-design-primer/database/nosql/key-value-store/sources-and-further-reading-key-value-store"
+        "PRIMER.md#the-system-design-primer/database/nosql/key-value-store",
+        "PRIMER.md#the-system-design-primer/database/nosql/key-value-store/sources-and-further-reading-key-value-store"
       ]
     },
     {
@@ -3787,8 +3787,8 @@
       "type": "lesson",
       "route": "/learn/nosql/document-store",
       "sources": [
-        "README.md#the-system-design-primer/database/nosql/document-store",
-        "README.md#the-system-design-primer/database/nosql/document-store/sources-and-further-reading-document-store"
+        "PRIMER.md#the-system-design-primer/database/nosql/document-store",
+        "PRIMER.md#the-system-design-primer/database/nosql/document-store/sources-and-further-reading-document-store"
       ]
     },
     {
@@ -3796,8 +3796,8 @@
       "type": "lesson",
       "route": "/learn/nosql/wide-column-store",
       "sources": [
-        "README.md#the-system-design-primer/database/nosql/wide-column-store",
-        "README.md#the-system-design-primer/database/nosql/wide-column-store/sources-and-further-reading-wide-column-store"
+        "PRIMER.md#the-system-design-primer/database/nosql/wide-column-store",
+        "PRIMER.md#the-system-design-primer/database/nosql/wide-column-store/sources-and-further-reading-wide-column-store"
       ]
     },
     {
@@ -3805,8 +3805,8 @@
       "type": "lesson",
       "route": "/learn/nosql/graph-database",
       "sources": [
-        "README.md#the-system-design-primer/database/nosql/graph-database",
-        "README.md#the-system-design-primer/database/nosql/graph-database/sources-and-further-reading-graph"
+        "PRIMER.md#the-system-design-primer/database/nosql/graph-database",
+        "PRIMER.md#the-system-design-primer/database/nosql/graph-database/sources-and-further-reading-graph"
       ]
     },
     {
@@ -3814,8 +3814,8 @@
       "type": "lesson",
       "route": "/learn/nosql/sql-or-nosql",
       "sources": [
-        "README.md#the-system-design-primer/database/sql-or-nosql",
-        "README.md#the-system-design-primer/database/sql-or-nosql/sources-and-further-reading-sql-or-nosql"
+        "PRIMER.md#the-system-design-primer/database/sql-or-nosql",
+        "PRIMER.md#the-system-design-primer/database/sql-or-nosql/sources-and-further-reading-sql-or-nosql"
       ]
     },
     {
@@ -3884,9 +3884,9 @@
       "type": "lesson",
       "route": "/learn/caching/cache-fundamentals",
       "sources": [
-        "README.md#the-system-design-primer/cache",
-        "README.md#the-system-design-primer/cache/disadvantages-cache",
-        "README.md#the-system-design-primer/cache/sources-and-further-reading"
+        "PRIMER.md#the-system-design-primer/cache",
+        "PRIMER.md#the-system-design-primer/cache/disadvantages-cache",
+        "PRIMER.md#the-system-design-primer/cache/sources-and-further-reading"
       ]
     },
     {
@@ -3894,11 +3894,11 @@
       "type": "lesson",
       "route": "/learn/caching/where-to-cache",
       "sources": [
-        "README.md#the-system-design-primer/cache/client-caching",
-        "README.md#the-system-design-primer/cache/cdn-caching",
-        "README.md#the-system-design-primer/cache/web-server-caching",
-        "README.md#the-system-design-primer/cache/database-caching",
-        "README.md#the-system-design-primer/cache/application-caching"
+        "PRIMER.md#the-system-design-primer/cache/client-caching",
+        "PRIMER.md#the-system-design-primer/cache/cdn-caching",
+        "PRIMER.md#the-system-design-primer/cache/web-server-caching",
+        "PRIMER.md#the-system-design-primer/cache/database-caching",
+        "PRIMER.md#the-system-design-primer/cache/application-caching"
       ]
     },
     {
@@ -3906,8 +3906,8 @@
       "type": "lesson",
       "route": "/learn/caching/what-to-cache",
       "sources": [
-        "README.md#the-system-design-primer/cache/caching-at-the-database-query-level",
-        "README.md#the-system-design-primer/cache/caching-at-the-object-level"
+        "PRIMER.md#the-system-design-primer/cache/caching-at-the-database-query-level",
+        "PRIMER.md#the-system-design-primer/cache/caching-at-the-object-level"
       ]
     },
     {
@@ -3915,9 +3915,9 @@
       "type": "lesson",
       "route": "/learn/caching/cache-aside",
       "sources": [
-        "README.md#the-system-design-primer/cache/when-to-update-the-cache",
-        "README.md#the-system-design-primer/cache/when-to-update-the-cache/cache-aside",
-        "README.md#the-system-design-primer/cache/when-to-update-the-cache/cache-aside/disadvantages-cache-aside"
+        "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache",
+        "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/cache-aside",
+        "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/cache-aside/disadvantages-cache-aside"
       ]
     },
     {
@@ -3925,8 +3925,8 @@
       "type": "lesson",
       "route": "/learn/caching/write-through",
       "sources": [
-        "README.md#the-system-design-primer/cache/when-to-update-the-cache/write-through",
-        "README.md#the-system-design-primer/cache/when-to-update-the-cache/write-through/disadvantages-write-through"
+        "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/write-through",
+        "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/write-through/disadvantages-write-through"
       ]
     },
     {
@@ -3934,8 +3934,8 @@
       "type": "lesson",
       "route": "/learn/caching/write-behind",
       "sources": [
-        "README.md#the-system-design-primer/cache/when-to-update-the-cache/write-behind-write-back",
-        "README.md#the-system-design-primer/cache/when-to-update-the-cache/write-behind-write-back/disadvantages-write-behind"
+        "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/write-behind-write-back",
+        "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/write-behind-write-back/disadvantages-write-behind"
       ]
     },
     {
@@ -3943,8 +3943,8 @@
       "type": "lesson",
       "route": "/learn/caching/refresh-ahead",
       "sources": [
-        "README.md#the-system-design-primer/cache/when-to-update-the-cache/refresh-ahead",
-        "README.md#the-system-design-primer/cache/when-to-update-the-cache/refresh-ahead/disadvantages-refresh-ahead"
+        "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/refresh-ahead",
+        "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/refresh-ahead/disadvantages-refresh-ahead"
       ]
     },
     {
@@ -3968,9 +3968,9 @@
       "type": "lesson",
       "route": "/learn/asynchronism/asynchronism-overview",
       "sources": [
-        "README.md#the-system-design-primer/asynchronism",
-        "README.md#the-system-design-primer/asynchronism/disadvantages-asynchronism",
-        "README.md#the-system-design-primer/asynchronism/sources-and-further-reading"
+        "PRIMER.md#the-system-design-primer/asynchronism",
+        "PRIMER.md#the-system-design-primer/asynchronism/disadvantages-asynchronism",
+        "PRIMER.md#the-system-design-primer/asynchronism/sources-and-further-reading"
       ]
     },
     {
@@ -3978,8 +3978,8 @@
       "type": "lesson",
       "route": "/learn/asynchronism/message-and-task-queues",
       "sources": [
-        "README.md#the-system-design-primer/asynchronism/message-queues",
-        "README.md#the-system-design-primer/asynchronism/task-queues"
+        "PRIMER.md#the-system-design-primer/asynchronism/message-queues",
+        "PRIMER.md#the-system-design-primer/asynchronism/task-queues"
       ]
     },
     {
@@ -3987,7 +3987,7 @@
       "type": "lesson",
       "route": "/learn/asynchronism/back-pressure",
       "sources": [
-        "README.md#the-system-design-primer/asynchronism/back-pressure"
+        "PRIMER.md#the-system-design-primer/asynchronism/back-pressure"
       ]
     },
     {
@@ -4094,8 +4094,8 @@
       "type": "lesson",
       "route": "/learn/apis-and-security/rpc",
       "sources": [
-        "README.md#the-system-design-primer/communication/remote-procedure-call-rpc",
-        "README.md#the-system-design-primer/communication/remote-procedure-call-rpc/disadvantages-rpc"
+        "PRIMER.md#the-system-design-primer/communication/remote-procedure-call-rpc",
+        "PRIMER.md#the-system-design-primer/communication/remote-procedure-call-rpc/disadvantages-rpc"
       ]
     },
     {
@@ -4103,8 +4103,8 @@
       "type": "lesson",
       "route": "/learn/apis-and-security/rest",
       "sources": [
-        "README.md#the-system-design-primer/communication/representational-state-transfer-rest",
-        "README.md#the-system-design-primer/communication/representational-state-transfer-rest/disadvantages-rest"
+        "PRIMER.md#the-system-design-primer/communication/representational-state-transfer-rest",
+        "PRIMER.md#the-system-design-primer/communication/representational-state-transfer-rest/disadvantages-rest"
       ]
     },
     {
@@ -4112,8 +4112,8 @@
       "type": "lesson",
       "route": "/learn/apis-and-security/rpc-vs-rest",
       "sources": [
-        "README.md#the-system-design-primer/communication/rpc-and-rest-calls-comparison",
-        "README.md#the-system-design-primer/communication/rpc-and-rest-calls-comparison/sources-and-further-reading-rest-and-rpc"
+        "PRIMER.md#the-system-design-primer/communication/rpc-and-rest-calls-comparison",
+        "PRIMER.md#the-system-design-primer/communication/rpc-and-rest-calls-comparison/sources-and-further-reading-rest-and-rpc"
       ]
     },
     {
@@ -4155,8 +4155,8 @@
       "type": "lesson",
       "route": "/learn/apis-and-security/security",
       "sources": [
-        "README.md#the-system-design-primer/security",
-        "README.md#the-system-design-primer/security/sources-and-further-reading"
+        "PRIMER.md#the-system-design-primer/security",
+        "PRIMER.md#the-system-design-primer/security/sources-and-further-reading"
       ]
     },
     {
@@ -4269,8 +4269,8 @@
       "type": "lesson",
       "route": "/learn/interview-methodology/how-to-approach-a-design-question",
       "sources": [
-        "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question",
-        "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-1-outline-use-cases-constraints-and-assumptions"
+        "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question",
+        "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-1-outline-use-cases-constraints-and-assumptions"
       ]
     },
     {
@@ -4278,10 +4278,10 @@
       "type": "lesson",
       "route": "/learn/interview-methodology/design-core-components-and-scale",
       "sources": [
-        "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-2-create-a-high-level-design",
-        "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-3-design-core-components",
-        "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-4-scale-the-design",
-        "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/sources-and-further-reading"
+        "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-2-create-a-high-level-design",
+        "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-3-design-core-components",
+        "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-4-scale-the-design",
+        "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/sources-and-further-reading"
       ]
     },
     {
@@ -4308,8 +4308,8 @@
       "type": "lesson",
       "route": "/learn/interview-methodology/back-of-the-envelope-calculations",
       "sources": [
-        "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/back-of-the-envelope-calculations",
-        "README.md#the-system-design-primer/appendix"
+        "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/back-of-the-envelope-calculations",
+        "PRIMER.md#the-system-design-primer/appendix"
       ]
     },
     {
@@ -4317,8 +4317,8 @@
       "type": "lesson",
       "route": "/learn/interview-methodology/powers-of-two",
       "sources": [
-        "README.md#the-system-design-primer/appendix/powers-of-two-table",
-        "README.md#the-system-design-primer/appendix/powers-of-two-table/sources-and-further-reading"
+        "PRIMER.md#the-system-design-primer/appendix/powers-of-two-table",
+        "PRIMER.md#the-system-design-primer/appendix/powers-of-two-table/sources-and-further-reading"
       ]
     },
     {
@@ -4326,9 +4326,9 @@
       "type": "lesson",
       "route": "/learn/interview-methodology/latency-numbers",
       "sources": [
-        "README.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know",
-        "README.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know/latency-numbers-visualized",
-        "README.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know/sources-and-further-reading"
+        "PRIMER.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know",
+        "PRIMER.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know/latency-numbers-visualized",
+        "PRIMER.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know/sources-and-further-reading"
       ]
     },
     {
@@ -4336,15 +4336,15 @@
       "type": "lesson",
       "route": "/learn/system-design-problems/system-design-questions-overview",
       "sources": [
-        "README.md#the-system-design-primer/system-design-interview-questions-with-solutions",
-        "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-pastebincom-or-bitly",
-        "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-twitter-timeline-and-search-or-facebook-feed-and-search",
-        "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-web-crawler",
-        "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-mintcom",
-        "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-data-structures-for-a-social-network",
-        "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-key-value-store-for-a-search-engine",
-        "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-amazons-sales-ranking-by-category-feature",
-        "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-system-that-scales-to-millions-of-users-on-aws"
+        "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions",
+        "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-pastebincom-or-bitly",
+        "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-twitter-timeline-and-search-or-facebook-feed-and-search",
+        "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-web-crawler",
+        "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-mintcom",
+        "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-data-structures-for-a-social-network",
+        "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-key-value-store-for-a-search-engine",
+        "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-amazons-sales-ranking-by-category-feature",
+        "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-system-that-scales-to-millions-of-users-on-aws"
       ]
     },
     {
@@ -5047,7 +5047,7 @@
       "type": "lesson",
       "route": "/learn/system-design-problems/additional-interview-questions",
       "sources": [
-        "README.md#the-system-design-primer/appendix/additional-system-design-interview-questions"
+        "PRIMER.md#the-system-design-primer/appendix/additional-system-design-interview-questions"
       ]
     },
     {
@@ -5055,7 +5055,7 @@
       "type": "lesson",
       "route": "/learn/object-oriented-design/object-oriented-design-overview",
       "sources": [
-        "README.md#the-system-design-primer/object-oriented-design-interview-questions-with-solutions"
+        "PRIMER.md#the-system-design-primer/object-oriented-design-interview-questions-with-solutions"
       ]
     },
     {
@@ -5348,7 +5348,7 @@
       "type": "lesson",
       "route": "/learn/real-world-architectures/real-world-systems",
       "sources": [
-        "README.md#the-system-design-primer/appendix/real-world-architectures"
+        "PRIMER.md#the-system-design-primer/appendix/real-world-architectures"
       ]
     },
     {
@@ -5356,7 +5356,7 @@
       "type": "lesson",
       "route": "/learn/real-world-architectures/company-architectures",
       "sources": [
-        "README.md#the-system-design-primer/appendix/company-architectures"
+        "PRIMER.md#the-system-design-primer/appendix/company-architectures"
       ]
     },
     {
@@ -5364,8 +5364,8 @@
       "type": "lesson",
       "route": "/learn/real-world-architectures/company-engineering-blogs",
       "sources": [
-        "README.md#the-system-design-primer/appendix/company-engineering-blogs",
-        "README.md#the-system-design-primer/appendix/company-engineering-blogs/sources-and-further-reading"
+        "PRIMER.md#the-system-design-primer/appendix/company-engineering-blogs",
+        "PRIMER.md#the-system-design-primer/appendix/company-engineering-blogs/sources-and-further-reading"
       ]
     },
     {
@@ -5495,8 +5495,8 @@
       "type": "lesson",
       "route": "/learn/revision-and-reference/anki-flashcards",
       "sources": [
-        "README.md#the-system-design-primer/anki-flashcards",
-        "README.md#the-system-design-primer/anki-flashcards/coding-resource-interactive-coding-challenges"
+        "PRIMER.md#the-system-design-primer/anki-flashcards",
+        "PRIMER.md#the-system-design-primer/anki-flashcards/coding-resource-interactive-coding-challenges"
       ]
     },
     {
@@ -5504,7 +5504,7 @@
       "type": "lesson",
       "route": "/learn/revision-and-reference/under-development",
       "sources": [
-        "README.md#the-system-design-primer/under-development"
+        "PRIMER.md#the-system-design-primer/under-development"
       ]
     },
     {
@@ -5512,7 +5512,7 @@
       "type": "lesson",
       "route": "/learn/revision-and-reference/contributing",
       "sources": [
-        "README.md#the-system-design-primer/contributing"
+        "PRIMER.md#the-system-design-primer/contributing"
       ]
     },
     {
@@ -5520,9 +5520,9 @@
       "type": "lesson",
       "route": "/learn/revision-and-reference/credits-and-license",
       "sources": [
-        "README.md#the-system-design-primer/credits",
-        "README.md#the-system-design-primer/contact-info",
-        "README.md#the-system-design-primer/license"
+        "PRIMER.md#the-system-design-primer/credits",
+        "PRIMER.md#the-system-design-primer/contact-info",
+        "PRIMER.md#the-system-design-primer/license"
       ]
     }
   ],

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T14:25:55.157Z",
+  "generatedAt": "2026-12-11T14:52:57.708Z",
   "repositoryRoot": ".",
   "files": [
     {
       "id": "file:.gitattributes",
       "path": ".gitattributes",
-      "bytes": 33,
+      "bytes": 34,
       "type": "file",
       "role": "repository-tooling",
       "unique": true,
@@ -15,7 +15,7 @@
     {
       "id": "file:.github/PULL_REQUEST_TEMPLATE.md",
       "path": ".github/PULL_REQUEST_TEMPLATE.md",
-      "bytes": 560,
+      "bytes": 571,
       "type": "md",
       "role": "repository-tooling",
       "unique": true,
@@ -25,7 +25,7 @@
     {
       "id": "file:.gitignore",
       "path": ".gitignore",
-      "bytes": 800,
+      "bytes": 863,
       "type": "file",
       "role": "repository-tooling",
       "unique": true,
@@ -35,7 +35,7 @@
     {
       "id": "file:CONTRIBUTING.md",
       "path": "CONTRIBUTING.md",
-      "bytes": 5377,
+      "bytes": 5455,
       "type": "markdown",
       "role": "repository-document",
       "unique": true,
@@ -45,7 +45,7 @@
     {
       "id": "file:LICENSE.txt",
       "path": "LICENSE.txt",
-      "bytes": 365,
+      "bytes": 374,
       "type": "text",
       "role": "license",
       "unique": true,
@@ -54,50 +54,18 @@
       "note": "License text rendered on the About page"
     },
     {
-      "id": "file:README-ja.md",
-      "path": "README-ja.md",
-      "bytes": 137561,
-      "type": "markdown",
-      "role": "translation",
-      "unique": false,
-      "status": "translation-of-integrated-resource",
-      "destination": "/docs/readme-ja",
-      "translationOf": "README.md"
-    },
-    {
-      "id": "file:README-zh-Hans.md",
-      "path": "README-zh-Hans.md",
-      "bytes": 101490,
-      "type": "markdown",
-      "role": "translation",
-      "unique": false,
-      "status": "translation-of-integrated-resource",
-      "destination": "/docs/readme-zh-hans",
-      "translationOf": "README.md"
-    },
-    {
-      "id": "file:README-zh-TW.md",
-      "path": "README-zh-TW.md",
-      "bytes": 126363,
-      "type": "markdown",
-      "role": "translation",
-      "unique": false,
-      "status": "translation-of-integrated-resource",
-      "destination": "/docs/readme-zh-tw",
-      "translationOf": "README.md"
-    },
-    {
-      "id": "file:README.md",
-      "path": "README.md",
-      "bytes": 109830,
+      "id": "file:PRIMER.md",
+      "path": "PRIMER.md",
+      "bytes": 111669,
       "type": "markdown",
       "role": "primary-educational-source",
       "unique": true,
       "status": "fully-integrated",
       "destination": "Lessons across all modules (section-level mapping in CONTENT_MAP.json)",
+      "note": "The primer’s original README.md, moved to PRIMER.md",
       "sections": [
         {
-          "id": "README.md#_preamble",
+          "id": "PRIMER.md#_preamble",
           "title": "(preamble before first heading)",
           "anchor": "_preamble",
           "depth": 0,
@@ -113,7 +81,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer",
+          "id": "PRIMER.md#the-system-design-primer",
           "title": "The System Design Primer",
           "anchor": "the-system-design-primer",
           "depth": 1,
@@ -133,7 +101,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/motivation",
+          "id": "PRIMER.md#the-system-design-primer/motivation",
           "title": "Motivation",
           "anchor": "motivation",
           "depth": 2,
@@ -149,7 +117,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/motivation/learn-how-to-design-large-scale-systems",
+          "id": "PRIMER.md#the-system-design-primer/motivation/learn-how-to-design-large-scale-systems",
           "title": "Learn how to design large-scale systems",
           "anchor": "learn-how-to-design-large-scale-systems",
           "depth": 3,
@@ -165,7 +133,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/motivation/learn-from-the-open-source-community",
+          "id": "PRIMER.md#the-system-design-primer/motivation/learn-from-the-open-source-community",
           "title": "Learn from the open source community",
           "anchor": "learn-from-the-open-source-community",
           "depth": 3,
@@ -181,7 +149,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/motivation/prep-for-the-system-design-interview",
+          "id": "PRIMER.md#the-system-design-primer/motivation/prep-for-the-system-design-interview",
           "title": "Prep for the system design interview",
           "anchor": "prep-for-the-system-design-interview",
           "depth": 3,
@@ -197,7 +165,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/anki-flashcards",
+          "id": "PRIMER.md#the-system-design-primer/anki-flashcards",
           "title": "Anki flashcards",
           "anchor": "anki-flashcards",
           "depth": 2,
@@ -217,7 +185,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/anki-flashcards/coding-resource-interactive-coding-challenges",
+          "id": "PRIMER.md#the-system-design-primer/anki-flashcards/coding-resource-interactive-coding-challenges",
           "title": "Coding Resource: Interactive Coding Challenges",
           "anchor": "coding-resource-interactive-coding-challenges",
           "depth": 3,
@@ -237,7 +205,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/contributing",
+          "id": "PRIMER.md#the-system-design-primer/contributing",
           "title": "Contributing",
           "anchor": "contributing",
           "depth": 2,
@@ -253,7 +221,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/index-of-system-design-topics",
+          "id": "PRIMER.md#the-system-design-primer/index-of-system-design-topics",
           "title": "Index of system design topics",
           "anchor": "index-of-system-design-topics",
           "depth": 2,
@@ -273,7 +241,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/study-guide",
+          "id": "PRIMER.md#the-system-design-primer/study-guide",
           "title": "Study guide",
           "anchor": "study-guide",
           "depth": 2,
@@ -293,7 +261,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question",
+          "id": "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question",
           "title": "How to approach a system design interview question",
           "anchor": "how-to-approach-a-system-design-interview-question",
           "depth": 2,
@@ -309,7 +277,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-1-outline-use-cases-constraints-and-assumptions",
+          "id": "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-1-outline-use-cases-constraints-and-assumptions",
           "title": "Step 1: Outline use cases, constraints, and assumptions",
           "anchor": "step-1-outline-use-cases-constraints-and-assumptions",
           "depth": 3,
@@ -325,7 +293,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-2-create-a-high-level-design",
+          "id": "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-2-create-a-high-level-design",
           "title": "Step 2: Create a high level design",
           "anchor": "step-2-create-a-high-level-design",
           "depth": 3,
@@ -341,7 +309,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-3-design-core-components",
+          "id": "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-3-design-core-components",
           "title": "Step 3: Design core components",
           "anchor": "step-3-design-core-components",
           "depth": 3,
@@ -357,7 +325,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-4-scale-the-design",
+          "id": "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/step-4-scale-the-design",
           "title": "Step 4: Scale the design",
           "anchor": "step-4-scale-the-design",
           "depth": 3,
@@ -373,7 +341,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/back-of-the-envelope-calculations",
+          "id": "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/back-of-the-envelope-calculations",
           "title": "Back-of-the-envelope calculations",
           "anchor": "back-of-the-envelope-calculations",
           "depth": 3,
@@ -389,7 +357,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/sources-and-further-reading",
+          "id": "PRIMER.md#the-system-design-primer/how-to-approach-a-system-design-interview-question/sources-and-further-reading",
           "title": "Source(s) and further reading",
           "anchor": "sources-and-further-reading",
           "depth": 3,
@@ -405,7 +373,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions",
+          "id": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions",
           "title": "System design interview questions with solutions",
           "anchor": "system-design-interview-questions-with-solutions",
           "depth": 2,
@@ -423,7 +391,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-pastebincom-or-bitly",
+          "id": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-pastebincom-or-bitly",
           "title": "Design Pastebin.com (or Bit.ly)",
           "anchor": "design-pastebincom-or-bitly",
           "depth": 3,
@@ -441,7 +409,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-twitter-timeline-and-search-or-facebook-feed-and-search",
+          "id": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-twitter-timeline-and-search-or-facebook-feed-and-search",
           "title": "Design the Twitter timeline and search (or Facebook feed and search)",
           "anchor": "design-the-twitter-timeline-and-search-or-facebook-feed-and-search",
           "depth": 3,
@@ -459,7 +427,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-web-crawler",
+          "id": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-web-crawler",
           "title": "Design a web crawler",
           "anchor": "design-a-web-crawler",
           "depth": 3,
@@ -477,7 +445,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-mintcom",
+          "id": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-mintcom",
           "title": "Design Mint.com",
           "anchor": "design-mintcom",
           "depth": 3,
@@ -495,7 +463,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-data-structures-for-a-social-network",
+          "id": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-data-structures-for-a-social-network",
           "title": "Design the data structures for a social network",
           "anchor": "design-the-data-structures-for-a-social-network",
           "depth": 3,
@@ -513,7 +481,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-key-value-store-for-a-search-engine",
+          "id": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-key-value-store-for-a-search-engine",
           "title": "Design a key-value store for a search engine",
           "anchor": "design-a-key-value-store-for-a-search-engine",
           "depth": 3,
@@ -531,7 +499,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-amazons-sales-ranking-by-category-feature",
+          "id": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-amazons-sales-ranking-by-category-feature",
           "title": "Design Amazon's sales ranking by category feature",
           "anchor": "design-amazons-sales-ranking-by-category-feature",
           "depth": 3,
@@ -549,7 +517,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-system-that-scales-to-millions-of-users-on-aws",
+          "id": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-system-that-scales-to-millions-of-users-on-aws",
           "title": "Design a system that scales to millions of users on AWS",
           "anchor": "design-a-system-that-scales-to-millions-of-users-on-aws",
           "depth": 3,
@@ -567,7 +535,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/object-oriented-design-interview-questions-with-solutions",
+          "id": "PRIMER.md#the-system-design-primer/object-oriented-design-interview-questions-with-solutions",
           "title": "Object-oriented design interview questions with solutions",
           "anchor": "object-oriented-design-interview-questions-with-solutions",
           "depth": 2,
@@ -585,7 +553,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/system-design-topics-start-here",
+          "id": "PRIMER.md#the-system-design-primer/system-design-topics-start-here",
           "title": "System design topics: start here",
           "anchor": "system-design-topics-start-here",
           "depth": 2,
@@ -601,7 +569,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/system-design-topics-start-here/step-1-review-the-scalability-video-lecture",
+          "id": "PRIMER.md#the-system-design-primer/system-design-topics-start-here/step-1-review-the-scalability-video-lecture",
           "title": "Step 1: Review the scalability video lecture",
           "anchor": "step-1-review-the-scalability-video-lecture",
           "depth": 3,
@@ -617,7 +585,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/system-design-topics-start-here/step-2-review-the-scalability-article",
+          "id": "PRIMER.md#the-system-design-primer/system-design-topics-start-here/step-2-review-the-scalability-article",
           "title": "Step 2: Review the scalability article",
           "anchor": "step-2-review-the-scalability-article",
           "depth": 3,
@@ -633,7 +601,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/system-design-topics-start-here/next-steps",
+          "id": "PRIMER.md#the-system-design-primer/system-design-topics-start-here/next-steps",
           "title": "Next steps",
           "anchor": "next-steps",
           "depth": 3,
@@ -649,7 +617,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/performance-vs-scalability",
+          "id": "PRIMER.md#the-system-design-primer/performance-vs-scalability",
           "title": "Performance vs scalability",
           "anchor": "performance-vs-scalability",
           "depth": 2,
@@ -665,7 +633,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/performance-vs-scalability/sources-and-further-reading",
+          "id": "PRIMER.md#the-system-design-primer/performance-vs-scalability/sources-and-further-reading",
           "title": "Source(s) and further reading",
           "anchor": "sources-and-further-reading-1",
           "depth": 3,
@@ -681,7 +649,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/latency-vs-throughput",
+          "id": "PRIMER.md#the-system-design-primer/latency-vs-throughput",
           "title": "Latency vs throughput",
           "anchor": "latency-vs-throughput",
           "depth": 2,
@@ -697,7 +665,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/latency-vs-throughput/sources-and-further-reading",
+          "id": "PRIMER.md#the-system-design-primer/latency-vs-throughput/sources-and-further-reading",
           "title": "Source(s) and further reading",
           "anchor": "sources-and-further-reading-2",
           "depth": 3,
@@ -713,7 +681,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/availability-vs-consistency",
+          "id": "PRIMER.md#the-system-design-primer/availability-vs-consistency",
           "title": "Availability vs consistency",
           "anchor": "availability-vs-consistency",
           "depth": 2,
@@ -729,7 +697,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/availability-vs-consistency/cap-theorem",
+          "id": "PRIMER.md#the-system-design-primer/availability-vs-consistency/cap-theorem",
           "title": "CAP theorem",
           "anchor": "cap-theorem",
           "depth": 3,
@@ -749,7 +717,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/availability-vs-consistency/cap-theorem/cp---consistency-and-partition-tolerance",
+          "id": "PRIMER.md#the-system-design-primer/availability-vs-consistency/cap-theorem/cp---consistency-and-partition-tolerance",
           "title": "CP - consistency and partition tolerance",
           "anchor": "cp---consistency-and-partition-tolerance",
           "depth": 4,
@@ -765,7 +733,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/availability-vs-consistency/cap-theorem/ap---availability-and-partition-tolerance",
+          "id": "PRIMER.md#the-system-design-primer/availability-vs-consistency/cap-theorem/ap---availability-and-partition-tolerance",
           "title": "AP - availability and partition tolerance",
           "anchor": "ap---availability-and-partition-tolerance",
           "depth": 4,
@@ -781,7 +749,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/availability-vs-consistency/sources-and-further-reading",
+          "id": "PRIMER.md#the-system-design-primer/availability-vs-consistency/sources-and-further-reading",
           "title": "Source(s) and further reading",
           "anchor": "sources-and-further-reading-3",
           "depth": 3,
@@ -797,7 +765,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/consistency-patterns",
+          "id": "PRIMER.md#the-system-design-primer/consistency-patterns",
           "title": "Consistency patterns",
           "anchor": "consistency-patterns",
           "depth": 2,
@@ -813,7 +781,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/consistency-patterns/weak-consistency",
+          "id": "PRIMER.md#the-system-design-primer/consistency-patterns/weak-consistency",
           "title": "Weak consistency",
           "anchor": "weak-consistency",
           "depth": 3,
@@ -829,7 +797,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/consistency-patterns/eventual-consistency",
+          "id": "PRIMER.md#the-system-design-primer/consistency-patterns/eventual-consistency",
           "title": "Eventual consistency",
           "anchor": "eventual-consistency",
           "depth": 3,
@@ -845,7 +813,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/consistency-patterns/strong-consistency",
+          "id": "PRIMER.md#the-system-design-primer/consistency-patterns/strong-consistency",
           "title": "Strong consistency",
           "anchor": "strong-consistency",
           "depth": 3,
@@ -861,7 +829,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/consistency-patterns/sources-and-further-reading",
+          "id": "PRIMER.md#the-system-design-primer/consistency-patterns/sources-and-further-reading",
           "title": "Source(s) and further reading",
           "anchor": "sources-and-further-reading-4",
           "depth": 3,
@@ -877,7 +845,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/availability-patterns",
+          "id": "PRIMER.md#the-system-design-primer/availability-patterns",
           "title": "Availability patterns",
           "anchor": "availability-patterns",
           "depth": 2,
@@ -893,7 +861,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/availability-patterns/fail-over",
+          "id": "PRIMER.md#the-system-design-primer/availability-patterns/fail-over",
           "title": "Fail-over",
           "anchor": "fail-over",
           "depth": 3,
@@ -909,7 +877,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/availability-patterns/fail-over/active-passive",
+          "id": "PRIMER.md#the-system-design-primer/availability-patterns/fail-over/active-passive",
           "title": "Active-passive",
           "anchor": "active-passive",
           "depth": 4,
@@ -925,7 +893,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/availability-patterns/fail-over/active-active",
+          "id": "PRIMER.md#the-system-design-primer/availability-patterns/fail-over/active-active",
           "title": "Active-active",
           "anchor": "active-active",
           "depth": 4,
@@ -941,7 +909,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/availability-patterns/disadvantages-failover",
+          "id": "PRIMER.md#the-system-design-primer/availability-patterns/disadvantages-failover",
           "title": "Disadvantage(s): failover",
           "anchor": "disadvantages-failover",
           "depth": 3,
@@ -957,7 +925,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/availability-patterns/replication",
+          "id": "PRIMER.md#the-system-design-primer/availability-patterns/replication",
           "title": "Replication",
           "anchor": "replication",
           "depth": 3,
@@ -973,7 +941,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/availability-patterns/replication/master-slave-and-master-master",
+          "id": "PRIMER.md#the-system-design-primer/availability-patterns/replication/master-slave-and-master-master",
           "title": "Master-slave and master-master",
           "anchor": "master-slave-and-master-master",
           "depth": 4,
@@ -989,7 +957,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/availability-patterns/availability-in-numbers",
+          "id": "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers",
           "title": "Availability in numbers",
           "anchor": "availability-in-numbers",
           "depth": 3,
@@ -1005,7 +973,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/availability-patterns/availability-in-numbers/999-availability---three-9s",
+          "id": "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers/999-availability---three-9s",
           "title": "99.9% availability - three 9s",
           "anchor": "999-availability---three-9s",
           "depth": 4,
@@ -1023,7 +991,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/availability-patterns/availability-in-numbers/9999-availability---four-9s",
+          "id": "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers/9999-availability---four-9s",
           "title": "99.99% availability - four 9s",
           "anchor": "9999-availability---four-9s",
           "depth": 4,
@@ -1041,7 +1009,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence",
+          "id": "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence",
           "title": "Availability in parallel vs in sequence",
           "anchor": "availability-in-parallel-vs-in-sequence",
           "depth": 4,
@@ -1057,7 +1025,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence/in-sequence",
+          "id": "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence/in-sequence",
           "title": "In sequence",
           "anchor": "in-sequence",
           "depth": 6,
@@ -1075,7 +1043,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence/in-parallel",
+          "id": "PRIMER.md#the-system-design-primer/availability-patterns/availability-in-numbers/availability-in-parallel-vs-in-sequence/in-parallel",
           "title": "In parallel",
           "anchor": "in-parallel",
           "depth": 6,
@@ -1093,7 +1061,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/domain-name-system",
+          "id": "PRIMER.md#the-system-design-primer/domain-name-system",
           "title": "Domain name system",
           "anchor": "domain-name-system",
           "depth": 2,
@@ -1113,7 +1081,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/domain-name-system/disadvantages-dns",
+          "id": "PRIMER.md#the-system-design-primer/domain-name-system/disadvantages-dns",
           "title": "Disadvantage(s): DNS",
           "anchor": "disadvantages-dns",
           "depth": 3,
@@ -1129,7 +1097,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/domain-name-system/sources-and-further-reading",
+          "id": "PRIMER.md#the-system-design-primer/domain-name-system/sources-and-further-reading",
           "title": "Source(s) and further reading",
           "anchor": "sources-and-further-reading-5",
           "depth": 3,
@@ -1145,7 +1113,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/content-delivery-network",
+          "id": "PRIMER.md#the-system-design-primer/content-delivery-network",
           "title": "Content delivery network",
           "anchor": "content-delivery-network",
           "depth": 2,
@@ -1165,7 +1133,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/content-delivery-network/push-cdns",
+          "id": "PRIMER.md#the-system-design-primer/content-delivery-network/push-cdns",
           "title": "Push CDNs",
           "anchor": "push-cdns",
           "depth": 3,
@@ -1181,7 +1149,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/content-delivery-network/pull-cdns",
+          "id": "PRIMER.md#the-system-design-primer/content-delivery-network/pull-cdns",
           "title": "Pull CDNs",
           "anchor": "pull-cdns",
           "depth": 3,
@@ -1197,7 +1165,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/content-delivery-network/disadvantages-cdn",
+          "id": "PRIMER.md#the-system-design-primer/content-delivery-network/disadvantages-cdn",
           "title": "Disadvantage(s): CDN",
           "anchor": "disadvantages-cdn",
           "depth": 3,
@@ -1213,7 +1181,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/content-delivery-network/sources-and-further-reading",
+          "id": "PRIMER.md#the-system-design-primer/content-delivery-network/sources-and-further-reading",
           "title": "Source(s) and further reading",
           "anchor": "sources-and-further-reading-6",
           "depth": 3,
@@ -1229,7 +1197,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/load-balancer",
+          "id": "PRIMER.md#the-system-design-primer/load-balancer",
           "title": "Load balancer",
           "anchor": "load-balancer",
           "depth": 2,
@@ -1249,7 +1217,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/load-balancer/layer-4-load-balancing",
+          "id": "PRIMER.md#the-system-design-primer/load-balancer/layer-4-load-balancing",
           "title": "Layer 4 load balancing",
           "anchor": "layer-4-load-balancing",
           "depth": 3,
@@ -1265,7 +1233,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/load-balancer/layer-7-load-balancing",
+          "id": "PRIMER.md#the-system-design-primer/load-balancer/layer-7-load-balancing",
           "title": "Layer 7 load balancing",
           "anchor": "layer-7-load-balancing",
           "depth": 3,
@@ -1281,7 +1249,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/load-balancer/horizontal-scaling",
+          "id": "PRIMER.md#the-system-design-primer/load-balancer/horizontal-scaling",
           "title": "Horizontal scaling",
           "anchor": "horizontal-scaling",
           "depth": 3,
@@ -1297,7 +1265,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/load-balancer/horizontal-scaling/disadvantages-horizontal-scaling",
+          "id": "PRIMER.md#the-system-design-primer/load-balancer/horizontal-scaling/disadvantages-horizontal-scaling",
           "title": "Disadvantage(s): horizontal scaling",
           "anchor": "disadvantages-horizontal-scaling",
           "depth": 4,
@@ -1313,7 +1281,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/load-balancer/disadvantages-load-balancer",
+          "id": "PRIMER.md#the-system-design-primer/load-balancer/disadvantages-load-balancer",
           "title": "Disadvantage(s): load balancer",
           "anchor": "disadvantages-load-balancer",
           "depth": 3,
@@ -1329,7 +1297,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/load-balancer/sources-and-further-reading",
+          "id": "PRIMER.md#the-system-design-primer/load-balancer/sources-and-further-reading",
           "title": "Source(s) and further reading",
           "anchor": "sources-and-further-reading-7",
           "depth": 3,
@@ -1345,7 +1313,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/reverse-proxy-web-server",
+          "id": "PRIMER.md#the-system-design-primer/reverse-proxy-web-server",
           "title": "Reverse proxy (web server)",
           "anchor": "reverse-proxy-web-server",
           "depth": 2,
@@ -1365,7 +1333,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/reverse-proxy-web-server/load-balancer-vs-reverse-proxy",
+          "id": "PRIMER.md#the-system-design-primer/reverse-proxy-web-server/load-balancer-vs-reverse-proxy",
           "title": "Load balancer vs reverse proxy",
           "anchor": "load-balancer-vs-reverse-proxy",
           "depth": 3,
@@ -1381,7 +1349,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/reverse-proxy-web-server/disadvantages-reverse-proxy",
+          "id": "PRIMER.md#the-system-design-primer/reverse-proxy-web-server/disadvantages-reverse-proxy",
           "title": "Disadvantage(s): reverse proxy",
           "anchor": "disadvantages-reverse-proxy",
           "depth": 3,
@@ -1397,7 +1365,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/reverse-proxy-web-server/sources-and-further-reading",
+          "id": "PRIMER.md#the-system-design-primer/reverse-proxy-web-server/sources-and-further-reading",
           "title": "Source(s) and further reading",
           "anchor": "sources-and-further-reading-8",
           "depth": 3,
@@ -1413,7 +1381,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/application-layer",
+          "id": "PRIMER.md#the-system-design-primer/application-layer",
           "title": "Application layer",
           "anchor": "application-layer",
           "depth": 2,
@@ -1433,7 +1401,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/application-layer/microservices",
+          "id": "PRIMER.md#the-system-design-primer/application-layer/microservices",
           "title": "Microservices",
           "anchor": "microservices",
           "depth": 3,
@@ -1449,7 +1417,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/application-layer/service-discovery",
+          "id": "PRIMER.md#the-system-design-primer/application-layer/service-discovery",
           "title": "Service Discovery",
           "anchor": "service-discovery",
           "depth": 3,
@@ -1465,7 +1433,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/application-layer/disadvantages-application-layer",
+          "id": "PRIMER.md#the-system-design-primer/application-layer/disadvantages-application-layer",
           "title": "Disadvantage(s): application layer",
           "anchor": "disadvantages-application-layer",
           "depth": 3,
@@ -1481,7 +1449,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/application-layer/sources-and-further-reading",
+          "id": "PRIMER.md#the-system-design-primer/application-layer/sources-and-further-reading",
           "title": "Source(s) and further reading",
           "anchor": "sources-and-further-reading-9",
           "depth": 3,
@@ -1497,7 +1465,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database",
+          "id": "PRIMER.md#the-system-design-primer/database",
           "title": "Database",
           "anchor": "database",
           "depth": 2,
@@ -1517,7 +1485,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms",
           "title": "Relational database management system (RDBMS)",
           "anchor": "relational-database-management-system-rdbms",
           "depth": 3,
@@ -1533,7 +1501,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-slave-replication",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-slave-replication",
           "title": "Master-slave replication",
           "anchor": "master-slave-replication",
           "depth": 4,
@@ -1553,7 +1521,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-slave-replication/disadvantages-master-slave-replication",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-slave-replication/disadvantages-master-slave-replication",
           "title": "Disadvantage(s): master-slave replication",
           "anchor": "disadvantages-master-slave-replication",
           "depth": 5,
@@ -1569,7 +1537,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication",
           "title": "Master-master replication",
           "anchor": "master-master-replication",
           "depth": 4,
@@ -1589,7 +1557,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/disadvantages-master-master-replication",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/disadvantages-master-master-replication",
           "title": "Disadvantage(s): master-master replication",
           "anchor": "disadvantages-master-master-replication",
           "depth": 5,
@@ -1605,7 +1573,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/disadvantages-replication",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/disadvantages-replication",
           "title": "Disadvantage(s): replication",
           "anchor": "disadvantages-replication",
           "depth": 5,
@@ -1621,7 +1589,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/sources-and-further-reading-replication",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication/sources-and-further-reading-replication",
           "title": "Source(s) and further reading: replication",
           "anchor": "sources-and-further-reading-replication",
           "depth": 5,
@@ -1637,7 +1605,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation",
           "title": "Federation",
           "anchor": "federation",
           "depth": 4,
@@ -1657,7 +1625,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation/disadvantages-federation",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation/disadvantages-federation",
           "title": "Disadvantage(s): federation",
           "anchor": "disadvantages-federation",
           "depth": 5,
@@ -1673,7 +1641,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation/sources-and-further-reading-federation",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation/sources-and-further-reading-federation",
           "title": "Source(s) and further reading: federation",
           "anchor": "sources-and-further-reading-federation",
           "depth": 5,
@@ -1689,7 +1657,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding",
           "title": "Sharding",
           "anchor": "sharding",
           "depth": 4,
@@ -1709,7 +1677,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding/disadvantages-sharding",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding/disadvantages-sharding",
           "title": "Disadvantage(s): sharding",
           "anchor": "disadvantages-sharding",
           "depth": 5,
@@ -1725,7 +1693,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding/sources-and-further-reading-sharding",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding/sources-and-further-reading-sharding",
           "title": "Source(s) and further reading: sharding",
           "anchor": "sources-and-further-reading-sharding",
           "depth": 5,
@@ -1741,7 +1709,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization",
           "title": "Denormalization",
           "anchor": "denormalization",
           "depth": 4,
@@ -1757,7 +1725,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization/disadvantages-denormalization",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization/disadvantages-denormalization",
           "title": "Disadvantage(s): denormalization",
           "anchor": "disadvantages-denormalization",
           "depth": 5,
@@ -1773,7 +1741,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization/disadvantages-denormalization/sources-and-further-reading-denormalization",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/denormalization/disadvantages-denormalization/sources-and-further-reading-denormalization",
           "title": "Source(s) and further reading: denormalization",
           "anchor": "sources-and-further-reading-denormalization",
           "depth": 6,
@@ -1789,7 +1757,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning",
           "title": "SQL tuning",
           "anchor": "sql-tuning",
           "depth": 4,
@@ -1805,7 +1773,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/tighten-up-the-schema",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/tighten-up-the-schema",
           "title": "Tighten up the schema",
           "anchor": "tighten-up-the-schema",
           "depth": 5,
@@ -1821,7 +1789,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/use-good-indices",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/use-good-indices",
           "title": "Use good indices",
           "anchor": "use-good-indices",
           "depth": 5,
@@ -1837,7 +1805,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/avoid-expensive-joins",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/avoid-expensive-joins",
           "title": "Avoid expensive joins",
           "anchor": "avoid-expensive-joins",
           "depth": 5,
@@ -1853,7 +1821,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/partition-tables",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/partition-tables",
           "title": "Partition tables",
           "anchor": "partition-tables",
           "depth": 5,
@@ -1869,7 +1837,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/tune-the-query-cache",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/tune-the-query-cache",
           "title": "Tune the query cache",
           "anchor": "tune-the-query-cache",
           "depth": 5,
@@ -1885,7 +1853,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/sources-and-further-reading-sql-tuning",
+          "id": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sql-tuning/sources-and-further-reading-sql-tuning",
           "title": "Source(s) and further reading: SQL tuning",
           "anchor": "sources-and-further-reading-sql-tuning",
           "depth": 5,
@@ -1901,7 +1869,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/nosql",
+          "id": "PRIMER.md#the-system-design-primer/database/nosql",
           "title": "NoSQL",
           "anchor": "nosql",
           "depth": 3,
@@ -1917,7 +1885,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/nosql/key-value-store",
+          "id": "PRIMER.md#the-system-design-primer/database/nosql/key-value-store",
           "title": "Key-value store",
           "anchor": "key-value-store",
           "depth": 4,
@@ -1933,7 +1901,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/nosql/key-value-store/sources-and-further-reading-key-value-store",
+          "id": "PRIMER.md#the-system-design-primer/database/nosql/key-value-store/sources-and-further-reading-key-value-store",
           "title": "Source(s) and further reading: key-value store",
           "anchor": "sources-and-further-reading-key-value-store",
           "depth": 5,
@@ -1949,7 +1917,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/nosql/document-store",
+          "id": "PRIMER.md#the-system-design-primer/database/nosql/document-store",
           "title": "Document store",
           "anchor": "document-store",
           "depth": 4,
@@ -1965,7 +1933,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/nosql/document-store/sources-and-further-reading-document-store",
+          "id": "PRIMER.md#the-system-design-primer/database/nosql/document-store/sources-and-further-reading-document-store",
           "title": "Source(s) and further reading: document store",
           "anchor": "sources-and-further-reading-document-store",
           "depth": 5,
@@ -1981,7 +1949,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/nosql/wide-column-store",
+          "id": "PRIMER.md#the-system-design-primer/database/nosql/wide-column-store",
           "title": "Wide column store",
           "anchor": "wide-column-store",
           "depth": 4,
@@ -2001,7 +1969,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/database/nosql/wide-column-store/sources-and-further-reading-wide-column-store",
+          "id": "PRIMER.md#the-system-design-primer/database/nosql/wide-column-store/sources-and-further-reading-wide-column-store",
           "title": "Source(s) and further reading: wide column store",
           "anchor": "sources-and-further-reading-wide-column-store",
           "depth": 5,
@@ -2017,7 +1985,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/nosql/graph-database",
+          "id": "PRIMER.md#the-system-design-primer/database/nosql/graph-database",
           "title": "Graph database",
           "anchor": "graph-database",
           "depth": 4,
@@ -2037,7 +2005,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/database/nosql/graph-database/sources-and-further-reading-graph",
+          "id": "PRIMER.md#the-system-design-primer/database/nosql/graph-database/sources-and-further-reading-graph",
           "title": "Source(s) and further reading: graph",
           "anchor": "sources-and-further-reading-graph",
           "depth": 5,
@@ -2053,7 +2021,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/nosql/sources-and-further-reading-nosql",
+          "id": "PRIMER.md#the-system-design-primer/database/nosql/sources-and-further-reading-nosql",
           "title": "Source(s) and further reading: NoSQL",
           "anchor": "sources-and-further-reading-nosql",
           "depth": 4,
@@ -2069,7 +2037,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/database/sql-or-nosql",
+          "id": "PRIMER.md#the-system-design-primer/database/sql-or-nosql",
           "title": "SQL or NoSQL",
           "anchor": "sql-or-nosql",
           "depth": 3,
@@ -2089,7 +2057,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/database/sql-or-nosql/sources-and-further-reading-sql-or-nosql",
+          "id": "PRIMER.md#the-system-design-primer/database/sql-or-nosql/sources-and-further-reading-sql-or-nosql",
           "title": "Source(s) and further reading: SQL or NoSQL",
           "anchor": "sources-and-further-reading-sql-or-nosql",
           "depth": 5,
@@ -2105,7 +2073,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/cache",
+          "id": "PRIMER.md#the-system-design-primer/cache",
           "title": "Cache",
           "anchor": "cache",
           "depth": 2,
@@ -2125,7 +2093,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/cache/client-caching",
+          "id": "PRIMER.md#the-system-design-primer/cache/client-caching",
           "title": "Client caching",
           "anchor": "client-caching",
           "depth": 3,
@@ -2141,7 +2109,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/cache/cdn-caching",
+          "id": "PRIMER.md#the-system-design-primer/cache/cdn-caching",
           "title": "CDN caching",
           "anchor": "cdn-caching",
           "depth": 3,
@@ -2157,7 +2125,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/cache/web-server-caching",
+          "id": "PRIMER.md#the-system-design-primer/cache/web-server-caching",
           "title": "Web server caching",
           "anchor": "web-server-caching",
           "depth": 3,
@@ -2173,7 +2141,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/cache/database-caching",
+          "id": "PRIMER.md#the-system-design-primer/cache/database-caching",
           "title": "Database caching",
           "anchor": "database-caching",
           "depth": 3,
@@ -2189,7 +2157,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/cache/application-caching",
+          "id": "PRIMER.md#the-system-design-primer/cache/application-caching",
           "title": "Application caching",
           "anchor": "application-caching",
           "depth": 3,
@@ -2205,7 +2173,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/cache/caching-at-the-database-query-level",
+          "id": "PRIMER.md#the-system-design-primer/cache/caching-at-the-database-query-level",
           "title": "Caching at the database query level",
           "anchor": "caching-at-the-database-query-level",
           "depth": 3,
@@ -2221,7 +2189,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/cache/caching-at-the-object-level",
+          "id": "PRIMER.md#the-system-design-primer/cache/caching-at-the-object-level",
           "title": "Caching at the object level",
           "anchor": "caching-at-the-object-level",
           "depth": 3,
@@ -2237,7 +2205,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/cache/when-to-update-the-cache",
+          "id": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache",
           "title": "When to update the cache",
           "anchor": "when-to-update-the-cache",
           "depth": 3,
@@ -2253,7 +2221,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/cache/when-to-update-the-cache/cache-aside",
+          "id": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/cache-aside",
           "title": "Cache-aside",
           "anchor": "cache-aside",
           "depth": 4,
@@ -2274,7 +2242,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/cache/when-to-update-the-cache/cache-aside/disadvantages-cache-aside",
+          "id": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/cache-aside/disadvantages-cache-aside",
           "title": "Disadvantage(s): cache-aside",
           "anchor": "disadvantages-cache-aside",
           "depth": 5,
@@ -2290,7 +2258,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/cache/when-to-update-the-cache/write-through",
+          "id": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/write-through",
           "title": "Write-through",
           "anchor": "write-through",
           "depth": 4,
@@ -2311,7 +2279,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/cache/when-to-update-the-cache/write-through/disadvantages-write-through",
+          "id": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/write-through/disadvantages-write-through",
           "title": "Disadvantage(s): write through",
           "anchor": "disadvantages-write-through",
           "depth": 5,
@@ -2327,7 +2295,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/cache/when-to-update-the-cache/write-behind-write-back",
+          "id": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/write-behind-write-back",
           "title": "Write-behind (write-back)",
           "anchor": "write-behind-write-back",
           "depth": 4,
@@ -2347,7 +2315,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/cache/when-to-update-the-cache/write-behind-write-back/disadvantages-write-behind",
+          "id": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/write-behind-write-back/disadvantages-write-behind",
           "title": "Disadvantage(s): write-behind",
           "anchor": "disadvantages-write-behind",
           "depth": 5,
@@ -2363,7 +2331,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/cache/when-to-update-the-cache/refresh-ahead",
+          "id": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/refresh-ahead",
           "title": "Refresh-ahead",
           "anchor": "refresh-ahead",
           "depth": 4,
@@ -2383,7 +2351,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/cache/when-to-update-the-cache/refresh-ahead/disadvantages-refresh-ahead",
+          "id": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/refresh-ahead/disadvantages-refresh-ahead",
           "title": "Disadvantage(s): refresh-ahead",
           "anchor": "disadvantages-refresh-ahead",
           "depth": 5,
@@ -2399,7 +2367,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/cache/disadvantages-cache",
+          "id": "PRIMER.md#the-system-design-primer/cache/disadvantages-cache",
           "title": "Disadvantage(s): cache",
           "anchor": "disadvantages-cache",
           "depth": 3,
@@ -2415,7 +2383,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/cache/sources-and-further-reading",
+          "id": "PRIMER.md#the-system-design-primer/cache/sources-and-further-reading",
           "title": "Source(s) and further reading",
           "anchor": "sources-and-further-reading-10",
           "depth": 3,
@@ -2431,7 +2399,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/asynchronism",
+          "id": "PRIMER.md#the-system-design-primer/asynchronism",
           "title": "Asynchronism",
           "anchor": "asynchronism",
           "depth": 2,
@@ -2451,7 +2419,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/asynchronism/message-queues",
+          "id": "PRIMER.md#the-system-design-primer/asynchronism/message-queues",
           "title": "Message queues",
           "anchor": "message-queues",
           "depth": 3,
@@ -2467,7 +2435,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/asynchronism/task-queues",
+          "id": "PRIMER.md#the-system-design-primer/asynchronism/task-queues",
           "title": "Task queues",
           "anchor": "task-queues",
           "depth": 3,
@@ -2483,7 +2451,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/asynchronism/back-pressure",
+          "id": "PRIMER.md#the-system-design-primer/asynchronism/back-pressure",
           "title": "Back pressure",
           "anchor": "back-pressure",
           "depth": 3,
@@ -2499,7 +2467,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/asynchronism/disadvantages-asynchronism",
+          "id": "PRIMER.md#the-system-design-primer/asynchronism/disadvantages-asynchronism",
           "title": "Disadvantage(s): asynchronism",
           "anchor": "disadvantages-asynchronism",
           "depth": 3,
@@ -2515,7 +2483,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/asynchronism/sources-and-further-reading",
+          "id": "PRIMER.md#the-system-design-primer/asynchronism/sources-and-further-reading",
           "title": "Source(s) and further reading",
           "anchor": "sources-and-further-reading-11",
           "depth": 3,
@@ -2531,7 +2499,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/communication",
+          "id": "PRIMER.md#the-system-design-primer/communication",
           "title": "Communication",
           "anchor": "communication",
           "depth": 2,
@@ -2551,7 +2519,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/communication/hypertext-transfer-protocol-http",
+          "id": "PRIMER.md#the-system-design-primer/communication/hypertext-transfer-protocol-http",
           "title": "Hypertext transfer protocol (HTTP)",
           "anchor": "hypertext-transfer-protocol-http",
           "depth": 3,
@@ -2569,7 +2537,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/communication/hypertext-transfer-protocol-http/sources-and-further-reading-http",
+          "id": "PRIMER.md#the-system-design-primer/communication/hypertext-transfer-protocol-http/sources-and-further-reading-http",
           "title": "Source(s) and further reading: HTTP",
           "anchor": "sources-and-further-reading-http",
           "depth": 4,
@@ -2585,7 +2553,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/communication/transmission-control-protocol-tcp",
+          "id": "PRIMER.md#the-system-design-primer/communication/transmission-control-protocol-tcp",
           "title": "Transmission control protocol (TCP)",
           "anchor": "transmission-control-protocol-tcp",
           "depth": 3,
@@ -2605,7 +2573,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/communication/user-datagram-protocol-udp",
+          "id": "PRIMER.md#the-system-design-primer/communication/user-datagram-protocol-udp",
           "title": "User datagram protocol (UDP)",
           "anchor": "user-datagram-protocol-udp",
           "depth": 3,
@@ -2625,7 +2593,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/communication/user-datagram-protocol-udp/sources-and-further-reading-tcp-and-udp",
+          "id": "PRIMER.md#the-system-design-primer/communication/user-datagram-protocol-udp/sources-and-further-reading-tcp-and-udp",
           "title": "Source(s) and further reading: TCP and UDP",
           "anchor": "sources-and-further-reading-tcp-and-udp",
           "depth": 4,
@@ -2641,7 +2609,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/communication/remote-procedure-call-rpc",
+          "id": "PRIMER.md#the-system-design-primer/communication/remote-procedure-call-rpc",
           "title": "Remote procedure call (RPC)",
           "anchor": "remote-procedure-call-rpc",
           "depth": 3,
@@ -2662,7 +2630,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/communication/remote-procedure-call-rpc/disadvantages-rpc",
+          "id": "PRIMER.md#the-system-design-primer/communication/remote-procedure-call-rpc/disadvantages-rpc",
           "title": "Disadvantage(s): RPC",
           "anchor": "disadvantages-rpc",
           "depth": 4,
@@ -2678,7 +2646,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/communication/representational-state-transfer-rest",
+          "id": "PRIMER.md#the-system-design-primer/communication/representational-state-transfer-rest",
           "title": "Representational state transfer (REST)",
           "anchor": "representational-state-transfer-rest",
           "depth": 3,
@@ -2696,7 +2664,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/communication/representational-state-transfer-rest/disadvantages-rest",
+          "id": "PRIMER.md#the-system-design-primer/communication/representational-state-transfer-rest/disadvantages-rest",
           "title": "Disadvantage(s): REST",
           "anchor": "disadvantages-rest",
           "depth": 4,
@@ -2712,7 +2680,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/communication/rpc-and-rest-calls-comparison",
+          "id": "PRIMER.md#the-system-design-primer/communication/rpc-and-rest-calls-comparison",
           "title": "RPC and REST calls comparison",
           "anchor": "rpc-and-rest-calls-comparison",
           "depth": 3,
@@ -2731,7 +2699,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/communication/rpc-and-rest-calls-comparison/sources-and-further-reading-rest-and-rpc",
+          "id": "PRIMER.md#the-system-design-primer/communication/rpc-and-rest-calls-comparison/sources-and-further-reading-rest-and-rpc",
           "title": "Source(s) and further reading: REST and RPC",
           "anchor": "sources-and-further-reading-rest-and-rpc",
           "depth": 4,
@@ -2747,7 +2715,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/security",
+          "id": "PRIMER.md#the-system-design-primer/security",
           "title": "Security",
           "anchor": "security",
           "depth": 2,
@@ -2763,7 +2731,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/security/sources-and-further-reading",
+          "id": "PRIMER.md#the-system-design-primer/security/sources-and-further-reading",
           "title": "Source(s) and further reading",
           "anchor": "sources-and-further-reading-12",
           "depth": 3,
@@ -2779,7 +2747,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/appendix",
+          "id": "PRIMER.md#the-system-design-primer/appendix",
           "title": "Appendix",
           "anchor": "appendix",
           "depth": 2,
@@ -2795,7 +2763,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/appendix/powers-of-two-table",
+          "id": "PRIMER.md#the-system-design-primer/appendix/powers-of-two-table",
           "title": "Powers of two table",
           "anchor": "powers-of-two-table",
           "depth": 3,
@@ -2813,7 +2781,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/appendix/powers-of-two-table/sources-and-further-reading",
+          "id": "PRIMER.md#the-system-design-primer/appendix/powers-of-two-table/sources-and-further-reading",
           "title": "Source(s) and further reading",
           "anchor": "sources-and-further-reading-13",
           "depth": 4,
@@ -2829,7 +2797,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know",
+          "id": "PRIMER.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know",
           "title": "Latency numbers every programmer should know",
           "anchor": "latency-numbers-every-programmer-should-know",
           "depth": 3,
@@ -2847,7 +2815,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know/latency-numbers-visualized",
+          "id": "PRIMER.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know/latency-numbers-visualized",
           "title": "Latency numbers visualized",
           "anchor": "latency-numbers-visualized",
           "depth": 4,
@@ -2865,7 +2833,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know/sources-and-further-reading",
+          "id": "PRIMER.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know/sources-and-further-reading",
           "title": "Source(s) and further reading",
           "anchor": "sources-and-further-reading-14",
           "depth": 4,
@@ -2881,7 +2849,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/appendix/additional-system-design-interview-questions",
+          "id": "PRIMER.md#the-system-design-primer/appendix/additional-system-design-interview-questions",
           "title": "Additional system design interview questions",
           "anchor": "additional-system-design-interview-questions",
           "depth": 3,
@@ -2899,7 +2867,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/appendix/real-world-architectures",
+          "id": "PRIMER.md#the-system-design-primer/appendix/real-world-architectures",
           "title": "Real world architectures",
           "anchor": "real-world-architectures",
           "depth": 3,
@@ -2920,7 +2888,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/appendix/company-architectures",
+          "id": "PRIMER.md#the-system-design-primer/appendix/company-architectures",
           "title": "Company architectures",
           "anchor": "company-architectures",
           "depth": 3,
@@ -2938,7 +2906,7 @@
           ]
         },
         {
-          "id": "README.md#the-system-design-primer/appendix/company-engineering-blogs",
+          "id": "PRIMER.md#the-system-design-primer/appendix/company-engineering-blogs",
           "title": "Company engineering blogs",
           "anchor": "company-engineering-blogs",
           "depth": 3,
@@ -2954,7 +2922,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/appendix/company-engineering-blogs/sources-and-further-reading",
+          "id": "PRIMER.md#the-system-design-primer/appendix/company-engineering-blogs/sources-and-further-reading",
           "title": "Source(s) and further reading",
           "anchor": "sources-and-further-reading-15",
           "depth": 4,
@@ -2970,7 +2938,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/under-development",
+          "id": "PRIMER.md#the-system-design-primer/under-development",
           "title": "Under development",
           "anchor": "under-development",
           "depth": 2,
@@ -2986,7 +2954,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/credits",
+          "id": "PRIMER.md#the-system-design-primer/credits",
           "title": "Credits",
           "anchor": "credits",
           "depth": 2,
@@ -3002,7 +2970,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/contact-info",
+          "id": "PRIMER.md#the-system-design-primer/contact-info",
           "title": "Contact info",
           "anchor": "contact-info",
           "depth": 2,
@@ -3018,7 +2986,7 @@
           "renderingNotes": []
         },
         {
-          "id": "README.md#the-system-design-primer/license",
+          "id": "PRIMER.md#the-system-design-primer/license",
           "title": "License",
           "anchor": "license",
           "depth": 2,
@@ -3038,9 +3006,42 @@
       ]
     },
     {
+      "id": "file:README-ja.md",
+      "path": "README-ja.md",
+      "bytes": 139349,
+      "type": "markdown",
+      "role": "translation",
+      "unique": false,
+      "status": "translation-of-integrated-resource",
+      "destination": "/docs/readme-ja",
+      "translationOf": "README.md"
+    },
+    {
+      "id": "file:README-zh-Hans.md",
+      "path": "README-zh-Hans.md",
+      "bytes": 103283,
+      "type": "markdown",
+      "role": "translation",
+      "unique": false,
+      "status": "translation-of-integrated-resource",
+      "destination": "/docs/readme-zh-hans",
+      "translationOf": "README.md"
+    },
+    {
+      "id": "file:README-zh-TW.md",
+      "path": "README-zh-TW.md",
+      "bytes": 128150,
+      "type": "markdown",
+      "role": "translation",
+      "unique": false,
+      "status": "translation-of-integrated-resource",
+      "destination": "/docs/readme-zh-tw",
+      "translationOf": "README.md"
+    },
+    {
       "id": "file:TRANSLATIONS.md",
       "path": "TRANSLATIONS.md",
-      "bytes": 6700,
+      "bytes": 6863,
       "type": "markdown",
       "role": "repository-document",
       "unique": true,
@@ -3050,7 +3051,7 @@
     {
       "id": "file:epub-metadata.yaml",
       "path": "epub-metadata.yaml",
-      "bytes": 60,
+      "bytes": 62,
       "type": "yaml",
       "role": "repository-tooling",
       "unique": true,
@@ -3060,7 +3061,7 @@
     {
       "id": "file:generate-epub.sh",
       "path": "generate-epub.sh",
-      "bytes": 1192,
+      "bytes": 1246,
       "type": "sh",
       "role": "repository-tooling",
       "unique": true,
@@ -3534,7 +3535,7 @@
     {
       "id": "file:solutions/object_oriented_design/call_center/call_center.ipynb",
       "path": "solutions/object_oriented_design/call_center/call_center.ipynb",
-      "bytes": 6474,
+      "bytes": 6680,
       "type": "notebook",
       "role": "ood-solution",
       "unique": true,
@@ -3545,7 +3546,7 @@
     {
       "id": "file:solutions/object_oriented_design/call_center/call_center.py",
       "path": "solutions/object_oriented_design/call_center/call_center.py",
-      "bytes": 3263,
+      "bytes": 3385,
       "type": "python",
       "role": "ood-solution-code",
       "unique": true,
@@ -3567,7 +3568,7 @@
     {
       "id": "file:solutions/object_oriented_design/deck_of_cards/deck_of_cards.ipynb",
       "path": "solutions/object_oriented_design/deck_of_cards/deck_of_cards.ipynb",
-      "bytes": 5247,
+      "bytes": 5442,
       "type": "notebook",
       "role": "ood-solution",
       "unique": true,
@@ -3578,7 +3579,7 @@
     {
       "id": "file:solutions/object_oriented_design/deck_of_cards/deck_of_cards.py",
       "path": "solutions/object_oriented_design/deck_of_cards/deck_of_cards.py",
-      "bytes": 2547,
+      "bytes": 2664,
       "type": "python",
       "role": "ood-solution-code",
       "unique": true,
@@ -3600,7 +3601,7 @@
     {
       "id": "file:solutions/object_oriented_design/hash_table/hash_map.ipynb",
       "path": "solutions/object_oriented_design/hash_table/hash_map.ipynb",
-      "bytes": 3123,
+      "bytes": 3244,
       "type": "notebook",
       "role": "ood-solution",
       "unique": true,
@@ -3611,7 +3612,7 @@
     {
       "id": "file:solutions/object_oriented_design/hash_table/hash_map.py",
       "path": "solutions/object_oriented_design/hash_table/hash_map.py",
-      "bytes": 1079,
+      "bytes": 1117,
       "type": "python",
       "role": "ood-solution-code",
       "unique": true,
@@ -3633,7 +3634,7 @@
     {
       "id": "file:solutions/object_oriented_design/lru_cache/lru_cache.ipynb",
       "path": "solutions/object_oriented_design/lru_cache/lru_cache.ipynb",
-      "bytes": 4096,
+      "bytes": 4237,
       "type": "notebook",
       "role": "ood-solution",
       "unique": true,
@@ -3644,7 +3645,7 @@
     {
       "id": "file:solutions/object_oriented_design/lru_cache/lru_cache.py",
       "path": "solutions/object_oriented_design/lru_cache/lru_cache.py",
-      "bytes": 1931,
+      "bytes": 1997,
       "type": "python",
       "role": "ood-solution-code",
       "unique": true,
@@ -3666,7 +3667,7 @@
     {
       "id": "file:solutions/object_oriented_design/online_chat/online_chat.ipynb",
       "path": "solutions/object_oriented_design/online_chat/online_chat.ipynb",
-      "bytes": 5154,
+      "bytes": 5325,
       "type": "notebook",
       "role": "ood-solution",
       "unique": true,
@@ -3677,7 +3678,7 @@
     {
       "id": "file:solutions/object_oriented_design/online_chat/online_chat.py",
       "path": "solutions/object_oriented_design/online_chat/online_chat.py",
-      "bytes": 2443,
+      "bytes": 2547,
       "type": "python",
       "role": "ood-solution-code",
       "unique": true,
@@ -3699,7 +3700,7 @@
     {
       "id": "file:solutions/object_oriented_design/parking_lot/parking_lot.ipynb",
       "path": "solutions/object_oriented_design/parking_lot/parking_lot.ipynb",
-      "bytes": 5913,
+      "bytes": 6117,
       "type": "notebook",
       "role": "ood-solution",
       "unique": true,
@@ -3710,7 +3711,7 @@
     {
       "id": "file:solutions/object_oriented_design/parking_lot/parking_lot.py",
       "path": "solutions/object_oriented_design/parking_lot/parking_lot.py",
-      "bytes": 3070,
+      "bytes": 3195,
       "type": "python",
       "role": "ood-solution-code",
       "unique": true,
@@ -3722,7 +3723,7 @@
     {
       "id": "file:solutions/system_design/mint/README-zh-Hans.md",
       "path": "solutions/system_design/mint/README-zh-Hans.md",
-      "bytes": 20225,
+      "bytes": 20665,
       "type": "markdown",
       "role": "translation",
       "unique": false,
@@ -3733,7 +3734,7 @@
     {
       "id": "file:solutions/system_design/mint/README.md",
       "path": "solutions/system_design/mint/README.md",
-      "bytes": 20615,
+      "bytes": 21056,
       "type": "markdown",
       "role": "interview-solution",
       "unique": true,
@@ -4179,7 +4180,7 @@
     {
       "id": "file:solutions/system_design/mint/mint_mapreduce.py",
       "path": "solutions/system_design/mint/mint_mapreduce.py",
-      "bytes": 1475,
+      "bytes": 1532,
       "type": "python",
       "role": "interview-solution-code",
       "unique": true,
@@ -4190,7 +4191,7 @@
     {
       "id": "file:solutions/system_design/mint/mint_snippets.py",
       "path": "solutions/system_design/mint/mint_snippets.py",
-      "bytes": 1413,
+      "bytes": 1463,
       "type": "python",
       "role": "interview-solution-code",
       "unique": true,
@@ -4201,7 +4202,7 @@
     {
       "id": "file:solutions/system_design/pastebin/README-zh-Hans.md",
       "path": "solutions/system_design/pastebin/README-zh-Hans.md",
-      "bytes": 16490,
+      "bytes": 16820,
       "type": "markdown",
       "role": "translation",
       "unique": false,
@@ -4212,7 +4213,7 @@
     {
       "id": "file:solutions/system_design/pastebin/README.md",
       "path": "solutions/system_design/pastebin/README.md",
-      "bytes": 15782,
+      "bytes": 16114,
       "type": "markdown",
       "role": "interview-solution",
       "unique": true,
@@ -4634,7 +4635,7 @@
     {
       "id": "file:solutions/system_design/pastebin/pastebin.py",
       "path": "solutions/system_design/pastebin/pastebin.py",
-      "bytes": 1055,
+      "bytes": 1101,
       "type": "python",
       "role": "interview-solution-code",
       "unique": true,
@@ -4667,7 +4668,7 @@
     {
       "id": "file:solutions/system_design/query_cache/README-zh-Hans.md",
       "path": "solutions/system_design/query_cache/README-zh-Hans.md",
-      "bytes": 15060,
+      "bytes": 15366,
       "type": "markdown",
       "role": "translation",
       "unique": false,
@@ -4678,7 +4679,7 @@
     {
       "id": "file:solutions/system_design/query_cache/README.md",
       "path": "solutions/system_design/query_cache/README.md",
-      "bytes": 14053,
+      "bytes": 14359,
       "type": "markdown",
       "role": "interview-solution",
       "unique": true,
@@ -5118,7 +5119,7 @@
     {
       "id": "file:solutions/system_design/query_cache/query_cache_snippets.py",
       "path": "solutions/system_design/query_cache/query_cache_snippets.py",
-      "bytes": 2610,
+      "bytes": 2700,
       "type": "python",
       "role": "interview-solution-code",
       "unique": true,
@@ -5129,7 +5130,7 @@
     {
       "id": "file:solutions/system_design/sales_rank/README-zh-Hans.md",
       "path": "solutions/system_design/sales_rank/README-zh-Hans.md",
-      "bytes": 15832,
+      "bytes": 16170,
       "type": "markdown",
       "role": "translation",
       "unique": false,
@@ -5140,7 +5141,7 @@
     {
       "id": "file:solutions/system_design/sales_rank/README.md",
       "path": "solutions/system_design/sales_rank/README.md",
-      "bytes": 14885,
+      "bytes": 15223,
       "type": "markdown",
       "role": "interview-solution",
       "unique": true,
@@ -5550,7 +5551,7 @@
     {
       "id": "file:solutions/system_design/sales_rank/sales_rank_mapreduce.py",
       "path": "solutions/system_design/sales_rank/sales_rank_mapreduce.py",
-      "bytes": 1921,
+      "bytes": 1998,
       "type": "python",
       "role": "interview-solution-code",
       "unique": true,
@@ -5561,7 +5562,7 @@
     {
       "id": "file:solutions/system_design/scaling_aws/README-zh-Hans.md",
       "path": "solutions/system_design/scaling_aws/README-zh-Hans.md",
-      "bytes": 18248,
+      "bytes": 18651,
       "type": "markdown",
       "role": "translation",
       "unique": false,
@@ -5572,7 +5573,7 @@
     {
       "id": "file:solutions/system_design/scaling_aws/README.md",
       "path": "solutions/system_design/scaling_aws/README.md",
-      "bytes": 19841,
+      "bytes": 20244,
       "type": "markdown",
       "role": "interview-solution",
       "unique": true,
@@ -6431,7 +6432,7 @@
     {
       "id": "file:solutions/system_design/social_graph/README-zh-Hans.md",
       "path": "solutions/system_design/social_graph/README-zh-Hans.md",
-      "bytes": 14639,
+      "bytes": 14987,
       "type": "markdown",
       "role": "translation",
       "unique": false,
@@ -6442,7 +6443,7 @@
     {
       "id": "file:solutions/system_design/social_graph/README.md",
       "path": "solutions/system_design/social_graph/README.md",
-      "bytes": 15894,
+      "bytes": 16243,
       "type": "markdown",
       "role": "interview-solution",
       "unique": true,
@@ -6834,7 +6835,7 @@
     {
       "id": "file:solutions/system_design/social_graph/social_graph_snippets.py",
       "path": "solutions/system_design/social_graph/social_graph_snippets.py",
-      "bytes": 1750,
+      "bytes": 1822,
       "type": "python",
       "role": "interview-solution-code",
       "unique": true,
@@ -6856,7 +6857,7 @@
     {
       "id": "file:solutions/system_design/twitter/README-zh-Hans.md",
       "path": "solutions/system_design/twitter/README-zh-Hans.md",
-      "bytes": 17135,
+      "bytes": 17466,
       "type": "markdown",
       "role": "translation",
       "unique": false,
@@ -6867,7 +6868,7 @@
     {
       "id": "file:solutions/system_design/twitter/README.md",
       "path": "solutions/system_design/twitter/README.md",
-      "bytes": 16643,
+      "bytes": 16976,
       "type": "markdown",
       "role": "interview-solution",
       "unique": true,
@@ -7301,7 +7302,7 @@
     {
       "id": "file:solutions/system_design/web_crawler/README-zh-Hans.md",
       "path": "solutions/system_design/web_crawler/README-zh-Hans.md",
-      "bytes": 18077,
+      "bytes": 18433,
       "type": "markdown",
       "role": "translation",
       "unique": false,
@@ -7312,7 +7313,7 @@
     {
       "id": "file:solutions/system_design/web_crawler/README.md",
       "path": "solutions/system_design/web_crawler/README.md",
-      "bytes": 17048,
+      "bytes": 17401,
       "type": "markdown",
       "role": "interview-solution",
       "unique": true,
@@ -7772,7 +7773,7 @@
     {
       "id": "file:solutions/system_design/web_crawler/web_crawler_mapreduce.py",
       "path": "solutions/system_design/web_crawler/web_crawler_mapreduce.py",
-      "bytes": 494,
+      "bytes": 519,
       "type": "python",
       "role": "interview-solution-code",
       "unique": true,
@@ -7783,7 +7784,7 @@
     {
       "id": "file:solutions/system_design/web_crawler/web_crawler_snippets.py",
       "path": "solutions/system_design/web_crawler/web_crawler_snippets.py",
-      "bytes": 2202,
+      "bytes": 2275,
       "type": "python",
       "role": "interview-solution-code",
       "unique": true,

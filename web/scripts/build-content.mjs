@@ -82,7 +82,11 @@ function loadSource(file) {
   sources.set(file, src);
   return src;
 }
-const README = 'README.md';
+// The primer's main document. It lives in PRIMER.md (moved from README.md so the repository's
+// README can describe the website — DECISIONS D-019). Links that still say "README.md"
+// (translations, GitHub URLs) are treated as pointing here.
+const README = 'PRIMER.md';
+const PRIMER_ALIASES = new Set(['README.md', README]);
 loadSource(README);
 
 // -----------------------------------------------------------------------------
@@ -176,7 +180,7 @@ function publishDownload(rel) {
 
 function resolveRepoPath(rel, hash, original) {
   rel = rel.replace(/\/$/, '');
-  if (rel === README) {
+  if (PRIMER_ALIASES.has(rel)) {
     if (!hash) return { href: '/learn', kind: 'internal' };
     const hit = anchorMap.get(`${README}#${hash}`);
     return hit ? { href: hit.href, kind: 'internal' } : { href: original, kind: 'broken', original, reason: `anchor #${hash} not found` };
@@ -874,7 +878,8 @@ writeJson(path.join(GENERATED_DIR, 'toolkit-data.json'), { latency, powersOfTwo,
 // 17. Planning artifacts (inventories, content map, dependencies, curriculum)
 // -----------------------------------------------------------------------------
 function classifyFile(f) {
-  if (f === README) return { type: 'markdown', role: 'primary-educational-source', unique: true, status: 'fully-integrated', destination: 'Lessons across all modules (section-level mapping in CONTENT_MAP.json)' };
+  if (f === README) return { type: 'markdown', role: 'primary-educational-source', unique: true, status: 'fully-integrated', destination: 'Lessons across all modules (section-level mapping in CONTENT_MAP.json)', note: 'The primer’s original README.md, moved to PRIMER.md' };
+  if (f === 'README.md') return { type: 'markdown', role: 'project-readme', unique: true, status: 'non-educational-metadata', note: 'README describing The Design Desk website (not primer content)' };
   if (/^README-(ja|zh-Hans|zh-TW)\.md$/.test(f) || /README-zh-Hans\.md$/.test(f)) {
     const d = docByFile.get(f);
     return { type: 'markdown', role: 'translation', unique: false, status: 'translation-of-integrated-resource', destination: d ? `/docs/${d.id}` : null, translationOf: d?.translationOf };

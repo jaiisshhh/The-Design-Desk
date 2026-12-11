@@ -80,3 +80,6 @@ Primer text is never edited, so a dead primer link stays as written. When the la
 ### D-024 — Site on Vercel, sync API stays on Cloudflare behind a same-origin proxy
 Owner's choice (2026-12-11). `vercel.json` proxies `/api/*` to the existing Cloudflare Pages Functions + D1 deployment, so no backend change, no new database and no data migration were needed, and cookies/CSRF stay same-origin. Alternatives considered: Vercel without sync (simplest, loses accounts) and porting the API to Vercel Functions with a new hosted database (more work, re-registration). Known trade-off: login rate-limiting sees Vercel's egress addresses (see `planning/sync.md`).
 
+
+### D-019 — Primer README moved to PRIMER.md
+Owner approved (2026-12-11): the repository root README now describes The Design Desk website; the primer's original README.md was moved with `git mv` to `PRIMER.md` (content unchanged, history kept). The pipeline reads `PRIMER.md` and treats links to `README.md` (translations, GitHub URLs) as pointing to it. Coverage unchanged: 376/376 sections.

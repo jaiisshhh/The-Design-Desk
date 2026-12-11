@@ -17,10 +17,10 @@ What the primer is, how the topics fit together, and how to plan your study.
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Welcome to the System Design Primer](/learn/getting-started/welcome) `welcome` | lesson | beginner | 5m | — | README.md#the-system-design-primer<br>README.md#motivation<br>README.md#learn-how-to-design-large-scale-systems<br>README.md#learn-from-the-open-source-community<br>+1 more |
-| 2 | [Index of System Design Topics](/learn/getting-started/index-of-topics) `topic-index` | lesson | beginner | 6m | — | README.md#index-of-system-design-topics |
-| 3 | [Study Guide](/learn/getting-started/study-guide) `study-guide` | lesson | beginner | 5m | — | README.md#study-guide |
-| 4 | [System Design Topics: Start Here](/learn/getting-started/start-here) `start-here` | lesson | beginner | 2m | — | README.md#system-design-topics-start-here<br>README.md#step-1-review-the-scalability-video-lecture<br>README.md#step-2-review-the-scalability-article<br>README.md#next-steps |
+| 1 | [Welcome to the System Design Primer](/learn/getting-started/welcome) `welcome` | lesson | beginner | 5m | — | PRIMER.md#the-system-design-primer<br>PRIMER.md#motivation<br>PRIMER.md#learn-how-to-design-large-scale-systems<br>PRIMER.md#learn-from-the-open-source-community<br>+1 more |
+| 2 | [Index of System Design Topics](/learn/getting-started/index-of-topics) `topic-index` | lesson | beginner | 6m | — | PRIMER.md#index-of-system-design-topics |
+| 3 | [Study Guide](/learn/getting-started/study-guide) `study-guide` | lesson | beginner | 5m | — | PRIMER.md#study-guide |
+| 4 | [System Design Topics: Start Here](/learn/getting-started/start-here) `start-here` | lesson | beginner | 2m | — | PRIMER.md#system-design-topics-start-here<br>PRIMER.md#step-1-review-the-scalability-video-lecture<br>PRIMER.md#step-2-review-the-scalability-article<br>PRIMER.md#next-steps |
 
 ## Module 1 — Core Trade-offs
 
@@ -33,17 +33,17 @@ Performance vs scalability, latency vs throughput, CAP, consistency and availabi
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Performance vs Scalability](/learn/core-trade-offs/performance-vs-scalability) `performance-vs-scalability` | lesson | beginner | 2m | start-here | README.md#performance-vs-scalability<br>README.md#sources-and-further-reading-1 |
-| 2 | [Latency vs Throughput](/learn/core-trade-offs/latency-vs-throughput) `latency-vs-throughput` | lesson | beginner | 2m | performance-vs-scalability | README.md#latency-vs-throughput<br>README.md#sources-and-further-reading-2 |
+| 1 | [Performance vs Scalability](/learn/core-trade-offs/performance-vs-scalability) `performance-vs-scalability` | lesson | beginner | 2m | start-here | PRIMER.md#performance-vs-scalability<br>PRIMER.md#sources-and-further-reading-1 |
+| 2 | [Latency vs Throughput](/learn/core-trade-offs/latency-vs-throughput) `latency-vs-throughput` | lesson | beginner | 2m | performance-vs-scalability | PRIMER.md#latency-vs-throughput<br>PRIMER.md#sources-and-further-reading-2 |
 
 ### 1.2 Availability and consistency
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Availability vs Consistency: the CAP Theorem](/learn/core-trade-offs/cap-theorem) `cap-theorem` | lesson | intermediate | 4m | latency-vs-throughput | README.md#availability-vs-consistency<br>README.md#cap-theorem<br>README.md#cp---consistency-and-partition-tolerance<br>README.md#ap---availability-and-partition-tolerance<br>+1 more |
-| 2 | [Consistency Patterns](/learn/core-trade-offs/consistency-patterns) `consistency-patterns` | lesson | intermediate | 2m | cap-theorem | README.md#consistency-patterns<br>README.md#weak-consistency<br>README.md#eventual-consistency<br>README.md#strong-consistency<br>+1 more |
-| 3 | [Availability Patterns: Fail-over and Replication](/learn/core-trade-offs/availability-patterns) `availability-patterns` | lesson | intermediate | 2m | cap-theorem | README.md#availability-patterns<br>README.md#fail-over<br>README.md#active-passive<br>README.md#active-active<br>+3 more |
-| 4 | [Availability in Numbers](/learn/core-trade-offs/availability-in-numbers) `availability-in-numbers` | lesson | intermediate | 4m | availability-patterns | README.md#availability-in-numbers<br>README.md#999-availability---three-9s<br>README.md#9999-availability---four-9s<br>README.md#availability-in-parallel-vs-in-sequence<br>+2 more |
+| 1 | [Availability vs Consistency: the CAP Theorem](/learn/core-trade-offs/cap-theorem) `cap-theorem` | lesson | intermediate | 4m | latency-vs-throughput | PRIMER.md#availability-vs-consistency<br>PRIMER.md#cap-theorem<br>PRIMER.md#cp---consistency-and-partition-tolerance<br>PRIMER.md#ap---availability-and-partition-tolerance<br>+1 more |
+| 2 | [Consistency Patterns](/learn/core-trade-offs/consistency-patterns) `consistency-patterns` | lesson | intermediate | 2m | cap-theorem | PRIMER.md#consistency-patterns<br>PRIMER.md#weak-consistency<br>PRIMER.md#eventual-consistency<br>PRIMER.md#strong-consistency<br>+1 more |
+| 3 | [Availability Patterns: Fail-over and Replication](/learn/core-trade-offs/availability-patterns) `availability-patterns` | lesson | intermediate | 2m | cap-theorem | PRIMER.md#availability-patterns<br>PRIMER.md#fail-over<br>PRIMER.md#active-passive<br>PRIMER.md#active-active<br>+3 more |
+| 4 | [Availability in Numbers](/learn/core-trade-offs/availability-in-numbers) `availability-in-numbers` | lesson | intermediate | 4m | availability-patterns | PRIMER.md#availability-in-numbers<br>PRIMER.md#999-availability---three-9s<br>PRIMER.md#9999-availability---four-9s<br>PRIMER.md#availability-in-parallel-vs-in-sequence<br>+2 more |
 
 ## Module 2 — Networking & Communication Protocols
 
@@ -56,17 +56,17 @@ The OSI model, HTTP, TCP and UDP, then DNS and CDNs for routing requests.
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Communication and the OSI Model](/learn/networking/communication-osi-model) `communication-osi` | lesson | beginner | 2m | start-here | README.md#communication |
-| 2 | [Hypertext Transfer Protocol (HTTP)](/learn/networking/http) `http` | lesson | beginner | 3m | communication-osi | README.md#hypertext-transfer-protocol-http<br>README.md#sources-and-further-reading-http |
-| 3 | [Transmission Control Protocol (TCP)](/learn/networking/tcp) `tcp` | lesson | intermediate | 4m | communication-osi | README.md#transmission-control-protocol-tcp |
-| 4 | [User Datagram Protocol (UDP)](/learn/networking/udp) `udp` | lesson | intermediate | 4m | tcp | README.md#user-datagram-protocol-udp<br>README.md#sources-and-further-reading-tcp-and-udp |
+| 1 | [Communication and the OSI Model](/learn/networking/communication-osi-model) `communication-osi` | lesson | beginner | 2m | start-here | PRIMER.md#communication |
+| 2 | [Hypertext Transfer Protocol (HTTP)](/learn/networking/http) `http` | lesson | beginner | 3m | communication-osi | PRIMER.md#hypertext-transfer-protocol-http<br>PRIMER.md#sources-and-further-reading-http |
+| 3 | [Transmission Control Protocol (TCP)](/learn/networking/tcp) `tcp` | lesson | intermediate | 4m | communication-osi | PRIMER.md#transmission-control-protocol-tcp |
+| 4 | [User Datagram Protocol (UDP)](/learn/networking/udp) `udp` | lesson | intermediate | 4m | tcp | PRIMER.md#user-datagram-protocol-udp<br>PRIMER.md#sources-and-further-reading-tcp-and-udp |
 
 ### 2.2 Routing requests
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Domain Name System (DNS)](/learn/networking/domain-name-system) `dns` | lesson | beginner | 5m | communication-osi | README.md#domain-name-system<br>README.md#disadvantages-dns<br>README.md#sources-and-further-reading-5 |
-| 2 | [Content Delivery Networks (CDNs)](/learn/networking/content-delivery-network) `cdn` | lesson | beginner | 5m | dns | README.md#content-delivery-network<br>README.md#push-cdns<br>README.md#pull-cdns<br>README.md#disadvantages-cdn<br>+1 more |
+| 1 | [Domain Name System (DNS)](/learn/networking/domain-name-system) `dns` | lesson | beginner | 5m | communication-osi | PRIMER.md#domain-name-system<br>PRIMER.md#disadvantages-dns<br>PRIMER.md#sources-and-further-reading-5 |
+| 2 | [Content Delivery Networks (CDNs)](/learn/networking/content-delivery-network) `cdn` | lesson | beginner | 5m | dns | PRIMER.md#content-delivery-network<br>PRIMER.md#push-cdns<br>PRIMER.md#pull-cdns<br>PRIMER.md#disadvantages-cdn<br>+1 more |
 | 3 | [What Happens When You Type a URL](/learn/networking/url-to-page) `url-to-page` *(supplementary)* | lesson | beginner | 33m | dns, tcp, http, cdn | supplementary/lessons-extra/url-to-page.md#what-happens-when-you-type-a-url<br>supplementary/lessons-extra/url-to-page.md#the-whole-trip-at-a-glance<br>supplementary/lessons-extra/url-to-page.md#step-1-parsing-the-url<br>supplementary/lessons-extra/url-to-page.md#step-2-finding-the-ip-address-dns<br>+12 more |
 
 ## Module 3 — Load Balancing & Application Architecture
@@ -80,17 +80,17 @@ Load balancers, layer 4 vs layer 7, horizontal scaling, reverse proxies, the app
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Load Balancers](/learn/load-balancing-and-application-layer/load-balancer) `load-balancer` | lesson | intermediate | 5m | dns, availability-patterns | README.md#load-balancer<br>README.md#disadvantages-load-balancer<br>README.md#sources-and-further-reading-7 |
-| 2 | [Layer 4 vs Layer 7 Load Balancing](/learn/load-balancing-and-application-layer/layer-4-vs-layer-7) `lb-layer-4-7` | lesson | intermediate | 2m | load-balancer, tcp, http | README.md#layer-4-load-balancing<br>README.md#layer-7-load-balancing |
-| 3 | [Horizontal Scaling](/learn/load-balancing-and-application-layer/horizontal-scaling) `horizontal-scaling` | lesson | intermediate | 2m | load-balancer | README.md#horizontal-scaling<br>README.md#disadvantages-horizontal-scaling |
+| 1 | [Load Balancers](/learn/load-balancing-and-application-layer/load-balancer) `load-balancer` | lesson | intermediate | 5m | dns, availability-patterns | PRIMER.md#load-balancer<br>PRIMER.md#disadvantages-load-balancer<br>PRIMER.md#sources-and-further-reading-7 |
+| 2 | [Layer 4 vs Layer 7 Load Balancing](/learn/load-balancing-and-application-layer/layer-4-vs-layer-7) `lb-layer-4-7` | lesson | intermediate | 2m | load-balancer, tcp, http | PRIMER.md#layer-4-load-balancing<br>PRIMER.md#layer-7-load-balancing |
+| 3 | [Horizontal Scaling](/learn/load-balancing-and-application-layer/horizontal-scaling) `horizontal-scaling` | lesson | intermediate | 2m | load-balancer | PRIMER.md#horizontal-scaling<br>PRIMER.md#disadvantages-horizontal-scaling |
 
 ### 3.2 Proxies and the application layer
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Reverse Proxy (Web Server)](/learn/load-balancing-and-application-layer/reverse-proxy) `reverse-proxy` | lesson | intermediate | 5m | load-balancer | README.md#reverse-proxy-web-server<br>README.md#load-balancer-vs-reverse-proxy<br>README.md#disadvantages-reverse-proxy<br>README.md#sources-and-further-reading-8 |
-| 2 | [The Application Layer](/learn/load-balancing-and-application-layer/application-layer) `application-layer` | lesson | intermediate | 4m | reverse-proxy | README.md#application-layer<br>README.md#disadvantages-application-layer<br>README.md#sources-and-further-reading-9 |
-| 3 | [Microservices and Service Discovery](/learn/load-balancing-and-application-layer/microservices-and-service-discovery) `microservices` | lesson | intermediate | 2m | application-layer | README.md#microservices<br>README.md#service-discovery |
+| 1 | [Reverse Proxy (Web Server)](/learn/load-balancing-and-application-layer/reverse-proxy) `reverse-proxy` | lesson | intermediate | 5m | load-balancer | PRIMER.md#reverse-proxy-web-server<br>PRIMER.md#load-balancer-vs-reverse-proxy<br>PRIMER.md#disadvantages-reverse-proxy<br>PRIMER.md#sources-and-further-reading-8 |
+| 2 | [The Application Layer](/learn/load-balancing-and-application-layer/application-layer) `application-layer` | lesson | intermediate | 4m | reverse-proxy | PRIMER.md#application-layer<br>PRIMER.md#disadvantages-application-layer<br>PRIMER.md#sources-and-further-reading-9 |
+| 3 | [Microservices and Service Discovery](/learn/load-balancing-and-application-layer/microservices-and-service-discovery) `microservices` | lesson | intermediate | 2m | application-layer | PRIMER.md#microservices<br>PRIMER.md#service-discovery |
 
 ## Module 4 — Relational Databases
 
@@ -103,22 +103,22 @@ RDBMS and ACID, replication, federation, sharding, denormalization and SQL tunin
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Relational Databases and ACID](/learn/relational-databases/relational-databases-and-acid) `rdbms-acid` | lesson | beginner | 5m | start-here | README.md#database<br>README.md#relational-database-management-system-rdbms |
-| 2 | [Master-Slave Replication](/learn/relational-databases/master-slave-replication) `master-slave-replication` | lesson | intermediate | 5m | rdbms-acid, availability-patterns | README.md#master-slave-replication<br>README.md#disadvantages-master-slave-replication |
-| 3 | [Master-Master Replication](/learn/relational-databases/master-master-replication) `master-master-replication` | lesson | intermediate | 5m | master-slave-replication | README.md#master-master-replication<br>README.md#disadvantages-master-master-replication |
-| 4 | [Replication Trade-offs](/learn/relational-databases/replication-trade-offs) `replication-tradeoffs` | lesson | intermediate | 2m | master-master-replication | README.md#disadvantages-replication<br>README.md#sources-and-further-reading-replication |
+| 1 | [Relational Databases and ACID](/learn/relational-databases/relational-databases-and-acid) `rdbms-acid` | lesson | beginner | 5m | start-here | PRIMER.md#database<br>PRIMER.md#relational-database-management-system-rdbms |
+| 2 | [Master-Slave Replication](/learn/relational-databases/master-slave-replication) `master-slave-replication` | lesson | intermediate | 5m | rdbms-acid, availability-patterns | PRIMER.md#master-slave-replication<br>PRIMER.md#disadvantages-master-slave-replication |
+| 3 | [Master-Master Replication](/learn/relational-databases/master-master-replication) `master-master-replication` | lesson | intermediate | 5m | master-slave-replication | PRIMER.md#master-master-replication<br>PRIMER.md#disadvantages-master-master-replication |
+| 4 | [Replication Trade-offs](/learn/relational-databases/replication-trade-offs) `replication-tradeoffs` | lesson | intermediate | 2m | master-master-replication | PRIMER.md#disadvantages-replication<br>PRIMER.md#sources-and-further-reading-replication |
 
 ### 4.2 Scaling relational databases
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Federation](/learn/relational-databases/federation) `federation` | lesson | intermediate | 5m | rdbms-acid | README.md#federation<br>README.md#disadvantages-federation<br>README.md#sources-and-further-reading-federation |
-| 2 | [Sharding](/learn/relational-databases/sharding) `sharding` | lesson | intermediate | 4m | federation | README.md#sharding<br>README.md#disadvantages-sharding<br>README.md#sources-and-further-reading-sharding |
+| 1 | [Federation](/learn/relational-databases/federation) `federation` | lesson | intermediate | 5m | rdbms-acid | PRIMER.md#federation<br>PRIMER.md#disadvantages-federation<br>PRIMER.md#sources-and-further-reading-federation |
+| 2 | [Sharding](/learn/relational-databases/sharding) `sharding` | lesson | intermediate | 4m | federation | PRIMER.md#sharding<br>PRIMER.md#disadvantages-sharding<br>PRIMER.md#sources-and-further-reading-sharding |
 | 3 | [Consistent Hashing](/learn/relational-databases/consistent-hashing) `consistent-hashing` *(supplementary)* | lesson | intermediate | 16m | sharding | supplementary/consistent-hashing.md#consistent-hashing<br>supplementary/consistent-hashing.md#the-problem-with-hashkey-mod-n<br>supplementary/consistent-hashing.md#the-hash-ring<br>supplementary/consistent-hashing.md#virtual-nodes<br>+6 more |
 | 4 | [Unique ID Generation](/learn/relational-databases/unique-id-generation) `unique-id-generation` *(supplementary)* | lesson | intermediate | 15m | sharding | supplementary/unique-id-generation.md#unique-id-generation<br>supplementary/unique-id-generation.md#what-do-we-need-from-an-id<br>supplementary/unique-id-generation.md#the-main-approaches<br>supplementary/unique-id-generation.md#single-database-counter<br>+9 more |
 | 5 | [Scatter-Gather](/learn/relational-databases/scatter-gather) `scatter-gather` *(supplementary)* | lesson | intermediate | 10m | sharding, microservices | supplementary/scatter-gather.md#scatter-gather<br>supplementary/scatter-gather.md#when-you-need-it<br>supplementary/scatter-gather.md#merging-partial-results-correctly<br>supplementary/scatter-gather.md#tail-latency-the-slowest-shard-decides<br>+3 more |
-| 6 | [Denormalization](/learn/relational-databases/denormalization) `denormalization` | lesson | intermediate | 2m | federation | README.md#denormalization<br>README.md#disadvantages-denormalization<br>README.md#sources-and-further-reading-denormalization |
-| 7 | [SQL Tuning](/learn/relational-databases/sql-tuning) `sql-tuning` | lesson | advanced | 4m | rdbms-acid | README.md#sql-tuning<br>README.md#tighten-up-the-schema<br>README.md#use-good-indices<br>README.md#avoid-expensive-joins<br>+3 more |
+| 6 | [Denormalization](/learn/relational-databases/denormalization) `denormalization` | lesson | intermediate | 2m | federation | PRIMER.md#denormalization<br>PRIMER.md#disadvantages-denormalization<br>PRIMER.md#sources-and-further-reading-denormalization |
+| 7 | [SQL Tuning](/learn/relational-databases/sql-tuning) `sql-tuning` | lesson | advanced | 4m | rdbms-acid | PRIMER.md#sql-tuning<br>PRIMER.md#tighten-up-the-schema<br>PRIMER.md#use-good-indices<br>PRIMER.md#avoid-expensive-joins<br>+3 more |
 
 ## Module 5 — NoSQL & Choosing a Datastore
 
@@ -131,17 +131,17 @@ BASE, key-value, document, wide column and graph stores, and the SQL vs NoSQL de
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [NoSQL and BASE](/learn/nosql/nosql-and-base) `nosql-basics` | lesson | intermediate | 2m | rdbms-acid, consistency-patterns | README.md#nosql<br>README.md#sources-and-further-reading-nosql |
-| 2 | [Key-Value Stores](/learn/nosql/key-value-store) `key-value-store` | lesson | intermediate | 2m | nosql-basics | README.md#key-value-store<br>README.md#sources-and-further-reading-key-value-store |
-| 3 | [Document Stores](/learn/nosql/document-store) `document-store` | lesson | intermediate | 2m | key-value-store | README.md#document-store<br>README.md#sources-and-further-reading-document-store |
-| 4 | [Wide Column Stores](/learn/nosql/wide-column-store) `wide-column-store` | lesson | advanced | 4m | key-value-store | README.md#wide-column-store<br>README.md#sources-and-further-reading-wide-column-store |
-| 5 | [Graph Databases](/learn/nosql/graph-database) `graph-database` | lesson | advanced | 3m | nosql-basics | README.md#graph-database<br>README.md#sources-and-further-reading-graph |
+| 1 | [NoSQL and BASE](/learn/nosql/nosql-and-base) `nosql-basics` | lesson | intermediate | 2m | rdbms-acid, consistency-patterns | PRIMER.md#nosql<br>PRIMER.md#sources-and-further-reading-nosql |
+| 2 | [Key-Value Stores](/learn/nosql/key-value-store) `key-value-store` | lesson | intermediate | 2m | nosql-basics | PRIMER.md#key-value-store<br>PRIMER.md#sources-and-further-reading-key-value-store |
+| 3 | [Document Stores](/learn/nosql/document-store) `document-store` | lesson | intermediate | 2m | key-value-store | PRIMER.md#document-store<br>PRIMER.md#sources-and-further-reading-document-store |
+| 4 | [Wide Column Stores](/learn/nosql/wide-column-store) `wide-column-store` | lesson | advanced | 4m | key-value-store | PRIMER.md#wide-column-store<br>PRIMER.md#sources-and-further-reading-wide-column-store |
+| 5 | [Graph Databases](/learn/nosql/graph-database) `graph-database` | lesson | advanced | 3m | nosql-basics | PRIMER.md#graph-database<br>PRIMER.md#sources-and-further-reading-graph |
 
 ### 5.2 Choosing a datastore
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [SQL or NoSQL](/learn/nosql/sql-or-nosql) `sql-or-nosql` | lesson | intermediate | 3m | nosql-basics, sharding | README.md#sql-or-nosql<br>README.md#sources-and-further-reading-sql-or-nosql |
+| 1 | [SQL or NoSQL](/learn/nosql/sql-or-nosql) `sql-or-nosql` | lesson | intermediate | 3m | nosql-basics, sharding | PRIMER.md#sql-or-nosql<br>PRIMER.md#sources-and-further-reading-sql-or-nosql |
 
 ### 5.3 Storage internals and specialized data (supplementary)
 
@@ -163,18 +163,18 @@ Where to cache, what to cache, and when to update the cache: cache-aside, write-
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Cache Fundamentals](/learn/caching/cache-fundamentals) `cache-fundamentals` | lesson | beginner | 4m | rdbms-acid | README.md#cache<br>README.md#disadvantages-cache<br>README.md#sources-and-further-reading-10 |
-| 2 | [Where to Cache: Client, CDN, Web Server, Database, Application](/learn/caching/where-to-cache) `cache-locations` | lesson | intermediate | 3m | cache-fundamentals, cdn, reverse-proxy | README.md#client-caching<br>README.md#cdn-caching<br>README.md#web-server-caching<br>README.md#database-caching<br>+1 more |
-| 3 | [What to Cache: Query-level vs Object-level](/learn/caching/what-to-cache) `cache-what-to-cache` | lesson | intermediate | 2m | cache-locations | README.md#caching-at-the-database-query-level<br>README.md#caching-at-the-object-level |
+| 1 | [Cache Fundamentals](/learn/caching/cache-fundamentals) `cache-fundamentals` | lesson | beginner | 4m | rdbms-acid | PRIMER.md#cache<br>PRIMER.md#disadvantages-cache<br>PRIMER.md#sources-and-further-reading-10 |
+| 2 | [Where to Cache: Client, CDN, Web Server, Database, Application](/learn/caching/where-to-cache) `cache-locations` | lesson | intermediate | 3m | cache-fundamentals, cdn, reverse-proxy | PRIMER.md#client-caching<br>PRIMER.md#cdn-caching<br>PRIMER.md#web-server-caching<br>PRIMER.md#database-caching<br>+1 more |
+| 3 | [What to Cache: Query-level vs Object-level](/learn/caching/what-to-cache) `cache-what-to-cache` | lesson | intermediate | 2m | cache-locations | PRIMER.md#caching-at-the-database-query-level<br>PRIMER.md#caching-at-the-object-level |
 
 ### 6.2 When to update the cache
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Cache-Aside](/learn/caching/cache-aside) `cache-aside` | lesson | intermediate | 7m | cache-what-to-cache | README.md#when-to-update-the-cache<br>README.md#cache-aside<br>README.md#disadvantages-cache-aside |
-| 2 | [Write-Through](/learn/caching/write-through) `write-through` | lesson | intermediate | 4m | cache-aside | README.md#write-through<br>README.md#disadvantages-write-through |
-| 3 | [Write-Behind (Write-Back)](/learn/caching/write-behind) `write-behind` | lesson | advanced | 3m | write-through | README.md#write-behind-write-back<br>README.md#disadvantages-write-behind |
-| 4 | [Refresh-Ahead](/learn/caching/refresh-ahead) `refresh-ahead` | lesson | advanced | 3m | cache-aside | README.md#refresh-ahead<br>README.md#disadvantages-refresh-ahead |
+| 1 | [Cache-Aside](/learn/caching/cache-aside) `cache-aside` | lesson | intermediate | 7m | cache-what-to-cache | PRIMER.md#when-to-update-the-cache<br>PRIMER.md#cache-aside<br>PRIMER.md#disadvantages-cache-aside |
+| 2 | [Write-Through](/learn/caching/write-through) `write-through` | lesson | intermediate | 4m | cache-aside | PRIMER.md#write-through<br>PRIMER.md#disadvantages-write-through |
+| 3 | [Write-Behind (Write-Back)](/learn/caching/write-behind) `write-behind` | lesson | advanced | 3m | write-through | PRIMER.md#write-behind-write-back<br>PRIMER.md#disadvantages-write-behind |
+| 4 | [Refresh-Ahead](/learn/caching/refresh-ahead) `refresh-ahead` | lesson | advanced | 3m | cache-aside | PRIMER.md#refresh-ahead<br>PRIMER.md#disadvantages-refresh-ahead |
 | 5 | [Cache Eviction, Stampedes and Hot Keys](/learn/caching/cache-eviction-and-failures) `cache-eviction-failures` *(supplementary)* | lesson | intermediate | 15m | cache-aside, refresh-ahead | supplementary/cache-eviction-and-failures.md#cache-eviction-stampedes-and-hot-keys<br>supplementary/cache-eviction-and-failures.md#eviction-policies<br>supplementary/cache-eviction-and-failures.md#failure-mode-1-cache-stampede-thundering-herd<br>supplementary/cache-eviction-and-failures.md#failure-mode-2-cache-avalanche<br>+5 more |
 
 ## Module 7 — Asynchronism
@@ -188,9 +188,9 @@ Message queues, task queues and back pressure.
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Asynchronism Overview](/learn/asynchronism/asynchronism-overview) `asynchronism-overview` | lesson | intermediate | 3m | application-layer | README.md#asynchronism<br>README.md#disadvantages-asynchronism<br>README.md#sources-and-further-reading-11 |
-| 2 | [Message Queues and Task Queues](/learn/asynchronism/message-and-task-queues) `message-task-queues` | lesson | intermediate | 3m | asynchronism-overview | README.md#message-queues<br>README.md#task-queues |
-| 3 | [Back Pressure](/learn/asynchronism/back-pressure) `back-pressure` | lesson | intermediate | 2m | message-task-queues | README.md#back-pressure |
+| 1 | [Asynchronism Overview](/learn/asynchronism/asynchronism-overview) `asynchronism-overview` | lesson | intermediate | 3m | application-layer | PRIMER.md#asynchronism<br>PRIMER.md#disadvantages-asynchronism<br>PRIMER.md#sources-and-further-reading-11 |
+| 2 | [Message Queues and Task Queues](/learn/asynchronism/message-and-task-queues) `message-task-queues` | lesson | intermediate | 3m | asynchronism-overview | PRIMER.md#message-queues<br>PRIMER.md#task-queues |
+| 3 | [Back Pressure](/learn/asynchronism/back-pressure) `back-pressure` | lesson | intermediate | 2m | message-task-queues | PRIMER.md#back-pressure |
 
 ### 7.2 Events and data processing (supplementary)
 
@@ -231,9 +231,9 @@ RPC, REST, how they compare, and core security practices.
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Remote Procedure Call (RPC)](/learn/apis-and-security/rpc) `rpc` | lesson | intermediate | 6m | http, tcp | README.md#remote-procedure-call-rpc<br>README.md#disadvantages-rpc |
-| 2 | [Representational State Transfer (REST)](/learn/apis-and-security/rest) `rest` | lesson | intermediate | 4m | http | README.md#representational-state-transfer-rest<br>README.md#disadvantages-rest |
-| 3 | [RPC vs REST: Calls Compared](/learn/apis-and-security/rpc-vs-rest) `rpc-vs-rest` | lesson | intermediate | 3m | rpc, rest | README.md#rpc-and-rest-calls-comparison<br>README.md#sources-and-further-reading-rest-and-rpc |
+| 1 | [Remote Procedure Call (RPC)](/learn/apis-and-security/rpc) `rpc` | lesson | intermediate | 6m | http, tcp | PRIMER.md#remote-procedure-call-rpc<br>PRIMER.md#disadvantages-rpc |
+| 2 | [Representational State Transfer (REST)](/learn/apis-and-security/rest) `rest` | lesson | intermediate | 4m | http | PRIMER.md#representational-state-transfer-rest<br>PRIMER.md#disadvantages-rest |
+| 3 | [RPC vs REST: Calls Compared](/learn/apis-and-security/rpc-vs-rest) `rpc-vs-rest` | lesson | intermediate | 3m | rpc, rest | PRIMER.md#rpc-and-rest-calls-comparison<br>PRIMER.md#sources-and-further-reading-rest-and-rpc |
 | 4 | [API Design in Practice: Pagination, Versioning, gRPC and GraphQL](/learn/apis-and-security/api-design-practices) `api-design-practices` *(supplementary)* | lesson | intermediate | 16m | rest, rpc-vs-rest | supplementary/api-design-practices.md#api-design-in-practice-pagination-versioning-grpc-and-graphql<br>supplementary/api-design-practices.md#status-codes-worth-knowing<br>supplementary/api-design-practices.md#pagination<br>supplementary/api-design-practices.md#filtering-sorting-and-partial-responses<br>+6 more |
 | 5 | [Real-Time Communication: Polling, Long Polling, WebSockets and SSE](/learn/apis-and-security/real-time-communication) `real-time-communication` *(supplementary)* | lesson | intermediate | 9m | http, tcp, load-balancer | supplementary/real-time-communication.md#real-time-communication-polling-long-polling-websockets-and-sse<br>supplementary/real-time-communication.md#the-options<br>supplementary/real-time-communication.md#short-polling<br>supplementary/real-time-communication.md#long-polling<br>+6 more |
 
@@ -241,7 +241,7 @@ RPC, REST, how they compare, and core security practices.
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Security](/learn/apis-and-security/security) `security` | lesson | beginner | 2m | http | README.md#security<br>README.md#sources-and-further-reading-12 |
+| 1 | [Security](/learn/apis-and-security/security) `security` | lesson | beginner | 2m | http | PRIMER.md#security<br>PRIMER.md#sources-and-further-reading-12 |
 | 2 | [Authentication and Authorization](/learn/apis-and-security/authentication-and-authorization) `authentication-authorization` *(supplementary)* | lesson | intermediate | 11m | security, http | supplementary/authentication-and-authorization.md#authentication-and-authorization<br>supplementary/authentication-and-authorization.md#authentication-vs-authorization<br>supplementary/authentication-and-authorization.md#storing-passwords<br>supplementary/authentication-and-authorization.md#sessions<br>+6 more |
 
 ### 9.3 Protecting services (supplementary)
@@ -282,17 +282,17 @@ The four-step approach to a design interview, back-of-the-envelope estimation, p
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [How to Approach a Design Question: Requirements](/learn/interview-methodology/how-to-approach-a-design-question) `interview-approach` | lesson | beginner | 2m | study-guide | README.md#how-to-approach-a-system-design-interview-question<br>README.md#step-1-outline-use-cases-constraints-and-assumptions |
-| 2 | [High-Level Design, Core Components and Scaling](/learn/interview-methodology/design-core-components-and-scale) `interview-design-steps` | lesson | intermediate | 2m | interview-approach | README.md#step-2-create-a-high-level-design<br>README.md#step-3-design-core-components<br>README.md#step-4-scale-the-design<br>README.md#sources-and-further-reading |
+| 1 | [How to Approach a Design Question: Requirements](/learn/interview-methodology/how-to-approach-a-design-question) `interview-approach` | lesson | beginner | 2m | study-guide | PRIMER.md#how-to-approach-a-system-design-interview-question<br>PRIMER.md#step-1-outline-use-cases-constraints-and-assumptions |
+| 2 | [High-Level Design, Core Components and Scaling](/learn/interview-methodology/design-core-components-and-scale) `interview-design-steps` | lesson | intermediate | 2m | interview-approach | PRIMER.md#step-2-create-a-high-level-design<br>PRIMER.md#step-3-design-core-components<br>PRIMER.md#step-4-scale-the-design<br>PRIMER.md#sources-and-further-reading |
 | 3 | [System Design Interview Strategy and Rubric](/learn/interview-methodology/interview-strategy) `interview-strategy` *(supplementary)* | lesson | intermediate | 17m | interview-design-steps | supplementary/lessons-extra/interview-strategy.md#system-design-interview-strategy-and-rubric<br>supplementary/lessons-extra/interview-strategy.md#a-45-minute-time-plan<br>supplementary/lessons-extra/interview-strategy.md#what-interviewers-typically-evaluate<br>supplementary/lessons-extra/interview-strategy.md#expectations-by-level<br>+8 more |
 
 ### 11.2 Estimation references
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Back-of-the-Envelope Calculations](/learn/interview-methodology/back-of-the-envelope-calculations) `back-of-the-envelope` | lesson | intermediate | 2m | interview-approach | README.md#back-of-the-envelope-calculations<br>README.md#appendix |
-| 2 | [Powers of Two Table](/learn/interview-methodology/powers-of-two) `powers-of-two` | lesson | beginner | 2m | back-of-the-envelope | README.md#powers-of-two-table<br>README.md#sources-and-further-reading-13 |
-| 3 | [Latency Numbers Every Programmer Should Know](/learn/interview-methodology/latency-numbers) `latency-numbers` | lesson | intermediate | 6m | back-of-the-envelope | README.md#latency-numbers-every-programmer-should-know<br>README.md#latency-numbers-visualized<br>README.md#sources-and-further-reading-14 |
+| 1 | [Back-of-the-Envelope Calculations](/learn/interview-methodology/back-of-the-envelope-calculations) `back-of-the-envelope` | lesson | intermediate | 2m | interview-approach | PRIMER.md#back-of-the-envelope-calculations<br>PRIMER.md#appendix |
+| 2 | [Powers of Two Table](/learn/interview-methodology/powers-of-two) `powers-of-two` | lesson | beginner | 2m | back-of-the-envelope | PRIMER.md#powers-of-two-table<br>PRIMER.md#sources-and-further-reading-13 |
+| 3 | [Latency Numbers Every Programmer Should Know](/learn/interview-methodology/latency-numbers) `latency-numbers` | lesson | intermediate | 6m | back-of-the-envelope | PRIMER.md#latency-numbers-every-programmer-should-know<br>PRIMER.md#latency-numbers-visualized<br>PRIMER.md#sources-and-further-reading-14 |
 
 ## Module 12 — System Design Interview Problems
 
@@ -305,7 +305,7 @@ All eight worked problems from the primer with full solutions, plus additional p
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [System Design Questions with Solutions](/learn/system-design-problems/system-design-questions-overview) `sd-questions-overview` | lesson | beginner | 6m | interview-design-steps | README.md#system-design-interview-questions-with-solutions<br>README.md#design-pastebincom-or-bitly<br>README.md#design-the-twitter-timeline-and-search-or-facebook-feed-and-search<br>README.md#design-a-web-crawler<br>+5 more |
+| 1 | [System Design Questions with Solutions](/learn/system-design-problems/system-design-questions-overview) `sd-questions-overview` | lesson | beginner | 6m | interview-design-steps | PRIMER.md#system-design-interview-questions-with-solutions<br>PRIMER.md#design-pastebincom-or-bitly<br>PRIMER.md#design-the-twitter-timeline-and-search-or-facebook-feed-and-search<br>PRIMER.md#design-a-web-crawler<br>+5 more |
 
 ### 12.2 Worked problems
 
@@ -346,7 +346,7 @@ All eight worked problems from the primer with full solutions, plus additional p
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Additional System Design Interview Questions](/learn/system-design-problems/additional-interview-questions) `additional-questions` | lesson | advanced | 8m | sd-questions-overview | README.md#additional-system-design-interview-questions |
+| 1 | [Additional System Design Interview Questions](/learn/system-design-problems/additional-interview-questions) `additional-questions` | lesson | advanced | 8m | sd-questions-overview | PRIMER.md#additional-system-design-interview-questions |
 
 ## Module 13 — Object-Oriented Design
 
@@ -359,7 +359,7 @@ Six object-oriented design problems with constraints and original Python impleme
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Object-Oriented Design Questions with Solutions](/learn/object-oriented-design/object-oriented-design-overview) `ood-overview` | lesson | beginner | 2m | — | README.md#object-oriented-design-interview-questions-with-solutions |
+| 1 | [Object-Oriented Design Questions with Solutions](/learn/object-oriented-design/object-oriented-design-overview) `ood-overview` | lesson | beginner | 2m | — | PRIMER.md#object-oriented-design-interview-questions-with-solutions |
 
 ### 13.2 OOD fundamentals (supplementary)
 
@@ -406,9 +406,9 @@ Papers and talks on real systems, company architectures and engineering blogs.
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Real World Architectures](/learn/real-world-architectures/real-world-systems) `real-world-architectures` | lesson | advanced | 10m | sql-or-nosql, asynchronism-overview | README.md#real-world-architectures |
-| 2 | [Company Architectures](/learn/real-world-architectures/company-architectures) `company-architectures` | lesson | advanced | 7m | real-world-architectures | README.md#company-architectures |
-| 3 | [Company Engineering Blogs](/learn/real-world-architectures/company-engineering-blogs) `company-engineering-blogs` | lesson | intermediate | 4m | — | README.md#company-engineering-blogs<br>README.md#sources-and-further-reading-15 |
+| 1 | [Real World Architectures](/learn/real-world-architectures/real-world-systems) `real-world-architectures` | lesson | advanced | 10m | sql-or-nosql, asynchronism-overview | PRIMER.md#real-world-architectures |
+| 2 | [Company Architectures](/learn/real-world-architectures/company-architectures) `company-architectures` | lesson | advanced | 7m | real-world-architectures | PRIMER.md#company-architectures |
+| 3 | [Company Engineering Blogs](/learn/real-world-architectures/company-engineering-blogs) `company-engineering-blogs` | lesson | intermediate | 4m | — | PRIMER.md#company-engineering-blogs<br>PRIMER.md#sources-and-further-reading-15 |
 
 ## Module 15 — Paper Notes
 
@@ -440,10 +440,10 @@ Anki flashcard decks, topics under development, contributing, credits and licens
 
 | # | Item | Type | Difficulty | Read | Prerequisites | Source sections |
 |---|---|---|---|---|---|---|
-| 1 | [Anki Flashcards](/learn/revision-and-reference/anki-flashcards) `anki-flashcards` | lesson | beginner | 8m | — | README.md#anki-flashcards<br>README.md#coding-resource-interactive-coding-challenges |
-| 2 | [Topics Under Development](/learn/revision-and-reference/under-development) `under-development` | lesson | advanced | 2m | — | README.md#under-development |
-| 3 | [Contributing to the Primer](/learn/revision-and-reference/contributing) `contributing` | lesson | beginner | 2m | — | README.md#contributing |
-| 4 | [Credits, Contact and License](/learn/revision-and-reference/credits-and-license) `credits-license` | lesson | beginner | 3m | — | README.md#credits<br>README.md#contact-info<br>README.md#license |
+| 1 | [Anki Flashcards](/learn/revision-and-reference/anki-flashcards) `anki-flashcards` | lesson | beginner | 8m | — | PRIMER.md#anki-flashcards<br>PRIMER.md#coding-resource-interactive-coding-challenges |
+| 2 | [Topics Under Development](/learn/revision-and-reference/under-development) `under-development` | lesson | advanced | 2m | — | PRIMER.md#under-development |
+| 3 | [Contributing to the Primer](/learn/revision-and-reference/contributing) `contributing` | lesson | beginner | 2m | — | PRIMER.md#contributing |
+| 4 | [Credits, Contact and License](/learn/revision-and-reference/credits-and-license) `credits-license` | lesson | beginner | 3m | — | PRIMER.md#credits<br>PRIMER.md#contact-info<br>PRIMER.md#license |
 
 ## Learning paths
 

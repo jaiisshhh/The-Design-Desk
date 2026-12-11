@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T14:25:55.182Z",
+  "generatedAt": "2026-12-11T14:52:57.735Z",
   "summary": {
     "total": 61,
     "byResolution": {
@@ -27,15 +27,15 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "welcome",
-          "section": "README.md#the-system-design-primer",
+          "section": "PRIMER.md#the-system-design-primer",
           "line": 5
         },
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "sd-questions-overview",
-          "section": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-system-that-scales-to-millions-of-users-on-aws",
+          "section": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-system-that-scales-to-millions-of-users-on-aws",
           "line": 347
         },
         {
@@ -112,15 +112,15 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "topic-index",
-          "section": "README.md#the-system-design-primer/index-of-system-design-topics",
+          "section": "PRIMER.md#the-system-design-primer/index-of-system-design-topics",
           "line": 89
         },
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "sd-questions-overview",
-          "section": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-twitter-timeline-and-search-or-facebook-feed-and-search",
+          "section": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-twitter-timeline-and-search-or-facebook-feed-and-search",
           "line": 311
         },
         {
@@ -189,9 +189,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "study-guide",
-          "section": "README.md#the-system-design-primer/study-guide",
+          "section": "PRIMER.md#the-system-design-primer/study-guide",
           "line": 182
         },
         {
@@ -231,9 +231,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "cap-theorem",
-          "section": "README.md#the-system-design-primer/availability-vs-consistency/cap-theorem",
+          "section": "PRIMER.md#the-system-design-primer/availability-vs-consistency/cap-theorem",
           "line": 440
         },
         {
@@ -279,9 +279,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "communication-osi",
-          "section": "README.md#the-system-design-primer/communication",
+          "section": "PRIMER.md#the-system-design-primer/communication",
           "line": 1370
         },
         {
@@ -327,9 +327,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "tcp",
-          "section": "README.md#the-system-design-primer/communication/transmission-control-protocol-tcp",
+          "section": "PRIMER.md#the-system-design-primer/communication/transmission-control-protocol-tcp",
           "line": 1402
         },
         {
@@ -375,9 +375,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "udp",
-          "section": "README.md#the-system-design-primer/communication/user-datagram-protocol-udp",
+          "section": "PRIMER.md#the-system-design-primer/communication/user-datagram-protocol-udp",
           "line": 1426
         },
         {
@@ -423,9 +423,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "dns",
-          "section": "README.md#the-system-design-primer/domain-name-system",
+          "section": "PRIMER.md#the-system-design-primer/domain-name-system",
           "line": 581
         },
         {
@@ -471,9 +471,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "cdn",
-          "section": "README.md#the-system-design-primer/content-delivery-network",
+          "section": "PRIMER.md#the-system-design-primer/content-delivery-network",
           "line": 619
         },
         {
@@ -519,9 +519,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "load-balancer",
-          "section": "README.md#the-system-design-primer/load-balancer",
+          "section": "PRIMER.md#the-system-design-primer/load-balancer",
           "line": 660
         },
         {
@@ -566,9 +566,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "reverse-proxy",
-          "section": "README.md#the-system-design-primer/reverse-proxy-web-server",
+          "section": "PRIMER.md#the-system-design-primer/reverse-proxy-web-server",
           "line": 730
         },
         {
@@ -608,9 +608,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "application-layer",
-          "section": "README.md#the-system-design-primer/application-layer",
+          "section": "PRIMER.md#the-system-design-primer/application-layer",
           "line": 773
         },
         {
@@ -656,9 +656,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "rdbms-acid",
-          "section": "README.md#the-system-design-primer/database",
+          "section": "PRIMER.md#the-system-design-primer/database",
           "line": 808
         },
         {
@@ -704,9 +704,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "master-slave-replication",
-          "section": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-slave-replication",
+          "section": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-slave-replication",
           "line": 829
         },
         {
@@ -752,9 +752,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "master-master-replication",
-          "section": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication",
+          "section": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication",
           "line": 844
         },
         {
@@ -800,9 +800,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "federation",
-          "section": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation",
+          "section": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation",
           "line": 874
         },
         {
@@ -848,9 +848,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "sharding",
-          "section": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding",
+          "section": "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding",
           "line": 895
         },
         {
@@ -896,9 +896,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "wide-column-store",
-          "section": "README.md#the-system-design-primer/database/nosql/wide-column-store",
+          "section": "PRIMER.md#the-system-design-primer/database/nosql/wide-column-store",
           "line": 1039
         },
         {
@@ -944,9 +944,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "graph-database",
-          "section": "README.md#the-system-design-primer/database/nosql/graph-database",
+          "section": "PRIMER.md#the-system-design-primer/database/nosql/graph-database",
           "line": 1062
         },
         {
@@ -992,9 +992,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "sql-or-nosql",
-          "section": "README.md#the-system-design-primer/database/sql-or-nosql",
+          "section": "PRIMER.md#the-system-design-primer/database/sql-or-nosql",
           "line": 1090
         },
         {
@@ -1040,9 +1040,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "cache-fundamentals",
-          "section": "README.md#the-system-design-primer/cache",
+          "section": "PRIMER.md#the-system-design-primer/cache",
           "line": 1132
         },
         {
@@ -1088,9 +1088,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "cache-aside",
-          "section": "README.md#the-system-design-primer/cache/when-to-update-the-cache/cache-aside",
+          "section": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/cache-aside",
           "line": 1203
         },
         {
@@ -1136,9 +1136,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "write-through",
-          "section": "README.md#the-system-design-primer/cache/when-to-update-the-cache/write-through",
+          "section": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/write-through",
           "line": 1239
         },
         {
@@ -1184,9 +1184,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "write-behind",
-          "section": "README.md#the-system-design-primer/cache/when-to-update-the-cache/write-behind-write-back",
+          "section": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/write-behind-write-back",
           "line": 1274
         },
         {
@@ -1232,9 +1232,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "refresh-ahead",
-          "section": "README.md#the-system-design-primer/cache/when-to-update-the-cache/refresh-ahead",
+          "section": "PRIMER.md#the-system-design-primer/cache/when-to-update-the-cache/refresh-ahead",
           "line": 1292
         },
         {
@@ -1280,9 +1280,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "asynchronism-overview",
-          "section": "README.md#the-system-design-primer/asynchronism",
+          "section": "PRIMER.md#the-system-design-primer/asynchronism",
           "line": 1324
         },
         {
@@ -1328,9 +1328,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "rpc",
-          "section": "README.md#the-system-design-primer/communication/remote-procedure-call-rpc",
+          "section": "PRIMER.md#the-system-design-primer/communication/remote-procedure-call-rpc",
           "line": 1455
         },
         {
@@ -1372,9 +1372,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "latency-numbers",
-          "section": "README.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know/latency-numbers-visualized",
+          "section": "PRIMER.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know/latency-numbers-visualized",
           "line": 1637
         },
         {
@@ -1421,9 +1421,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "sd-questions-overview",
-          "section": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-pastebincom-or-bitly",
+          "section": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-pastebincom-or-bitly",
           "line": 305
         },
         {
@@ -1482,9 +1482,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "sd-questions-overview",
-          "section": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-web-crawler",
+          "section": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-web-crawler",
           "line": 317
         },
         {
@@ -1543,9 +1543,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "sd-questions-overview",
-          "section": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-mintcom",
+          "section": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-mintcom",
           "line": 323
         },
         {
@@ -1604,9 +1604,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "sd-questions-overview",
-          "section": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-data-structures-for-a-social-network",
+          "section": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-data-structures-for-a-social-network",
           "line": 329
         },
         {
@@ -1665,9 +1665,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "sd-questions-overview",
-          "section": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-key-value-store-for-a-search-engine",
+          "section": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-key-value-store-for-a-search-engine",
           "line": 335
         },
         {
@@ -1726,9 +1726,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "sd-questions-overview",
-          "section": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-amazons-sales-ranking-by-category-feature",
+          "section": "PRIMER.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-amazons-sales-ranking-by-category-feature",
           "line": 341
         },
         {
@@ -1791,9 +1791,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "real-world-architectures",
-          "section": "README.md#the-system-design-primer/appendix/real-world-architectures",
+          "section": "PRIMER.md#the-system-design-primer/appendix/real-world-architectures",
           "line": 1679
         },
         {
@@ -1832,9 +1832,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "anki-flashcards",
-          "section": "README.md#the-system-design-primer/anki-flashcards",
+          "section": "PRIMER.md#the-system-design-primer/anki-flashcards",
           "line": 46
         },
         {
@@ -1873,9 +1873,9 @@
       ],
       "referencedBy": [
         {
-          "file": "README.md",
+          "file": "PRIMER.md",
           "owner": "anki-flashcards",
-          "section": "README.md#the-system-design-primer/anki-flashcards/coding-resource-interactive-coding-challenges",
+          "section": "PRIMER.md#the-system-design-primer/anki-flashcards/coding-resource-interactive-coding-challenges",
           "line": 61
         },
         {
