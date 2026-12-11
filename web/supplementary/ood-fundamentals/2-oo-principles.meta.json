@@ -1,0 +1,48 @@
+{
+  "id": "oo-principles",
+  "title": "Object-Oriented Principles: SOLID, Composition and Encapsulation",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "ood-approach"
+  ],
+  "tags": [
+    "interview",
+    "object-oriented-design"
+  ],
+  "takeaways": [
+    "Encapsulation keeps data and the rules protecting it together; abstraction and polymorphism let callers depend on what an object does rather than how.",
+    "Prefer composition (has-a, pluggable parts) to inheritance unless subtypes form a small, stable family with genuinely different behaviour.",
+    "SOLID principles each make a specific change cheap: single responsibility, open/closed, Liskov substitution, interface segregation and dependency inversion (depend on abstractions the high-level code owns, and inject concrete banks, mailers and clocks)."
+
+  ],
+  "checks": [
+    {
+      "q": "A Square subclass of Rectangle changes the height whenever set_width is called. Which principle does this violate?",
+      "options": [
+        "Single responsibility",
+        "Interface segregation",
+        "Liskov substitution",
+        "Dependency inversion"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "A SignupService constructs an SmtpMailer inside its constructor, making it hard to test. What is the fix?",
+      "options": [
+        "Make SmtpMailer a Singleton",
+        "Inject a Mailer abstraction through the constructor",
+        "Subclass SignupService for tests",
+        "Add a boolean test_mode flag"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "module": "object-oriented-design",
+    "chapter": {
+      "id": "ood-fundamentals",
+      "title": "OOD fundamentals (supplementary)"
+    },
+    "beforeChapter": "ood-problems"
+  }
+}

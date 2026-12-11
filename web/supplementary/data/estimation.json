@@ -1,0 +1,660 @@
+[
+  {
+    "id": "est-01",
+    "title": "Average QPS from daily active users",
+    "level": "beginner",
+    "prompt": "A note-taking app has 10 million daily active users. Each user makes 20 API requests per day, spread evenly over the day. What is the average request rate?",
+    "givens": [
+      "10,000,000 daily active users",
+      "20 requests per user per day",
+      "Requests are spread evenly over 24 hours",
+      "1 day = 86,400 seconds",
+      "Round to the nearest whole request per second"
+    ],
+    "answer": {
+      "value": 2315,
+      "unit": "requests/s",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Requests per day = 10,000,000 × 20 = **200,000,000**",
+      "Average rate = 200,000,000 ÷ 86,400 s = 2,314.8 requests/s",
+      "Rounded: **≈ 2,315 requests/s** (a handy shortcut: 1 million requests/day ≈ 11.6 requests/s)"
+    ],
+    "lessonIds": [
+      "back-of-the-envelope"
+    ]
+  },
+  {
+    "id": "est-02",
+    "title": "Peak read QPS",
+    "level": "beginner",
+    "prompt": "A news site has 50 million daily active users who each load 10 pages a day. Traffic at the daily peak is twice the average. Estimate the peak page-load rate.",
+    "givens": [
+      "50,000,000 daily active users",
+      "10 page loads per user per day",
+      "Use 100,000 seconds per day (rounded from 86,400)",
+      "Peak traffic = 2 × average traffic"
+    ],
+    "answer": {
+      "value": 10000,
+      "unit": "requests/s",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Page loads per day = 50,000,000 × 10 = **500,000,000**",
+      "Average = 500,000,000 ÷ 100,000 s = **5,000 requests/s**",
+      "Peak = 5,000 × 2 = **10,000 requests/s**"
+    ],
+    "lessonIds": [
+      "back-of-the-envelope"
+    ]
+  },
+  {
+    "id": "est-03",
+    "title": "Storage for five years of records",
+    "level": "beginner",
+    "prompt": "A service stores 500,000 new records per day, each 2 KB. How much storage do the records need after five years (before replication)?",
+    "givens": [
+      "500,000 new records per day",
+      "2 KB per record",
+      "Use decimal units: 1 GB = 1,000,000 KB, 1 TB = 1,000 GB",
+      "365 days per year, 5 years",
+      "No deletions, no replication, no compression"
+    ],
+    "answer": {
+      "value": 1.825,
+      "unit": "TB",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Per day = 500,000 × 2 KB = 1,000,000 KB = **1 GB/day**",
+      "Days in 5 years = 365 × 5 = **1,825**",
+      "Total = 1 GB × 1,825 = 1,825 GB = **1.825 TB**"
+    ],
+    "lessonIds": [
+      "back-of-the-envelope"
+    ]
+  },
+  {
+    "id": "est-04",
+    "title": "Photo storage with replication",
+    "level": "advanced",
+    "prompt": "A photo-sharing app receives 10 million uploads per day with an average size of 200 KB. Every photo is stored three times. How much raw storage is needed after five years?",
+    "givens": [
+      "10,000,000 uploads per day",
+      "200 KB average per photo",
+      "Replication factor 3",
+      "365 days per year, 5 years",
+      "Decimal units: 1 TB = 10^9 KB, 1 PB = 1,000 TB",
+      "Ignore thumbnails, deletions and compression"
+    ],
+    "answer": {
+      "value": 10.95,
+      "unit": "PB",
+      "tolerancePct": 50
+    },
+    "steps": [
+      "Logical data per day = 10,000,000 × 200 KB = 2,000,000,000 KB = **2 TB/day**",
+      "Raw with 3 replicas = 2 TB × 3 = **6 TB/day**",
+      "Five years = 6 TB × 1,825 days = 10,950 TB",
+      "= **10.95 PB**"
+    ],
+    "lessonIds": [
+      "back-of-the-envelope",
+      "object-storage"
+    ]
+  },
+  {
+    "id": "est-05",
+    "title": "Outbound bandwidth",
+    "level": "beginner",
+    "prompt": "An image service answers 4,000 read requests per second, each returning a 500 KB image. What outbound bandwidth does that need, in gigabits per second?",
+    "givens": [
+      "4,000 requests/s",
+      "500 KB per response",
+      "Decimal units: 1 GB = 1,000,000 KB",
+      "1 byte = 8 bits",
+      "Ignore protocol overhead"
+    ],
+    "answer": {
+      "value": 16,
+      "unit": "Gbit/s",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Bytes per second = 4,000 × 500 KB = 2,000,000 KB/s = **2 GB/s**",
+      "Bits per second = 2 GB/s × 8 = **16 Gbit/s**"
+    ],
+    "lessonIds": [
+      "back-of-the-envelope"
+    ]
+  },
+  {
+    "id": "est-06",
+    "title": "Cache size for 20% of daily reads",
+    "level": "intermediate",
+    "prompt": "A read API serves 1,000 reads per second on average. Following the 80/20 rule, you want to cache 20% of a day's requests, assuming in the worst case that each request is for a different item. Each cached item is 500 bytes. How much memory does the cache need?",
+    "givens": [
+      "1,000 reads/s on average",
+      "1 day = 86,400 seconds",
+      "Cache 20% of the day's requests",
+      "Worst case: every request is for a distinct item",
+      "500 bytes per cached item",
+      "Decimal units: 1 GB = 10^9 bytes; ignore cache overhead"
+    ],
+    "answer": {
+      "value": 8.64,
+      "unit": "GB",
+      "tolerancePct": 50
+    },
+    "steps": [
+      "Reads per day = 1,000 × 86,400 = **86,400,000**",
+      "Items to cache = 20% × 86,400,000 = **17,280,000**",
+      "Memory = 17,280,000 × 500 B = 8,640,000,000 B = **8.64 GB**"
+    ],
+    "lessonIds": [
+      "back-of-the-envelope",
+      "cache-fundamentals"
+    ]
+  },
+  {
+    "id": "est-07",
+    "title": "Number of application servers",
+    "level": "intermediate",
+    "prompt": "A stateless API must handle a peak of 60,000 requests per second. One server can process at most 2,500 requests per second, but you only want to run servers at 60% of that. You also keep 2 extra servers so that losing two does not overload the rest. How many servers do you need?",
+    "givens": [
+      "Peak load 60,000 requests/s",
+      "Maximum 2,500 requests/s per server",
+      "Target utilization 60% of maximum",
+      "Add 2 spare servers (N + 2)"
+    ],
+    "answer": {
+      "value": 42,
+      "unit": "servers",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Usable capacity per server = 2,500 × 0.6 = **1,500 requests/s**",
+      "Servers for peak = 60,000 ÷ 1,500 = **40**",
+      "With N + 2 redundancy = 40 + 2 = **42 servers**"
+    ],
+    "lessonIds": [
+      "back-of-the-envelope",
+      "horizontal-scaling"
+    ]
+  },
+  {
+    "id": "est-08",
+    "title": "Kafka partition count",
+    "level": "advanced",
+    "prompt": "A clickstream topic must absorb 300 MB/s. A single partition can accept about 25 MB/s from producers, and one consumer instance can process about 10 MB/s. You want 2× headroom for growth. How many partitions should the topic have?",
+    "givens": [
+      "Target ingest 300 MB/s",
+      "Producer throughput per partition 25 MB/s",
+      "Consumer throughput per consumer 10 MB/s",
+      "One consumer per partition within a consumer group",
+      "Multiply the requirement by 2 for headroom"
+    ],
+    "answer": {
+      "value": 60,
+      "unit": "partitions",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Partitions needed for producers = 300 ÷ 25 = **12**",
+      "Partitions needed for consumers = 300 ÷ 10 = **30** (each partition is read by one consumer in the group, so consumer parallelism needs at least 30)",
+      "Requirement = max(12, 30) = **30**",
+      "With 2× headroom = 30 × 2 = **60 partitions**"
+    ],
+    "lessonIds": [
+      "event-driven-architecture",
+      "paper-kafka",
+      "back-of-the-envelope"
+    ]
+  },
+  {
+    "id": "est-09",
+    "title": "Monthly CDN egress for video",
+    "level": "intermediate",
+    "prompt": "A video site serves 2 million views per day, each transferring 50 MB on average. The CDN serves 95% of the bytes; the rest comes from the origin. How much data does the CDN deliver in a 30-day month?",
+    "givens": [
+      "2,000,000 views per day",
+      "50 MB transferred per view",
+      "CDN offload = 95% of bytes",
+      "30-day month",
+      "Decimal units: 1 TB = 1,000,000 MB"
+    ],
+    "answer": {
+      "value": 2850,
+      "unit": "TB/month",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Total per day = 2,000,000 × 50 MB = 100,000,000 MB = **100 TB/day**",
+      "CDN share per day = 100 TB × 0.95 = **95 TB/day**",
+      "Per month = 95 TB × 30 = **2,850 TB** (≈ 2.85 PB); the origin still serves 5 TB/day = 150 TB/month"
+    ],
+    "lessonIds": [
+      "cdn",
+      "back-of-the-envelope"
+    ]
+  },
+  {
+    "id": "est-10",
+    "title": "Read replicas needed",
+    "level": "intermediate",
+    "prompt": "A product database receives 36,000 read queries per second at peak. The primary handles only writes. Each read replica can safely serve 5,000 queries per second. You also want one spare replica so that one can fail or be rebuilt. How many read replicas do you need?",
+    "givens": [
+      "Peak reads 36,000 queries/s, all served by replicas",
+      "5,000 queries/s per replica at safe utilization",
+      "Round replicas up to a whole number",
+      "Add 1 spare replica"
+    ],
+    "answer": {
+      "value": 9,
+      "unit": "replicas",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Replicas for load = 36,000 ÷ 5,000 = 7.2 → round up to **8**",
+      "With one spare = 8 + 1 = **9 read replicas**"
+    ],
+    "lessonIds": [
+      "master-slave-replication",
+      "back-of-the-envelope"
+    ]
+  },
+  {
+    "id": "est-11",
+    "title": "Bloom filter for a web crawler",
+    "level": "advanced",
+    "prompt": "A crawler keeps a Bloom filter of 100 million seen URLs with a 1% false-positive rate. How much memory does the bit array need?",
+    "givens": [
+      "n = 100,000,000 items",
+      "Target false-positive rate p = 0.01",
+      "Optimal size m = −n · ln(p) / (ln 2)²",
+      "ln(0.01) = −4.6052, (ln 2)² = 0.48045",
+      "1 MB = 10^6 bytes; round to one decimal place"
+    ],
+    "answer": {
+      "value": 119.8,
+      "unit": "MB",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Bits per item = 4.6052 ÷ 0.48045 = **9.585**",
+      "Total bits = 100,000,000 × 9.585 = **958.5 million bits**",
+      "Bytes = 958,500,000 ÷ 8 = 119,812,500 B ≈ **119.8 MB** (with k = 9.585 × ln 2 ≈ 7 hash functions)"
+    ],
+    "lessonIds": [
+      "probabilistic-data-structures",
+      "back-of-the-envelope"
+    ]
+  },
+  {
+    "id": "est-12",
+    "title": "Snowflake workers for an ID service",
+    "level": "beginner",
+    "prompt": "An ID service must issue 20 million Snowflake IDs per second at peak. Each worker can issue at most 4,096 IDs per millisecond (12 sequence bits). How many workers are needed at minimum?",
+    "givens": [
+      "Peak demand 20,000,000 IDs/s",
+      "4,096 IDs per millisecond per worker",
+      "1 second = 1,000 milliseconds",
+      "Round up to whole workers"
+    ],
+    "answer": {
+      "value": 5,
+      "unit": "workers",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Per worker = 4,096 × 1,000 = **4,096,000 IDs/s**",
+      "Workers = 20,000,000 ÷ 4,096,000 = 4.88 → round up to **5 workers** (10 worker-id bits allow up to 1,024)"
+    ],
+    "lessonIds": [
+      "unique-id-generation"
+    ]
+  },
+  {
+    "id": "est-13",
+    "title": "Fan-out on write insert rate",
+    "level": "advanced",
+    "prompt": "A social app has 200 million daily active users. On average each posts 0.5 times per day and has 200 followers. With fan-out on write, every post is inserted into each follower's home timeline. What is the average timeline-insert rate?",
+    "givens": [
+      "200,000,000 daily active users",
+      "0.5 posts per user per day",
+      "200 followers per poster on average",
+      "Every post is written to every follower's timeline",
+      "1 day = 86,400 seconds; round to the nearest whole insert per second"
+    ],
+    "answer": {
+      "value": 231481,
+      "unit": "inserts/s",
+      "tolerancePct": 50
+    },
+    "steps": [
+      "Posts per day = 200,000,000 × 0.5 = **100,000,000**",
+      "Timeline inserts per day = 100,000,000 × 200 = **20,000,000,000**",
+      "Rate = 20,000,000,000 ÷ 86,400 = 231,481.48 → **≈ 231,481 inserts/s** (and peaks will be higher, which is why celebrity accounts are usually handled with fan-out on read)"
+    ],
+    "lessonIds": [
+      "event-driven-architecture",
+      "back-of-the-envelope"
+    ]
+  },
+  {
+    "id": "est-14",
+    "title": "Downtime of components in series",
+    "level": "intermediate",
+    "prompt": "A request must pass through a load balancer with 99.9% availability and a database with 99.95% availability, both required (in series) and failing independently. How many minutes per year is the combination expected to be unavailable?",
+    "givens": [
+      "Availability A = 99.9% = 0.999",
+      "Availability B = 99.95% = 0.9995",
+      "In series: total = A × B",
+      "1 year = 365 × 24 × 60 = 525,600 minutes",
+      "Round to one decimal place"
+    ],
+    "answer": {
+      "value": 788.1,
+      "unit": "minutes/year",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Combined availability = 0.999 × 0.9995 = **0.9985005** (≈ 99.85%)",
+      "Unavailability = 1 − 0.9985005 = **0.0014995**",
+      "Downtime = 0.0014995 × 525,600 = 788.1 minutes ≈ **13.1 hours per year**"
+    ],
+    "lessonIds": [
+      "availability-in-numbers"
+    ]
+  },
+  {
+    "id": "est-15",
+    "title": "Monthly error budget",
+    "level": "beginner",
+    "prompt": "An API has an availability SLO of 99.95% measured over 30 days. How many minutes of full downtime does the error budget allow per window?",
+    "givens": [
+      "SLO = 99.95%",
+      "Window = 30 days",
+      "1 day = 1,440 minutes"
+    ],
+    "answer": {
+      "value": 21.6,
+      "unit": "minutes",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Error budget = 1 − 0.9995 = **0.0005**",
+      "Minutes in the window = 30 × 1,440 = **43,200**",
+      "Budget = 0.0005 × 43,200 = **21.6 minutes**"
+    ],
+    "lessonIds": [
+      "observability",
+      "availability-in-numbers"
+    ]
+  },
+  {
+    "id": "est-16",
+    "title": "How long do 7-character short codes last?",
+    "level": "intermediate",
+    "prompt": "A URL shortener uses 7-character base62 codes and creates 100 million new short links per month. Ignoring collisions and reserved codes, how many years until the code space is used up?",
+    "givens": [
+      "Alphabet: 62 characters (0-9, a-z, A-Z)",
+      "Code length: 7 characters",
+      "100,000,000 new links per month",
+      "12 months per year",
+      "Round to the nearest whole year"
+    ],
+    "answer": {
+      "value": 2935,
+      "unit": "years",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Code space = 62⁷ = **3,521,614,606,208** (≈ 3.5 trillion)",
+      "Links per year = 100,000,000 × 12 = **1,200,000,000**",
+      "Years = 3,521,614,606,208 ÷ 1,200,000,000 = 2,934.7 → **≈ 2,935 years**"
+    ],
+    "lessonIds": [
+      "unique-id-generation",
+      "powers-of-two"
+    ]
+  },
+  {
+    "id": "est-17",
+    "title": "Daily log ingestion volume",
+    "level": "intermediate",
+    "prompt": "A fleet of 5,000 servers each emits 200 log lines per second, averaging 300 bytes per line. How much log data is produced per day?",
+    "givens": [
+      "5,000 servers",
+      "200 log lines per server per second",
+      "300 bytes per line",
+      "1 day = 86,400 seconds",
+      "Decimal units: 1 MB = 10^6 B, 1 TB = 10^12 B; round to two decimal places"
+    ],
+    "answer": {
+      "value": 25.92,
+      "unit": "TB/day",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Lines per second = 5,000 × 200 = **1,000,000**",
+      "Bytes per second = 1,000,000 × 300 B = **300 MB/s**",
+      "Per day = 300 MB/s × 86,400 s = 25,920,000 MB = **25.92 TB/day**"
+    ],
+    "lessonIds": [
+      "observability",
+      "back-of-the-envelope"
+    ]
+  },
+  {
+    "id": "est-18",
+    "title": "WebSocket gateway fleet",
+    "level": "intermediate",
+    "prompt": "A chat app expects 10 million concurrent WebSocket connections at peak. Each gateway server can comfortably hold 50,000 connections. You add 25% extra gateways so that clients of a failed gateway can reconnect elsewhere. How many gateways do you need?",
+    "givens": [
+      "10,000,000 concurrent connections",
+      "50,000 connections per gateway",
+      "Add 25% headroom for failover"
+    ],
+    "answer": {
+      "value": 250,
+      "unit": "gateways",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Gateways for load = 10,000,000 ÷ 50,000 = **200**",
+      "With 25% headroom = 200 × 1.25 = **250 gateways**"
+    ],
+    "lessonIds": [
+      "real-time-communication",
+      "back-of-the-envelope"
+    ]
+  },
+  {
+    "id": "est-19",
+    "title": "Session store memory",
+    "level": "beginner",
+    "prompt": "A website keeps 20 million active sessions in Redis. Each session (key, value and overhead) takes 1 KB, and every session is stored on a primary and one replica. How much memory does the session store need in total?",
+    "givens": [
+      "20,000,000 active sessions",
+      "1 KB per session including overhead",
+      "2 copies (primary + one replica)",
+      "Decimal units: 1 GB = 1,000,000 KB"
+    ],
+    "answer": {
+      "value": 40,
+      "unit": "GB",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "One copy = 20,000,000 × 1 KB = 20,000,000 KB = **20 GB**",
+      "With a replica = 20 GB × 2 = **40 GB**"
+    ],
+    "lessonIds": [
+      "cache-fundamentals",
+      "horizontal-scaling"
+    ]
+  },
+  {
+    "id": "est-20",
+    "title": "Driver location update rate",
+    "level": "beginner",
+    "prompt": "A ride-hailing service has 2 million drivers online at peak, each sending its location every 5 seconds. What is the location-update rate the backend must absorb?",
+    "givens": [
+      "2,000,000 online drivers",
+      "One update per driver every 5 seconds"
+    ],
+    "answer": {
+      "value": 400000,
+      "unit": "updates/s",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Rate = 2,000,000 ÷ 5 s = **400,000 updates/s**",
+      "At ~100 bytes per update that is about 40 MB/s, which points to an in-memory, sharded location index rather than a disk-bound database"
+    ],
+    "lessonIds": [
+      "geospatial-indexing"
+    ]
+  },
+  {
+    "id": "est-21",
+    "title": "Yearly chat message storage",
+    "level": "intermediate",
+    "prompt": "A messaging app has 100 million daily active users who each send 40 messages per day. A stored message averages 100 bytes including metadata, and every message is stored three times. How much raw storage is added per year?",
+    "givens": [
+      "100,000,000 daily active users",
+      "40 messages per user per day",
+      "100 bytes per stored message",
+      "Replication factor 3",
+      "365 days per year",
+      "Decimal units: 1 GB = 10^9 B, 1 TB = 1,000 GB"
+    ],
+    "answer": {
+      "value": 438,
+      "unit": "TB/year",
+      "tolerancePct": 50
+    },
+    "steps": [
+      "Messages per day = 100,000,000 × 40 = **4,000,000,000**",
+      "Bytes per day = 4,000,000,000 × 100 B = **400 GB/day**",
+      "Per year = 400 GB × 365 = 146,000 GB = **146 TB**",
+      "With 3 replicas = 146 × 3 = **438 TB/year**"
+    ],
+    "lessonIds": [
+      "back-of-the-envelope",
+      "sharding"
+    ]
+  },
+  {
+    "id": "est-22",
+    "title": "Number of database shards",
+    "level": "intermediate",
+    "prompt": "A user database is expected to hold 9 TB after three years. Each shard runs on a node with 2 TB of disk, and you want disks at most 60% full to leave room for indexes, compaction and growth. How many shards do you need?",
+    "givens": [
+      "Total data after 3 years: 9 TB",
+      "2 TB of disk per shard node",
+      "Target maximum fill: 60%",
+      "Round up to a whole number of shards"
+    ],
+    "answer": {
+      "value": 8,
+      "unit": "shards",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Usable capacity per shard = 2 TB × 0.6 = **1.2 TB**",
+      "Shards = 9 ÷ 1.2 = 7.5 → round up to **8 shards** (in practice, pick a number that leaves room to split, or use many logical partitions per node)"
+    ],
+    "lessonIds": [
+      "sharding",
+      "consistent-hashing"
+    ]
+  },
+  {
+    "id": "est-23",
+    "title": "Time to first byte on a cold visit",
+    "level": "beginner",
+    "prompt": "A user 80 ms (round trip) away from the nearest server opens a site for the first time over HTTP/2 with TLS 1.3. DNS needs one round trip, TCP one, TLS one, and the HTTP request one, and the server spends 120 ms generating the page. Estimate the time until the first byte of HTML arrives.",
+    "givens": [
+      "Round-trip time 80 ms",
+      "DNS lookup: 1 RTT",
+      "TCP handshake: 1 RTT",
+      "TLS 1.3 handshake: 1 RTT",
+      "HTTP request/response: 1 RTT",
+      "Server processing: 120 ms",
+      "Ignore bandwidth and packet loss"
+    ],
+    "answer": {
+      "value": 440,
+      "unit": "ms",
+      "tolerancePct": 25
+    },
+    "steps": [
+      "Round trips = 1 (DNS) + 1 (TCP) + 1 (TLS) + 1 (request) = **4 RTT**",
+      "Network time = 4 × 80 ms = **320 ms**",
+      "Total = 320 ms + 120 ms = **440 ms** (HTTP/3 would merge TCP and TLS into one round trip, if the browser already knows the server supports it: 3 × 80 + 120 = 360 ms)"
+    ],
+    "lessonIds": [
+      "url-to-page",
+      "latency-numbers"
+    ]
+  },
+  {
+    "id": "est-24",
+    "title": "Map phase duration of a batch job",
+    "level": "intermediate",
+    "prompt": "A MapReduce job scans 10 TB of logs on 100 machines. Each machine reads its local input at 100 MB/s and map work keeps up with the disk. Ignoring scheduling overhead and stragglers, how long does the map phase take?",
+    "givens": [
+      "Input: 10 TB = 10,000,000 MB (decimal)",
+      "100 machines",
+      "100 MB/s read throughput per machine",
+      "Input is evenly spread and read locally (data locality)"
+    ],
+    "answer": {
+      "value": 1000,
+      "unit": "seconds",
+      "tolerancePct": 50
+    },
+    "steps": [
+      "Aggregate read throughput = 100 × 100 MB/s = **10,000 MB/s**",
+      "Time = 10,000,000 MB ÷ 10,000 MB/s = **1,000 s** (≈ 16.7 minutes)",
+      "With 64 MB splits there are 10,000,000 ÷ 64 = 156,250 map tasks, far more than machines, which helps load balancing"
+    ],
+    "lessonIds": [
+      "batch-stream-processing",
+      "paper-mapreduce"
+    ]
+  },
+  {
+    "id": "est-25",
+    "title": "Five-year video storage with erasure coding",
+    "level": "advanced",
+    "prompt": "A video platform receives 100,000 uploads per day averaging 300 MB each. It keeps the original plus transcoded renditions whose total size is 1.5× the original. All data is stored with a Reed-Solomon (6, 3) erasure code. How much raw storage is needed after five years?",
+    "givens": [
+      "100,000 uploads per day",
+      "300 MB per original upload",
+      "Renditions total 1.5 × the original size, stored in addition to the original",
+      "RS(6,3): raw = logical × (6 + 3) / 6 = 1.5×",
+      "365 days per year, 5 years",
+      "Decimal units: 1 TB = 1,000,000 MB, 1 PB = 1,000 TB; round to one decimal place"
+    ],
+    "answer": {
+      "value": 205.3,
+      "unit": "PB",
+      "tolerancePct": 50
+    },
+    "steps": [
+      "Logical bytes per upload = 300 MB × (1 + 1.5) = **750 MB**",
+      "Logical per day = 100,000 × 750 MB = 75,000,000 MB = **75 TB/day**",
+      "Raw with RS(6,3) = 75 TB × 1.5 = **112.5 TB/day** (3× replication would need 225 TB/day)",
+      "Five years = 112.5 TB × 1,825 = 205,312.5 TB ≈ **205.3 PB**"
+    ],
+    "lessonIds": [
+      "object-storage",
+      "back-of-the-envelope"
+    ]
+  }
+]

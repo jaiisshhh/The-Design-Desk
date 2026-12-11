@@ -1,0 +1,33 @@
+{
+  "id": "paper-cassandra",
+  "title": "Paper Notes: Cassandra",
+  "difficulty": "advanced",
+  "prerequisites": [
+    "wide-column-store",
+    "consistent-hashing",
+    "storage-engines"
+  ],
+  "tags": [
+    "interview"
+  ],
+  "takeaways": [
+    "Cassandra combines Dynamo's decentralized ring, gossip and quorum replication with Bigtable's column-family data model and LSM storage engine.",
+    "It was built for Facebook Inbox Search, a write-heavy workload replicated across data centers, using commit log + memtable + immutable sorted files with Bloom filters.",
+    "It resolves conflicting updates per column by timestamp (last write wins) instead of vector clocks, and detects failures with an adaptive accrual failure detector."
+  ],
+  "checks": [
+    {
+      "q": "Which pairing correctly describes Cassandra's heritage?",
+      "options": [
+        "Bigtable's distribution, Dynamo's data model",
+        "Dynamo's distribution and replication, Bigtable's data model and storage engine",
+        "Spanner's transactions, GFS's storage",
+        "MapReduce's scheduler, Kafka's log"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "newModule": "paper-notes"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-chat-system",
+  "title": "Design a Chat System (WhatsApp / Messenger)",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["real-time-communication", "message-task-queues", "sharding", "wide-column-store", "consistent-hashing", "unique-id-generation"],
+  "takeaways": [
+    "Persistent connections make gateways stateful: a session registry records which gateway holds each device, and a pub/sub bus routes messages to it.",
+    "Order messages with a server-assigned per-conversation sequence number, not client timestamps; allow gaps, never duplicates.",
+    "Persist before acknowledging, deliver at least once, and let clients deduplicate by (conversation, seq) and catch up with a per-device sync cursor.",
+    "Send receipts as per-conversation watermarks and switch very large groups from fan-out on write to fan-out on read."
+  ]
+}

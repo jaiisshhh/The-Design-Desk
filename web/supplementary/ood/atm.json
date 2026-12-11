@@ -1,0 +1,12 @@
+{
+  "id": "ood-x-atm",
+  "title": "Design an ATM",
+  "difficulty": "intermediate",
+  "solvingMinutes": 40,
+  "related": [
+    "design-patterns",
+    "ood-x-vending-machine",
+    "distributed-transactions",
+    "authentication-authorization"
+  ]
+}

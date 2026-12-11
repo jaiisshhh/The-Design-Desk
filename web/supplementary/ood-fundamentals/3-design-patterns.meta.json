@@ -1,0 +1,47 @@
+{
+  "id": "design-patterns",
+  "title": "Design Patterns for Interviews",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "oo-principles"
+  ],
+  "tags": [
+    "interview",
+    "object-oriented-design"
+  ],
+  "takeaways": [
+    "Use a pattern only when you can name the change it makes easy: Strategy for swappable algorithms, State for mode-dependent behaviour, Observer for open-ended reactions to events.",
+    "Factory, Builder, Decorator, Adapter and Command respectively hide creation, assemble complex objects, add behaviour by wrapping, fit foreign interfaces and turn actions into undoable objects.",
+    "Singleton is a global variable in disguise: it hides dependencies, hurts testing and is not thread-safe when naive; prefer creating one instance and passing it in."
+  ],
+  "checks": [
+    {
+      "q": "A vending machine must refuse 'select product' before money is inserted and dispense afterwards. Which pattern fits best?",
+      "options": [
+        "Adapter",
+        "State",
+        "Builder",
+        "Singleton"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the key difference in intent between Strategy and State?",
+      "options": [
+        "Strategy uses inheritance, State uses composition",
+        "A strategy is chosen by the client, while states switch themselves as events occur",
+        "State works only with enums",
+        "Strategy cannot be changed at runtime"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "module": "object-oriented-design",
+    "chapter": {
+      "id": "ood-fundamentals",
+      "title": "OOD fundamentals (supplementary)"
+    },
+    "beforeChapter": "ood-problems"
+  }
+}

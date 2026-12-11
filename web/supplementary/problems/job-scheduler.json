@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-job-scheduler",
+  "title": "Design a Distributed Job Scheduler",
+  "difficulty": "advanced",
+  "solvingMinutes": 45,
+  "prerequisites": ["message-task-queues", "consensus-quorums", "distributed-transactions", "resilience-patterns", "sharding", "back-pressure"],
+  "takeaways": [
+    "Keep schedules durable in a sharded database and only the next minute in in-memory timing wheels; shard ownership comes from leases in a coordination service.",
+    "Make firing idempotent with a compare-and-set on next_run_at, a unique (job_id, scheduled_for) execution row and a transactional outbox to the queue.",
+    "Workers claim executions with leases, heartbeats and fencing tokens; a reaper retries expired or failed attempts with backoff, then dead-letters them.",
+    "Execution is at-least-once, so handlers receive a stable idempotency key; plan explicitly for the top-of-the-hour burst with pre-loading, queue buffering, smearing and pre-scaling."
+  ]
+}

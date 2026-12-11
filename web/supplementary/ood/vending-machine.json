@@ -1,0 +1,11 @@
+{
+  "id": "ood-x-vending-machine",
+  "title": "Design a Vending Machine",
+  "difficulty": "intermediate",
+  "solvingMinutes": 35,
+  "related": [
+    "design-patterns",
+    "oo-principles",
+    "ood-x-atm"
+  ]
+}

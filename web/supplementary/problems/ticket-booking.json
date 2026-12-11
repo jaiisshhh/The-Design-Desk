@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-ticket-booking",
+  "title": "Design a Movie Ticket Booking System (BookMyShow)",
+  "difficulty": "advanced",
+  "solvingMinutes": 45,
+  "prerequisites": ["rdbms-acid", "distributed-transactions", "consistency-models", "rate-limiting", "sharding", "cache-aside"],
+  "takeaways": [
+    "Represent the 10-minute reservation as data (HELD + hold_expires_at), never as a lock held during payment; treat expired holds as available (lazy expiry).",
+    "Make holds all-or-nothing and conflict-safe with conditional updates (optimistic versions or compare-and-set), touching seats in a fixed order.",
+    "Confirm bookings idempotently from payment webhooks, with release and automatic refund as saga compensations, plus a reconciliation job.",
+    "Flash sales are the real load: a virtual waiting room, rate limits and cached seat maps keep the crowd away from a show-sharded, synchronously replicated database."
+  ]
+}

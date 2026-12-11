@@ -1,0 +1,12 @@
+{
+  "id": "ood-x-logger",
+  "title": "Design a Logging Framework",
+  "difficulty": "intermediate",
+  "solvingMinutes": 35,
+  "related": [
+    "design-patterns",
+    "concurrency-basics",
+    "observability",
+    "ood-x-circular-array"
+  ]
+}

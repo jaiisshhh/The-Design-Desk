@@ -1,0 +1,101 @@
+# Test Report
+
+_Run on 2026-12-11, Windows 10, Node 26.14, built-in browser pane (Chromium) via the Claude desktop app._
+
+## 1. Automated tests — `npm test` (Vitest): **75 passed, 0 failed** (48 before Phase 2c)
+
+| Suite | Tests | Covers |
+|---|---|---|
+| `tests/progress.test.js` | 17 | ProgressRepository: complete/incomplete, immutable snapshots, bookmarks, study time per item/day and session joining, reading position independent of completion, notes, export/import (merge keeps max study time; replace), interview practice; schema repair of malformed data, v0→v1 migration, id aliases; LocalStorageAdapter corrupt-JSON quarantine and round-trip; StudyTimer counting, pause on hidden tab, pause on inactivity, cross-tab lease, manual pause/resume, clock-jump protection. |
+| `tests/services.test.js` | 14 | SM-2 scheduling; planner prerequisite ordering, budget, revision days, partial coverage with prerequisites kept, completed items skipped; scope progress and recommendations; duration formatting; calculators reproduce the primer's availability table (99.9% → 8h 45m 57s/yr, 86.4 s/day), sequence/parallel availability (99.8%, 99.9999%), capacity math, the 2.5 M s/month shortcut (4 and 40 req/s for Pastebin), decimal vs binary units. |
+| `tests/supplementary.test.js` | 10 | 22 supplementary lessons flagged and sourced from `web/supplementary`; coverage metrics exclude them; no broken links; every prerequisite precedes its dependent in curriculum order (caught and fixed two ordering bugs); Beyond-the-Primer path; fixed-window boundary burst, sliding log, sliding counter, token bucket, leaky bucket; Bloom sizing (9.59 bits/item, k = 7 at 1%). |
+| `tests/search.test.js` | 7 | Relevance on the real index: "database replication" → replication lessons, "cache-aside", "CAP", "url shortener" → Pastebin, "lb" → load balancer, typo "shardng", OOD and flashcard indexing. |
+
+## 2. Content verification — `npm run validate`: **0 blocking problems**
+
+- 376/376 source sections mapped; 139/139 repository files classified.
+- 0 broken internal links (README anchors, relative links, absolute GitHub links to the primer, solution cross-links).
+- 59/61 images served locally; 2 remote-only by design (documented).
+- 41/41 downloadable originals copied.
+- Warning (expected, handled): 5 OOD `.py` files differ from their notebook cells — both versions are shown.
+
+A bug found and fixed during validation: GitHub-style unquoted `href` attributes (`<a href=http://…>1</a>`) were mis-parsed into links ending in `>1` (11 broken links). Fixed by normalizing attribute quoting before parsing (DECISIONS D-011).
+
+## 3. Build
+
+- `npm run build` (content → validate → vite build): **passes**.
+- `vite preview` smoke test: `/`, `/learn/caching/cache-aside`, `/interview/pastebin/practice`, an unknown route → 200 `index.html` (SPA fallback); a diagram PNG and an `.apkg` download → 200.
+- No absolute filesystem paths in the bundle (grep of `dist/assets/*.js`).
+- Largest lazy chunks: flashcards (1.0 MB / 116 KB gzip, loaded only on the flashcards/revision pages), search documents (384 KB / 82 KB gzip, loaded on first search). Initial JS: app 279 KB + React 315 KB (≈153 KB gzip).
+
+## 4. Browser testing (built-in browser pane, dev server)
+
+### Route smoke test — all 38 routes rendered with **zero console errors**
+`/`, `/roadmap`, `/paths`, `/paths/interview`, `/learn`, `/learn/caching`, a lesson, `/interview`, a solution, a practice page, `/ood`, two OOD pages (incl. "try first"), `/resources`, `/revision`, `/flashcards`, `/bookmarks`, `/dashboard`, `/toolkit` and all 11 tools, `/planner`, `/settings`, `/about`, `/docs/readme-ja`, `/docs/contributing-guidelines`, `/dev/coverage`, and an unknown route (404 page).
+
+### Functional checks (performed)
+| Feature | Result |
+|---|---|
+| Lesson rendering (headings, lists, tables, code with line numbers/copy, figures with captions, source sections) | Pass |
+| Deep link to a section (`#cache-aside`, solution use-case anchors) | Pass |
+| Mark complete → sidebar, module counter and toast update; Undo | Pass |
+| Bookmark toggle | Pass |
+| Persistence after reload: completion, bookmark, study seconds, daily total, sessions, last visited | Pass |
+| Study timer counts while active and resumes from stored total after reload | Pass |
+| Search (Ctrl+K), results with type, module, snippet, difficulty; keyboard navigation | Pass (ranking issue found and fixed: "replication" fuzzy-matched "application") |
+| Flashcards: reveal, grade "Good" → interval 1 day stored, next card shown | Pass |
+| Planner: 14-day interview preset → 100% coverage, practice and revision days | Pass |
+| Practice mode: calculations hidden, use-case checklist, hints, notes | Pass |
+| All 61 gallery images load (including 2 remote) — no fallbacks triggered | Pass |
+| Load balancer simulator runs and updates | Pass |
+
+### Responsive & theme checks (performed)
+| Width | Checked | Result |
+|---|---|---|
+| 375 px (mobile) | lesson page, HTTP verb table, roadmap | Pass after fix: top bar overflowed (theme button clipped) — brand text hidden ≤480 px, search becomes an icon. Table scrolls horizontally; roadmap switches to stage list; curriculum opens in a drawer. |
+| 768 px (tablet) | home page, light theme | Pass |
+| ~1000 px | home, lesson, roadmap graph, practice page (dark theme) | Pass |
+| 1440 px | lesson with code and diagram, light theme, 3-column layout with scroll-spy TOC | Pass |
+
+### Not performed (honest gaps)
+- 430 px, 1024 px and 1920 px were not individually screenshotted (layouts are fluid between the tested breakpoints).
+- Real browser restart (only page reloads were tested; localStorage survives restarts by design).
+- Multi-tab timer behaviour in a real second tab (covered by unit tests with a simulated lease only).
+- Progress export/import through the file picker in the browser (logic covered by unit tests).
+- Cross-browser testing (Firefox/Safari), screen-reader testing, and automated accessibility audits (axe/Lighthouse) were not run.
+- External link availability: checked on 2026-12-11 with `npm run check-links` (see section 6).
+
+## 5. Supplementary lessons (Phase 2b)
+
+- `npm run validate`: 0 problems; all `supp:`, `primer:` and README-anchor links in the 22 lessons resolve.
+- Route smoke test (34 routes: every supplementary lesson, both new modules, the new path, both new tools, roadmap, resources filtered to supplementary, revision, about, home, learn, dashboard): all rendered, every supplementary lesson and module shows the supplementary banner, **0 console errors**.
+- Visual check: Consistent Hashing lesson (badge, source note, banner, sidebar markers); rate limiter simulator with a 25-request burst (token bucket absorbs more of the burst than the window algorithms, as the lesson states).
+- `npm run build`: passes.
+- Not performed: expert review of the new lesson text; external link checks for the new citations.
+
+## 6. Practice features and content expansion (Phase 2c)
+
+- `npm run check-supplementary`: 112 files, **no issues**; every supplementary `.py` solution (9 OOD problems) runs its assertion block under `python -I`.
+- `npm run content`: 140 items (100 lessons, 25 SD problems, 15 OOD); `npm run validate`: sections 376/376, files 139, **0 problems**.
+- `npm test`: 73 passed. New `tests/practice.test.js` (13): schema fields, highlights/pins/boards in the repository, merge-import of the new fields, review queue (lesson gating, first review a day after completion, SRS rescheduling), weak areas, mock rubric/score, weekly goals (Monday week), estimation parsing/tolerance. `tests/supplementary.test.js` extended to the 61 supplementary items, the deck, glossary and estimation bank.
+- `npm run build`: passes; `dist/offline-manifest.json` lists 316 files (24.1 MB).
+- Route smoke test (dev server): **79 routes** — all 61 supplementary items (35 lessons, 17 problems, 9 OOD) plus Practice, Review, Mock, Estimation, Notebook, Cheat sheet, Drawing board, Dashboard, Revision, Interview, OOD, Paper Notes module, module print view, Settings, Flashcards, Resources (incl. `?status=problem`) and Home — all rendered with a heading and **0 console errors**.
+- Functional checks (performed): text selection → Highlight toolbar → CSS highlight + stored + side panel; drawing board palette/add/save; mock interview start (phase timer, board, follow-ups); all new pages render (Practice, Review, Mock, Estimation, Notebook, Cheat sheet, Board, Print module).
+- **Offline (production preview):** "Download for offline use" cached 316 files; with the preview server stopped, an unvisited lesson (Spanner paper notes, with its diagram) loaded fully. First attempt failed — module scripts are requested with an `Origin` header and the server answers `Vary: Origin`, so cached copies never matched; fixed with `ignoreVary` in `sw.js`.
+- **Link check** (`npm run check-links`, 542 URLs): 435 OK, 42 redirected, 51 blocked automated checks (mostly HTTP 403/429, e.g. rfc-editor.org rate limits), 8 not found, 5 unreachable, 1 other. One dead supplementary citation (LinkedIn "The Log") now points to its web.archive.org snapshot; primer links are never edited.
+- Fixed during testing: sidecar discovery was never invoked (no new items appeared); supplementary download sizes resolved against the wrong root (build crash); checker rejected single-word ids; read-only diagrams too small to read (now cropped and enlarged); header nav clipped at ~1000 px; duplicate React key on OOD method lists; "Supplementary lesson" banner on problems.
+- Not performed: expert review of the new content; running the Redis Lua script in the API rate limiter problem (no Redis available); read-aloud audio (needs speech voices; only the control was rendered); printing to a real printer/PDF dialog.
+
+## 7. Content review, link verification and reading times (2026-12-11, owner request)
+
+**Content review.** Six independent technical reviews covered all 61 supplementary items and the data banks (each reviewer owned a disjoint set of files, checked facts against primary sources, recomputed every estimate, ran every Python snippet/solution and fixed problems in place). Highlights of what was wrong and is now fixed:
+- *Topic lessons:* PostgreSQL described as storing tables as B-trees (it uses a heap); isolation-level table (read uncommitted prevents dirty writes; write skew/phantoms under read committed); "global top-k is always among local top-k" (only when each item lives on one shard); Pastebin ID generation misattributed; S3 strong consistency scope (objects, not bucket configuration); Lambda pricing (requests + GB-seconds, not per invocation); Kubernetes requests vs limits; a percentile example where p99 would not actually show the outlier; geohash neighbour-search conditions; JWT verification (RS256/ES256 vs HS256).
+- *Worked problems:* payments (incomplete idempotent retry states, double payouts, over-refunds, webhook dedup not transactional, impossible "one shard per journal entry"); key-value store (27 nodes needed to survive losing a zone, not 24); leaderboard (idempotency marker not atomic with the score); job scheduler (duplicate wheel entries, misfire handling); hotel reservation (off-by-one overbooking formula, double release on retried cancel); chat (non-atomic fan-out, unfenced sequence ownership, inbox pointer could not locate messages); file sync (block-hash access control, GC race, moves not journalled); ride-hailing (accepted offers never assigned the driver); ticket booking (duplicate webhook could refund a valid booking); notification backoff never reached its cap; typeahead prefix count.
+- *OOD solutions:* real bugs in 6 of 9 `.py` files (sliding-window counter float comparison let through 2× the limit; hold queue gave two copies to one member; ATM wrong-PIN counter reset by re-inserting the card; async logger could hang `flush()`; negative split shares; deadlock on self-transfer in the concurrency lesson) — each fixed with a new assertion; LSP and DIP restated precisely; GIL/free-threading facts updated.
+- *Paper notes / data:* Spanner commit wait (≥ 2ε̄), zones per data centre and 2PC flow diagram; Bigtable Bloom filters per locality group; GFS master recovery; Cassandra paper vs Apache Cassandra behaviour; Kafka citation moved to the Microsoft Research copy; url-to-page TLS revocation, ALPN/HTTP/3 discovery and RTT claims; interview-strategy rubric aligned with the app's mock-interview rubric (the app rubric now also mentions failure handling); 7 flashcards and 2 glossary entries corrected. All 25 estimation answers recomputed and correct.
+- After the review: `check-supplementary` clean (112 files), all 9 OOD solutions pass under `python -I`, `validate` 0 problems, 75 tests pass, build passes.
+
+**Links.** `check-links.mjs` was rewritten to be polite and accurate (one request at a time per host, longer gaps for rate-limited hosts, Retry-After handling, browser-like retry on 403, Wayback lookups for dead links). Sites that refuse automated checks were verified legitimately: 11 Stack Exchange links via the official Stack Exchange API (all exist; 5 closed), 12 Wayback snapshots via the availability API or a single direct request, and a handful of pages opened in a real browser (no bot challenge was interacted with; Cloudflare-challenged, refused or unapproved sites were left unverified). Result for 570 resources: **501 OK, 41 redirected, 16 dead or moved** (all primer links; every one has an archived copy shown next to it in lessons and on the Resources page), **12 could not be verified** (Quora ×7, Sitepoint, wildbunny, aiddroid, the old Netflix and Twitter engineering blog home pages). Reviewers also replaced or confirmed every external source in the supplementary files.
+
+**Reading times.** Re-tuned to overestimate (D-007): 130 wpm, 8 code lines/min, 75/180 s per diagram, 10 s per table row, ×1.15 margin, always rounded up; study time = reading × 2. Every estimate grew ×1.5–3 (median ×2); total reading ≈ 37 h (was ≈ 19 h), total study ≈ 89 h (was ≈ 55 h).
+

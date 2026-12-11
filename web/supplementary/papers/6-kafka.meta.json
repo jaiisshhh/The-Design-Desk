@@ -1,0 +1,33 @@
+{
+  "id": "paper-kafka",
+  "title": "Paper Notes: Kafka",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "event-driven-architecture",
+    "message-task-queues",
+    "back-pressure"
+  ],
+  "tags": [
+    "interview"
+  ],
+  "takeaways": [
+    "Kafka stores each topic partition as an append-only log of segment files; messages are addressed by offset and consumers pull batches from a position they track themselves.",
+    "Throughput comes from sequential I/O, batching, relying on the OS page cache and zero-copy sendfile, and keeping brokers free of per-consumer state.",
+    "Within a consumer group each partition is read by one consumer, so ordering is per partition and parallelism is capped by the partition count; delivery is at-least-once."
+  ],
+  "checks": [
+    {
+      "q": "In the original Kafka design, how does a broker decide when to delete messages?",
+      "options": [
+        "When every consumer has acknowledged them",
+        "By a time-based retention policy, regardless of consumption",
+        "When ZooKeeper tells it to",
+        "Immediately after delivery"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "newModule": "paper-notes"
+  }
+}

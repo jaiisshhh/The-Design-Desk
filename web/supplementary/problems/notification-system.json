@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-notification-system",
+  "title": "Design a Notification System",
+  "difficulty": "intermediate",
+  "solvingMinutes": 45,
+  "prerequisites": ["message-task-queues", "rate-limiting", "distributed-transactions", "resilience-patterns", "cache-aside", "real-time-communication"],
+  "takeaways": [
+    "Accept requests fast and deliver asynchronously: per-channel, per-priority queues absorb bursts and isolate slow providers.",
+    "Policy lives in the platform: templates, preferences, quiet hours and frequency caps are applied before anything is sent, with critical alerts exempt.",
+    "Delivery to third parties is at least once; idempotency keys, dedupe leases and provider-side keys make duplicates rare, not impossible.",
+    "Classify errors: retry transient ones with backoff and jitter, disable invalid addresses, and park the rest in a dead-letter queue."
+  ]
+}

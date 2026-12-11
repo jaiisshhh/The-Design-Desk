@@ -1,0 +1,12 @@
+{
+  "id": "ood-x-rate-limiter-lld",
+  "title": "Design a Rate Limiter (Object-Oriented)",
+  "difficulty": "intermediate",
+  "solvingMinutes": 40,
+  "related": [
+    "rate-limiting",
+    "design-patterns",
+    "concurrency-basics",
+    "ood-lru-cache"
+  ]
+}

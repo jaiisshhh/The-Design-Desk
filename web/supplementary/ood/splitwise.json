@@ -1,0 +1,12 @@
+{
+  "id": "ood-x-splitwise",
+  "title": "Design an Expense Sharing App (Splitwise)",
+  "difficulty": "intermediate",
+  "solvingMinutes": 40,
+  "related": [
+    "design-patterns",
+    "oo-principles",
+    "distributed-transactions",
+    "concurrency-basics"
+  ]
+}

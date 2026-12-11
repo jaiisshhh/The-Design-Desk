@@ -1,0 +1,1648 @@
+[
+  {
+    "term": "2PC",
+    "definition": "Two-phase commit: a coordinator first asks every participant to prepare and vote, then tells all of them to commit only if every vote was yes. It gives atomic outcomes across databases but blocks if the coordinator fails at the wrong moment.",
+    "lessonId": "distributed-transactions",
+    "aliases": [
+      "two-phase commit"
+    ]
+  },
+  {
+    "term": "A record",
+    "definition": "A DNS record that maps a host name to an IPv4 address; AAAA records do the same for IPv6.",
+    "lessonId": "dns",
+    "aliases": [
+      "AAAA record"
+    ]
+  },
+  {
+    "term": "ABAC",
+    "definition": "Attribute-based access control: authorization rules evaluated over attributes of the user, the resource and the context, such as department or amount.",
+    "lessonId": "authentication-authorization",
+    "aliases": [
+      "attribute-based access control"
+    ]
+  },
+  {
+    "term": "ACID",
+    "definition": "The guarantees of a database transaction: atomicity (all or nothing), consistency (constraints hold), isolation (concurrent transactions do not interfere) and durability (committed data survives crashes).",
+    "lessonId": "rdbms-acid",
+    "aliases": []
+  },
+  {
+    "term": "Active-active",
+    "definition": "A fail-over setup in which every node or region serves live traffic and shares the load, so losing one leaves the others running.",
+    "lessonId": "availability-patterns",
+    "aliases": [
+      "master-master"
+    ]
+  },
+  {
+    "term": "Active-passive",
+    "definition": "A fail-over setup in which a standby node or region takes over only when the active one fails, usually detected by heartbeats.",
+    "lessonId": "availability-patterns",
+    "aliases": [
+      "master-slave fail-over"
+    ]
+  },
+  {
+    "term": "Anti-entropy",
+    "definition": "A background process in which replicas compare their data and copy over whatever the other is missing, so they converge even if updates were lost.",
+    "lessonId": "consensus-quorums",
+    "aliases": []
+  },
+  {
+    "term": "Anycast",
+    "definition": "Announcing the same IP address from many locations so that network routing delivers each user to the nearest one; widely used by CDNs and DNS.",
+    "lessonId": "multi-region-dr",
+    "aliases": []
+  },
+  {
+    "term": "API gateway",
+    "definition": "A single entry point in front of backend services that handles routing, authentication, rate limiting and request shaping.",
+    "lessonId": "rate-limiting",
+    "aliases": []
+  },
+  {
+    "term": "Asynchronism",
+    "definition": "Doing work outside the request/response path, for example by placing a job on a queue and replying before it finishes, to keep requests fast.",
+    "lessonId": "asynchronism-overview",
+    "aliases": [
+      "asynchronous processing"
+    ]
+  },
+  {
+    "term": "At-least-once delivery",
+    "definition": "A messaging guarantee that every message is delivered but possibly more than once, so consumers must tolerate duplicates.",
+    "lessonId": "distributed-transactions",
+    "aliases": []
+  },
+  {
+    "term": "At-most-once delivery",
+    "definition": "A messaging guarantee that a message is never duplicated but may be lost, typically because it is acknowledged before processing.",
+    "lessonId": "distributed-transactions",
+    "aliases": []
+  },
+  {
+    "term": "Authentication",
+    "definition": "Verifying who a user or service is, for example with a password, passkey, certificate or token.",
+    "lessonId": "authentication-authorization",
+    "aliases": [
+      "authn"
+    ]
+  },
+  {
+    "term": "Authorization",
+    "definition": "Deciding what an authenticated user or service is allowed to do.",
+    "lessonId": "authentication-authorization",
+    "aliases": [
+      "authz"
+    ]
+  },
+  {
+    "term": "Autoscaling",
+    "definition": "Automatically adding or removing instances based on a metric such as CPU, request rate or queue depth.",
+    "lessonId": "containers-orchestration",
+    "aliases": []
+  },
+  {
+    "term": "Availability",
+    "definition": "The fraction of time a system is able to serve requests, often written as a number of nines such as 99.9%.",
+    "lessonId": "availability-in-numbers",
+    "aliases": [
+      "uptime"
+    ]
+  },
+  {
+    "term": "Availability zone",
+    "definition": "An isolated location within a cloud region with its own power, cooling and networking, close enough to others for synchronous replication.",
+    "lessonId": "multi-region-dr",
+    "aliases": [
+      "AZ"
+    ]
+  },
+  {
+    "term": "B-tree",
+    "definition": "A balanced tree of fixed-size pages that keeps keys sorted, giving fast point lookups and range scans; the standard index structure in relational databases.",
+    "lessonId": "storage-engines",
+    "aliases": [
+      "B+ tree"
+    ]
+  },
+  {
+    "term": "Back pressure",
+    "definition": "Signalling producers to slow down when a consumer or queue is full, instead of buffering without limit, for example by rejecting requests with HTTP 503.",
+    "lessonId": "back-pressure",
+    "aliases": [
+      "backpressure"
+    ]
+  },
+  {
+    "term": "Back-of-the-envelope estimate",
+    "definition": "A quick, rounded calculation of traffic, storage or bandwidth used to judge whether a design is feasible.",
+    "lessonId": "back-of-the-envelope",
+    "aliases": [
+      "capacity estimate"
+    ]
+  },
+  {
+    "term": "BASE",
+    "definition": "Basically available, soft state, eventually consistent: the looser guarantees typical of many NoSQL systems, contrasted with ACID.",
+    "lessonId": "nosql-basics",
+    "aliases": []
+  },
+  {
+    "term": "Batch processing",
+    "definition": "Processing a bounded data set in one job, such as yesterday's logs, with latency of minutes to hours.",
+    "lessonId": "batch-stream-processing",
+    "aliases": []
+  },
+  {
+    "term": "Bloom filter",
+    "definition": "A compact bit array with several hash functions that answers 'definitely not in the set' or 'probably in the set', with false positives but no false negatives.",
+    "lessonId": "probabilistic-data-structures",
+    "aliases": []
+  },
+  {
+    "term": "Blue-green deployment",
+    "definition": "Running a complete new environment next to the old one and switching all traffic at once, which allows instant rollback.",
+    "lessonId": "containers-orchestration",
+    "aliases": []
+  },
+  {
+    "term": "Bulkhead",
+    "definition": "Isolating resources such as thread or connection pools per dependency so that one slow dependency cannot exhaust resources needed by others.",
+    "lessonId": "resilience-patterns",
+    "aliases": []
+  },
+  {
+    "term": "Cache",
+    "definition": "A fast store, usually in memory, that keeps copies of frequently used data to reduce latency and load on slower systems.",
+    "lessonId": "cache-fundamentals",
+    "aliases": []
+  },
+  {
+    "term": "Cache avalanche",
+    "definition": "Many cache keys expiring at once, or a cache restarting empty, so the full read load suddenly hits the database.",
+    "lessonId": "cache-eviction-failures",
+    "aliases": []
+  },
+  {
+    "term": "Cache hit ratio",
+    "definition": "The fraction of requests answered from the cache rather than the backing store.",
+    "lessonId": "cache-fundamentals",
+    "aliases": [
+      "hit rate"
+    ]
+  },
+  {
+    "term": "Cache penetration",
+    "definition": "Repeated requests for keys that do not exist, which always miss the cache and reach the database; mitigated with negative caching or a Bloom filter.",
+    "lessonId": "cache-eviction-failures",
+    "aliases": []
+  },
+  {
+    "term": "Cache stampede",
+    "definition": "Many requests missing the same expired hot key at once and all rebuilding it from the database simultaneously.",
+    "lessonId": "cache-eviction-failures",
+    "aliases": [
+      "thundering herd",
+      "dog-piling"
+    ]
+  },
+  {
+    "term": "Cache-aside",
+    "definition": "A caching pattern in which the application reads from the cache, loads from the database on a miss and writes the result into the cache.",
+    "lessonId": "cache-aside",
+    "aliases": [
+      "lazy loading"
+    ]
+  },
+  {
+    "term": "Canary release",
+    "definition": "Sending a small share of traffic to a new version and widening the rollout only if its metrics stay healthy.",
+    "lessonId": "containers-orchestration",
+    "aliases": [
+      "canary deployment"
+    ]
+  },
+  {
+    "term": "CAP theorem",
+    "definition": "In the presence of a network partition, a distributed system must choose between consistency (linearizability) and availability.",
+    "lessonId": "cap-theorem",
+    "aliases": [
+      "Brewer's theorem"
+    ]
+  },
+  {
+    "term": "Causal consistency",
+    "definition": "A consistency model in which operations that are causally related are seen by everyone in the same order, while unrelated ones may appear in different orders.",
+    "lessonId": "consistency-models",
+    "aliases": []
+  },
+  {
+    "term": "CDN",
+    "definition": "Content delivery network: a globally distributed set of edge servers that cache and serve content close to users.",
+    "lessonId": "cdn",
+    "aliases": [
+      "content delivery network"
+    ]
+  },
+  {
+    "term": "Certificate authority",
+    "definition": "An organisation trusted by browsers and operating systems to sign TLS certificates that bind a public key to a domain name.",
+    "lessonId": "url-to-page",
+    "aliases": [
+      "CA"
+    ]
+  },
+  {
+    "term": "Change data capture",
+    "definition": "Reading a database's change log and publishing each change as an event so other systems can react or stay in sync.",
+    "lessonId": "event-driven-architecture",
+    "aliases": [
+      "CDC"
+    ]
+  },
+  {
+    "term": "Chaos engineering",
+    "definition": "Running controlled experiments that inject failures, such as killing instances or adding latency, to verify that a system tolerates them.",
+    "lessonId": "resilience-patterns",
+    "aliases": [
+      "Chaos Monkey"
+    ]
+  },
+  {
+    "term": "Chubby",
+    "definition": "Google's Paxos-based lock service, used for leader election and small metadata by systems such as Bigtable.",
+    "lessonId": "paper-bigtable",
+    "aliases": []
+  },
+  {
+    "term": "Circuit breaker",
+    "definition": "A wrapper around calls to a dependency that stops sending requests and fails fast after too many failures, then lets a trial request through to test recovery.",
+    "lessonId": "resilience-patterns",
+    "aliases": []
+  },
+  {
+    "term": "Client credentials flow",
+    "definition": "An OAuth 2.0 flow in which a service authenticates as itself to obtain a token, with no user involved.",
+    "lessonId": "authentication-authorization",
+    "aliases": []
+  },
+  {
+    "term": "CNAME record",
+    "definition": "A DNS record that makes one name an alias for another name, which is then resolved in turn; often used to point a site at a CDN.",
+    "lessonId": "dns",
+    "aliases": [
+      "canonical name"
+    ]
+  },
+  {
+    "term": "Cold start",
+    "definition": "The extra latency when a new instance, container or serverless function must start and warm up before serving a request.",
+    "lessonId": "containers-orchestration",
+    "aliases": []
+  },
+  {
+    "term": "Column store",
+    "definition": "A storage layout that keeps each column's values together, making analytic scans and compression efficient.",
+    "lessonId": "storage-engines",
+    "aliases": [
+      "columnar database"
+    ]
+  },
+  {
+    "term": "Combiner",
+    "definition": "A local reduce step that pre-aggregates map output on each mapper to shrink the data sent through the shuffle.",
+    "lessonId": "batch-stream-processing",
+    "aliases": []
+  },
+  {
+    "term": "Commit wait",
+    "definition": "Spanner's rule of waiting until a transaction's commit timestamp has definitely passed according to TrueTime before making the commit visible.",
+    "lessonId": "paper-spanner",
+    "aliases": []
+  },
+  {
+    "term": "Compaction",
+    "definition": "Background merging of immutable data files in an LSM-tree storage engine, dropping overwritten values and expired tombstones.",
+    "lessonId": "storage-engines",
+    "aliases": []
+  },
+  {
+    "term": "Composite index",
+    "definition": "An index on several columns whose sorted order lets queries use any leftmost prefix of those columns.",
+    "lessonId": "storage-engines",
+    "aliases": [
+      "multi-column index"
+    ]
+  },
+  {
+    "term": "Conflict resolution",
+    "definition": "The rules for deciding the final value when replicas accepted concurrent writes to the same data.",
+    "lessonId": "conflict-resolution",
+    "aliases": []
+  },
+  {
+    "term": "Connection pooling",
+    "definition": "Reusing a set of open database or network connections instead of opening a new one for every request.",
+    "lessonId": "sql-tuning",
+    "aliases": []
+  },
+  {
+    "term": "Consensus",
+    "definition": "Agreement among a group of nodes on a value or an ordered log of commands, even if some nodes fail; implemented by protocols such as Paxos and Raft.",
+    "lessonId": "consensus-quorums",
+    "aliases": []
+  },
+  {
+    "term": "Consistency model",
+    "definition": "The contract describing which values reads may return when data is replicated or accessed concurrently.",
+    "lessonId": "consistency-models",
+    "aliases": []
+  },
+  {
+    "term": "Consistent hashing",
+    "definition": "Placing both keys and servers on a hash ring so that adding or removing a server moves only about 1/N of the keys.",
+    "lessonId": "consistent-hashing",
+    "aliases": [
+      "hash ring"
+    ]
+  },
+  {
+    "term": "Consumer group",
+    "definition": "A set of consumers sharing a subscription to a log-based topic, in which each partition is read by exactly one member.",
+    "lessonId": "event-driven-architecture",
+    "aliases": []
+  },
+  {
+    "term": "Consumer lag",
+    "definition": "How far a consumer's committed position trails the newest message in a partition or queue.",
+    "lessonId": "event-driven-architecture",
+    "aliases": []
+  },
+  {
+    "term": "Container",
+    "definition": "A packaged application and its dependencies running as an isolated process on a shared operating system kernel.",
+    "lessonId": "containers-orchestration",
+    "aliases": []
+  },
+  {
+    "term": "Count-min sketch",
+    "definition": "A table of counters with one hash function per row that estimates item frequencies in fixed memory, never undercounting.",
+    "lessonId": "probabilistic-data-structures",
+    "aliases": []
+  },
+  {
+    "term": "CQRS",
+    "definition": "Command Query Responsibility Segregation: using separate models for writes and for reads, with read models updated asynchronously.",
+    "lessonId": "event-driven-architecture",
+    "aliases": []
+  },
+  {
+    "term": "CRDT",
+    "definition": "Conflict-free replicated data type: a data structure whose replicas can be updated independently and merged in any order, always converging to the same value.",
+    "lessonId": "conflict-resolution",
+    "aliases": [
+      "conflict-free replicated data type"
+    ]
+  },
+  {
+    "term": "Critical rendering path",
+    "definition": "The steps a browser takes from receiving HTML, CSS and JavaScript to painting pixels; CSS and synchronous scripts block it.",
+    "lessonId": "url-to-page",
+    "aliases": []
+  },
+  {
+    "term": "Cursor pagination",
+    "definition": "Paging through results by passing the sort key of the last item seen, so each page starts right after it using an index.",
+    "lessonId": "api-design-practices",
+    "aliases": [
+      "keyset pagination"
+    ]
+  },
+  {
+    "term": "Data locality",
+    "definition": "Running computation on the machines that already hold the data instead of moving the data over the network.",
+    "lessonId": "paper-mapreduce",
+    "aliases": []
+  },
+  {
+    "term": "Data residency",
+    "definition": "Legal or contractual requirements about the geographic location where certain data may be stored or processed.",
+    "lessonId": "multi-region-dr",
+    "aliases": []
+  },
+  {
+    "term": "Dead-letter queue",
+    "definition": "A queue that receives messages that repeatedly fail processing so they stop blocking the main queue and can be inspected.",
+    "lessonId": "event-driven-architecture",
+    "aliases": [
+      "DLQ"
+    ]
+  },
+  {
+    "term": "Deadline propagation",
+    "definition": "Passing a request's remaining time budget to downstream calls so they do not keep working after the caller has given up.",
+    "lessonId": "resilience-patterns",
+    "aliases": []
+  },
+  {
+    "term": "Denormalization",
+    "definition": "Storing redundant copies of data to avoid expensive joins, improving read performance at the cost of more complex writes.",
+    "lessonId": "denormalization",
+    "aliases": []
+  },
+  {
+    "term": "Distributed tracing",
+    "definition": "Recording the path of a single request across services as a tree of timed spans linked by a shared trace id.",
+    "lessonId": "observability",
+    "aliases": [
+      "tracing"
+    ]
+  },
+  {
+    "term": "DNS",
+    "definition": "Domain Name System: the hierarchical, cached directory that translates names such as example.com into IP addresses.",
+    "lessonId": "dns",
+    "aliases": [
+      "Domain Name System"
+    ]
+  },
+  {
+    "term": "Document store",
+    "definition": "A NoSQL database that stores self-contained documents, such as JSON, addressed by key and queryable by their fields.",
+    "lessonId": "document-store",
+    "aliases": []
+  },
+  {
+    "term": "Durability",
+    "definition": "The guarantee that acknowledged data survives crashes and hardware failures.",
+    "lessonId": "rdbms-acid",
+    "aliases": []
+  },
+  {
+    "term": "Edge server",
+    "definition": "A CDN or proxy server located close to users that terminates connections and serves cached content.",
+    "lessonId": "cdn",
+    "aliases": [
+      "point of presence",
+      "PoP"
+    ]
+  },
+  {
+    "term": "Erasure coding",
+    "definition": "Splitting data into k fragments plus m parity fragments so that any k of them can rebuild the data, giving durability with less overhead than full replication.",
+    "lessonId": "object-storage",
+    "aliases": [
+      "Reed-Solomon"
+    ]
+  },
+  {
+    "term": "Error budget",
+    "definition": "The amount of unreliability an SLO allows, equal to one minus the SLO, which teams can spend on releases and risk.",
+    "lessonId": "observability",
+    "aliases": []
+  },
+  {
+    "term": "ETag",
+    "definition": "An HTTP response header identifying a version of a resource, used for conditional requests and optimistic concurrency.",
+    "lessonId": "api-design-practices",
+    "aliases": [
+      "entity tag"
+    ]
+  },
+  {
+    "term": "Event",
+    "definition": "A record that something has already happened, published without knowing who will consume it.",
+    "lessonId": "event-driven-architecture",
+    "aliases": []
+  },
+  {
+    "term": "Event sourcing",
+    "definition": "Storing the sequence of events that changed an entity as the source of truth, and deriving current state by replaying them.",
+    "lessonId": "event-driven-architecture",
+    "aliases": []
+  },
+  {
+    "term": "Event time",
+    "definition": "The time an event actually happened, as opposed to the time the processing system observed it.",
+    "lessonId": "batch-stream-processing",
+    "aliases": []
+  },
+  {
+    "term": "Eventual consistency",
+    "definition": "A guarantee that if writes stop, all replicas eventually converge to the same value; reads may be stale in the meantime.",
+    "lessonId": "consistency-patterns",
+    "aliases": []
+  },
+  {
+    "term": "Exactly-once semantics",
+    "definition": "Ensuring each message's effect happens once, usually built from at-least-once delivery plus idempotent or transactional processing.",
+    "lessonId": "distributed-transactions",
+    "aliases": [
+      "effectively once"
+    ]
+  },
+  {
+    "term": "Exponential backoff",
+    "definition": "Waiting progressively longer between retries, typically doubling the delay each time up to a cap.",
+    "lessonId": "resilience-patterns",
+    "aliases": []
+  },
+  {
+    "term": "External consistency",
+    "definition": "Spanner's name for strict serializability: if one transaction commits before another starts, it is ordered first for every reader.",
+    "lessonId": "paper-spanner",
+    "aliases": [
+      "strict serializability"
+    ]
+  },
+  {
+    "term": "Fail-over",
+    "definition": "Switching traffic to a standby or another healthy component when the active one fails.",
+    "lessonId": "availability-patterns",
+    "aliases": [
+      "failover"
+    ]
+  },
+  {
+    "term": "Fan-out",
+    "definition": "Sending one input to many destinations, such as delivering a post to every follower's timeline or a query to every shard.",
+    "lessonId": "scatter-gather",
+    "aliases": [
+      "fanout"
+    ]
+  },
+  {
+    "term": "Fan-out on write",
+    "definition": "Precomputing each recipient's feed when content is posted, making reads cheap but writes expensive for users with many followers.",
+    "lessonId": "event-driven-architecture",
+    "aliases": [
+      "push model"
+    ]
+  },
+  {
+    "term": "Feature flag",
+    "definition": "A runtime switch that turns functionality on or off without a new deployment.",
+    "lessonId": "containers-orchestration",
+    "aliases": [
+      "feature toggle"
+    ]
+  },
+  {
+    "term": "Federation",
+    "definition": "Splitting databases by function, for example users, products and forums, so each handles less load.",
+    "lessonId": "federation",
+    "aliases": [
+      "functional partitioning"
+    ]
+  },
+  {
+    "term": "Fencing token",
+    "definition": "A number that increases with each new lock or leadership grant, letting storage reject writes from a holder whose lease has expired.",
+    "lessonId": "consensus-quorums",
+    "aliases": []
+  },
+  {
+    "term": "Forward proxy",
+    "definition": "A proxy that acts on behalf of clients when they reach external servers, as opposed to a reverse proxy, which acts on behalf of servers.",
+    "lessonId": "reverse-proxy",
+    "aliases": []
+  },
+  {
+    "term": "Forward secrecy",
+    "definition": "A property of key exchange where compromising a server's long-term key later does not decrypt previously recorded sessions.",
+    "lessonId": "url-to-page",
+    "aliases": [
+      "perfect forward secrecy"
+    ]
+  },
+  {
+    "term": "G-Counter",
+    "definition": "A grow-only counter CRDT that keeps one count per node and merges by taking the per-node maximum.",
+    "lessonId": "conflict-resolution",
+    "aliases": []
+  },
+  {
+    "term": "Geohash",
+    "definition": "An encoding that turns latitude and longitude into a base32 string where a shared prefix means a shared cell, enabling proximity search with ordinary indexes.",
+    "lessonId": "geospatial-indexing",
+    "aliases": []
+  },
+  {
+    "term": "Gossip protocol",
+    "definition": "A decentralized way to spread membership and state: each node periodically exchanges information with random peers until everyone converges.",
+    "lessonId": "paper-dynamo",
+    "aliases": [
+      "epidemic protocol"
+    ]
+  },
+  {
+    "term": "Graceful degradation",
+    "definition": "Continuing to serve a reduced experience, such as cached or default results, when a dependency fails.",
+    "lessonId": "resilience-patterns",
+    "aliases": [
+      "fallback"
+    ]
+  },
+  {
+    "term": "Graph database",
+    "definition": "A database optimized for storing nodes and the relationships between them and for traversing those relationships.",
+    "lessonId": "graph-database",
+    "aliases": []
+  },
+  {
+    "term": "GraphQL",
+    "definition": "A query language and runtime in which clients request exactly the fields they need from a single endpoint.",
+    "lessonId": "api-design-practices",
+    "aliases": []
+  },
+  {
+    "term": "gRPC",
+    "definition": "An RPC framework that uses Protocol Buffers schemas, generated client code and HTTP/2 transport.",
+    "lessonId": "api-design-practices",
+    "aliases": []
+  },
+  {
+    "term": "Haversine formula",
+    "definition": "A formula for the great-circle distance between two points on a sphere given their latitudes and longitudes.",
+    "lessonId": "geospatial-indexing",
+    "aliases": []
+  },
+  {
+    "term": "Head-of-line blocking",
+    "definition": "When one delayed item at the front of a queue or connection holds up everything behind it.",
+    "lessonId": "url-to-page",
+    "aliases": []
+  },
+  {
+    "term": "Health check",
+    "definition": "A periodic probe that tells a load balancer or orchestrator whether an instance is alive and ready to receive traffic.",
+    "lessonId": "load-balancer",
+    "aliases": []
+  },
+  {
+    "term": "Heartbeat",
+    "definition": "A periodic message a node sends to show it is alive; missing heartbeats trigger failure handling.",
+    "lessonId": "availability-patterns",
+    "aliases": []
+  },
+  {
+    "term": "Hedged request",
+    "definition": "Sending a duplicate request to another replica when the first has not answered within a typical latency, then using whichever reply arrives first.",
+    "lessonId": "scatter-gather",
+    "aliases": []
+  },
+  {
+    "term": "Hinted handoff",
+    "definition": "Temporarily storing a write meant for an unavailable replica on another node, with a hint, and delivering it when the replica recovers.",
+    "lessonId": "paper-dynamo",
+    "aliases": []
+  },
+  {
+    "term": "Horizontal scaling",
+    "definition": "Adding more machines to share load, as opposed to making one machine bigger.",
+    "lessonId": "horizontal-scaling",
+    "aliases": [
+      "scaling out"
+    ]
+  },
+  {
+    "term": "Hot key",
+    "definition": "A single key that receives a disproportionate share of traffic and overloads the node that holds it.",
+    "lessonId": "cache-eviction-failures",
+    "aliases": [
+      "hot spot",
+      "celebrity problem"
+    ]
+  },
+  {
+    "term": "HSTS",
+    "definition": "HTTP Strict Transport Security: a header telling browsers to use only HTTPS for a site in the future.",
+    "lessonId": "url-to-page",
+    "aliases": [
+      "Strict-Transport-Security"
+    ]
+  },
+  {
+    "term": "HTTP",
+    "definition": "Hypertext Transfer Protocol: the request/response protocol of the web, with methods such as GET and POST and numeric status codes.",
+    "lessonId": "http",
+    "aliases": []
+  },
+  {
+    "term": "HTTP/2",
+    "definition": "A binary version of HTTP that multiplexes many request streams over one TCP connection and compresses headers.",
+    "lessonId": "url-to-page",
+    "aliases": []
+  },
+  {
+    "term": "HTTP/3",
+    "definition": "The version of HTTP that runs over QUIC on UDP, avoiding TCP head-of-line blocking and combining transport and TLS setup.",
+    "lessonId": "url-to-page",
+    "aliases": []
+  },
+  {
+    "term": "Hybrid logical clock",
+    "definition": "A timestamp combining physical time with a logical counter so that it stays close to wall-clock time while respecting causality.",
+    "lessonId": "conflict-resolution",
+    "aliases": [
+      "HLC"
+    ]
+  },
+  {
+    "term": "HyperLogLog",
+    "definition": "A probabilistic structure that estimates the number of distinct items using a few kilobytes of fixed memory with about 1% error.",
+    "lessonId": "probabilistic-data-structures",
+    "aliases": [
+      "HLL"
+    ]
+  },
+  {
+    "term": "Idempotency",
+    "definition": "The property that performing an operation several times has the same effect as performing it once, which makes retries safe.",
+    "lessonId": "distributed-transactions",
+    "aliases": [
+      "idempotent"
+    ]
+  },
+  {
+    "term": "Idempotency key",
+    "definition": "A unique client-supplied key sent with a request so the server can recognise retries and return the original result instead of repeating the action.",
+    "lessonId": "distributed-transactions",
+    "aliases": []
+  },
+  {
+    "term": "In-sync replicas",
+    "definition": "In Kafka, the set of partition replicas that are fully caught up with the leader and can take over without data loss.",
+    "lessonId": "paper-kafka",
+    "aliases": [
+      "ISR"
+    ]
+  },
+  {
+    "term": "Inverted index",
+    "definition": "An index mapping each term to the list of documents that contain it; the core data structure of full-text search.",
+    "lessonId": "storage-engines",
+    "aliases": [
+      "postings list"
+    ]
+  },
+  {
+    "term": "Isolation level",
+    "definition": "How strongly a database separates concurrent transactions, from read uncommitted up to serializable.",
+    "lessonId": "consistency-models",
+    "aliases": []
+  },
+  {
+    "term": "Jitter",
+    "definition": "Random variation added to retry delays or TTLs so that many clients or keys do not act at the same instant.",
+    "lessonId": "resilience-patterns",
+    "aliases": []
+  },
+  {
+    "term": "JWT",
+    "definition": "JSON Web Token: a signed, base64url-encoded set of claims that services can verify without a database lookup.",
+    "lessonId": "authentication-authorization",
+    "aliases": [
+      "JSON Web Token"
+    ]
+  },
+  {
+    "term": "Kappa architecture",
+    "definition": "A data architecture that uses only stream processing over a replayable log, reprocessing by replaying the log when logic changes.",
+    "lessonId": "batch-stream-processing",
+    "aliases": []
+  },
+  {
+    "term": "Key-value store",
+    "definition": "A database that stores values under unique keys and supports fast get and put by key.",
+    "lessonId": "key-value-store",
+    "aliases": []
+  },
+  {
+    "term": "Lambda architecture",
+    "definition": "A data architecture that runs a batch layer and a fast streaming layer in parallel and merges their results at query time.",
+    "lessonId": "batch-stream-processing",
+    "aliases": []
+  },
+  {
+    "term": "Lamport timestamp",
+    "definition": "A logical counter that each node increments on every event and, on receiving a message, advances past the sender's value; it gives an order consistent with causality.",
+    "lessonId": "conflict-resolution",
+    "aliases": [
+      "Lamport clock"
+    ]
+  },
+  {
+    "term": "Last write wins",
+    "definition": "A conflict resolution rule that keeps the value with the latest timestamp and silently discards concurrent writes.",
+    "lessonId": "conflict-resolution",
+    "aliases": [
+      "LWW"
+    ]
+  },
+  {
+    "term": "Latency",
+    "definition": "The time taken to perform an action or deliver a result.",
+    "lessonId": "latency-vs-throughput",
+    "aliases": []
+  },
+  {
+    "term": "Layer 4 load balancing",
+    "definition": "Distributing traffic using transport-level information such as IP addresses and ports, without inspecting the request content.",
+    "lessonId": "lb-layer-4-7",
+    "aliases": [
+      "L4 load balancer"
+    ]
+  },
+  {
+    "term": "Layer 7 load balancing",
+    "definition": "Distributing traffic using application-level information such as the URL path, headers or cookies.",
+    "lessonId": "lb-layer-4-7",
+    "aliases": [
+      "L7 load balancer"
+    ]
+  },
+  {
+    "term": "Leader election",
+    "definition": "Choosing exactly one node to coordinate a group, typically confirmed by a majority so a partitioned minority cannot elect its own leader.",
+    "lessonId": "consensus-quorums",
+    "aliases": []
+  },
+  {
+    "term": "Lease",
+    "definition": "A time-limited grant of authority, such as leadership or a lock, that expires automatically if the holder stops renewing it.",
+    "lessonId": "consensus-quorums",
+    "aliases": []
+  },
+  {
+    "term": "Least connections",
+    "definition": "A load balancing strategy that sends each new request to the server with the fewest active connections.",
+    "lessonId": "load-balancer",
+    "aliases": []
+  },
+  {
+    "term": "Linearizability",
+    "definition": "The strongest single-object consistency model: every operation appears to take effect instantly at one point between its start and end.",
+    "lessonId": "consistency-models",
+    "aliases": [
+      "atomic consistency"
+    ]
+  },
+  {
+    "term": "Liveness probe",
+    "definition": "A health check that tells an orchestrator whether a process is stuck and should be restarted.",
+    "lessonId": "containers-orchestration",
+    "aliases": []
+  },
+  {
+    "term": "Load balancer",
+    "definition": "A component that distributes incoming requests across a pool of servers and removes unhealthy ones.",
+    "lessonId": "load-balancer",
+    "aliases": []
+  },
+  {
+    "term": "Load shedding",
+    "definition": "Deliberately rejecting some requests when overloaded so the rest can still be served quickly.",
+    "lessonId": "resilience-patterns",
+    "aliases": []
+  },
+  {
+    "term": "Log-based broker",
+    "definition": "A message broker that appends messages to a durable, partitioned log and retains them so consumers can read and replay at their own pace.",
+    "lessonId": "event-driven-architecture",
+    "aliases": []
+  },
+  {
+    "term": "Long polling",
+    "definition": "A client request that the server holds open until data is available or a timeout passes, after which the client immediately asks again.",
+    "lessonId": "real-time-communication",
+    "aliases": []
+  },
+  {
+    "term": "LRU",
+    "definition": "Least recently used: an eviction policy that removes the entry that has gone unused for the longest time.",
+    "lessonId": "cache-eviction-failures",
+    "aliases": [
+      "least recently used"
+    ]
+  },
+  {
+    "term": "LSM-tree",
+    "definition": "Log-structured merge tree: a storage engine that buffers writes in memory, flushes them as immutable sorted files and merges those files in the background.",
+    "lessonId": "storage-engines",
+    "aliases": [
+      "log-structured merge tree"
+    ]
+  },
+  {
+    "term": "MapReduce",
+    "definition": "A programming model and runtime that processes large data sets with a map step, a shuffle that groups values by key, and a reduce step.",
+    "lessonId": "batch-stream-processing",
+    "aliases": []
+  },
+  {
+    "term": "Master-master replication",
+    "definition": "Replication in which several nodes accept writes and replicate to each other, requiring conflict resolution.",
+    "lessonId": "master-master-replication",
+    "aliases": [
+      "multi-leader replication"
+    ]
+  },
+  {
+    "term": "Master-slave replication",
+    "definition": "Replication in which one primary accepts writes and copies them to read-only replicas.",
+    "lessonId": "master-slave-replication",
+    "aliases": [
+      "primary-replica replication",
+      "leader-follower replication"
+    ]
+  },
+  {
+    "term": "Memtable",
+    "definition": "The in-memory sorted buffer of an LSM-tree that holds recent writes before they are flushed to disk.",
+    "lessonId": "storage-engines",
+    "aliases": []
+  },
+  {
+    "term": "Merkle tree",
+    "definition": "A tree of hashes where each parent hashes its children, letting two replicas find differing data by comparing only the branches whose hashes differ.",
+    "lessonId": "paper-dynamo",
+    "aliases": [
+      "hash tree"
+    ]
+  },
+  {
+    "term": "Message queue",
+    "definition": "A buffer that receives messages from producers and holds them until consumers process them, decoupling the two.",
+    "lessonId": "message-task-queues",
+    "aliases": []
+  },
+  {
+    "term": "Microservices",
+    "definition": "An architecture of small, independently deployable services, each owning a narrow business capability.",
+    "lessonId": "microservices",
+    "aliases": []
+  },
+  {
+    "term": "Monotonic reads",
+    "definition": "A session guarantee that a client never sees older data after having seen newer data.",
+    "lessonId": "consistency-models",
+    "aliases": []
+  },
+  {
+    "term": "mTLS",
+    "definition": "Mutual TLS: both client and server present certificates, so each side authenticates the other.",
+    "lessonId": "authentication-authorization",
+    "aliases": [
+      "mutual TLS"
+    ]
+  },
+  {
+    "term": "Multipart upload",
+    "definition": "Uploading a large object in independently sent parts that can be retried individually and are combined at the end.",
+    "lessonId": "object-storage",
+    "aliases": [
+      "resumable upload"
+    ]
+  },
+  {
+    "term": "Negative caching",
+    "definition": "Caching the fact that a key does not exist, for a short time, so repeated lookups do not reach the database.",
+    "lessonId": "cache-eviction-failures",
+    "aliases": []
+  },
+  {
+    "term": "Normalization",
+    "definition": "Organizing relational data so each fact is stored once, reducing redundancy and update anomalies.",
+    "lessonId": "rdbms-acid",
+    "aliases": []
+  },
+  {
+    "term": "NoSQL",
+    "definition": "A broad family of non-relational databases, such as key-value, document, wide column and graph stores, often favouring scale and flexibility over joins and full ACID.",
+    "lessonId": "nosql-basics",
+    "aliases": []
+  },
+  {
+    "term": "OAuth 2.0",
+    "definition": "A framework for delegated authorization that lets an application obtain a limited access token to act on a user's behalf at another service.",
+    "lessonId": "authentication-authorization",
+    "aliases": [
+      "OAuth"
+    ]
+  },
+  {
+    "term": "Object storage",
+    "definition": "Storage that keeps immutable objects in a flat namespace of buckets and keys, accessed over an HTTP API.",
+    "lessonId": "object-storage",
+    "aliases": [
+      "blob storage"
+    ]
+  },
+  {
+    "term": "Observability",
+    "definition": "The ability to understand a system's internal state from its outputs: metrics, logs and traces.",
+    "lessonId": "observability",
+    "aliases": []
+  },
+  {
+    "term": "Offset",
+    "definition": "A message's position in a partition of a log-based broker, used by consumers to track and resume their progress.",
+    "lessonId": "event-driven-architecture",
+    "aliases": []
+  },
+  {
+    "term": "Offset pagination",
+    "definition": "Paging with limit and offset parameters; simple, but slow for deep pages and unstable when data changes.",
+    "lessonId": "api-design-practices",
+    "aliases": []
+  },
+  {
+    "term": "OpenID Connect",
+    "definition": "An identity layer on top of OAuth 2.0 that issues an ID token telling the application who the user is.",
+    "lessonId": "authentication-authorization",
+    "aliases": [
+      "OIDC"
+    ]
+  },
+  {
+    "term": "Optimistic concurrency control",
+    "definition": "Allowing concurrent updates without locks and rejecting a write if the data's version changed since it was read.",
+    "lessonId": "api-design-practices",
+    "aliases": [
+      "optimistic locking"
+    ]
+  },
+  {
+    "term": "Orchestration",
+    "definition": "Automated scheduling, scaling, networking and healing of containers across a cluster of machines, as done by Kubernetes.",
+    "lessonId": "containers-orchestration",
+    "aliases": [
+      "container orchestration"
+    ]
+  },
+  {
+    "term": "Outbox pattern",
+    "definition": "Writing a business change and an event record in the same local transaction, then relaying the event to a broker, so the two never diverge.",
+    "lessonId": "distributed-transactions",
+    "aliases": [
+      "transactional outbox"
+    ]
+  },
+  {
+    "term": "p99 latency",
+    "definition": "The latency below which 99% of requests complete; it shows the slow tail that averages hide.",
+    "lessonId": "observability",
+    "aliases": [
+      "99th percentile",
+      "tail latency"
+    ]
+  },
+  {
+    "term": "PACELC",
+    "definition": "An extension of CAP: during a partition choose availability or consistency; else, in normal operation, choose latency or consistency.",
+    "lessonId": "consistency-models",
+    "aliases": []
+  },
+  {
+    "term": "Partition (Kafka)",
+    "definition": "An ordered, append-only log that is one shard of a topic; ordering is guaranteed only within a partition.",
+    "lessonId": "event-driven-architecture",
+    "aliases": [
+      "topic partition"
+    ]
+  },
+  {
+    "term": "Partition key",
+    "definition": "The attribute whose value decides which shard or partition a record belongs to.",
+    "lessonId": "sharding",
+    "aliases": [
+      "shard key"
+    ]
+  },
+  {
+    "term": "Paxos",
+    "definition": "A family of consensus protocols by Leslie Lamport that lets a majority of nodes agree on values despite failures.",
+    "lessonId": "consensus-quorums",
+    "aliases": []
+  },
+  {
+    "term": "Percentile",
+    "definition": "The value below which a given percentage of observations fall, such as p50 (median), p95 or p99.",
+    "lessonId": "observability",
+    "aliases": []
+  },
+  {
+    "term": "PKCE",
+    "definition": "Proof Key for Code Exchange: an OAuth extension that prevents an intercepted authorization code from being redeemed by an attacker.",
+    "lessonId": "authentication-authorization",
+    "aliases": []
+  },
+  {
+    "term": "Pre-signed URL",
+    "definition": "A time-limited URL that authorizes one specific upload or download directly against an object store.",
+    "lessonId": "object-storage",
+    "aliases": [
+      "signed URL"
+    ]
+  },
+  {
+    "term": "Preference list",
+    "definition": "In Dynamo, the list of nodes responsible for storing a key, found by walking clockwise around the ring.",
+    "lessonId": "paper-dynamo",
+    "aliases": []
+  },
+  {
+    "term": "Pub/sub",
+    "definition": "A messaging model in which each published message is delivered to every subscriber or subscriber group.",
+    "lessonId": "event-driven-architecture",
+    "aliases": [
+      "publish/subscribe"
+    ]
+  },
+  {
+    "term": "Pull CDN",
+    "definition": "A CDN that fetches content from the origin the first time it is requested and caches it until it expires.",
+    "lessonId": "cdn",
+    "aliases": []
+  },
+  {
+    "term": "Push CDN",
+    "definition": "A CDN to which the origin uploads content ahead of time.",
+    "lessonId": "cdn",
+    "aliases": []
+  },
+  {
+    "term": "QPS",
+    "definition": "Queries (or requests) per second: the standard unit for request rate.",
+    "lessonId": "back-of-the-envelope",
+    "aliases": [
+      "RPS",
+      "requests per second"
+    ]
+  },
+  {
+    "term": "Quadtree",
+    "definition": "A tree that recursively splits a map region into four quadrants until each holds few enough points, adapting to density.",
+    "lessonId": "geospatial-indexing",
+    "aliases": []
+  },
+  {
+    "term": "QUIC",
+    "definition": "A transport protocol on UDP with built-in TLS 1.3, independent streams and connection migration; the basis of HTTP/3.",
+    "lessonId": "url-to-page",
+    "aliases": []
+  },
+  {
+    "term": "Quorum",
+    "definition": "The minimum number of replicas that must take part in an operation, such as a majority, so that any two operations overlap.",
+    "lessonId": "consensus-quorums",
+    "aliases": []
+  },
+  {
+    "term": "Raft",
+    "definition": "A consensus algorithm designed to be understandable, using elected leaders, terms and a replicated log.",
+    "lessonId": "consensus-quorums",
+    "aliases": []
+  },
+  {
+    "term": "Range partitioning",
+    "definition": "Assigning contiguous ranges of sorted keys to shards, which keeps range scans efficient but risks hot ranges.",
+    "lessonId": "sharding",
+    "aliases": []
+  },
+  {
+    "term": "Rate limiting",
+    "definition": "Capping how many requests a client may make in a time window, rejecting the excess with HTTP 429.",
+    "lessonId": "rate-limiting",
+    "aliases": [
+      "throttling"
+    ]
+  },
+  {
+    "term": "RBAC",
+    "definition": "Role-based access control: users are assigned roles and roles are granted permissions.",
+    "lessonId": "authentication-authorization",
+    "aliases": [
+      "role-based access control"
+    ]
+  },
+  {
+    "term": "Read repair",
+    "definition": "Fixing stale replicas noticed during a read by writing the newest version back to them.",
+    "lessonId": "consensus-quorums",
+    "aliases": []
+  },
+  {
+    "term": "Read replica",
+    "definition": "A copy of a database that serves read queries and receives changes from the primary, usually asynchronously.",
+    "lessonId": "master-slave-replication",
+    "aliases": [
+      "replica"
+    ]
+  },
+  {
+    "term": "Read-your-writes consistency",
+    "definition": "A session guarantee that a user always sees their own updates, even if other users see them later.",
+    "lessonId": "consistency-models",
+    "aliases": [
+      "read-after-write consistency"
+    ]
+  },
+  {
+    "term": "Readiness probe",
+    "definition": "A health check that tells a load balancer or orchestrator whether an instance should receive traffic right now.",
+    "lessonId": "containers-orchestration",
+    "aliases": []
+  },
+  {
+    "term": "Recursive resolver",
+    "definition": "The DNS server that answers a client's query by walking from the root to the TLD and authoritative servers and caching the results.",
+    "lessonId": "url-to-page",
+    "aliases": [
+      "recursive DNS resolver"
+    ]
+  },
+  {
+    "term": "Refresh-ahead",
+    "definition": "A caching strategy that refreshes popular entries before they expire so reads rarely miss.",
+    "lessonId": "refresh-ahead",
+    "aliases": []
+  },
+  {
+    "term": "Region",
+    "definition": "A geographic area containing one or more data centers or availability zones, far enough from others to survive regional disasters.",
+    "lessonId": "multi-region-dr",
+    "aliases": []
+  },
+  {
+    "term": "Replication",
+    "definition": "Keeping copies of the same data on several machines for availability, durability and read scaling.",
+    "lessonId": "replication-tradeoffs",
+    "aliases": []
+  },
+  {
+    "term": "Replication lag",
+    "definition": "The delay between a write on the primary and its appearance on a replica.",
+    "lessonId": "replication-tradeoffs",
+    "aliases": []
+  },
+  {
+    "term": "REST",
+    "definition": "Representational State Transfer: an architectural style that exposes resources at URLs and manipulates them with standard HTTP methods.",
+    "lessonId": "rest",
+    "aliases": []
+  },
+  {
+    "term": "Retry budget",
+    "definition": "A limit on how much extra load retries may add, such as 10% of requests, to prevent retry storms.",
+    "lessonId": "resilience-patterns",
+    "aliases": []
+  },
+  {
+    "term": "Reverse proxy",
+    "definition": "A server in front of application servers that receives client requests and forwards them, adding TLS termination, caching, compression or routing.",
+    "lessonId": "reverse-proxy",
+    "aliases": []
+  },
+  {
+    "term": "Round-trip time",
+    "definition": "The time for a message to travel to a destination and for the reply to come back.",
+    "lessonId": "latency-numbers",
+    "aliases": [
+      "RTT"
+    ]
+  },
+  {
+    "term": "RPC",
+    "definition": "Remote procedure call: invoking a function on another machine as if it were a local call.",
+    "lessonId": "rpc",
+    "aliases": [
+      "remote procedure call"
+    ]
+  },
+  {
+    "term": "RPO",
+    "definition": "Recovery point objective: the maximum amount of data, measured in time, that may be lost in a disaster.",
+    "lessonId": "multi-region-dr",
+    "aliases": [
+      "recovery point objective"
+    ]
+  },
+  {
+    "term": "RTO",
+    "definition": "Recovery time objective: the maximum time a service may be down after a disaster.",
+    "lessonId": "multi-region-dr",
+    "aliases": [
+      "recovery time objective"
+    ]
+  },
+  {
+    "term": "Saga",
+    "definition": "A sequence of local transactions in which each step has a compensating action that undoes it if a later step fails.",
+    "lessonId": "distributed-transactions",
+    "aliases": []
+  },
+  {
+    "term": "Scatter-gather",
+    "definition": "Sending a request to many workers or shards in parallel and merging their partial results.",
+    "lessonId": "scatter-gather",
+    "aliases": []
+  },
+  {
+    "term": "Secondary index",
+    "definition": "An index on a column other than the primary key; on sharded data it is either local to each shard or global.",
+    "lessonId": "scatter-gather",
+    "aliases": [
+      "global secondary index",
+      "local secondary index"
+    ]
+  },
+  {
+    "term": "Serializability",
+    "definition": "The isolation level at which concurrent transactions produce the same result as some serial order.",
+    "lessonId": "consistency-models",
+    "aliases": [
+      "serializable"
+    ]
+  },
+  {
+    "term": "Server-Sent Events",
+    "definition": "A browser API and HTTP format in which the server streams events to the client over a long-lived response, with automatic reconnection.",
+    "lessonId": "real-time-communication",
+    "aliases": [
+      "SSE"
+    ]
+  },
+  {
+    "term": "Service discovery",
+    "definition": "The mechanism by which services find the network locations of other healthy services, for example through a registry or DNS.",
+    "lessonId": "microservices",
+    "aliases": []
+  },
+  {
+    "term": "Service mesh",
+    "definition": "Infrastructure that runs a proxy beside every service instance to handle mTLS, retries, traffic splitting and telemetry.",
+    "lessonId": "containers-orchestration",
+    "aliases": []
+  },
+  {
+    "term": "Session guarantees",
+    "definition": "Per-client consistency promises such as read-your-writes and monotonic reads that hide most anomalies of eventual consistency.",
+    "lessonId": "consistency-models",
+    "aliases": []
+  },
+  {
+    "term": "Sharding",
+    "definition": "Splitting data across multiple databases so each holds only a subset of the rows.",
+    "lessonId": "sharding",
+    "aliases": [
+      "horizontal partitioning"
+    ]
+  },
+  {
+    "term": "SLA",
+    "definition": "Service level agreement: a contractual promise about a service level, with consequences if it is missed.",
+    "lessonId": "observability",
+    "aliases": [
+      "service level agreement"
+    ]
+  },
+  {
+    "term": "SLI",
+    "definition": "Service level indicator: a measured quantity of service quality, such as the fraction of requests served successfully under 200 ms.",
+    "lessonId": "observability",
+    "aliases": [
+      "service level indicator"
+    ]
+  },
+  {
+    "term": "SLO",
+    "definition": "Service level objective: a target value for an SLI over a time window, such as 99.9% over 30 days.",
+    "lessonId": "observability",
+    "aliases": [
+      "service level objective"
+    ]
+  },
+  {
+    "term": "Sloppy quorum",
+    "definition": "A quorum that may use substitute nodes outside a key's usual replica set when some replicas are unavailable, trading consistency for availability.",
+    "lessonId": "paper-dynamo",
+    "aliases": []
+  },
+  {
+    "term": "Snowflake ID",
+    "definition": "A 64-bit, roughly time-ordered identifier made of a millisecond timestamp, a worker id and a sequence number.",
+    "lessonId": "unique-id-generation",
+    "aliases": []
+  },
+  {
+    "term": "Split brain",
+    "definition": "A failure in which two nodes both believe they are the leader and accept conflicting writes.",
+    "lessonId": "consensus-quorums",
+    "aliases": []
+  },
+  {
+    "term": "SQL tuning",
+    "definition": "Improving relational database performance through schema design, indexes, query rewriting and configuration.",
+    "lessonId": "sql-tuning",
+    "aliases": []
+  },
+  {
+    "term": "SSTable",
+    "definition": "Sorted string table: an immutable on-disk file of key/value pairs sorted by key, used by LSM-tree storage engines.",
+    "lessonId": "storage-engines",
+    "aliases": [
+      "sorted string table"
+    ]
+  },
+  {
+    "term": "Stateless service",
+    "definition": "A service whose instances keep no client state between requests, so any instance can handle any request and instances can be added freely.",
+    "lessonId": "horizontal-scaling",
+    "aliases": []
+  },
+  {
+    "term": "Sticky session",
+    "definition": "Routing all of a client's requests to the same server, usually via a cookie or hashing.",
+    "lessonId": "load-balancer",
+    "aliases": [
+      "session affinity"
+    ]
+  },
+  {
+    "term": "Straggler",
+    "definition": "A task that runs much slower than its peers and delays the completion of a parallel job.",
+    "lessonId": "paper-mapreduce",
+    "aliases": []
+  },
+  {
+    "term": "Stream processing",
+    "definition": "Continuously processing unbounded streams of events with low latency, usually with windows and state.",
+    "lessonId": "batch-stream-processing",
+    "aliases": []
+  },
+  {
+    "term": "Strong consistency",
+    "definition": "A guarantee that after a write completes, every subsequent read returns that write or a newer one.",
+    "lessonId": "consistency-patterns",
+    "aliases": []
+  },
+  {
+    "term": "Task queue",
+    "definition": "A queue of jobs that worker processes pull, execute and acknowledge, often with retries and scheduling.",
+    "lessonId": "message-task-queues",
+    "aliases": [
+      "job queue"
+    ]
+  },
+  {
+    "term": "TCP",
+    "definition": "Transmission Control Protocol: a connection-oriented transport that delivers bytes reliably and in order, with flow and congestion control.",
+    "lessonId": "tcp",
+    "aliases": [
+      "Transmission Control Protocol"
+    ]
+  },
+  {
+    "term": "Three-way handshake",
+    "definition": "TCP's connection setup of SYN, SYN-ACK and ACK, which costs one round trip before data flows.",
+    "lessonId": "tcp",
+    "aliases": []
+  },
+  {
+    "term": "Throughput",
+    "definition": "The number of actions or results completed per unit of time.",
+    "lessonId": "latency-vs-throughput",
+    "aliases": []
+  },
+  {
+    "term": "TLS",
+    "definition": "Transport Layer Security: the protocol, successor to SSL, that encrypts and authenticates connections; HTTPS is HTTP over TLS.",
+    "lessonId": "url-to-page",
+    "aliases": [
+      "SSL",
+      "HTTPS"
+    ]
+  },
+  {
+    "term": "Token bucket",
+    "definition": "A rate-limiting algorithm in which tokens refill at a fixed rate up to a capacity and each request consumes one, allowing bounded bursts.",
+    "lessonId": "rate-limiting",
+    "aliases": []
+  },
+  {
+    "term": "Tombstone",
+    "definition": "A marker recording that a key was deleted, kept until compaction or repair so the deletion propagates to every replica.",
+    "lessonId": "storage-engines",
+    "aliases": []
+  },
+  {
+    "term": "Topic",
+    "definition": "A named stream of messages in a pub/sub system or log-based broker.",
+    "lessonId": "event-driven-architecture",
+    "aliases": []
+  },
+  {
+    "term": "TrueTime",
+    "definition": "Spanner's clock API that returns a time interval guaranteed to contain the true time, backed by GPS and atomic clocks.",
+    "lessonId": "paper-spanner",
+    "aliases": []
+  },
+  {
+    "term": "TTL",
+    "definition": "Time to live: how long a cached item, DNS record or other entry stays valid before it expires.",
+    "lessonId": "cache-fundamentals",
+    "aliases": [
+      "time to live"
+    ]
+  },
+  {
+    "term": "UDP",
+    "definition": "User Datagram Protocol: a connectionless transport that sends individual datagrams without delivery or ordering guarantees.",
+    "lessonId": "udp",
+    "aliases": [
+      "User Datagram Protocol"
+    ]
+  },
+  {
+    "term": "UUID",
+    "definition": "A 128-bit universally unique identifier; version 4 is random, while version 7 starts with a timestamp so values sort by creation time.",
+    "lessonId": "unique-id-generation",
+    "aliases": [
+      "UUIDv4",
+      "UUIDv7"
+    ]
+  },
+  {
+    "term": "Vector clock",
+    "definition": "A set of per-node counters attached to each version that shows whether one version descends from another or whether they are concurrent.",
+    "lessonId": "conflict-resolution",
+    "aliases": [
+      "version vector"
+    ]
+  },
+  {
+    "term": "Vertical scaling",
+    "definition": "Increasing the capacity of a single machine with more CPU, memory or faster disks.",
+    "lessonId": "horizontal-scaling",
+    "aliases": [
+      "scaling up"
+    ]
+  },
+  {
+    "term": "Virtual node",
+    "definition": "One of many positions a physical server occupies on a consistent hash ring, used to balance load and spread a failed server's keys.",
+    "lessonId": "consistent-hashing",
+    "aliases": [
+      "vnode"
+    ]
+  },
+  {
+    "term": "Watermark",
+    "definition": "A stream processor's estimate that no more events older than a given event time will arrive, used to decide when a window can be emitted.",
+    "lessonId": "batch-stream-processing",
+    "aliases": []
+  },
+  {
+    "term": "WebSocket",
+    "definition": "A protocol that upgrades an HTTP connection into a persistent, full-duplex channel for messages in both directions.",
+    "lessonId": "real-time-communication",
+    "aliases": []
+  },
+  {
+    "term": "Wide column store",
+    "definition": "A NoSQL database that stores rows of sparse, dynamically named columns grouped into column families and sorted by key, such as Bigtable, HBase or Cassandra.",
+    "lessonId": "wide-column-store",
+    "aliases": [
+      "column-family store"
+    ]
+  },
+  {
+    "term": "Write-ahead log",
+    "definition": "An append-only log to which changes are written before they are applied to data files, so a crash can be recovered by replaying it.",
+    "lessonId": "storage-engines",
+    "aliases": [
+      "WAL",
+      "commit log"
+    ]
+  },
+  {
+    "term": "Write-behind",
+    "definition": "A caching strategy in which writes go to the cache and are persisted to the database asynchronously later.",
+    "lessonId": "write-behind",
+    "aliases": [
+      "write-back"
+    ]
+  },
+  {
+    "term": "Write-through",
+    "definition": "A caching strategy in which every write goes to the cache and synchronously to the database.",
+    "lessonId": "write-through",
+    "aliases": []
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-distributed-key-value-store",
+  "title": "Design a Distributed Key-Value Store (Dynamo-style)",
+  "difficulty": "advanced",
+  "solvingMinutes": 55,
+  "prerequisites": ["key-value-store", "cap-theorem", "consistent-hashing", "consensus-quorums", "conflict-resolution", "storage-engines"],
+  "takeaways": [
+    "Consistent hashing with virtual nodes places each key on a preference list of N distinct nodes and moves only about 1/n of the data when the cluster changes.",
+    "Tunable N/W/R quorums trade latency against staleness; sloppy quorums with hinted handoff keep writes available but weaken the W + R > N overlap.",
+    "Version vectors detect concurrent writes so they can be merged instead of silently dropped, at the cost of client-side sibling resolution.",
+    "Replicas heal through three layers: read repair, hinted handoff and Merkle-tree anti-entropy; deletes need tombstones that outlive the repair window."
+  ]
+}

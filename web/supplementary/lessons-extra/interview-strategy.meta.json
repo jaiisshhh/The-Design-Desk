@@ -1,0 +1,36 @@
+{
+  "id": "interview-strategy",
+  "title": "System Design Interview Strategy and Rubric",
+  "difficulty": "intermediate",
+  "prerequisites": ["interview-design-steps"],
+  "tags": ["interview"],
+  "takeaways": [
+    "Budget a 45-minute interview: about 5 minutes on requirements, 5 on estimates and API, 10 on the high-level design, 15 on deep dives, and the rest on scale, failures and a summary.",
+    "Interviewers generally look at requirements and scope, estimation, high-level design, deep dives, scalability and bottlenecks (including failures), trade-offs, and communication. Seniority changes how much you drive and how deep you go.",
+    "State alternatives and choose for reasons tied to the requirements; treat hints and pushback as steering, not as failure.",
+    "Score practice sessions 1–4 per dimension and work on the lowest score first."
+  ],
+  "checks": [
+    {
+      "q": "The interviewer asks, \"What happens if one product gets a million reads per second?\" What is the best response?",
+      "options": [
+        "Defend the current design because changing it looks weak",
+        "Treat it as a hint about a hot key, acknowledge it and add mitigations such as local caching or replicated keys",
+        "Ignore it and continue with the planned time schedule",
+        "Switch the whole design to a different database"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Which estimation habit is most valued?",
+      "options": [
+        "Computing every number to three significant figures",
+        "Skipping estimation entirely",
+        "Producing rounded numbers quickly and using them to size or choose components",
+        "Memorising real companies' traffic figures"
+      ],
+      "answer": 2
+    }
+  ],
+  "placement": { "after": "interview-design-steps" }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ood-x-tic-tac-toe",
+  "title": "Design Tic-Tac-Toe",
+  "difficulty": "beginner",
+  "solvingMinutes": 30,
+  "related": [
+    "design-patterns",
+    "ood-deck-of-cards",
+    "oo-principles"
+  ]
+}

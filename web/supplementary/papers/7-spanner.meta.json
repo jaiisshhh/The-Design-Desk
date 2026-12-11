@@ -1,0 +1,34 @@
+{
+  "id": "paper-spanner",
+  "title": "Paper Notes: Spanner",
+  "difficulty": "advanced",
+  "prerequisites": [
+    "consensus-quorums",
+    "distributed-transactions",
+    "consistency-models",
+    "multi-region-dr"
+  ],
+  "tags": [
+    "interview"
+  ],
+  "takeaways": [
+    "Spanner shards data into many Paxos groups replicated across data centers, using two-phase locking and two-phase commit across group leaders for read-write transactions.",
+    "TrueTime exposes clock uncertainty as an interval; commit wait delays visibility until the commit timestamp has definitely passed, giving external consistency.",
+    "Multi-version storage lets read-only transactions and snapshot reads run lock-free at any sufficiently up-to-date replica."
+  ],
+  "checks": [
+    {
+      "q": "What is the purpose of Spanner's commit wait?",
+      "options": [
+        "To batch writes for throughput",
+        "To wait until the chosen commit timestamp is guaranteed to be in the past everywhere, so later transactions get larger timestamps",
+        "To wait for all replicas, not just a majority",
+        "To let the client retry"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "newModule": "paper-notes"
+  }
+}

@@ -1,0 +1,226 @@
+import { Suspense, lazy, useEffect, useRef, useState } from 'react';
+import { Link, NavLink, Outlet, useLocation } from 'react-router';
+import {
+  Network, Map as MapIcon, BookOpen, MessageSquare, Boxes, Repeat, Library, Wrench, LayoutDashboard, Bookmark, Search, Sun, Moon, Monitor,
+  Menu, X, ChevronDown, Settings, Info, CalendarDays, Route as RouteIcon, Layers, Brain, Swords, NotebookText, Pin, PencilRuler,
+} from 'lucide-react';
+import { usePreferences } from '../../context/PreferencesContext.jsx';
+import { useUi } from '../../context/UiContext.jsx';
+import { Toasts, Loading } from '../common/ui.jsx';
+import { storageRecoveredKey } from '../../context/ProgressContext.jsx';
+import { SyncIndicator } from '../sync/SyncIndicator.jsx';
+
+const SearchDialog = lazy(() => import('../search/SearchDialog.jsx'));
+
+export const NAV = [
+  { to: '/roadmap', label: 'Roadmap', icon: MapIcon },
+  { to: '/learn', label: 'Learn', icon: BookOpen },
+  { to: '/interview', label: 'Interview', icon: MessageSquare },
+  { to: '/ood', label: 'OOD', icon: Boxes, title: 'Object-Oriented Design' },
+  { to: '/practice', label: 'Practice', icon: Swords, title: 'Daily review, mock interviews, estimation and drawing board' },
+  { to: '/revision', label: 'Revision', icon: Repeat, secondary: true },
+  { to: '/resources', label: 'Resources', icon: Library, secondary: true },
+  { to: '/toolkit', label: 'Toolkit', icon: Wrench, secondary: true },
+  { to: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
+];
+export const MORE = [
+  { to: '/paths', label: 'Learning paths', icon: RouteIcon },
+  { to: '/planner', label: 'Study planner', icon: CalendarDays },
+  { to: '/flashcards', label: 'Flashcards', icon: Brain },
+  { to: '/bookmarks', label: 'Bookmarks', icon: Bookmark },
+  { to: '/notebook', label: 'My notebook', icon: NotebookText },
+  { to: '/cheatsheet', label: 'My cheat sheet', icon: Pin },
+  { to: '/toolkit/board', label: 'Drawing board', icon: PencilRuler },
+  { to: '/settings', label: 'Settings', icon: Settings },
+  { to: '/about', label: 'About & license', icon: Info },
+];
+
+function ThemeToggle() {
+  const { prefs, update } = usePreferences();
+  const order = ['light', 'dark', 'system'];
+  const Icon = prefs.theme === 'light' ? Sun : prefs.theme === 'dark' ? Moon : Monitor;
+  const next = order[(order.indexOf(prefs.theme) + 1) % order.length];
+  return (
+    <button className="btn btn-ghost btn-icon" onClick={() => update({ theme: next })} aria-label={`Theme: ${prefs.theme}. Switch to ${next}.`} title={`Theme: ${prefs.theme} (click for ${next})`}>
+      <Icon />
+    </button>
+  );
+}
+
+function MoreMenu() {
+  const [open, setOpen] = useState(false);
+  const ref = useRef(null);
+  const loc = useLocation();
+  useEffect(() => setOpen(false), [loc.pathname]);
+  useEffect(() => {
+    if (!open) return undefined;
+    const onDown = (e) => !ref.current?.contains(e.target) && setOpen(false);
+    const onKey = (e) => e.key === 'Escape' && setOpen(false);
+    document.addEventListener('mousedown', onDown);
+    document.addEventListener('keydown', onKey);
+    return () => {
+      document.removeEventListener('mousedown', onDown);
+      document.removeEventListener('keydown', onKey);
+    };
+  }, [open]);
+  return (
+    <div className="nav-more" ref={ref}>
+      <button className="btn btn-ghost btn-sm" aria-expanded={open} aria-haspopup="menu" onClick={() => setOpen((o) => !o)}>
+        More <ChevronDown />
+      </button>
+      {open && (
+        <div className="menu" role="menu">
+          <div className="menu-label">Study</div>
+          {NAV.filter((n) => n.secondary).map((n) => (
+            <NavLink key={n.to} to={n.to} role="menuitem" className="more-secondary">
+              <n.icon /> {n.label}
+            </NavLink>
+          ))}
+          {MORE.slice(0, 7).map((n) => (
+            <NavLink key={n.to} to={n.to} role="menuitem">
+              <n.icon /> {n.label}
+            </NavLink>
+          ))}
+          <div className="menu-sep" />
+          {MORE.slice(7).map((n) => (
+            <NavLink key={n.to} to={n.to} role="menuitem">
+              <n.icon /> {n.label}
+            </NavLink>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
+function MobileDrawer({ open, onClose }) {
+  const loc = useLocation();
+  useEffect(() => onClose(), [loc.pathname]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    if (!open) return undefined;
+    const onKey = (e) => e.key === 'Escape' && onClose();
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [open, onClose]);
+  if (!open) return null;
+  return (
+    <>
+      <div className="drawer-backdrop" onClick={onClose} />
+      <nav className="drawer" aria-label="Main navigation">
+        <div className="drawer-header">
+          <Brand />
+          <button className="btn btn-ghost btn-icon" onClick={onClose} aria-label="Close menu" autoFocus>
+            <X />
+          </button>
+        </div>
+        <div className="drawer-body menu" style={{ position: 'static', boxShadow: 'none', border: 0, animation: 'none' }}>
+          <NavLink to="/" end>
+            <Layers /> Home
+          </NavLink>
+          {NAV.map((n) => (
+            <NavLink key={n.to} to={n.to}>
+              <n.icon /> {n.label}
+            </NavLink>
+          ))}
+          <div className="menu-sep" />
+          {MORE.map((n) => (
+            <NavLink key={n.to} to={n.to}>
+              <n.icon /> {n.label}
+            </NavLink>
+          ))}
+        </div>
+      </nav>
+    </>
+  );
+}
+
+function Brand() {
+  return (
+    <Link to="/" className="brand" aria-label="System Design Academy home">
+      <span className="brand-mark" aria-hidden="true">
+        <Network />
+      </span>
+      <span>System Design Academy</span>
+    </Link>
+  );
+}
+
+export function AppShell() {
+  const { openSearch, searchOpen, setSearchOpen, toast } = useUi();
+  const [drawer, setDrawer] = useState(false);
+  const loc = useLocation();
+  const isMac = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigator.platform);
+
+  useEffect(() => {
+    const key = storageRecoveredKey();
+    if (key) toast(`Saved progress was unreadable and has been backed up as "${key}". Starting fresh.`, { duration: 9000 });
+  }, [toast]);
+
+  // Scroll to top on route change unless navigating to a hash.
+  useEffect(() => {
+    if (!loc.hash) window.scrollTo({ top: 0 });
+  }, [loc.pathname]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  return (
+    <>
+      <a className="skip-link" href="#main">
+        Skip to content
+      </a>
+      <header className="topnav">
+        <button className="btn btn-ghost btn-icon mobile-only" onClick={() => setDrawer(true)} aria-label="Open menu">
+          <Menu />
+        </button>
+        <Brand />
+        <nav className="nav-links" aria-label="Main">
+          {NAV.map((n) => (
+            <NavLink key={n.to} to={n.to} className={({ isActive }) => `nav-link${isActive ? ' active' : ''}${n.secondary ? ' secondary' : ''}`} title={n.title}>
+              {n.label}
+            </NavLink>
+          ))}
+        </nav>
+        <span className="nav-spacer" />
+        <button className="search-trigger" onClick={() => openSearch()} aria-label="Search (Ctrl+K)">
+          <Search aria-hidden="true" />
+          <span className="label">Search topics…</span>
+          <span className="kbd">{isMac ? '⌘' : 'Ctrl'} K</span>
+        </button>
+        <div className="nav-actions">
+          <SyncIndicator />
+          <NavLink to="/bookmarks" className="btn btn-ghost btn-icon" aria-label="Bookmarks" title="Bookmarks">
+            <Bookmark />
+          </NavLink>
+          <ThemeToggle />
+          <span className="desktop-only">
+            <MoreMenu />
+          </span>
+        </div>
+      </header>
+      <MobileDrawer open={drawer} onClose={() => setDrawer(false)} />
+      <div id="main">
+        <Suspense fallback={<Loading />}>
+          <Outlet />
+        </Suspense>
+      </div>
+      <footer className="site-footer">
+        <div className="site-footer-inner">
+          <span>
+            Content from{' '}
+            <a href="https://github.com/donnemartin/system-design-primer" target="_blank" rel="noopener noreferrer">
+              The System Design Primer
+            </a>{' '}
+            by Donne Martin and contributors · CC BY 4.0 · Reorganized for learning; not affiliated with or endorsed by the author.
+          </span>
+          <span>
+            <Link to="/about">About</Link> · <Link to="/settings">Settings</Link>
+          </span>
+        </div>
+      </footer>
+      {searchOpen && (
+        <Suspense fallback={null}>
+          <SearchDialog onClose={() => setSearchOpen(false)} />
+        </Suspense>
+      )}
+      <Toasts />
+    </>
+  );
+}

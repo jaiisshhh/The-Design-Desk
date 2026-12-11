@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-ride-hailing",
+  "title": "Design a Ride-Hailing Service (Uber / Lyft)",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["geospatial-indexing", "real-time-communication", "sharding", "distributed-transactions", "event-driven-architecture", "consistency-patterns"],
+  "takeaways": [
+    "Current driver positions are write-heavy soft state: keep them in an in-memory cell index sharded by city, and stream history to a write-optimized store asynchronously.",
+    "Find candidates in the pickup cell and its neighbours, rank by road ETA, and reserve a driver with an atomic compare-and-set so no driver is ever double-booked.",
+    "Model the trip as an explicit state machine; apply transitions conditionally on the expected state and publish events through an outbox.",
+    "Partition by geography: most interactions stay inside one city, which keeps matching, indexes and trip data local."
+  ]
+}

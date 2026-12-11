@@ -1,0 +1,12 @@
+{
+  "id": "ood-x-elevator-system",
+  "title": "Design an Elevator System",
+  "difficulty": "intermediate",
+  "solvingMinutes": 40,
+  "related": [
+    "design-patterns",
+    "ood-call-center",
+    "ood-parking-lot",
+    "concurrency-basics"
+  ]
+}

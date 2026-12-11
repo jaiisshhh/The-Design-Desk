@@ -1,0 +1,257 @@
+import { useEffect, useState } from 'react';
+import { Link, useParams, useSearchParams } from 'react-router';
+import { Boxes, Clock, Download, Eye, EyeOff, TriangleAlert, CircleCheck, FlaskConical, GitBranch } from 'lucide-react';
+import { getItemByRoute, loadItem, neighbours } from '../content/catalog.js';
+import { useProgress } from '../context/ProgressContext.jsx';
+import { useAsync } from '../hooks/useContent.js';
+import { HastRenderer } from '../components/markdown/HastRenderer.jsx';
+import { CodeBlock } from '../components/markdown/CodeBlock.jsx';
+import { LearnLayout } from '../components/learning/LearnLayout.jsx';
+import { useStudyTimer, StudyTimerWidget } from '../components/learning/StudyTimer.jsx';
+import { Breadcrumbs, BookmarkButton, CompleteButton, SourceNote, SupplementaryBanner, PrevNext, ItemLink, NotesPanel } from '../components/learning/LessonParts.jsx';
+import { PrintButton } from '../components/learning/StudyTools.jsx';
+import { DifficultyBadge, Loading, Tabs, SupplementaryBadge, useDocumentTitle } from '../components/common/ui.jsx';
+import NotFound from './NotFound.jsx';
+
+export default function OodProblem() {
+  const { slug } = useParams();
+  const item = getItemByRoute(`/ood/${slug}`);
+  if (!item) return <NotFound what="OOD problem" />;
+  return <OodView key={item.id} item={item} />;
+}
+
+function OodView({ item }) {
+  const { progress, repo } = useProgress();
+  const [params, setParams] = useSearchParams();
+  const practice = params.get('practice') === '1';
+  const { data, loading } = useAsync(() => loadItem(item.id), [item.id]);
+  const timer = useStudyTimer(item.id);
+  const { prev, next } = neighbours(item.id, progress.activePath);
+  useDocumentTitle(item.title);
+  useEffect(() => {
+    repo.recordVisit(item.id);
+  }, [item.id, repo]);
+
+  const rail = (
+    <div className="rail">
+      <StudyTimerWidget timer={timer} totalSeconds={progress.lessons[item.id]?.studySeconds || 0} estimateLabel={`Solve ~${item.solvingMinutes} min · read ${item.readingMinutes} min`} />
+      <div>
+        <div className="rail-label">On this page</div>
+        <ul className="toc-list">
+          {['constraints', 'object-model', 'implementation', 'notes'].map((id) => (
+            <li key={id}>
+              <a href={`#${id}`}>{{ constraints: 'Constraints & assumptions', 'object-model': 'Object model', implementation: 'Implementation', notes: 'Your notes' }[id]}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+      {item.related?.length > 0 && (
+        <div>
+          <div className="rail-label">Related concepts</div>
+          <ul className="plain-list">
+            {item.related.map((r) => (
+              <li key={r}>
+                <ItemLink id={r} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </div>
+  );
+
+  return (
+    <LearnLayout currentId={item.id} rail={rail}>
+      <article className="learn-content">
+        <header className="lesson-header">
+          <Breadcrumbs trail={[{ label: 'Object-oriented design', to: '/ood' }, { label: item.title }]} />
+          <h1>{item.title}</h1>
+          <div className="item-meta">
+            <DifficultyBadge level={item.difficulty} />
+            <span>
+              <Clock className="inline-icon" /> ~{item.solvingMinutes} min to solve · {item.readingMinutes} min to read
+            </span>
+            <span>{item.classCount} classes</span>
+          </div>
+          <div className="lesson-actions">
+            <CompleteButton id={item.id} />
+            <BookmarkButton id={item.id} type="ood" />
+            <button className={`btn btn-sm ${practice ? 'is-active' : ''}`} aria-pressed={practice} onClick={() => setParams(practice ? {} : { practice: '1' }, { replace: true })}>
+              {practice ? <Eye /> : <EyeOff />} {practice ? 'Show solution' : 'Try it first (hide solution)'}
+            </button>
+            {item.notebook?.download && (
+              <a className="btn btn-sm" href={item.notebook.download} download>
+                <Download /> Notebook (.ipynb)
+              </a>
+            )}
+          </div>
+          <SourceNote item={item} />
+          <div className="btn-row" style={{ marginTop: 10 }}>
+            <PrintButton />
+          </div>
+        </header>
+        <SupplementaryBanner item={item} />
+        {loading && <Loading />}
+        {data && (
+          <>
+            {data.attribution?.length > 0 && <HastRenderer nodes={data.attribution} className="prose attribution" />}
+            {data.intro?.length > 0 && <HastRenderer nodes={data.intro} />}
+            <section id="constraints">
+              <HastRenderer nodes={data.constraints} />
+            </section>
+
+            {item.implementation === 'partial' ? (
+              <div className="callout callout-warning" style={{ margin: '18px 0' }}>
+                <TriangleAlert aria-hidden="true" />
+                <span>
+                  <strong>Partial implementation in the original repository.</strong> These methods are stubs (<code>pass</code> or <code># ...</code>):{' '}
+                  {item.stubMethods.map((m) => (
+                    <code key={m} style={{ marginRight: 6 }}>
+                      {m}
+                    </code>
+                  ))}
+                  . They are shown exactly as written — completing them is a good exercise.
+                </span>
+              </div>
+            ) : (
+              <div className="callout callout-success" style={{ margin: '18px 0' }}>
+                <CircleCheck aria-hidden="true" />
+                <span>Every method in the original implementation has a body.</span>
+              </div>
+            )}
+
+            {practice ? (
+              <div className="empty" style={{ margin: '20px 0' }}>
+                <EyeOff aria-hidden="true" />
+                <h3>Solution hidden</h3>
+                <p>Design the classes, responsibilities and relationships yourself, write them in your notes below, then reveal the original object model and code.</p>
+                <button className="btn btn-primary" onClick={() => setParams({}, { replace: true })}>
+                  <Eye /> Reveal solution
+                </button>
+              </div>
+            ) : (
+              <>
+                <ObjectModel files={data.files} />
+                <Implementation files={data.files} />
+                {data.other?.length > 0 && <HastRenderer nodes={data.other} />}
+              </>
+            )}
+            <div className="callout" style={{ marginTop: 18 }}>
+              <FlaskConical aria-hidden="true" />
+              <span>
+                {item.supplementary
+                  ? 'The solution file includes a runnable __main__ block with assertions that exercise the main flows (verified with Python when the content was built).'
+                  : 'The repository does not include tests for this problem.'}
+              </span>
+            </div>
+            <div id="notes" style={{ marginTop: 18 }}>
+              <NotesPanel id={item.id} label="Your design notes" placeholder="Classes, responsibilities, relationships, design principles…" />
+            </div>
+          </>
+        )}
+        <footer className="lesson-footer">
+          <PrevNext prev={prev} next={next} />
+        </footer>
+      </article>
+    </LearnLayout>
+  );
+}
+
+function ObjectModel({ files }) {
+  const classes = files.flatMap((f) => f.classes.map((c) => ({ ...c, file: f.name })));
+  const edges = classes.flatMap((c) => c.bases.filter((b) => b !== 'Enum' && b !== 'ABCMeta').map((b) => ({ from: c.name, to: b })));
+  return (
+    <section id="object-model" className="prose" style={{ marginTop: 8 }}>
+      <h2 style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+        Object model <SupplementaryBadge title="Derived automatically from the class and method declarations in the original Python file. Not written by the original author." />
+      </h2>
+      <p className="muted" style={{ fontSize: 14 }}>
+        Classes and responsibilities extracted from the original code (declarations only).
+      </p>
+      <div className="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Class</th>
+              <th>Inherits</th>
+              <th>Responsibilities (methods)</th>
+              <th>State</th>
+            </tr>
+          </thead>
+          <tbody>
+            {classes.map((c) => (
+              <tr key={c.file + c.name}>
+                <td>
+                  <code>{c.name}</code>
+                  {c.abstract && (
+                    <div className="faint" style={{ fontSize: 12 }}>
+                      abstract
+                    </div>
+                  )}
+                </td>
+                <td>{c.bases.length ? c.bases.map((b) => <code key={b}>{b}</code>) : '—'}</td>
+                <td>
+                  {c.enumMembers.length ? (
+                    <span className="muted">Values: {c.enumMembers.join(', ')}</span>
+                  ) : (
+                    c.methods
+                      .filter((m) => m.name !== '__init__')
+                      .map((m, mi) => (
+                        <code key={`${m.name}-${mi}`} style={{ marginRight: 6, display: 'inline-block', opacity: m.stub ? 0.6 : 1 }} title={m.stub ? 'Stub in the original code' : undefined}>
+                          {m.name}({m.params.join(', ')}){m.stub ? ' *' : ''}
+                        </code>
+                      ))
+                  )}
+                </td>
+                <td style={{ fontSize: 13 }}>{c.attributes.join(', ') || '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {edges.length > 0 && (
+        <>
+          <h3>
+            <GitBranch className="inline-icon" /> Inheritance relationships
+          </h3>
+          <ul>
+            {edges.map((e) => (
+              <li key={e.from + e.to}>
+                <code>{e.from}</code> is a <code>{e.to}</code>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      <p className="faint" style={{ fontSize: 12.5 }}>
+        * stub method (no implementation in the original).
+      </p>
+    </section>
+  );
+}
+
+function Implementation({ files }) {
+  const versions = files.flatMap((f) => [
+    { id: `py:${f.name}`, label: f.name, node: f.code, file: f.path, download: f.download, note: f.matchesNotebook === false ? 'The .py file in the repository' : 'Identical to the notebook cell' },
+    ...(f.notebookCode ? [{ id: `nb:${f.name}`, label: `${f.name} (notebook version)`, node: f.notebookCode, file: `${f.name} — %%writefile cell in the notebook`, note: 'The version written by the notebook cell, which differs from the .py file' }] : []),
+  ]);
+  const [tab, setTab] = useState(versions[0].id);
+  const v = versions.find((x) => x.id === tab) || versions[0];
+  return (
+    <section id="implementation" style={{ marginTop: 24 }}>
+      <h2 style={{ fontSize: 20, marginBottom: 6 }}>
+        <Boxes className="inline-icon" /> Original implementation
+      </h2>
+      {versions.length > 1 && (
+        <p className="muted" style={{ fontSize: 13.5, marginBottom: 8 }}>
+          The notebook and the <code>.py</code> file differ in the repository, so both are shown separately.
+        </p>
+      )}
+      <Tabs tabs={versions.map((x) => ({ id: x.id, label: x.label }))} value={tab} onChange={setTab} label="Code versions" />
+      <p className="faint" style={{ fontSize: 12.5, margin: '8px 0 0' }}>
+        {v.note}
+      </p>
+      <CodeBlock node={v.node} fileName={v.file} download={v.download} defaultExpanded />
+    </section>
+  );
+}

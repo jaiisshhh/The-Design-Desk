@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-hotel-reservation",
+  "title": "Design a Hotel Reservation System",
+  "difficulty": "intermediate",
+  "solvingMinutes": 45,
+  "prerequisites": ["rdbms-acid", "consistency-models", "distributed-transactions", "cache-aside", "sharding", "master-slave-replication"],
+  "takeaways": [
+    "Sell room types, not rooms: keep one inventory counter per hotel, room type and night, with the overbooking limit stored as an explicit sell_limit enforced by a CHECK constraint.",
+    "Prevent double booking with optimistic versions, pessimistic row locks or a conditional UPDATE, and update every night of a stay in one transaction.",
+    "A client-generated reservation id makes retries idempotent; holds with expiry plus conditional status transitions form a saga with the payment provider.",
+    "Search can be served from stale caches and replicas because the booking transaction re-checks; shard by hotel_id so every booking stays a single-shard transaction."
+  ]
+}

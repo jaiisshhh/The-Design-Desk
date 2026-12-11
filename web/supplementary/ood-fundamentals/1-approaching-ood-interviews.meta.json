@@ -1,0 +1,47 @@
+{
+  "id": "ood-approach",
+  "title": "How to Approach an Object-Oriented Design Interview",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "ood-overview"
+  ],
+  "tags": [
+    "interview",
+    "object-oriented-design"
+  ],
+  "takeaways": [
+    "Clarify requirements and write down assumptions before designing any class; explicitly list what is out of scope.",
+    "Nouns suggest classes and verbs suggest methods; give each behaviour to the class that owns the data it needs, and capture the design in a class table of attributes, methods and relationships.",
+    "Walk the core flows in code, then cover edge cases, concurrency and one extensibility change (such as a new vehicle type) to show the design is open for extension."
+  ],
+  "checks": [
+    {
+      "q": "In the parking lot design, which relationship best describes a Level and its ParkingSpots?",
+      "options": [
+        "Inheritance: a ParkingSpot is a Level",
+        "Composition: the Level owns spots that do not exist without it",
+        "Dependency: the Level only receives spots as method parameters",
+        "No relationship is needed"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Compact, large and motorcycle spots differ only in a size value. What is the better model?",
+      "options": [
+        "Three subclasses of ParkingSpot",
+        "One ParkingSpot class with a size attribute (enum)",
+        "A Singleton per spot type",
+        "A Strategy per spot"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "module": "object-oriented-design",
+    "chapter": {
+      "id": "ood-fundamentals",
+      "title": "OOD fundamentals (supplementary)"
+    },
+    "beforeChapter": "ood-problems"
+  }
+}

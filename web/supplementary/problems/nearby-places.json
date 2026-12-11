@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-nearby-places",
+  "title": "Design a Nearby Places Service (Yelp)",
+  "difficulty": "intermediate",
+  "solvingMinutes": 45,
+  "prerequisites": ["geospatial-indexing", "cache-aside", "master-slave-replication", "sharding", "scatter-gather", "back-of-the-envelope"],
+  "takeaways": [
+    "Proximity search needs a spatial index: geohash prefixes (always query the cell and its 8 neighbours) or a quadtree that adapts cell size to density.",
+    "Fetch candidates by cell, then filter and rank by exact haversine distance; choose cell sizes using the radius and the latitude.",
+    "Estimate the index size: 200 million places fit in ~5-6 GB, so replicate the whole index for read throughput instead of sharding it.",
+    "If you must shard, shard by geography, not by place id, and keep the index eventually consistent with the database via change events."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-leaderboard-top-k",
+  "title": "Design a Real-Time Leaderboard and Top-K Service",
+  "difficulty": "intermediate",
+  "solvingMinutes": 45,
+  "prerequisites": ["key-value-store", "cache-fundamentals", "probabilistic-data-structures", "batch-stream-processing", "scatter-gather", "sharding"],
+  "takeaways": [
+    "Redis sorted sets give O(log n) score updates, ranks and range reads; encode tie-breaks in the score and use ZADD GT so out-of-order updates cannot lower a score.",
+    "Keep a durable source of truth for scores and treat sorted sets as rebuildable derived data; use a new key per period instead of resetting boards.",
+    "A count-min sketch plus a small candidate set finds heavy hitters in fixed memory; per-minute buckets make sliding windows possible because sketches add and subtract.",
+    "Hot boards scale with replicas and short response caches; skewed event streams need two-stage (pre-aggregate, then keyed) aggregation."
+  ]
+}

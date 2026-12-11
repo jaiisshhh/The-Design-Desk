@@ -1,0 +1,15 @@
+# Cloudflare Pages project: static site (dist/) + Functions (functions/) + D1 database.
+name = "system-design-academy"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "dist"
+
+[vars]
+# Set to "false" after your group has registered to close sign-ups.
+ALLOW_SIGNUP = "true"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sda-sync"
+# Created with `npx wrangler d1 create sda-sync`.
+database_id = "c2d93663-6bc5-4a6f-bb71-6038253e039d"
+migrations_dir = "migrations"

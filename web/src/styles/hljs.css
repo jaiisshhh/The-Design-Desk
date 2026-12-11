@@ -1,0 +1,92 @@
+/* Syntax highlighting (highlight.js classes produced at build time by lowlight). */
+.hljs-comment,
+.hljs-quote {
+  color: #6a737d;
+  font-style: italic;
+}
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-literal,
+.hljs-type,
+.hljs-meta .hljs-keyword {
+  color: #c2185b;
+}
+.hljs-title,
+.hljs-title.function_,
+.hljs-section {
+  color: #6f42c1;
+}
+.hljs-title.class_,
+.hljs-built_in {
+  color: #b35900;
+}
+.hljs-string,
+.hljs-regexp,
+.hljs-addition,
+.hljs-attribute {
+  color: #22863a;
+}
+.hljs-number,
+.hljs-symbol,
+.hljs-bullet {
+  color: #005cc5;
+}
+.hljs-params {
+  color: var(--text-2);
+}
+.hljs-attr,
+.hljs-variable,
+.hljs-template-variable,
+.hljs-property {
+  color: #0b6e8a;
+}
+.hljs-meta {
+  color: #8a6d00;
+}
+.hljs-deletion {
+  color: #b31d28;
+}
+.hljs-emphasis {
+  font-style: italic;
+}
+.hljs-strong {
+  font-weight: 700;
+}
+[data-theme='dark'] .hljs-comment,
+[data-theme='dark'] .hljs-quote {
+  color: #7f8794;
+}
+[data-theme='dark'] .hljs-keyword,
+[data-theme='dark'] .hljs-selector-tag,
+[data-theme='dark'] .hljs-literal,
+[data-theme='dark'] .hljs-type {
+  color: #ff7ab2;
+}
+[data-theme='dark'] .hljs-title,
+[data-theme='dark'] .hljs-title.function_,
+[data-theme='dark'] .hljs-section {
+  color: #c4a4ff;
+}
+[data-theme='dark'] .hljs-title.class_,
+[data-theme='dark'] .hljs-built_in {
+  color: #ffb86b;
+}
+[data-theme='dark'] .hljs-string,
+[data-theme='dark'] .hljs-regexp,
+[data-theme='dark'] .hljs-addition,
+[data-theme='dark'] .hljs-attribute {
+  color: #8bdb8b;
+}
+[data-theme='dark'] .hljs-number,
+[data-theme='dark'] .hljs-symbol,
+[data-theme='dark'] .hljs-bullet {
+  color: #79c0ff;
+}
+[data-theme='dark'] .hljs-attr,
+[data-theme='dark'] .hljs-variable,
+[data-theme='dark'] .hljs-property {
+  color: #6fd3e8;
+}
+[data-theme='dark'] .hljs-meta {
+  color: #e3c86b;
+}

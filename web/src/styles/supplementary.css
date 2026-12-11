@@ -1,0 +1,99 @@
+/* Supplementary (non-primer) content markers */
+.supp-banner {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 12px 16px;
+  margin: 0 0 22px;
+  border: 1px solid color-mix(in srgb, var(--info) 35%, var(--border));
+  border-left: 4px solid var(--info);
+  border-radius: var(--radius);
+  background: var(--info-soft);
+  font-size: 14px;
+  color: var(--text-2);
+  line-height: 1.55;
+}
+.supp-banner > svg {
+  width: 18px;
+  height: 18px;
+  color: var(--info);
+  flex: none;
+  margin-top: 2px;
+}
+.supplementary-content {
+  border-left: 3px solid color-mix(in srgb, var(--info) 30%, transparent);
+  padding-left: 20px;
+  margin-left: -23px;
+}
+@media (max-width: 900px) {
+  .supplementary-content {
+    margin-left: 0;
+    padding-left: 12px;
+  }
+}
+.supp-mark {
+  width: 12px;
+  height: 12px;
+  color: var(--info);
+  margin-left: 5px;
+  vertical-align: -1px;
+  flex: none;
+}
+.legend-supp {
+  width: 14px;
+  height: 10px;
+  border-radius: 3px;
+  border: 1.5px dashed var(--info);
+  background: var(--info-soft);
+  display: inline-block;
+}
+.rm-node.supp {
+  background: color-mix(in srgb, var(--info-soft) 60%, var(--surface));
+  border-top-style: dashed;
+  border-right-style: dashed;
+  border-bottom-style: dashed;
+  border-color: color-mix(in srgb, var(--info) 40%, var(--border));
+}
+.rm-node.supp.completed {
+  background: color-mix(in srgb, var(--success-soft) 70%, var(--surface));
+}
+
+/* Rate limiter simulator */
+.rl-grid {
+  display: grid;
+  gap: 10px;
+}
+.rl-row {
+  padding: 12px 14px;
+  display: grid;
+  gap: 8px;
+}
+.rl-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+.rl-strip {
+  display: flex;
+  gap: 2px;
+  flex-wrap: wrap;
+  min-height: 10px;
+}
+.rl-dot {
+  width: 8px;
+  height: 10px;
+  border-radius: 2px;
+  display: inline-block;
+  background: var(--surface-3);
+}
+.rl-dot.y {
+  background: var(--success);
+}
+.rl-dot.q {
+  background: var(--warning);
+}
+.rl-dot.n {
+  background: var(--danger);
+}

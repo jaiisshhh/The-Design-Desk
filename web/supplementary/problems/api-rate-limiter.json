@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-api-rate-limiter",
+  "title": "Design an API Rate Limiter",
+  "difficulty": "intermediate",
+  "solvingMinutes": 45,
+  "prerequisites": ["rate-limiting", "key-value-store", "api-design-practices", "resilience-patterns", "multi-region-dr", "back-pressure"],
+  "takeaways": [
+    "Treat limits as versioned data: rules matched by plan and endpoint, pushed to gateways, testable in shadow mode and quick to roll back.",
+    "Evaluate all of a request's limits in one atomic Redis Lua script (or INCR with a TTL for simple windows), with hash-tagged keys in one slot and the Redis server clock.",
+    "Decide failure behaviour per rule: fail open to a local approximate bucket for normal traffic, fail closed for sensitive endpoints, and alert on fallback usage.",
+    "Across regions, enforce per-second limits locally and sync daily quotas asynchronously; hot keys are handled with token leasing and a local negative cache."
+  ]
+}

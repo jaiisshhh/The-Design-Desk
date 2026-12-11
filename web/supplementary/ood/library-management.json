@@ -1,0 +1,12 @@
+{
+  "id": "ood-x-library-management",
+  "title": "Design a Library Management System",
+  "difficulty": "intermediate",
+  "solvingMinutes": 40,
+  "related": [
+    "design-patterns",
+    "oo-principles",
+    "ood-parking-lot",
+    "concurrency-basics"
+  ]
+}

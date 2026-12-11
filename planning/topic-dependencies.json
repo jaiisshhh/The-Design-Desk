@@ -1,0 +1,3247 @@
+{
+  "generatedAt": "2026-12-11T14:25:55.196Z",
+  "note": "Generated from web/curriculum/curriculum.mjs. \"prerequisites\" are mandatory; \"related\" and \"recommendedNext\" are recommended.",
+  "topics": [
+    {
+      "id": "welcome",
+      "title": "Welcome to the System Design Primer",
+      "type": "lesson",
+      "module": "getting-started",
+      "chapter": "orientation",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "topic-index"
+      ]
+    },
+    {
+      "id": "topic-index",
+      "title": "Index of System Design Topics",
+      "type": "lesson",
+      "module": "getting-started",
+      "chapter": "orientation",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "study-guide"
+      ]
+    },
+    {
+      "id": "study-guide",
+      "title": "Study Guide",
+      "type": "lesson",
+      "module": "getting-started",
+      "chapter": "orientation",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "interview-approach"
+      ]
+    },
+    {
+      "id": "start-here",
+      "title": "System Design Topics: Start Here",
+      "type": "lesson",
+      "module": "getting-started",
+      "chapter": "orientation",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "performance-vs-scalability",
+        "communication-osi",
+        "rdbms-acid"
+      ]
+    },
+    {
+      "id": "performance-vs-scalability",
+      "title": "Performance vs Scalability",
+      "type": "lesson",
+      "module": "core-tradeoffs",
+      "chapter": "performance-scalability",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "start-here"
+      ],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "latency-vs-throughput"
+      ]
+    },
+    {
+      "id": "latency-vs-throughput",
+      "title": "Latency vs Throughput",
+      "type": "lesson",
+      "module": "core-tradeoffs",
+      "chapter": "performance-scalability",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "performance-vs-scalability"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "cap-theorem"
+      ]
+    },
+    {
+      "id": "cap-theorem",
+      "title": "Availability vs Consistency: the CAP Theorem",
+      "type": "lesson",
+      "module": "core-tradeoffs",
+      "chapter": "availability-consistency",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "latency-vs-throughput"
+      ],
+      "recommendedPriorKnowledge": [
+        "performance-vs-scalability"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "consistency-patterns",
+        "availability-patterns",
+        "consensus-quorums",
+        "sd-x-distributed-key-value-store"
+      ]
+    },
+    {
+      "id": "consistency-patterns",
+      "title": "Consistency Patterns",
+      "type": "lesson",
+      "module": "core-tradeoffs",
+      "chapter": "availability-consistency",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "cap-theorem"
+      ],
+      "recommendedPriorKnowledge": [
+        "latency-vs-throughput"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "nosql-basics",
+        "consensus-quorums",
+        "consistency-models",
+        "sd-x-ride-hailing"
+      ]
+    },
+    {
+      "id": "availability-patterns",
+      "title": "Availability Patterns: Fail-over and Replication",
+      "type": "lesson",
+      "module": "core-tradeoffs",
+      "chapter": "availability-consistency",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "cap-theorem"
+      ],
+      "recommendedPriorKnowledge": [
+        "latency-vs-throughput"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "availability-in-numbers",
+        "load-balancer",
+        "master-slave-replication",
+        "resilience-patterns",
+        "multi-region-dr",
+        "paper-gfs"
+      ]
+    },
+    {
+      "id": "availability-in-numbers",
+      "title": "Availability in Numbers",
+      "type": "lesson",
+      "module": "core-tradeoffs",
+      "chapter": "availability-consistency",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "availability-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "cap-theorem"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "observability"
+      ]
+    },
+    {
+      "id": "communication-osi",
+      "title": "Communication and the OSI Model",
+      "type": "lesson",
+      "module": "networking",
+      "chapter": "protocols",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "start-here"
+      ],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "http",
+        "tcp",
+        "dns"
+      ]
+    },
+    {
+      "id": "http",
+      "title": "Hypertext Transfer Protocol (HTTP)",
+      "type": "lesson",
+      "module": "networking",
+      "chapter": "protocols",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "communication-osi"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "url-to-page",
+        "lb-layer-4-7",
+        "rpc",
+        "rest",
+        "real-time-communication",
+        "security",
+        "authentication-authorization",
+        "rate-limiting"
+      ]
+    },
+    {
+      "id": "tcp",
+      "title": "Transmission Control Protocol (TCP)",
+      "type": "lesson",
+      "module": "networking",
+      "chapter": "protocols",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "communication-osi"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "udp",
+        "url-to-page",
+        "lb-layer-4-7",
+        "rpc",
+        "real-time-communication"
+      ]
+    },
+    {
+      "id": "udp",
+      "title": "User Datagram Protocol (UDP)",
+      "type": "lesson",
+      "module": "networking",
+      "chapter": "protocols",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "tcp"
+      ],
+      "recommendedPriorKnowledge": [
+        "communication-osi"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "dns"
+      ]
+    },
+    {
+      "id": "dns",
+      "title": "Domain Name System (DNS)",
+      "type": "lesson",
+      "module": "networking",
+      "chapter": "request-routing",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "communication-osi"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "cdn",
+        "url-to-page",
+        "load-balancer",
+        "multi-region-dr",
+        "sd-scaling-aws"
+      ]
+    },
+    {
+      "id": "cdn",
+      "title": "Content Delivery Networks (CDNs)",
+      "type": "lesson",
+      "module": "networking",
+      "chapter": "request-routing",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "dns"
+      ],
+      "recommendedPriorKnowledge": [
+        "communication-osi"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "url-to-page",
+        "object-storage",
+        "cache-locations",
+        "sd-scaling-aws",
+        "sd-x-video-streaming"
+      ]
+    },
+    {
+      "id": "url-to-page",
+      "title": "What Happens When You Type a URL",
+      "type": "lesson",
+      "module": "networking",
+      "chapter": "request-routing",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "dns",
+        "tcp",
+        "http",
+        "cdn"
+      ],
+      "recommendedPriorKnowledge": [
+        "communication-osi"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "load-balancer"
+      ]
+    },
+    {
+      "id": "load-balancer",
+      "title": "Load Balancers",
+      "type": "lesson",
+      "module": "web-tier",
+      "chapter": "load-balancing",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "dns",
+        "availability-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "communication-osi",
+        "cap-theorem"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lb-layer-4-7",
+        "horizontal-scaling",
+        "reverse-proxy",
+        "real-time-communication",
+        "rate-limiting",
+        "sd-scaling-aws"
+      ]
+    },
+    {
+      "id": "lb-layer-4-7",
+      "title": "Layer 4 vs Layer 7 Load Balancing",
+      "type": "lesson",
+      "module": "web-tier",
+      "chapter": "load-balancing",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "load-balancer",
+        "tcp",
+        "http"
+      ],
+      "recommendedPriorKnowledge": [
+        "dns",
+        "availability-patterns",
+        "communication-osi"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "horizontal-scaling"
+      ]
+    },
+    {
+      "id": "horizontal-scaling",
+      "title": "Horizontal Scaling",
+      "type": "lesson",
+      "module": "web-tier",
+      "chapter": "load-balancing",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "load-balancer"
+      ],
+      "recommendedPriorKnowledge": [
+        "dns",
+        "availability-patterns"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "containers-orchestration",
+        "sd-scaling-aws",
+        "paper-mapreduce"
+      ]
+    },
+    {
+      "id": "reverse-proxy",
+      "title": "Reverse Proxy (Web Server)",
+      "type": "lesson",
+      "module": "web-tier",
+      "chapter": "proxies-application",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "load-balancer"
+      ],
+      "recommendedPriorKnowledge": [
+        "dns",
+        "availability-patterns"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "application-layer",
+        "cache-locations"
+      ]
+    },
+    {
+      "id": "application-layer",
+      "title": "The Application Layer",
+      "type": "lesson",
+      "module": "web-tier",
+      "chapter": "proxies-application",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "reverse-proxy"
+      ],
+      "recommendedPriorKnowledge": [
+        "load-balancer"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "microservices",
+        "asynchronism-overview"
+      ]
+    },
+    {
+      "id": "microservices",
+      "title": "Microservices and Service Discovery",
+      "type": "lesson",
+      "module": "web-tier",
+      "chapter": "proxies-application",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "application-layer"
+      ],
+      "recommendedPriorKnowledge": [
+        "reverse-proxy"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "scatter-gather",
+        "containers-orchestration"
+      ]
+    },
+    {
+      "id": "rdbms-acid",
+      "title": "Relational Databases and ACID",
+      "type": "lesson",
+      "module": "relational-databases",
+      "chapter": "rdbms-replication",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "start-here"
+      ],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "master-slave-replication",
+        "federation",
+        "sql-tuning",
+        "nosql-basics",
+        "storage-engines",
+        "object-storage",
+        "cache-fundamentals",
+        "distributed-transactions",
+        "sd-pastebin",
+        "sd-mint",
+        "sd-sales-rank",
+        "sd-x-hotel-reservation",
+        "sd-x-file-sync",
+        "sd-x-ticket-booking",
+        "sd-x-payment-system"
+      ]
+    },
+    {
+      "id": "master-slave-replication",
+      "title": "Master-Slave Replication",
+      "type": "lesson",
+      "module": "relational-databases",
+      "chapter": "rdbms-replication",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "rdbms-acid",
+        "availability-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here",
+        "cap-theorem"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "master-master-replication",
+        "consensus-quorums",
+        "sd-scaling-aws",
+        "sd-twitter",
+        "sd-x-hotel-reservation",
+        "sd-x-nearby-places",
+        "sd-x-payment-system",
+        "paper-gfs"
+      ]
+    },
+    {
+      "id": "master-master-replication",
+      "title": "Master-Master Replication",
+      "type": "lesson",
+      "module": "relational-databases",
+      "chapter": "rdbms-replication",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "master-slave-replication"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid",
+        "availability-patterns"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "replication-tradeoffs",
+        "conflict-resolution"
+      ]
+    },
+    {
+      "id": "replication-tradeoffs",
+      "title": "Replication Trade-offs",
+      "type": "lesson",
+      "module": "relational-databases",
+      "chapter": "rdbms-replication",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "master-master-replication"
+      ],
+      "recommendedPriorKnowledge": [
+        "master-slave-replication"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "multi-region-dr"
+      ]
+    },
+    {
+      "id": "federation",
+      "title": "Federation",
+      "type": "lesson",
+      "module": "relational-databases",
+      "chapter": "scaling-sql",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "rdbms-acid"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sharding",
+        "denormalization"
+      ]
+    },
+    {
+      "id": "sharding",
+      "title": "Sharding",
+      "type": "lesson",
+      "module": "relational-databases",
+      "chapter": "scaling-sql",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "federation"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "consistent-hashing",
+        "unique-id-generation",
+        "scatter-gather",
+        "sql-or-nosql",
+        "geospatial-indexing",
+        "sd-query-cache",
+        "sd-social-graph",
+        "sd-web-crawler",
+        "sd-twitter",
+        "sd-x-hotel-reservation",
+        "sd-x-nearby-places",
+        "sd-x-leaderboard-top-k",
+        "sd-x-typeahead-autocomplete",
+        "sd-x-chat-system",
+        "sd-x-job-scheduler",
+        "sd-x-distributed-message-queue",
+        "sd-x-file-sync",
+        "sd-x-metrics-monitoring",
+        "sd-x-ticket-booking",
+        "sd-x-ride-hailing",
+        "paper-bigtable"
+      ]
+    },
+    {
+      "id": "consistent-hashing",
+      "title": "Consistent Hashing",
+      "type": "lesson",
+      "module": "relational-databases",
+      "chapter": "scaling-sql",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "sharding"
+      ],
+      "recommendedPriorKnowledge": [
+        "federation"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-x-chat-system",
+        "sd-x-collaborative-editor",
+        "sd-x-distributed-key-value-store",
+        "paper-dynamo",
+        "paper-cassandra"
+      ]
+    },
+    {
+      "id": "unique-id-generation",
+      "title": "Unique ID Generation",
+      "type": "lesson",
+      "module": "relational-databases",
+      "chapter": "scaling-sql",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "sharding"
+      ],
+      "recommendedPriorKnowledge": [
+        "federation"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-x-chat-system"
+      ]
+    },
+    {
+      "id": "scatter-gather",
+      "title": "Scatter-Gather",
+      "type": "lesson",
+      "module": "relational-databases",
+      "chapter": "scaling-sql",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "sharding",
+        "microservices"
+      ],
+      "recommendedPriorKnowledge": [
+        "federation",
+        "application-layer"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-x-nearby-places",
+        "sd-x-leaderboard-top-k",
+        "sd-x-metrics-monitoring"
+      ]
+    },
+    {
+      "id": "denormalization",
+      "title": "Denormalization",
+      "type": "lesson",
+      "module": "relational-databases",
+      "chapter": "scaling-sql",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "federation"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sql-tuning"
+      ]
+    },
+    {
+      "id": "sql-tuning",
+      "title": "SQL Tuning",
+      "type": "lesson",
+      "module": "relational-databases",
+      "chapter": "scaling-sql",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "rdbms-acid"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "nosql-basics"
+      ]
+    },
+    {
+      "id": "nosql-basics",
+      "title": "NoSQL and BASE",
+      "type": "lesson",
+      "module": "nosql",
+      "chapter": "nosql-families",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "rdbms-acid",
+        "consistency-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here",
+        "cap-theorem"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "key-value-store",
+        "graph-database",
+        "sql-or-nosql",
+        "sd-web-crawler"
+      ]
+    },
+    {
+      "id": "key-value-store",
+      "title": "Key-Value Stores",
+      "type": "lesson",
+      "module": "nosql",
+      "chapter": "nosql-families",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "nosql-basics"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid",
+        "consistency-patterns"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "document-store",
+        "wide-column-store",
+        "storage-engines",
+        "probabilistic-data-structures",
+        "sd-pastebin",
+        "sd-query-cache",
+        "sd-x-leaderboard-top-k",
+        "sd-x-api-rate-limiter",
+        "sd-x-distributed-key-value-store"
+      ]
+    },
+    {
+      "id": "document-store",
+      "title": "Document Stores",
+      "type": "lesson",
+      "module": "nosql",
+      "chapter": "nosql-families",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "key-value-store"
+      ],
+      "recommendedPriorKnowledge": [
+        "nosql-basics"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "wide-column-store"
+      ]
+    },
+    {
+      "id": "wide-column-store",
+      "title": "Wide Column Stores",
+      "type": "lesson",
+      "module": "nosql",
+      "chapter": "nosql-families",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "key-value-store"
+      ],
+      "recommendedPriorKnowledge": [
+        "nosql-basics"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "storage-engines",
+        "sd-x-chat-system",
+        "sd-x-collaborative-editor",
+        "paper-bigtable",
+        "paper-cassandra"
+      ]
+    },
+    {
+      "id": "graph-database",
+      "title": "Graph Databases",
+      "type": "lesson",
+      "module": "nosql",
+      "chapter": "nosql-families",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "nosql-basics"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid",
+        "consistency-patterns"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-social-graph"
+      ]
+    },
+    {
+      "id": "sql-or-nosql",
+      "title": "SQL or NoSQL",
+      "type": "lesson",
+      "module": "nosql",
+      "chapter": "choosing-datastore",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "nosql-basics",
+        "sharding"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid",
+        "consistency-patterns",
+        "federation"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-twitter",
+        "sd-mint",
+        "sd-sales-rank",
+        "real-world-architectures"
+      ]
+    },
+    {
+      "id": "storage-engines",
+      "title": "Storage Engines and Indexes: B-Trees, LSM-Trees and Inverted Indexes",
+      "type": "lesson",
+      "module": "nosql",
+      "chapter": "storage-internals",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "rdbms-acid",
+        "key-value-store",
+        "wide-column-store"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here",
+        "nosql-basics"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "geospatial-indexing",
+        "probabilistic-data-structures",
+        "sd-x-distributed-key-value-store",
+        "sd-x-metrics-monitoring",
+        "paper-bigtable",
+        "paper-cassandra"
+      ]
+    },
+    {
+      "id": "object-storage",
+      "title": "Blob and Object Storage",
+      "type": "lesson",
+      "module": "nosql",
+      "chapter": "storage-internals",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "rdbms-acid",
+        "cdn"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here",
+        "dns"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-x-collaborative-editor",
+        "sd-x-file-sync",
+        "sd-x-metrics-monitoring",
+        "sd-x-video-streaming",
+        "paper-gfs",
+        "paper-mapreduce"
+      ]
+    },
+    {
+      "id": "geospatial-indexing",
+      "title": "Geospatial Indexing: Geohash, Quadtrees and Friends",
+      "type": "lesson",
+      "module": "nosql",
+      "chapter": "storage-internals",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "sharding",
+        "storage-engines"
+      ],
+      "recommendedPriorKnowledge": [
+        "federation",
+        "rdbms-acid",
+        "key-value-store",
+        "wide-column-store"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-x-nearby-places",
+        "sd-x-ride-hailing"
+      ]
+    },
+    {
+      "id": "probabilistic-data-structures",
+      "title": "Probabilistic Data Structures: Bloom Filters, HyperLogLog and Count-Min Sketch",
+      "type": "lesson",
+      "module": "nosql",
+      "chapter": "storage-internals",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "key-value-store",
+        "storage-engines"
+      ],
+      "recommendedPriorKnowledge": [
+        "nosql-basics",
+        "rdbms-acid",
+        "wide-column-store"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-x-leaderboard-top-k",
+        "sd-x-typeahead-autocomplete",
+        "sd-x-file-sync"
+      ]
+    },
+    {
+      "id": "cache-fundamentals",
+      "title": "Cache Fundamentals",
+      "type": "lesson",
+      "module": "caching",
+      "chapter": "where-what",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "rdbms-acid"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "cache-locations",
+        "sd-scaling-aws",
+        "sd-pastebin",
+        "sd-social-graph",
+        "sd-web-crawler",
+        "sd-twitter",
+        "sd-mint",
+        "sd-sales-rank",
+        "sd-x-leaderboard-top-k"
+      ]
+    },
+    {
+      "id": "cache-locations",
+      "title": "Where to Cache: Client, CDN, Web Server, Database, Application",
+      "type": "lesson",
+      "module": "caching",
+      "chapter": "where-what",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "cache-fundamentals",
+        "cdn",
+        "reverse-proxy"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid",
+        "dns",
+        "load-balancer"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "cache-what-to-cache",
+        "sd-query-cache",
+        "sd-x-typeahead-autocomplete"
+      ]
+    },
+    {
+      "id": "cache-what-to-cache",
+      "title": "What to Cache: Query-level vs Object-level",
+      "type": "lesson",
+      "module": "caching",
+      "chapter": "where-what",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "cache-locations"
+      ],
+      "recommendedPriorKnowledge": [
+        "cache-fundamentals",
+        "cdn",
+        "reverse-proxy"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "cache-aside"
+      ]
+    },
+    {
+      "id": "cache-aside",
+      "title": "Cache-Aside",
+      "type": "lesson",
+      "module": "caching",
+      "chapter": "update-strategies",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "cache-what-to-cache"
+      ],
+      "recommendedPriorKnowledge": [
+        "cache-locations"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "write-through",
+        "refresh-ahead",
+        "cache-eviction-failures",
+        "sd-query-cache",
+        "sd-x-hotel-reservation",
+        "sd-x-nearby-places",
+        "sd-x-notification-system",
+        "sd-x-ticket-booking",
+        "sd-x-video-streaming"
+      ]
+    },
+    {
+      "id": "write-through",
+      "title": "Write-Through",
+      "type": "lesson",
+      "module": "caching",
+      "chapter": "update-strategies",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "cache-aside"
+      ],
+      "recommendedPriorKnowledge": [
+        "cache-what-to-cache"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "write-behind"
+      ]
+    },
+    {
+      "id": "write-behind",
+      "title": "Write-Behind (Write-Back)",
+      "type": "lesson",
+      "module": "caching",
+      "chapter": "update-strategies",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "write-through"
+      ],
+      "recommendedPriorKnowledge": [
+        "cache-aside"
+      ],
+      "related": [
+        "message-task-queues"
+      ],
+      "recommendedNext": [
+        "refresh-ahead"
+      ]
+    },
+    {
+      "id": "refresh-ahead",
+      "title": "Refresh-Ahead",
+      "type": "lesson",
+      "module": "caching",
+      "chapter": "update-strategies",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "cache-aside"
+      ],
+      "recommendedPriorKnowledge": [
+        "cache-what-to-cache"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "cache-eviction-failures"
+      ]
+    },
+    {
+      "id": "cache-eviction-failures",
+      "title": "Cache Eviction, Stampedes and Hot Keys",
+      "type": "lesson",
+      "module": "caching",
+      "chapter": "update-strategies",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "cache-aside",
+        "refresh-ahead"
+      ],
+      "recommendedPriorKnowledge": [
+        "cache-what-to-cache"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "asynchronism-overview"
+      ]
+    },
+    {
+      "id": "asynchronism-overview",
+      "title": "Asynchronism Overview",
+      "type": "lesson",
+      "module": "asynchronism",
+      "chapter": "async-workflows",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "application-layer"
+      ],
+      "recommendedPriorKnowledge": [
+        "reverse-proxy"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "message-task-queues",
+        "sd-scaling-aws",
+        "sd-twitter",
+        "sd-sales-rank",
+        "real-world-architectures"
+      ]
+    },
+    {
+      "id": "message-task-queues",
+      "title": "Message Queues and Task Queues",
+      "type": "lesson",
+      "module": "asynchronism",
+      "chapter": "async-workflows",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "asynchronism-overview"
+      ],
+      "recommendedPriorKnowledge": [
+        "application-layer"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "back-pressure",
+        "event-driven-architecture",
+        "batch-stream-processing",
+        "distributed-transactions",
+        "sd-web-crawler",
+        "sd-mint",
+        "sd-x-notification-system",
+        "sd-x-chat-system",
+        "sd-x-job-scheduler",
+        "sd-x-distributed-message-queue",
+        "sd-x-metrics-monitoring",
+        "sd-x-video-streaming",
+        "paper-kafka"
+      ]
+    },
+    {
+      "id": "back-pressure",
+      "title": "Back Pressure",
+      "type": "lesson",
+      "module": "asynchronism",
+      "chapter": "async-workflows",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "message-task-queues"
+      ],
+      "recommendedPriorKnowledge": [
+        "asynchronism-overview"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "rate-limiting",
+        "resilience-patterns",
+        "sd-x-api-rate-limiter",
+        "sd-x-job-scheduler",
+        "sd-x-distributed-message-queue",
+        "paper-kafka"
+      ]
+    },
+    {
+      "id": "event-driven-architecture",
+      "title": "Event-Driven Architecture: Pub/Sub, Logs, Event Sourcing and CQRS",
+      "type": "lesson",
+      "module": "asynchronism",
+      "chapter": "events-and-processing",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "message-task-queues"
+      ],
+      "recommendedPriorKnowledge": [
+        "asynchronism-overview"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "batch-stream-processing",
+        "sd-x-distributed-message-queue",
+        "sd-x-payment-system",
+        "sd-x-ride-hailing",
+        "paper-kafka"
+      ]
+    },
+    {
+      "id": "batch-stream-processing",
+      "title": "Batch and Stream Processing",
+      "type": "lesson",
+      "module": "asynchronism",
+      "chapter": "events-and-processing",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "message-task-queues",
+        "event-driven-architecture"
+      ],
+      "recommendedPriorKnowledge": [
+        "asynchronism-overview"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-x-leaderboard-top-k",
+        "sd-x-typeahead-autocomplete",
+        "sd-x-video-streaming",
+        "paper-mapreduce"
+      ]
+    },
+    {
+      "id": "consensus-quorums",
+      "title": "Quorums, Leader Election and Consensus",
+      "type": "lesson",
+      "module": "distributed-systems",
+      "chapter": "agreement",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "master-slave-replication",
+        "cap-theorem",
+        "consistency-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid",
+        "availability-patterns",
+        "latency-vs-throughput"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "consistency-models",
+        "sd-x-collaborative-editor",
+        "sd-x-job-scheduler",
+        "sd-x-distributed-key-value-store",
+        "sd-x-distributed-message-queue",
+        "paper-dynamo",
+        "paper-spanner"
+      ]
+    },
+    {
+      "id": "consistency-models",
+      "title": "Consistency Models and PACELC",
+      "type": "lesson",
+      "module": "distributed-systems",
+      "chapter": "agreement",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "consistency-patterns",
+        "consensus-quorums"
+      ],
+      "recommendedPriorKnowledge": [
+        "cap-theorem",
+        "master-slave-replication"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "conflict-resolution",
+        "sd-x-hotel-reservation",
+        "sd-x-ticket-booking",
+        "paper-spanner"
+      ]
+    },
+    {
+      "id": "distributed-transactions",
+      "title": "Distributed Transactions, Sagas and Idempotency",
+      "type": "lesson",
+      "module": "distributed-systems",
+      "chapter": "correctness",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "rdbms-acid",
+        "message-task-queues"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here",
+        "asynchronism-overview"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-x-hotel-reservation",
+        "sd-x-notification-system",
+        "sd-x-job-scheduler",
+        "sd-x-distributed-message-queue",
+        "sd-x-ticket-booking",
+        "sd-x-payment-system",
+        "sd-x-ride-hailing",
+        "paper-spanner"
+      ]
+    },
+    {
+      "id": "conflict-resolution",
+      "title": "Conflict Resolution: Clocks, Versions and CRDTs",
+      "type": "lesson",
+      "module": "distributed-systems",
+      "chapter": "correctness",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "master-master-replication",
+        "consistency-models"
+      ],
+      "recommendedPriorKnowledge": [
+        "master-slave-replication",
+        "consistency-patterns",
+        "consensus-quorums"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-x-collaborative-editor",
+        "sd-x-distributed-key-value-store",
+        "sd-x-file-sync",
+        "paper-dynamo"
+      ]
+    },
+    {
+      "id": "rpc",
+      "title": "Remote Procedure Call (RPC)",
+      "type": "lesson",
+      "module": "apis-security",
+      "chapter": "api-styles",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "http",
+        "tcp"
+      ],
+      "recommendedPriorKnowledge": [
+        "communication-osi"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "rpc-vs-rest"
+      ]
+    },
+    {
+      "id": "rest",
+      "title": "Representational State Transfer (REST)",
+      "type": "lesson",
+      "module": "apis-security",
+      "chapter": "api-styles",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "http"
+      ],
+      "recommendedPriorKnowledge": [
+        "communication-osi"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "rpc-vs-rest",
+        "api-design-practices",
+        "sd-pastebin"
+      ]
+    },
+    {
+      "id": "rpc-vs-rest",
+      "title": "RPC vs REST: Calls Compared",
+      "type": "lesson",
+      "module": "apis-security",
+      "chapter": "api-styles",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "rpc",
+        "rest"
+      ],
+      "recommendedPriorKnowledge": [
+        "http",
+        "tcp"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "api-design-practices"
+      ]
+    },
+    {
+      "id": "api-design-practices",
+      "title": "API Design in Practice: Pagination, Versioning, gRPC and GraphQL",
+      "type": "lesson",
+      "module": "apis-security",
+      "chapter": "api-styles",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "rest",
+        "rpc-vs-rest"
+      ],
+      "recommendedPriorKnowledge": [
+        "http",
+        "rpc"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-x-api-rate-limiter"
+      ]
+    },
+    {
+      "id": "real-time-communication",
+      "title": "Real-Time Communication: Polling, Long Polling, WebSockets and SSE",
+      "type": "lesson",
+      "module": "apis-security",
+      "chapter": "api-styles",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "http",
+        "tcp",
+        "load-balancer"
+      ],
+      "recommendedPriorKnowledge": [
+        "communication-osi",
+        "dns",
+        "availability-patterns"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-x-notification-system",
+        "sd-x-chat-system",
+        "sd-x-collaborative-editor",
+        "sd-x-file-sync",
+        "sd-x-ride-hailing"
+      ]
+    },
+    {
+      "id": "security",
+      "title": "Security",
+      "type": "lesson",
+      "module": "apis-security",
+      "chapter": "security-chapter",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "http"
+      ],
+      "recommendedPriorKnowledge": [
+        "communication-osi"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "authentication-authorization",
+        "sd-x-payment-system"
+      ]
+    },
+    {
+      "id": "authentication-authorization",
+      "title": "Authentication and Authorization",
+      "type": "lesson",
+      "module": "apis-security",
+      "chapter": "security-chapter",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "security",
+        "http"
+      ],
+      "recommendedPriorKnowledge": [
+        "communication-osi"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "rate-limiting"
+      ]
+    },
+    {
+      "id": "rate-limiting",
+      "title": "Rate Limiting",
+      "type": "lesson",
+      "module": "apis-security",
+      "chapter": "protecting-services",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "load-balancer",
+        "back-pressure",
+        "http"
+      ],
+      "recommendedPriorKnowledge": [
+        "dns",
+        "availability-patterns",
+        "message-task-queues",
+        "communication-osi"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-x-notification-system",
+        "sd-x-api-rate-limiter",
+        "sd-x-ticket-booking"
+      ]
+    },
+    {
+      "id": "resilience-patterns",
+      "title": "Resilience Patterns: Timeouts, Retries, Circuit Breakers and Bulkheads",
+      "type": "lesson",
+      "module": "reliability-operations",
+      "chapter": "resilience",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "back-pressure",
+        "availability-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "message-task-queues",
+        "cap-theorem"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-x-notification-system",
+        "sd-x-api-rate-limiter",
+        "sd-x-job-scheduler",
+        "sd-x-payment-system"
+      ]
+    },
+    {
+      "id": "observability",
+      "title": "Observability: Metrics, Logs, Traces and SLOs",
+      "type": "lesson",
+      "module": "reliability-operations",
+      "chapter": "resilience",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "availability-in-numbers"
+      ],
+      "recommendedPriorKnowledge": [
+        "availability-patterns"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-x-metrics-monitoring"
+      ]
+    },
+    {
+      "id": "containers-orchestration",
+      "title": "Containers, Orchestration and Autoscaling",
+      "type": "lesson",
+      "module": "reliability-operations",
+      "chapter": "operations",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "horizontal-scaling",
+        "microservices"
+      ],
+      "recommendedPriorKnowledge": [
+        "load-balancer",
+        "application-layer"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "multi-region-dr"
+      ]
+    },
+    {
+      "id": "multi-region-dr",
+      "title": "Multi-Region Architecture and Disaster Recovery",
+      "type": "lesson",
+      "module": "reliability-operations",
+      "chapter": "operations",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "availability-patterns",
+        "replication-tradeoffs",
+        "dns"
+      ],
+      "recommendedPriorKnowledge": [
+        "cap-theorem",
+        "master-master-replication",
+        "communication-osi"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-x-api-rate-limiter",
+        "paper-spanner"
+      ]
+    },
+    {
+      "id": "interview-approach",
+      "title": "How to Approach a Design Question: Requirements",
+      "type": "lesson",
+      "module": "interview-method",
+      "chapter": "approach",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "study-guide"
+      ],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "interview-design-steps",
+        "back-of-the-envelope"
+      ]
+    },
+    {
+      "id": "interview-design-steps",
+      "title": "High-Level Design, Core Components and Scaling",
+      "type": "lesson",
+      "module": "interview-method",
+      "chapter": "approach",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "interview-approach"
+      ],
+      "recommendedPriorKnowledge": [
+        "study-guide"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "interview-strategy",
+        "sd-questions-overview",
+        "sd-pastebin",
+        "sd-query-cache",
+        "sd-social-graph",
+        "sd-web-crawler",
+        "sd-twitter",
+        "sd-mint",
+        "sd-sales-rank"
+      ]
+    },
+    {
+      "id": "interview-strategy",
+      "title": "System Design Interview Strategy and Rubric",
+      "type": "lesson",
+      "module": "interview-method",
+      "chapter": "approach",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "interview-design-steps"
+      ],
+      "recommendedPriorKnowledge": [
+        "interview-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "back-of-the-envelope"
+      ]
+    },
+    {
+      "id": "back-of-the-envelope",
+      "title": "Back-of-the-Envelope Calculations",
+      "type": "lesson",
+      "module": "interview-method",
+      "chapter": "estimation",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "interview-approach"
+      ],
+      "recommendedPriorKnowledge": [
+        "study-guide"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "powers-of-two",
+        "latency-numbers",
+        "sd-pastebin",
+        "sd-x-nearby-places",
+        "sd-x-typeahead-autocomplete",
+        "sd-x-video-streaming"
+      ]
+    },
+    {
+      "id": "powers-of-two",
+      "title": "Powers of Two Table",
+      "type": "lesson",
+      "module": "interview-method",
+      "chapter": "estimation",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "back-of-the-envelope"
+      ],
+      "recommendedPriorKnowledge": [
+        "interview-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "latency-numbers"
+      ]
+    },
+    {
+      "id": "latency-numbers",
+      "title": "Latency Numbers Every Programmer Should Know",
+      "type": "lesson",
+      "module": "interview-method",
+      "chapter": "estimation",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "back-of-the-envelope"
+      ],
+      "recommendedPriorKnowledge": [
+        "interview-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "sd-questions-overview"
+      ]
+    },
+    {
+      "id": "sd-questions-overview",
+      "title": "System Design Questions with Solutions",
+      "type": "lesson",
+      "module": "system-design-problems",
+      "chapter": "sd-overview",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "interview-design-steps"
+      ],
+      "recommendedPriorKnowledge": [
+        "interview-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "additional-questions"
+      ]
+    },
+    {
+      "id": "sd-scaling-aws",
+      "title": "Design a System that Scales to Millions of Users on AWS",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-problems",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "dns",
+        "load-balancer",
+        "horizontal-scaling",
+        "master-slave-replication",
+        "cdn",
+        "cache-fundamentals",
+        "asynchronism-overview"
+      ],
+      "recommendedPriorKnowledge": [
+        "communication-osi",
+        "availability-patterns",
+        "rdbms-acid",
+        "application-layer"
+      ],
+      "related": [
+        "rdbms-acid",
+        "security",
+        "master-slave-replication",
+        "horizontal-scaling",
+        "availability-patterns",
+        "application-layer"
+      ],
+      "recommendedNext": [
+        "sd-pastebin"
+      ]
+    },
+    {
+      "id": "sd-pastebin",
+      "title": "Design Pastebin.com (or Bit.ly)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "interview-design-steps",
+        "back-of-the-envelope",
+        "rdbms-acid",
+        "key-value-store",
+        "cache-fundamentals",
+        "rest"
+      ],
+      "recommendedPriorKnowledge": [
+        "interview-approach",
+        "start-here",
+        "nosql-basics",
+        "http"
+      ],
+      "related": [
+        "rdbms-acid",
+        "reverse-proxy",
+        "sql-tuning",
+        "availability-patterns",
+        "cache-locations",
+        "document-store"
+      ],
+      "recommendedNext": [
+        "sd-query-cache"
+      ]
+    },
+    {
+      "id": "sd-query-cache",
+      "title": "Design a Key-Value Cache for a Search Engine",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "interview-design-steps",
+        "cache-locations",
+        "cache-aside",
+        "key-value-store",
+        "sharding"
+      ],
+      "recommendedPriorKnowledge": [
+        "interview-approach",
+        "cache-fundamentals",
+        "cdn",
+        "reverse-proxy",
+        "cache-what-to-cache",
+        "nosql-basics",
+        "federation"
+      ],
+      "related": [
+        "cache-aside",
+        "reverse-proxy",
+        "cache-locations",
+        "sharding",
+        "dns",
+        "load-balancer"
+      ],
+      "recommendedNext": [
+        "sd-x-typeahead-autocomplete"
+      ]
+    },
+    {
+      "id": "sd-social-graph",
+      "title": "Design the Data Structures for a Social Network",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "interview-design-steps",
+        "sharding",
+        "graph-database",
+        "cache-fundamentals"
+      ],
+      "recommendedPriorKnowledge": [
+        "interview-approach",
+        "federation",
+        "nosql-basics",
+        "rdbms-acid"
+      ],
+      "related": [
+        "sharding",
+        "reverse-proxy",
+        "cache-locations",
+        "rest",
+        "rpc",
+        "dns"
+      ],
+      "recommendedNext": [
+        "sd-web-crawler"
+      ]
+    },
+    {
+      "id": "sd-web-crawler",
+      "title": "Design a Web Crawler",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-problems",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "interview-design-steps",
+        "message-task-queues",
+        "nosql-basics",
+        "sharding",
+        "cache-fundamentals"
+      ],
+      "recommendedPriorKnowledge": [
+        "interview-approach",
+        "asynchronism-overview",
+        "rdbms-acid",
+        "consistency-patterns",
+        "federation"
+      ],
+      "related": [
+        "reverse-proxy",
+        "cache-locations",
+        "sql-or-nosql",
+        "rest",
+        "rpc",
+        "dns"
+      ],
+      "recommendedNext": [
+        "sd-twitter"
+      ]
+    },
+    {
+      "id": "sd-twitter",
+      "title": "Design the Twitter Timeline and Search",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-problems",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "interview-design-steps",
+        "cache-fundamentals",
+        "asynchronism-overview",
+        "sql-or-nosql",
+        "sharding",
+        "master-slave-replication"
+      ],
+      "recommendedPriorKnowledge": [
+        "interview-approach",
+        "rdbms-acid",
+        "application-layer",
+        "nosql-basics",
+        "federation",
+        "availability-patterns"
+      ],
+      "related": [
+        "rdbms-acid",
+        "reverse-proxy",
+        "availability-patterns",
+        "cache-locations",
+        "sql-or-nosql",
+        "rest"
+      ],
+      "recommendedNext": [
+        "sd-mint"
+      ]
+    },
+    {
+      "id": "sd-mint",
+      "title": "Design Mint.com",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-problems",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "interview-design-steps",
+        "message-task-queues",
+        "rdbms-acid",
+        "sql-or-nosql",
+        "cache-fundamentals"
+      ],
+      "recommendedPriorKnowledge": [
+        "interview-approach",
+        "asynchronism-overview",
+        "start-here",
+        "nosql-basics",
+        "sharding"
+      ],
+      "related": [
+        "sql-tuning",
+        "cache-aside",
+        "rdbms-acid",
+        "reverse-proxy",
+        "asynchronism-overview",
+        "availability-patterns"
+      ],
+      "recommendedNext": [
+        "sd-sales-rank"
+      ]
+    },
+    {
+      "id": "sd-sales-rank",
+      "title": "Design Amazon's Sales Rank by Category Feature",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-problems",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "interview-design-steps",
+        "asynchronism-overview",
+        "rdbms-acid",
+        "sql-or-nosql",
+        "cache-fundamentals"
+      ],
+      "recommendedPriorKnowledge": [
+        "interview-approach",
+        "application-layer",
+        "start-here",
+        "nosql-basics",
+        "sharding"
+      ],
+      "related": [
+        "sql-tuning",
+        "reverse-proxy",
+        "availability-patterns",
+        "cache-locations",
+        "sql-or-nosql",
+        "rest"
+      ],
+      "recommendedNext": [
+        "sd-x-hotel-reservation"
+      ]
+    },
+    {
+      "id": "sd-x-hotel-reservation",
+      "title": "Design a Hotel Reservation System",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "rdbms-acid",
+        "consistency-models",
+        "distributed-transactions",
+        "cache-aside",
+        "sharding",
+        "master-slave-replication"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here",
+        "consistency-patterns",
+        "consensus-quorums",
+        "message-task-queues",
+        "cache-what-to-cache",
+        "federation",
+        "availability-patterns"
+      ],
+      "related": [
+        "distributed-transactions",
+        "rdbms-acid",
+        "consistency-models",
+        "geospatial-indexing",
+        "cdn",
+        "master-slave-replication"
+      ],
+      "recommendedNext": [
+        "sd-x-nearby-places"
+      ]
+    },
+    {
+      "id": "sd-x-nearby-places",
+      "title": "Design a Nearby Places Service (Yelp)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "geospatial-indexing",
+        "cache-aside",
+        "master-slave-replication",
+        "sharding",
+        "scatter-gather",
+        "back-of-the-envelope"
+      ],
+      "recommendedPriorKnowledge": [
+        "storage-engines",
+        "cache-what-to-cache",
+        "rdbms-acid",
+        "availability-patterns",
+        "federation",
+        "microservices",
+        "interview-approach"
+      ],
+      "related": [
+        "cache-aside",
+        "geospatial-indexing",
+        "sql-tuning",
+        "master-slave-replication",
+        "cdn",
+        "denormalization"
+      ],
+      "recommendedNext": [
+        "sd-x-notification-system"
+      ]
+    },
+    {
+      "id": "sd-x-notification-system",
+      "title": "Design a Notification System",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "message-task-queues",
+        "rate-limiting",
+        "distributed-transactions",
+        "resilience-patterns",
+        "cache-aside",
+        "real-time-communication"
+      ],
+      "recommendedPriorKnowledge": [
+        "asynchronism-overview",
+        "load-balancer",
+        "back-pressure",
+        "http",
+        "rdbms-acid",
+        "availability-patterns",
+        "cache-what-to-cache",
+        "tcp"
+      ],
+      "related": [
+        "resilience-patterns",
+        "distributed-transactions",
+        "rate-limiting",
+        "message-task-queues",
+        "asynchronism-overview",
+        "nosql-basics"
+      ],
+      "recommendedNext": [
+        "sd-x-leaderboard-top-k"
+      ]
+    },
+    {
+      "id": "sd-x-leaderboard-top-k",
+      "title": "Design a Real-Time Leaderboard and Top-K Service",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "key-value-store",
+        "cache-fundamentals",
+        "probabilistic-data-structures",
+        "batch-stream-processing",
+        "scatter-gather",
+        "sharding"
+      ],
+      "recommendedPriorKnowledge": [
+        "nosql-basics",
+        "rdbms-acid",
+        "storage-engines",
+        "message-task-queues",
+        "event-driven-architecture",
+        "microservices",
+        "federation"
+      ],
+      "related": [
+        "probabilistic-data-structures",
+        "scatter-gather",
+        "message-task-queues",
+        "distributed-transactions",
+        "master-slave-replication",
+        "sharding"
+      ],
+      "recommendedNext": [
+        "sd-x-api-rate-limiter"
+      ]
+    },
+    {
+      "id": "sd-x-api-rate-limiter",
+      "title": "Design an API Rate Limiter",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "rate-limiting",
+        "key-value-store",
+        "api-design-practices",
+        "resilience-patterns",
+        "multi-region-dr",
+        "back-pressure"
+      ],
+      "recommendedPriorKnowledge": [
+        "load-balancer",
+        "http",
+        "nosql-basics",
+        "rest",
+        "rpc-vs-rest",
+        "availability-patterns",
+        "replication-tradeoffs",
+        "dns",
+        "message-task-queues"
+      ],
+      "related": [
+        "rate-limiting",
+        "resilience-patterns",
+        "observability",
+        "sharding",
+        "conflict-resolution",
+        "multi-region-dr"
+      ],
+      "recommendedNext": [
+        "sd-x-typeahead-autocomplete"
+      ]
+    },
+    {
+      "id": "sd-x-typeahead-autocomplete",
+      "title": "Design Search Autocomplete (Typeahead)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "cache-locations",
+        "batch-stream-processing",
+        "probabilistic-data-structures",
+        "sharding",
+        "back-of-the-envelope",
+        "sd-query-cache"
+      ],
+      "recommendedPriorKnowledge": [
+        "cache-fundamentals",
+        "cdn",
+        "reverse-proxy",
+        "message-task-queues",
+        "event-driven-architecture",
+        "key-value-store",
+        "storage-engines",
+        "federation",
+        "interview-approach",
+        "interview-design-steps",
+        "cache-aside"
+      ],
+      "related": [
+        "cache-locations",
+        "batch-stream-processing",
+        "probabilistic-data-structures",
+        "cdn",
+        "load-balancer",
+        "sharding"
+      ],
+      "recommendedNext": [
+        "sd-x-chat-system"
+      ]
+    },
+    {
+      "id": "sd-x-chat-system",
+      "title": "Design a Chat System (WhatsApp / Messenger)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "real-time-communication",
+        "message-task-queues",
+        "sharding",
+        "wide-column-store",
+        "consistent-hashing",
+        "unique-id-generation"
+      ],
+      "recommendedPriorKnowledge": [
+        "http",
+        "tcp",
+        "load-balancer",
+        "asynchronism-overview",
+        "federation",
+        "key-value-store"
+      ],
+      "related": [
+        "real-time-communication",
+        "consistent-hashing",
+        "unique-id-generation",
+        "wide-column-store",
+        "storage-engines",
+        "horizontal-scaling"
+      ],
+      "recommendedNext": [
+        "sd-x-collaborative-editor"
+      ]
+    },
+    {
+      "id": "sd-x-collaborative-editor",
+      "title": "Design a Collaborative Document Editor (Google Docs)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "real-time-communication",
+        "conflict-resolution",
+        "consistent-hashing",
+        "consensus-quorums",
+        "wide-column-store",
+        "object-storage"
+      ],
+      "recommendedPriorKnowledge": [
+        "http",
+        "tcp",
+        "load-balancer",
+        "master-master-replication",
+        "consistency-models",
+        "sharding",
+        "master-slave-replication",
+        "cap-theorem",
+        "consistency-patterns",
+        "key-value-store",
+        "rdbms-acid",
+        "cdn"
+      ],
+      "related": [
+        "real-time-communication",
+        "conflict-resolution",
+        "cache-fundamentals",
+        "distributed-transactions",
+        "consistent-hashing",
+        "consensus-quorums"
+      ],
+      "recommendedNext": [
+        "sd-x-job-scheduler"
+      ]
+    },
+    {
+      "id": "sd-x-job-scheduler",
+      "title": "Design a Distributed Job Scheduler",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "message-task-queues",
+        "consensus-quorums",
+        "distributed-transactions",
+        "resilience-patterns",
+        "sharding",
+        "back-pressure"
+      ],
+      "recommendedPriorKnowledge": [
+        "asynchronism-overview",
+        "master-slave-replication",
+        "cap-theorem",
+        "consistency-patterns",
+        "rdbms-acid",
+        "availability-patterns",
+        "federation"
+      ],
+      "related": [
+        "distributed-transactions",
+        "resilience-patterns",
+        "consensus-quorums",
+        "message-task-queues",
+        "back-pressure",
+        "master-slave-replication"
+      ],
+      "recommendedNext": [
+        "sd-x-distributed-key-value-store"
+      ]
+    },
+    {
+      "id": "sd-x-distributed-key-value-store",
+      "title": "Design a Distributed Key-Value Store (Dynamo-style)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "key-value-store",
+        "cap-theorem",
+        "consistent-hashing",
+        "consensus-quorums",
+        "conflict-resolution",
+        "storage-engines"
+      ],
+      "recommendedPriorKnowledge": [
+        "nosql-basics",
+        "latency-vs-throughput",
+        "sharding",
+        "master-slave-replication",
+        "consistency-patterns",
+        "master-master-replication",
+        "consistency-models",
+        "rdbms-acid",
+        "wide-column-store"
+      ],
+      "related": [
+        "consensus-quorums",
+        "consistent-hashing",
+        "conflict-resolution",
+        "storage-engines",
+        "consistency-patterns",
+        "load-balancer"
+      ],
+      "recommendedNext": [
+        "sd-x-distributed-message-queue"
+      ]
+    },
+    {
+      "id": "sd-x-distributed-message-queue",
+      "title": "Design a Distributed Message Queue (Kafka-style)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "message-task-queues",
+        "event-driven-architecture",
+        "consensus-quorums",
+        "distributed-transactions",
+        "back-pressure",
+        "sharding"
+      ],
+      "recommendedPriorKnowledge": [
+        "asynchronism-overview",
+        "master-slave-replication",
+        "cap-theorem",
+        "consistency-patterns",
+        "rdbms-acid",
+        "federation"
+      ],
+      "related": [
+        "distributed-transactions",
+        "consensus-quorums",
+        "event-driven-architecture",
+        "cap-theorem",
+        "back-pressure",
+        "object-storage"
+      ],
+      "recommendedNext": [
+        "sd-x-file-sync"
+      ]
+    },
+    {
+      "id": "sd-x-file-sync",
+      "title": "Design a File Sync Service (Dropbox / Google Drive)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "object-storage",
+        "sharding",
+        "conflict-resolution",
+        "real-time-communication",
+        "rdbms-acid",
+        "probabilistic-data-structures"
+      ],
+      "recommendedPriorKnowledge": [
+        "cdn",
+        "federation",
+        "master-master-replication",
+        "consistency-models",
+        "http",
+        "tcp",
+        "load-balancer",
+        "start-here",
+        "key-value-store",
+        "storage-engines"
+      ],
+      "related": [
+        "object-storage",
+        "conflict-resolution",
+        "real-time-communication",
+        "sharding",
+        "master-slave-replication",
+        "cache-aside"
+      ],
+      "recommendedNext": [
+        "sd-x-metrics-monitoring"
+      ]
+    },
+    {
+      "id": "sd-x-metrics-monitoring",
+      "title": "Design a Metrics Monitoring and Alerting System",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "observability",
+        "storage-engines",
+        "sharding",
+        "message-task-queues",
+        "object-storage",
+        "scatter-gather"
+      ],
+      "recommendedPriorKnowledge": [
+        "availability-in-numbers",
+        "rdbms-acid",
+        "key-value-store",
+        "wide-column-store",
+        "federation",
+        "asynchronism-overview",
+        "cdn",
+        "microservices"
+      ],
+      "related": [
+        "observability",
+        "storage-engines",
+        "scatter-gather",
+        "sharding",
+        "consistent-hashing",
+        "message-task-queues"
+      ],
+      "recommendedNext": [
+        "sd-x-ticket-booking"
+      ]
+    },
+    {
+      "id": "sd-x-ticket-booking",
+      "title": "Design a Movie Ticket Booking System (BookMyShow)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "rdbms-acid",
+        "distributed-transactions",
+        "consistency-models",
+        "rate-limiting",
+        "sharding",
+        "cache-aside"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here",
+        "message-task-queues",
+        "consistency-patterns",
+        "consensus-quorums",
+        "load-balancer",
+        "back-pressure",
+        "http",
+        "federation",
+        "cache-what-to-cache"
+      ],
+      "related": [
+        "distributed-transactions",
+        "rdbms-acid",
+        "resilience-patterns",
+        "back-pressure",
+        "rate-limiting",
+        "real-time-communication"
+      ],
+      "recommendedNext": [
+        "sd-x-payment-system"
+      ]
+    },
+    {
+      "id": "sd-x-payment-system",
+      "title": "Design a Payment System",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "rdbms-acid",
+        "distributed-transactions",
+        "event-driven-architecture",
+        "resilience-patterns",
+        "master-slave-replication",
+        "security"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here",
+        "message-task-queues",
+        "back-pressure",
+        "availability-patterns",
+        "http"
+      ],
+      "related": [
+        "distributed-transactions",
+        "observability",
+        "rdbms-acid",
+        "availability-patterns",
+        "master-slave-replication",
+        "sharding"
+      ],
+      "recommendedNext": [
+        "sd-x-ride-hailing"
+      ]
+    },
+    {
+      "id": "sd-x-ride-hailing",
+      "title": "Design a Ride-Hailing Service (Uber / Lyft)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "geospatial-indexing",
+        "real-time-communication",
+        "sharding",
+        "distributed-transactions",
+        "event-driven-architecture",
+        "consistency-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "storage-engines",
+        "http",
+        "tcp",
+        "load-balancer",
+        "federation",
+        "rdbms-acid",
+        "message-task-queues",
+        "cap-theorem"
+      ],
+      "related": [
+        "geospatial-indexing",
+        "real-time-communication",
+        "distributed-transactions",
+        "sharding",
+        "scatter-gather",
+        "wide-column-store"
+      ],
+      "recommendedNext": [
+        "sd-x-video-streaming"
+      ]
+    },
+    {
+      "id": "sd-x-video-streaming",
+      "title": "Design a Video Streaming Platform (YouTube / Netflix)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-problems",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "cdn",
+        "object-storage",
+        "message-task-queues",
+        "batch-stream-processing",
+        "cache-aside",
+        "back-of-the-envelope"
+      ],
+      "recommendedPriorKnowledge": [
+        "dns",
+        "rdbms-acid",
+        "asynchronism-overview",
+        "event-driven-architecture",
+        "cache-what-to-cache",
+        "interview-approach"
+      ],
+      "related": [
+        "object-storage",
+        "cdn",
+        "message-task-queues",
+        "back-pressure",
+        "cache-aside",
+        "master-slave-replication"
+      ],
+      "recommendedNext": [
+        "additional-questions"
+      ]
+    },
+    {
+      "id": "additional-questions",
+      "title": "Additional System Design Interview Questions",
+      "type": "lesson",
+      "module": "system-design-problems",
+      "chapter": "sd-more-practice",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "sd-questions-overview"
+      ],
+      "recommendedPriorKnowledge": [
+        "interview-design-steps"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "ood-overview"
+      ]
+    },
+    {
+      "id": "ood-overview",
+      "title": "Object-Oriented Design Questions with Solutions",
+      "type": "lesson",
+      "module": "object-oriented-design",
+      "chapter": "ood-overview-chapter",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "ood-approach"
+      ]
+    },
+    {
+      "id": "ood-approach",
+      "title": "How to Approach an Object-Oriented Design Interview",
+      "type": "lesson",
+      "module": "object-oriented-design",
+      "chapter": "ood-fundamentals",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "ood-overview"
+      ],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "oo-principles"
+      ]
+    },
+    {
+      "id": "oo-principles",
+      "title": "Object-Oriented Principles: SOLID, Composition and Encapsulation",
+      "type": "lesson",
+      "module": "object-oriented-design",
+      "chapter": "ood-fundamentals",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "ood-approach"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-overview"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "design-patterns"
+      ]
+    },
+    {
+      "id": "design-patterns",
+      "title": "Design Patterns for Interviews",
+      "type": "lesson",
+      "module": "object-oriented-design",
+      "chapter": "ood-fundamentals",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "oo-principles"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "concurrency-basics"
+      ]
+    },
+    {
+      "id": "concurrency-basics",
+      "title": "Concurrency Basics: Threads, Locks and Race Conditions",
+      "type": "lesson",
+      "module": "object-oriented-design",
+      "chapter": "ood-fundamentals",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "ood-hash-map"
+      ]
+    },
+    {
+      "id": "ood-hash-map",
+      "title": "Design a Hash Map",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "ood-problems",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [
+        "key-value-store"
+      ],
+      "recommendedNext": [
+        "ood-lru-cache"
+      ]
+    },
+    {
+      "id": "ood-lru-cache",
+      "title": "Design an LRU Cache",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "ood-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [
+        "cache-locations",
+        "cache-fundamentals"
+      ],
+      "recommendedNext": [
+        "ood-deck-of-cards"
+      ]
+    },
+    {
+      "id": "ood-deck-of-cards",
+      "title": "Design a Deck of Cards",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "ood-problems",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "ood-call-center"
+      ]
+    },
+    {
+      "id": "ood-call-center",
+      "title": "Design a Call Center",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "ood-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [
+        "message-task-queues"
+      ],
+      "recommendedNext": [
+        "ood-parking-lot"
+      ]
+    },
+    {
+      "id": "ood-parking-lot",
+      "title": "Design a Parking Lot",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "ood-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "ood-online-chat"
+      ]
+    },
+    {
+      "id": "ood-online-chat",
+      "title": "Design an Online Chat Server",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "ood-problems",
+      "difficulty": "advanced",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [
+        "microservices"
+      ],
+      "recommendedNext": [
+        "ood-x-circular-array"
+      ]
+    },
+    {
+      "id": "ood-x-circular-array",
+      "title": "Design a Circular Array",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "ood-supp-problems",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [
+        "ood-lru-cache",
+        "ood-hash-map",
+        "design-patterns",
+        "concurrency-basics"
+      ],
+      "recommendedNext": [
+        "ood-x-tic-tac-toe"
+      ]
+    },
+    {
+      "id": "ood-x-tic-tac-toe",
+      "title": "Design Tic-Tac-Toe",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "ood-supp-problems",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [
+        "design-patterns",
+        "ood-deck-of-cards",
+        "oo-principles"
+      ],
+      "recommendedNext": [
+        "ood-x-library-management"
+      ]
+    },
+    {
+      "id": "ood-x-library-management",
+      "title": "Design a Library Management System",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "ood-supp-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [
+        "design-patterns",
+        "oo-principles",
+        "ood-parking-lot",
+        "concurrency-basics"
+      ],
+      "recommendedNext": [
+        "ood-x-logger"
+      ]
+    },
+    {
+      "id": "ood-x-logger",
+      "title": "Design a Logging Framework",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "ood-supp-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [
+        "design-patterns",
+        "concurrency-basics",
+        "observability",
+        "ood-x-circular-array"
+      ],
+      "recommendedNext": [
+        "ood-x-rate-limiter-lld"
+      ]
+    },
+    {
+      "id": "ood-x-rate-limiter-lld",
+      "title": "Design a Rate Limiter (Object-Oriented)",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "ood-supp-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [
+        "rate-limiting",
+        "design-patterns",
+        "concurrency-basics",
+        "ood-lru-cache"
+      ],
+      "recommendedNext": [
+        "ood-x-vending-machine"
+      ]
+    },
+    {
+      "id": "ood-x-vending-machine",
+      "title": "Design a Vending Machine",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "ood-supp-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [
+        "design-patterns",
+        "oo-principles",
+        "ood-x-atm"
+      ],
+      "recommendedNext": [
+        "ood-x-atm"
+      ]
+    },
+    {
+      "id": "ood-x-atm",
+      "title": "Design an ATM",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "ood-supp-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [
+        "design-patterns",
+        "ood-x-vending-machine",
+        "distributed-transactions",
+        "authentication-authorization"
+      ],
+      "recommendedNext": [
+        "ood-x-elevator-system"
+      ]
+    },
+    {
+      "id": "ood-x-elevator-system",
+      "title": "Design an Elevator System",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "ood-supp-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [
+        "design-patterns",
+        "ood-call-center",
+        "ood-parking-lot",
+        "concurrency-basics"
+      ],
+      "recommendedNext": [
+        "ood-x-splitwise"
+      ]
+    },
+    {
+      "id": "ood-x-splitwise",
+      "title": "Design an Expense Sharing App (Splitwise)",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "ood-supp-problems",
+      "difficulty": "intermediate",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [
+        "design-patterns",
+        "oo-principles",
+        "distributed-transactions",
+        "concurrency-basics"
+      ],
+      "recommendedNext": [
+        "real-world-architectures"
+      ]
+    },
+    {
+      "id": "real-world-architectures",
+      "title": "Real World Architectures",
+      "type": "lesson",
+      "module": "real-world",
+      "chapter": "architectures",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "sql-or-nosql",
+        "asynchronism-overview"
+      ],
+      "recommendedPriorKnowledge": [
+        "nosql-basics",
+        "sharding",
+        "application-layer"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "company-architectures"
+      ]
+    },
+    {
+      "id": "company-architectures",
+      "title": "Company Architectures",
+      "type": "lesson",
+      "module": "real-world",
+      "chapter": "architectures",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "real-world-architectures"
+      ],
+      "recommendedPriorKnowledge": [
+        "sql-or-nosql",
+        "asynchronism-overview"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "company-engineering-blogs"
+      ]
+    },
+    {
+      "id": "company-engineering-blogs",
+      "title": "Company Engineering Blogs",
+      "type": "lesson",
+      "module": "real-world",
+      "chapter": "architectures",
+      "difficulty": "intermediate",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "paper-gfs"
+      ]
+    },
+    {
+      "id": "paper-gfs",
+      "title": "Paper Notes: The Google File System",
+      "type": "lesson",
+      "module": "paper-notes",
+      "chapter": "papers",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "object-storage",
+        "master-slave-replication",
+        "availability-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid",
+        "cdn",
+        "cap-theorem"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "paper-mapreduce"
+      ]
+    },
+    {
+      "id": "paper-mapreduce",
+      "title": "Paper Notes: MapReduce",
+      "type": "lesson",
+      "module": "paper-notes",
+      "chapter": "papers",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "batch-stream-processing",
+        "object-storage",
+        "horizontal-scaling"
+      ],
+      "recommendedPriorKnowledge": [
+        "message-task-queues",
+        "event-driven-architecture",
+        "rdbms-acid",
+        "cdn",
+        "load-balancer"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "paper-bigtable"
+      ]
+    },
+    {
+      "id": "paper-bigtable",
+      "title": "Paper Notes: Bigtable",
+      "type": "lesson",
+      "module": "paper-notes",
+      "chapter": "papers",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "wide-column-store",
+        "storage-engines",
+        "sharding"
+      ],
+      "recommendedPriorKnowledge": [
+        "key-value-store",
+        "rdbms-acid",
+        "federation"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "paper-dynamo"
+      ]
+    },
+    {
+      "id": "paper-dynamo",
+      "title": "Paper Notes: Dynamo",
+      "type": "lesson",
+      "module": "paper-notes",
+      "chapter": "papers",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "consistent-hashing",
+        "consensus-quorums",
+        "conflict-resolution"
+      ],
+      "recommendedPriorKnowledge": [
+        "sharding",
+        "master-slave-replication",
+        "cap-theorem",
+        "consistency-patterns",
+        "master-master-replication",
+        "consistency-models"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "paper-cassandra"
+      ]
+    },
+    {
+      "id": "paper-cassandra",
+      "title": "Paper Notes: Cassandra",
+      "type": "lesson",
+      "module": "paper-notes",
+      "chapter": "papers",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "wide-column-store",
+        "consistent-hashing",
+        "storage-engines"
+      ],
+      "recommendedPriorKnowledge": [
+        "key-value-store",
+        "sharding",
+        "rdbms-acid"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "paper-kafka"
+      ]
+    },
+    {
+      "id": "paper-kafka",
+      "title": "Paper Notes: Kafka",
+      "type": "lesson",
+      "module": "paper-notes",
+      "chapter": "papers",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "event-driven-architecture",
+        "message-task-queues",
+        "back-pressure"
+      ],
+      "recommendedPriorKnowledge": [
+        "asynchronism-overview"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "paper-spanner"
+      ]
+    },
+    {
+      "id": "paper-spanner",
+      "title": "Paper Notes: Spanner",
+      "type": "lesson",
+      "module": "paper-notes",
+      "chapter": "papers",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "consensus-quorums",
+        "distributed-transactions",
+        "consistency-models",
+        "multi-region-dr"
+      ],
+      "recommendedPriorKnowledge": [
+        "master-slave-replication",
+        "cap-theorem",
+        "consistency-patterns",
+        "rdbms-acid",
+        "message-task-queues",
+        "availability-patterns",
+        "replication-tradeoffs",
+        "dns"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "anki-flashcards"
+      ]
+    },
+    {
+      "id": "anki-flashcards",
+      "title": "Anki Flashcards",
+      "type": "lesson",
+      "module": "reference",
+      "chapter": "reference-chapter",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "under-development"
+      ]
+    },
+    {
+      "id": "under-development",
+      "title": "Topics Under Development",
+      "type": "lesson",
+      "module": "reference",
+      "chapter": "reference-chapter",
+      "difficulty": "advanced",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "contributing"
+      ]
+    },
+    {
+      "id": "contributing",
+      "title": "Contributing to the Primer",
+      "type": "lesson",
+      "module": "reference",
+      "chapter": "reference-chapter",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "credits-license"
+      ]
+    },
+    {
+      "id": "credits-license",
+      "title": "Credits, Contact and License",
+      "type": "lesson",
+      "module": "reference",
+      "chapter": "reference-chapter",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": []
+    }
+  ]
+}

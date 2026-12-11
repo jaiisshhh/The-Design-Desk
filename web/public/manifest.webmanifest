@@ -1,0 +1,11 @@
+{
+  "name": "System Design Academy",
+  "short_name": "SD Academy",
+  "description": "A structured, interactive curriculum built on the System Design Primer.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#111214",
+  "theme_color": "#111214",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

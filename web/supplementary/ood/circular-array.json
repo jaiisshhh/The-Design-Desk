@@ -1,0 +1,12 @@
+{
+  "id": "ood-x-circular-array",
+  "title": "Design a Circular Array",
+  "difficulty": "beginner",
+  "solvingMinutes": 25,
+  "related": [
+    "ood-lru-cache",
+    "ood-hash-map",
+    "design-patterns",
+    "concurrency-basics"
+  ]
+}

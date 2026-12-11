@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-collaborative-editor",
+  "title": "Design a Collaborative Document Editor (Google Docs)",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["real-time-communication", "conflict-resolution", "consistent-hashing", "consensus-quorums", "wide-column-store", "object-storage"],
+  "takeaways": [
+    "Concurrent edits need OT (transform operations against each other through a single ordering server) or a sequence CRDT (unique ids per character, merge in any order); naive replay diverges.",
+    "Route every open document to one owner via consistent hashing plus a lease; the (doc_id, revision) key in the operation log fences out stale owners.",
+    "Keep durable edits (operation log + periodic snapshots) separate from ephemeral presence, and make resubmitted operations idempotent with (client_id, seq).",
+    "Offline sync is a rebase: resend pending operations from a known base revision, or fall back to snapshot + local rebase when the gap is large."
+  ]
+}

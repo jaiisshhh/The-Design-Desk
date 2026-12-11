@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-payment-system",
+  "title": "Design a Payment System",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["rdbms-acid", "distributed-transactions", "event-driven-architecture", "resilience-patterns", "master-slave-replication", "security"],
+  "takeaways": [
+    "Idempotency keys on every write, plus passing your own payment id to the PSP, make retries safe; a timeout is an UNKNOWN state to resolve, never a reason to retry with a new id.",
+    "A double-entry, append-only ledger keeps money balanced by construction and makes every balance explainable; corrections are reversing entries, not updates.",
+    "Write state changes and outbox events in one local transaction, and make every consumer deduplicate on event id.",
+    "Daily reconciliation against the PSP's settlement reports is the safety net that catches lost webhooks, fee mismatches and chargebacks."
+  ]
+}

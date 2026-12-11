@@ -1,0 +1,33 @@
+{
+  "id": "paper-dynamo",
+  "title": "Paper Notes: Dynamo",
+  "difficulty": "advanced",
+  "prerequisites": [
+    "consistent-hashing",
+    "consensus-quorums",
+    "conflict-resolution"
+  ],
+  "tags": [
+    "interview"
+  ],
+  "takeaways": [
+    "Dynamo is an always-writeable, leaderless key-value store: consistent hashing with virtual nodes, N replicas on a preference list, and tunable R and W quorums.",
+    "Sloppy quorums with hinted handoff handle temporary failures; Merkle-tree anti-entropy and read repair fix divergent replicas.",
+    "Vector clocks detect concurrent versions, which are returned to the client for application-level merging (for example the union of shopping carts)."
+  ],
+  "checks": [
+    {
+      "q": "What does hinted handoff do in Dynamo?",
+      "options": [
+        "Elects a new leader",
+        "Lets a substitute node accept a write meant for an unavailable replica, keep it with a hint, and deliver it when that replica recovers",
+        "Compresses vector clocks",
+        "Compares Merkle trees between replicas"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "newModule": "paper-notes"
+  }
+}

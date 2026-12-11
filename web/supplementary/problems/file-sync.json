@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-file-sync",
+  "title": "Design a File Sync Service (Dropbox / Google Drive)",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["object-storage", "sharding", "conflict-resolution", "real-time-communication", "rdbms-acid", "probabilistic-data-structures"],
+  "takeaways": [
+    "Split files into content-addressed blocks (hash = name): only missing blocks are uploaded, and identical content is stored once.",
+    "Keep metadata (namespaces, revisions, block lists, an ordered per-namespace journal) in a sharded transactional database, separate from the immutable block bytes.",
+    "Devices sync by cursor: a cheap 'you are behind' notification triggers a pull of journal entries after the device's last applied position.",
+    "Commit with optimistic concurrency on the parent revision; on conflict keep both versions as a conflicted copy instead of losing an edit."
+  ]
+}

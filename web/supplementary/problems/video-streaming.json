@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-video-streaming",
+  "title": "Design a Video Streaming Platform (YouTube / Netflix)",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["cdn", "object-storage", "message-task-queues", "batch-stream-processing", "cache-aside", "back-of-the-envelope"],
+  "takeaways": [
+    "Egress dominates everything: immutable, segmented video served from a CDN (with an origin shield and pre-positioning of popular titles) is the core of the design.",
+    "Transcode once at upload time as a DAG of small idempotent chunk x rendition tasks that run in parallel on cheap, interruptible machines.",
+    "HLS/DASH manifests plus keyframe-aligned segments let the player choose quality per segment; adaptive bitrate logic lives in the client.",
+    "Keep metadata in a cached SQL database, bytes in object storage, and aggregate view counts in a stream instead of incrementing a row per view."
+  ]
+}

@@ -1,0 +1,2554 @@
+{
+  "checkedAt": "2026-12-11T14:22:59.621Z",
+  "total": 570,
+  "summary": {
+    "ok": 471,
+    "blocked": 44,
+    "redirected": 41,
+    "not-found": 7,
+    "unreachable": 6,
+    "error": 1
+  },
+  "results": {
+    "http://www.slideshare.net/jboner/scalability-availability-stability-patterns/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.slideshare.net/jboner/scalability-availability-stability-patterns/"
+    },
+    "https://docs.python.org/3/library/abc.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Internet_Protocol": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/blog/2009/8/6/an-unorthodox-approach-to-database-design-the-coming-of-the.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/an-unorthodox-approach-to-database-design-the-coming-of-the/"
+    },
+    "https://github.com/henryr/cap-faq": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://refactoring.guru/design-patterns/catalog": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.slideshare.net/srikrupa5/dns-security-presentation-issa": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.slideshare.net/srikrupa5/dns-security-presentation-issa"
+    },
+    "https://en.wikipedia.org/wiki/Handshaking": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/blog/2015/9/14/how-uber-scales-their-real-time-market-platform.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/how-uber-scales-their-real-time-market-platform/"
+    },
+    "https://docs.python.org/3/library/typing.html#typing.Protocol": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/library/typing.html"
+    },
+    "https://refactoring.guru/design-patterns/strategy": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/alex/what-happens-when": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc8446": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc8446/"
+    },
+    "http://www.slideshare.net/sauravhaloi/introduction-to-apache-zookeeper": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.slideshare.net/sauravhaloi/introduction-to-apache-zookeeper"
+    },
+    "https://en.wikipedia.org/wiki/Transmission_Control_Protocol#Checksum_computation": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    },
+    "https://docs.python.org/3/library/threading.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/blog/2014/2/26/the-whatsapp-architecture-facebook-bought-for-19-billion.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/the-whatsapp-architecture-facebook-bought-for-19-billion/"
+    },
+    "https://refactoring.guru/design-patterns/observer": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.slideshare.net/tmatyashovsky/from-cache-to-in-memory-data-grid-introduction-to-hazelcast": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.slideshare.net/tmatyashovsky/from-cache-to-in-memory-data-grid-introduction-to-hazelcast"
+    },
+    "https://github.com/twitter-archive/snowflake/tree/snowflake-2010": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Acknowledgement_(data_networks)": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/queue.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/blog/2009/8/24/how-google-serves-data-from-multiple-datacenters.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/how-google-serves-data-from-multiple-datacenters/"
+    },
+    "https://refactoring.guru/design-patterns/factory-method": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.slideshare.net/mumrah/kafka-talk-tri-hug": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.slideshare.net/mumrah/kafka-talk-tri-hug"
+    },
+    "https://en.wikipedia.org/wiki/Flow_control_(data)": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/ulid/spec": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/concurrent.futures.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/blog/2011/1/26/google-pro-tip-use-back-of-the-envelope-calculations-to-choo.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/google-pro-tip-use-back-of-the-envelope-calculations-to-choo/"
+    },
+    "https://refactoring.guru/design-patterns/singleton": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.slideshare.net/AGrishchenko/apache-spark-architecture": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.slideshare.net/AGrishchenko/apache-spark-architecture"
+    },
+    "https://en.wikipedia.org/wiki/Network_congestion#Congestion_control": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://en.wikipedia.org/wiki/Network_congestion"
+    },
+    "http://highscalability.com/flickr-architecture": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/flickr-architecture/"
+    },
+    "https://docs.python.org/3/glossary.html#term-global-interpreter-lock": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/glossary.html"
+    },
+    "https://refactoring.guru/design-patterns/state": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.slideshare.net/previa/storm-16094009": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.slideshare.net/previa/storm-16094009"
+    },
+    "https://github.com/facebook/rocksdb/wiki": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://github.com/meta/rocksdb/wiki"
+    },
+    "https://www.rfc-editor.org/rfc/rfc9000": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc9000/"
+    },
+    "https://en.wikipedia.org/wiki/Connection_pool": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://refactoring.guru/design-patterns/decorator": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/blog/2011/12/6/instagram-architecture-14-million-users-terabytes-of-photos.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/instagram-architecture-14-million-users-terabytes-of-photos/"
+    },
+    "https://docs.python.org/3/howto/free-threading-python.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.slideshare.net/oemebamo/introduction-to-memcached": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.slideshare.net/oemebamo/introduction-to-memcached"
+    },
+    "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/ben-manes/caffeine/wiki/Efficiency": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/whatsnew/3.14.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://refactoring.guru/design-patterns/adapter": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/blog/2012/1/23/facebook-timeline-brought-to-you-by-the-power-of-denormaliza.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/facebook-timeline-brought-to-you-by-the-power-of-denormaliza/"
+    },
+    "http://www.slideshare.net/danmckinley/etsy-activity-feeds-architecture": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.slideshare.net/danmckinley/etsy-activity-feeds-architecture"
+    },
+    "https://en.wikipedia.org/wiki/Transmission_Control_Protocol": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/collections.html#collections.deque": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/library/collections.html"
+    },
+    "https://refactoring.guru/design-patterns/command": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.slideshare.net/alexbaranau/intro-to-hbase": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.slideshare.net/alexbaranau/intro-to-hbase"
+    },
+    "http://highscalability.com/amazon-architecture": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/amazon-architecture/"
+    },
+    "https://github.com/for-GET/know-your-http-well/blob/master/headers.md": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/User_Datagram_Protocol": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/reference/expressions.html#binary-arithmetic-operations": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/reference/expressions.html"
+    },
+    "https://refactoring.guru/design-patterns/builder": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.slideshare.net/planetcassandra/cassandra-introduction-features-30103666": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.slideshare.net/planetcassandra/cassandra-introduction-features-30103666"
+    },
+    "http://highscalability.com/blog/2012/7/16/cinchcast-architecture-producing-1500-hours-of-audio-every-d.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/cinchcast-architecture-producing-1500-hours-of-audio-every-d/"
+    },
+    "https://github.com/microsoft/api-guidelines": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/stdtypes.html#iterator-types": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/builtins/stdtypes.html"
+    },
+    "https://en.wikipedia.org/wiki/Time_to_live": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.slideshare.net/mdirolf/introduction-to-mongodb": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.slideshare.net/mdirolf/introduction-to-mongodb"
+    },
+    "https://refactoring.guru/design-patterns/chain-of-responsibility": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/blog/2011/11/29/datasift-architecture-realtime-datamining-at-120000-tweets-p.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/datasift-architecture-realtime-datamining-at-120000-tweets-p/"
+    },
+    "https://www.youtube.com/watch?v=-W9F__D3oY4": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/datetime.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.slideshare.net/dvirsky/introduction-to-redis": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.slideshare.net/dvirsky/introduction-to-redis"
+    },
+    "https://github.com/shieldfy/API-Security-Checklist": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Domain_Name_System": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/blog/2013/11/4/espns-architecture-at-scale-operating-at-100000-duh-nuh-nuhs.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/espns-architecture-at-scale-operating-at-100000-duh-nuh-nuhs/"
+    },
+    "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy-latency.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/logging.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Content_delivery_network": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.youtube.com/watch?v=k-Yaq8AHlFA": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/FallibleInc/security-guide-for-developers": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/google-architecture": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/google-architecture/"
+    },
+    "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy-geo.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/howto/logging.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/X.509": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://web.archive.org/web/20221030091841/http://www.lecloud.net/tagged/scalability/chrono": {
+      "status": "blocked",
+      "httpStatus": 429
+    },
+    "http://highscalability.com/blog/2010/3/16/justintvs-live-video-broadcasting-architecture.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/justintvs-live-video-broadcasting-architecture/"
+    },
+    "https://docs.python.org/3/library/logging.handlers.html#queuehandler": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/library/logging.handlers.html"
+    },
+    "http://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-listener-config.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-listener-config.html"
+    },
+    "https://www.youtube.com/watch?v=kKjm4ehYiMs": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/twitter/snowflake/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://github.com/twitter-archive/snowflake"
+    },
+    "https://en.wikipedia.org/wiki/Load_balancing_(computing)": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/blog/2016/6/27/how-facebook-live-streams-to-800000-simultaneous-viewers.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/how-facebook-live-streams-to-800000-simultaneous-viewers/"
+    },
+    "https://docs.python.org/3/library/time.html#time.monotonic": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/library/time.html"
+    },
+    "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Failover": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/kilimchoi/engineering-blogs": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.youtube.com/watch?v=qI_g07C_Q5I": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/threading.html#lock-objects": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/library/threading.html"
+    },
+    "http://highscalability.com/blog/2013/6/18/scaling-mailbox-from-0-to-one-million-users-in-6-weeks-and-1.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/scaling-mailbox-from-0-to-one-million-users-in-6-weeks-and-1/"
+    },
+    "https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/hashlib.html#hashlib.pbkdf2_hmac": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/library/hashlib.html"
+    },
+    "https://en.wikipedia.org/wiki/Reverse_proxy": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/donnemartin/interactive-coding-challenges": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/blog/2015/11/9/a-360-degree-view-of-the-entire-netflix-stack.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/a-360-degree-view-of-the-entire-netflix-stack/"
+    },
+    "https://www.youtube.com/watch?v=1KRYH75wgy4": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://docs.aws.amazon.com/AmazonElastiCache/latest/UserGuide/Strategies.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/WhatIs.html"
+    },
+    "https://docs.python.org/3/library/hmac.html#hmac.compare_digest": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/library/hmac.html"
+    },
+    "https://en.wikipedia.org/wiki/Service-oriented_architecture": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/blog/2017/12/11/netflix-what-happens-when-you-press-play.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/netflix-what-happens-when-you-press-play/"
+    },
+    "https://www.youtube.com/watch?v=ZgdS0EUmn70": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/donnemartin/interactive-coding-challenges/tree/master/anki_cards/Coding.apkg": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://github.com/donnemartin/interactive-coding-challenges/blob/master/anki_cards/Coding.apkg"
+    },
+    "https://docs.python.org/3/library/heapq.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/FIFO-queues-exactly-once-processing.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Microservices": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/blog/2013/4/15/scaling-pinterest-from-0-to-10s-of-billions-of-page-views-a.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/scaling-pinterest-from-0-to-10s-of-billions-of-page-views-a/"
+    },
+    "https://docs.python.org/3/library/decimal.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.youtube.com/watch?v=PE4gwstWhmc": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://stackoverflow.com/questions/5970383/difference-between-tcp-and-udp": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://stackoverflow.com/questions/5970383/difference-between-tcp-and-udp"
+    },
+    "https://en.wikipedia.org/wiki/Database_transaction": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/blog/2012/5/21/pinterest-architecture-update-18-million-visitors-10x-growth.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/pinterest-architecture-update-18-million-visitors-10x-growth/"
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/28": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://stackoverflow.com/questions/5145637/querying-data-by-joining-two-tables-in-two-database-on-different-servers": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://stackoverflow.com/questions/5145637/querying-data-by-joining-two-tables-in-two-database-on-different-servers"
+    },
+    "https://www.youtube.com/watch?v=5cKTP36HVgI": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/blog/2010/9/21/playfishs-social-gaming-architecture-50-million-monthly-user.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/playfishs-social-gaming-architecture-50-million-monthly-user/"
+    },
+    "https://en.wikipedia.org/wiki/Multi-master_replication": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/checkcheckzz/system-design-interview": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://stackoverflow.com/questions/1017239/how-do-null-values-affect-performance-in-a-database-search": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://stackoverflow.com/questions/1017239/how-do-null-values-affect-performance-in-a-database-search"
+    },
+    "http://highscalability.com/plentyoffish-architecture": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/plentyoffish-architecture/"
+    },
+    "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Shard_(database_architecture)": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.youtube.com/watch?v=z8LU0Cj6BOU": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://aws.amazon.com/route53/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/shashank88/system_design": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/blog/2013/9/23/salesforce-architecture-how-they-handle-13-billion-transacti.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/salesforce-architecture-how-they-handle-13-billion-transacti/"
+    },
+    "http://stackoverflow.com/questions/1217466/is-there-a-good-reason-i-see-varchar255-used-so-often-as-opposed-to-another-l": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://stackoverflow.com/questions/1217466/is-there-a-good-reason-i-see-varchar255-used-so-often-as-opposed-to-another-l"
+    },
+    "https://en.wikipedia.org/wiki/Consistent_hashing": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://aws.amazon.com/s3/consistency/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc9114": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc9114/"
+    },
+    "https://www.youtube.com/watch?v=w5WVu624fY8": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.quora.com/What-is-the-difference-between-HTTP-protocol-and-TCP-protocol": {
+      "status": "blocked",
+      "httpStatus": 403
+    },
+    "http://highscalability.com/blog/2009/8/5/stack-overflow-architecture.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/stack-overflow-architecture/"
+    },
+    "https://github.com/mmcgrana/services-engineering": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://stackoverflow.com/questions/3342497/explanation-of-base-terminology": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://stackoverflow.com/questions/3342497/explanation-of-base-terminology"
+    },
+    "https://en.wikipedia.org/wiki/Rendezvous_hashing": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://aws.amazon.com/sqs/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.quora.com/What-is-the-difference-between-a-message-queue-and-a-task-queue-Why-would-a-task-queue-require-a-message-broker-like-RabbitMQ-Redis-Celery-or-IronMQ-to-function": {
+      "status": "blocked",
+      "httpStatus": 403
+    },
+    "http://highscalability.com/blog/2011/6/27/tripadvisor-architecture-40m-visitors-200m-dynamic-page-view.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/tripadvisor-architecture-40m-visitors-200m-dynamic-page-view/"
+    },
+    "https://en.wikipedia.org/wiki/PostgreSQL": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://stackoverflow.com/questions/4056093/what-are-the-disadvantages-of-using-a-key-value-table-over-nullable-columns-or": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://stackoverflow.com/questions/4056093/what-are-the-disadvantages-of-using-a-key-value-table-over-nullable-columns-or"
+    },
+    "https://github.com/donnemartin": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc9113": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc9113/"
+    },
+    "https://www.quora.com/What-are-the-drawbacks-of-using-RESTful-APIs": {
+      "status": "blocked",
+      "httpStatus": 403
+    },
+    "http://highscalability.com/blog/2012/2/13/tumblr-architecture-15-billion-page-views-a-month-and-harder.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/tumblr-architecture-15-billion-page-views-a-month-and-harder/"
+    },
+    "http://stackoverflow.com/questions/15056878/rest-vs-json-rpc": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://stackoverflow.com/questions/15056878/rest-vs-json-rpc"
+    },
+    "https://en.wikipedia.org/wiki/Materialized_view": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.quora.com/How-can-I-build-a-web-crawler-from-scratch": {
+      "status": "blocked",
+      "httpStatus": 403
+    },
+    "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter"
+    },
+    "http://highscalability.com/scaling-twitter-making-twitter-10000-percent-faster": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/scaling-twitter-making-twitter-10000-percent-faster/"
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/170": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://stackoverflow.com/questions/742013/how-to-code-a-url-shortener": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://stackoverflow.com/questions/742013/how-to-code-a-url-shortener"
+    },
+    "https://redis.io/docs/latest/develop/data-types/probabilistic/hyperloglogs/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Denormalization": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.quora.com/What-are-best-practices-for-building-something-like-a-News-Feed": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://www.quora.com/What-are-best-practices-for-building-something-like-a-News-Feed"
+    },
+    "https://www.rfc-editor.org/rfc/rfc9562": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc9562/"
+    },
+    "http://highscalability.com/blog/2011/12/19/how-twitter-stores-250-million-tweets-a-day-using-mysql.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/how-twitter-stores-250-million-tweets-a-day-using-mysql/"
+    },
+    "https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://redis.io/docs/latest/develop/reference/eviction/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/B-tree": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/220": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.quora.com/Activity-Streams/What-are-the-scaling-issues-to-keep-in-mind-while-developing-a-social-network-feed": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://www.quora.com/Activity-Streams/What-are-the-scaling-issues-to-keep-in-mind-while-developing-a-social-network-feed"
+    },
+    "http://highscalability.com/blog/2013/7/8/the-architecture-twitter-uses-to-deal-with-150m-active-users.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/the-architecture-twitter-uses-to-deal-with-150m-active-users/"
+    },
+    "https://redis.io/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Lexicographical_order": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.quora.com/q/quoraengineering": {
+      "status": "blocked",
+      "httpStatus": 403
+    },
+    "http://highscalability.com/blog/2016/4/20/how-twitter-handles-3000-images-per-second.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/how-twitter-handles-3000-images-per-second/"
+    },
+    "https://aws.amazon.com/builders-library/implementing-health-checks/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://builder.aws.com/content/3Ev53O39izHCtWLzp4XU6t8PC1O/implementing-health-checks"
+    },
+    "https://martinfowler.com/articles/201701-event-driven.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://redis.io/commands/mget": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://redis.io/docs/latest/commands/mget/"
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/40": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Key-value_database": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://web.archive.org/web/20220530193911/https://www.lecloud.net/post/7295452622/scalability-for-dummies-part-1-clones": {
+      "status": "blocked",
+      "httpStatus": 429
+    },
+    "http://highscalability.com/blog/2016/10/12/lessons-learned-from-scaling-uber-to-2000-engineers-1000-ser.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/lessons-learned-from-scaling-uber-to-2000-engineers-1000-ser/"
+    },
+    "https://redis.io/docs/latest/commands/zadd/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc5861": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc5861/"
+    },
+    "https://aws.amazon.com/lambda/pricing/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://martinfowler.com/eaaDev/EventSourcing.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Document-oriented_database": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/youtube-architecture": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/youtube-architecture/"
+    },
+    "https://redis.io/docs/latest/commands/eval/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/186": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://aws.amazon.com/blogs/aws/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://highscalability.com/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://highscalability.com/"
+    },
+    "https://martinfowler.com/bliki/CQRS.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://redis.io/docs/latest/commands/incr/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/File:GraphDatabase_PropertyGraph.png": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://static.googleusercontent.com/media/research.google.com/zh-CN/us/archive/gfs-sosp2003.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.facebook.com/note.php?note_id=10150468255628920": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.facebook.com/notes/10158791565662200/"
+    },
+    "https://www.nginx.com/resources/glossary/http/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://www.f5.com/products/nginx"
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/130": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Graph_database": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://static.googleusercontent.com/media/research.google.com/zh-CN/us/archive/mapreduce-osdi04.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://martinfowler.com/bliki/CircuitBreaker.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.nginx.com/blog/inside-nginx-how-we-designed-for-performance-scale/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://www.f5.com/products/nginx"
+    },
+    "https://www.facebook.com/note.php?note_id=14218138919&id=9445547199&index=0": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.facebook.com/notes/10158772733762200/?id=9445547199&index=0"
+    },
+    "https://en.wikipedia.org/wiki/Log-structured_merge-tree": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://static.googleusercontent.com/external_content/untrusted_dlcp/research.google.com/en/us/archive/chubby-osdi06.pdf": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "http://static.googleusercontent.com/media/research.google.com/en/us/archive/chubby-osdi06.pdf"
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/272": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.nginx.com/resources/glossary/layer-4-load-balancing/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://www.f5.com/products/nginx"
+    },
+    "https://martinfowler.com/bliki/BlueGreenDeployment.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.facebook.com/notes/facebook-engineering/under-the-hood-building-out-the-infrastructure-for-graph-search/10151347573598920": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.facebook.com/notes/10158791578747200/"
+    },
+    "https://en.wikipedia.org/wiki/Erasure_code": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36356.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.nginx.com/resources/glossary/layer-7-load-balancing/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://www.f5.com/products/nginx"
+    },
+    "https://en.wikipedia.org/wiki/Geohash": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/104": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://martinfowler.com/bliki/CanaryRelease.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://static.googleusercontent.com/media/research.google.com/en//people/jeff/stanford-295-talk.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://sre.google/sre-book/handling-overload/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.facebook.com/notes/facebook-engineering/under-the-hood-indexing-and-ranking-in-graph-search/10151361720763920": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.facebook.com/notes/10158791579097200/"
+    },
+    "https://en.wikipedia.org/wiki/Quadtree": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.nginx.com/resources/glossary/reverse-proxy-vs-load-balancer/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://www.f5.com/products/nginx"
+    },
+    "https://sre.google/sre-book/addressing-cascading-failures/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Critical_rendering_path": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://martinfowler.com/eaaCatalog/optimisticOfflineLock.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://kubernetes.io/docs/concepts/overview/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/102": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.facebook.com/notes/facebook-engineering/under-the-hood-the-natural-language-interface-of-graph-search/10151432733048920": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.facebook.com/notes/10158791580622200/"
+    },
+    "https://en.wikipedia.org/wiki/R-tree": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://sre.google/sre-book/monitoring-distributed-systems/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/"
+    },
+    "https://en.wikipedia.org/wiki/Bloom_filter": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.facebook.com/Engineering": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://prometheus.io/docs/introduction/overview/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://sre.google/sre-book/service-level-objectives/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/110": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://kubernetes.io/docs/concepts/workloads/pods/probes/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Count%E2%80%93min_sketch": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://sre.google/sre-book/data-integrity/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://prometheus.io/docs/prometheus/latest/storage/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://developer.mozilla.org/en-US/docs/Web/API/EventSource": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://research.google/pubs/the-tail-at-scale/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.elastic.co/blog/found-elasticsearch-from-the-bottom-up": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/68": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Cache_algorithms": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Cache_(computing)": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://research.google/pubs/large-scale-cluster-management-at-google-with-borg/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://dev.mysql.com/doc/refman/5.7/en/slow-query-log.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://dev.mysql.com/doc/refman/9.7/en/slow-query-log.html"
+    },
+    "https://prometheus.io/docs/alerting/latest/alertmanager/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.elastic.co/docs/reference/aggregations/search-aggregations-bucket-terms-aggregation": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/87": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Cache_replacement_policies#Least_recently_used_(LRU)": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://en.wikipedia.org/wiki/Cache_replacement_policies"
+    },
+    "https://research.google/pubs/spanner-truetime-and-the-cap-theorem/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.elastic.co/docs/reference/query-languages/query-dsl/query-dsl-geo-distance-query": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://dev.mysql.com/doc/refman/5.7/en/query-cache.html": {
+      "status": "not-found",
+      "httpStatus": 404,
+      "archived": {
+        "url": "https://web.archive.org/web/20260811114045/https://dev.mysql.com/doc/refman/5.7/en/query-cache.html",
+        "timestamp": "20260811114045"
+      }
+    },
+    "https://en.wikipedia.org/wiki/Cache_replacement_policies": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://blog.twitter.com/2010/introducing-flockdb": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://blog.x.com/2010/introducing-flockdb"
+    },
+    "https://www.infoq.com/articles/Transition-RDBMS-NoSQL/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.postgresql.org/docs/current/storage-page-layout.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/136": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Little%27s_law": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://dev.mysql.com/doc/refman/8.4/en/innodb-index-types.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html"
+    },
+    "https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.postgresql.org/docs/current/transaction-iso.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Exponential_backoff": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/187": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://blog.twitter.com/2010/announcing-snowflake": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://blog.x.com/2010/announcing-snowflake"
+    },
+    "https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HDFSErasureCoding.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.infoq.com/presentations/Twitter-Timeline-Scalability": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.infoq.com/presentations/Twitter-Timeline-Scalability/"
+    },
+    "https://www.postgresql.org/docs/current/explicit-locking.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://web.archive.org/web/20220602114024/https://www.lecloud.net/post/7994751381/scalability-for-dummies-part-2-database": {
+      "status": "blocked",
+      "httpStatus": 429
+    },
+    "https://hadoop.apache.org/docs/stable/hadoop-mapreduce-client/hadoop-mapreduce-client-core/MapReduceTutorial.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Consistency_model": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://stripe.com/blog/idempotency": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc9110": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc9110/"
+    },
+    "https://www.cs.cornell.edu/andru/cs711/2002fa/reading/sagas.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://gist.github.com/jboner/2841832": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/39": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Two-phase_commit_protocol": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://stripe.com/blog/rate-limiters": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://blog.twitter.com/engineering/": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://blog.x.com/engineering"
+    },
+    "http://www.allthingsdistributed.com/2006/03/a_word_on_scalability.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.allthingsdistributed.com/2006/03/a_word_on_scalability.html"
+    },
+    "https://en.wikipedia.org/wiki/Vector_clock": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://gist.github.com/hellerbarde/2843375": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://stripe.com/blog/engineering": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://stripe.dev/blog/topic/engineering"
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/127": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://memcached.org/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.cs.cornell.edu/projects/ladis2009/talks/dean-keynote-ladis2009.pdf": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.cs.cornell.edu/projects/ladis2009/talks/dean-keynote-ladis2009.pdf"
+    },
+    "https://www.cloudflare.com/dns/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.cloudflare.com/products/dns/"
+    },
+    "https://gist.github.com/vasanthk/485d1c25737e8e72759f": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Cross-site_scripting": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://lethain.com/introduction-to-architecting-systems-for-scale/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://lethain.com/introduction-to-architecting-systems-for-scale/"
+    },
+    "https://www.cloudflare.com/learning/dns/what-is-dns/": {
+      "status": "blocked",
+      "httpStatus": 403
+    },
+    "https://memcached.org/blog/modern-lru/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/donnemartin/system-design-primer/issues/250": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.cs.cornell.edu/projects/ladis2009/papers/lakshman-ladis2009.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/SQL_injection": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.consul.io/docs/index.html": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://developer.hashicorp.com/consul/docs"
+    },
+    "http://lethain.com/introduction-to-architecting-systems-for-scale/#platform_layer": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://lethain.com/introduction-to-architecting-systems-for-scale/"
+    },
+    "https://code.flickr.net/2010/02/08/ticket-servers-distributed-unique-primary-keys-on-the-cheap/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://horicky.blogspot.com/2010/10/scalable-system-design-patterns.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/decandia07dynamo.pdf": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.read.seas.harvard.edu/~kohler/class/cs239-w08/decandia07dynamo.pdf"
+    },
+    "https://www.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Daps&field-keywords=sql+tuning": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Principle_of_least_privilege": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://code.flickr.net/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://code.flickr.net/"
+    },
+    "https://medium.com/baqend-blog/nosql-databases-a-survey-and-decision-guidance-ea7823a822d#.wskogqenq": {
+      "status": "unreachable",
+      "error": "ECONNRESET",
+      "archived": {
+        "url": "https://web.archive.org/web/20160816032217/https://medium.com/baqend-blog/nosql-databases-a-survey-and-decision-guidance-ea7823a822d",
+        "timestamp": "20160816032217"
+      }
+    },
+    "https://www.consul.io/intro/getting-started/checks.html": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://developer.hashicorp.com/consul/tutorials/get-started-vms/virtual-machine-gs-service-discovery"
+    },
+    "https://en.wikipedia.org/wiki/Token_bucket": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/chang06bigtable.pdf": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.read.seas.harvard.edu/~kohler/class/cs239-w08/chang06bigtable.pdf"
+    },
+    "https://use-the-index-luke.com/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.usenix.org/legacy/event/osdi10/tech/full_papers/Beaver.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.amazon.com/dp/0984782850/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://horicky.blogspot.com/2009/11/nosql-patterns.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://kafka.apache.org/documentation/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.vldb.org/pvldb/vol8/p886-vattani.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Leaky_bucket": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://use-the-index-luke.com/no-offset": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.oreilly.com/radar/the-world-beyond-batch-streaming-101/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://kafka.apache.org/documentation/#design": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://kafka.apache.org/documentation/"
+    },
+    "https://www.usenix.org/conference/atc22/presentation/elhemali": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://medium.com/@Pinterest_Engineering": {
+      "status": "unreachable",
+      "error": "ECONNRESET",
+      "archived": {
+        "url": "https://web.archive.org/web/20261205183056/https://medium.com/@Pinterest_Engineering",
+        "timestamp": "20261205183056"
+      }
+    },
+    "https://jepsen.io/consistency": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Power_of_two": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.oreilly.com/radar/questioning-the-lambda-architecture/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://lamport.azurewebsites.net/pubs/paxos-simple.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.vldb.org/pvldb/vol8/p1816-teller.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://microservices.io/patterns/data/saga.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://martin.kleppmann.com/2015/05/11/please-stop-calling-databases-cp-or-ap.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://jepsen.io/consistency/models/causal": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://programmers.stackexchange.com/a/181186": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://softwareengineering.stackexchange.com/a/181186"
+    },
+    "https://graphql.org/learn/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Object-oriented_analysis_and_design": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.hiredintech.com/system-design": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.hiredintech.com/system-design/"
+    },
+    "https://microservices.io/patterns/data/transactional-outbox.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://lamport.azurewebsites.net/pubs/time-clocks.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://graphql.org/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://graphql.org/"
+    },
+    "http://programmers.stackexchange.com/questions/38324/interview-question-how-would-you-implement-google-search": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://softwareengineering.stackexchange.com/questions/38324/interview-question-how-would-you-implement-google-search"
+    },
+    "http://lucene.apache.org/solr/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://solr.apache.org/"
+    },
+    "https://en.wikipedia.org/wiki/Class_diagram": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://instagram-engineering.tumblr.com/post/13649370142/what-powers-instagram-hundreds-of-instances": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://instagram-engineering.tumblr.com/post/13649370142/what-powers-instagram-hundreds-of-instances"
+    },
+    "https://community.cadence.com/cadence_blogs_8/b/fv/posts/understanding-latency-vs-throughput": {
+      "status": "blocked",
+      "httpStatus": 403
+    },
+    "https://cs.uwaterloo.ca/~brecht/courses/854-Emerging-2014/readings/key-value/fb-memcached-nsdi-2013.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://robertgreiner.com/cap-theorem-revisited": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.hiredintech.com/system-design/the-system-design-process/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.hiredintech.com/system-design/the-system-design-process/"
+    },
+    "http://snarfed.org/transactions_across_datacenters_io.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://snarfed.org/s/transactions_across_datacenters_io.html"
+    },
+    "https://lucene.apache.org/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Object_composition": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://ksat.me/a-plain-english-introduction-to-cap-theorem": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.wildbunny.co.uk/blog/2012/10/09/how-to-make-a-multi-player-game-part-1/": {
+      "status": "blocked",
+      "httpStatus": 403
+    },
+    "http://instagram-engineering.tumblr.com/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://instagram-engineering.tumblr.com/"
+    },
+    "https://cs.uwaterloo.ca/~brecht/courses/854-Emerging-2014/readings/data-store/tao-facebook-distributed-datastore-atc-2013.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://laracasts.com/discuss/channels/general-discussion/whats-the-differences-between-put-and-patch?page=1": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.example.com": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "http://www.example.com/"
+    },
+    "https://www.jscape.com/blog/load-balancing-algorithms": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/SOLID": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://gafferongames.com/post/udp_vs_tcp/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.cyberciti.biz/faq/key-differences-between-tcp-and-udp-protocols/": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://www.cyberciti.biz/faq/key-differences-between-tcp-and-udp-protocols/"
+    },
+    "http://superuser.com/questions/472695/who-controls-the-dns-servers/472729": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://superuser.com/questions/472695/who-controls-the-dns-servers/472729"
+    },
+    "http://www.escotal.com/osilayer.html": {
+      "status": "not-found",
+      "httpStatus": 404,
+      "finalUrl": "http://escotal.com/osilayer.html",
+      "archived": {
+        "url": "https://web.archive.org/web/20250911225253/http://www.escotal.com/osilayer.html",
+        "timestamp": "20250911225253"
+      }
+    },
+    "http://www.cs.bu.edu/~jappavoo/jappavoo.github.com/451/papers/memcache-fb.pdf": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.cs.bu.edu/~jappavoo/jappavoo.github.com/451/papers/memcache-fb.pdf"
+    },
+    "http://dyn.com/blog/dyn-analysis-summary-of-friday-october-21-attack/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://blogs.oracle.com/"
+    },
+    "https://technet.microsoft.com/en-us/library/dd197427(v=ws.10).aspx": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd197427(v=ws.10)?redirectedfrom=MSDN"
+    },
+    "https://www.geeksforgeeks.org/system-design/pull-cdn-vs-push-cdn/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Liskov_substitution_principle": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://figshare.com/articles/Globally_distributed_content_delivery/6605972": {
+      "status": "ok",
+      "httpStatus": 202
+    },
+    "https://support.dnsimple.com/categories/dns/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://hpbn.co/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.haproxy.org/download/1.2/doc/architecture.txt": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/6/67/Reverse_proxy_h2g2bob.svg": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.g33kinfo.com/info/round-robin-vs-weighted-round-robin-lb": {
+      "status": "unreachable",
+      "error": "ERR_TLS_CERT_ALTNAME_INVALID",
+      "archived": {
+        "url": "https://web.archive.org/web/20260215211817/https://g33kinfo.com/info/round-robin-vs-weighted-round-robin-lb/",
+        "timestamp": "20260215211817"
+      }
+    },
+    "https://web.dev/articles/ttfb": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://web.dev/articles/ttfb?hl=zh-cn"
+    },
+    "https://smartbear.com/learn/api-design/what-are-microservices": {
+      "status": "not-found",
+      "httpStatus": 404,
+      "finalUrl": "https://smartbear.com/learn/api-design/what-are-microservices/",
+      "archived": {
+        "url": "https://web.archive.org/web/20190301065128/https://smartbear.com/learn/api-design/what-are-microservices/",
+        "timestamp": "20190301065128"
+      }
+    },
+    "https://en.wikipedia.org/wiki/Dependency_inversion_principle": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://cloudncode.wordpress.com/2016/07/22/msa-getting-started/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://cloudncode.blog/2016/07/22/msa-getting-started/"
+    },
+    "https://arxiv.org/abs/1406.2294": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://coreos.com/etcd/docs/latest": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://etcd.io/"
+    },
+    "http://httpd.apache.org/docs/2.2/programs/ab.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://httpd.apache.org/docs/2.2/programs/ab.html"
+    },
+    "https://www.enterpriseintegrationpatterns.com/patterns/messaging/BroadcastAggregate.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Composition_over_inheritance": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.paperplanes.de/2011/12/9/the-magic-of-consistent-hashing.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.paperplanes.de/2011/12/9/the-magic-of-consistent-hashing.html"
+    },
+    "http://www.puncsky.com/blog/2016-02-13-crack-the-system-design-interview": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://tianpan.co/notes/2016-02-13-crack-the-system-design-interview"
+    },
+    "https://www.percona.com/blog/2016/10/12/mysql-5-7-performance-tuning-immediately-after-installation/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.percona.com/blog/mysql-5-7-performance-tuning-immediately-after-installation/"
+    },
+    "https://adayinthelifeof.nl/2011/02/06/memcache-internals/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.creative-artworks.eu/why-use-a-content-delivery-network-cdn/": {
+      "status": "not-found",
+      "httpStatus": 404,
+      "finalUrl": "https://creative-artworks.eu/why-use-a-content-delivery-network-cdn/",
+      "archived": {
+        "url": "https://web.archive.org/web/20240408195647/https://www.creative-artworks.eu/why-use-a-content-delivery-network-cdn/",
+        "timestamp": "20240408195647"
+      }
+    },
+    "https://web.archive.org/web/20230126233752/https://www.lecloud.net/post/9246290032/scalability-for-dummies-part-3-cache": {
+      "status": "blocked",
+      "httpStatus": 429
+    },
+    "https://blog.couchdb.org/2016/08/01/couchdb-2-0-architecture/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://qnimate.com/overview-of-redis-architecture/": {
+      "status": "not-found",
+      "httpStatus": 404,
+      "finalUrl": "https://qnimate.com/overview-of-redis-architecture/",
+      "archived": {
+        "url": "https://web.archive.org/web/20221222173554/http://qnimate.com/overview-of-redis-architecture/",
+        "timestamp": "20221222173554"
+      }
+    },
+    "https://en.wikipedia.org/wiki/Law_of_Demeter": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://aiddroid.com/10-tips-optimizing-mysql-queries-dont-suck/": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "http://www.aiddroid.com/10-tips-optimizing-mysql-queries-dont-suck/"
+    },
+    "https://www.mongodb.com/mongodb-architecture": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.mongodb.com/resources/products/fundamentals/mongodb-architecture"
+    },
+    "http://blog.grio.com/2015/11/sql-nosql-a-brief-history.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://blog.grio.com/2015/11/sql-nosql-a-brief-history.html"
+    },
+    "https://s2geometry.io/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://neo4j.com/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.sitepoint.com/sql-vs-nosql-differences/": {
+      "status": "blocked",
+      "httpStatus": 403
+    },
+    "https://h3geo.org/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://docs.datastax.com/en/cassandra/3.0/cassandra/architecture/archIntro.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.datastax.com/en/archived/cassandra/3.0/cassandra/architecture/archIntro.html"
+    },
+    "https://www.edureka.co/blog/hbase-architecture/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Design_Patterns": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://algo.inria.fr/flajolet/Publications/FlFuGaMe07.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rabbitmq.com/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://raft.github.io/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://thesecretlivesofdata.com/raft/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.celeryproject.org/en/stable/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.celeryq.dev/en/stable/"
+    },
+    "https://www.rfc-editor.org/rfc/rfc6455": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc6455/"
+    },
+    "https://en.wikipedia.org/wiki/Singleton_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.varnish-cache.org/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://www.varnish.org/"
+    },
+    "https://www.cs.umd.edu/~abadi/papers/abadi-pacelc.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://crdt.tech/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://research.google.com/archive/spanner-osdi2012.pdf": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://static.googleusercontent.com/media/research.google.com/en//archive/spanner-osdi2012.pdf"
+    },
+    "https://thrift.apache.org/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://avro.apache.org/docs/current/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.michael-noll.com/blog/2013/01/18/implementing-real-time-trending-topics-in-storm/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://michael-noll.com/blog/2013/01/18/implementing-real-time-trending-topics-in-storm/"
+    },
+    "http://www.squid-cache.org/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://developers.google.com/protocol-buffers/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://protobuf.dev/"
+    },
+    "https://en.wikipedia.org/wiki/Race_condition": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://neil.fraser.name/writing/sync/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://mechanical-sympathy.blogspot.com/2012/05/apply-back-pressure-when-overloaded.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://mechanical-sympathy.blogspot.com/2012/05/apply-back-pressure-when-overloaded.html"
+    },
+    "https://apihandyman.io/do-you-really-know-why-you-prefer-rest-over-rpc/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://restcookbook.com/Basics/hateoas/": {
+      "status": "not-found",
+      "httpStatus": 404,
+      "finalUrl": "https://restcookbook.com/Basics/hateoas/",
+      "archived": {
+        "url": "https://web.archive.org/web/20260820115227/https://www.restcookbook.com/Basics/hateoas/",
+        "timestamp": "20260820115227"
+      }
+    },
+    "https://grpc.io/docs/what-is-grpc/introduction/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://arstechnica.com/civis/viewtopic.php?t=1190508": {
+      "status": "error",
+      "httpStatus": 405,
+      "archived": {
+        "url": "https://web.archive.org/web/20221030091901/https://arstechnica.com/civis/viewtopic.php?t=1190508",
+        "timestamp": "20221030091901"
+      }
+    },
+    "https://en.wikipedia.org/wiki/Deadlock": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://code.facebook.com/posts/1468950976659943/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://engineering.fb.com/2014/02/20/open-source/under-the-hood-building-and-open-sourcing-fbthrift/"
+    },
+    "http://www.erlang-factory.com/upload/presentations/31/EugeneLetuchy-ErlangatFacebook.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://cloud.google.com/apis/design": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.cloud.google.com/apis/design"
+    },
+    "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://openid.net/developers/how-connect-works/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://blog.cloudflare.com/counting-things-a-lot-of-different-things/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://html.spec.whatwg.org/multipage/server-sent-events.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.w3.org/TR/trace-context/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.owasp.org/index.php/OWASP_Top_Ten_Cheat_Sheet": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://wiki.owasp.org/index.php/OWASP_Top_Ten_Cheat_Sheet"
+    },
+    "https://opentelemetry.io/docs/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.docker.com/get-started/docker-overview/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.docker.com/learn/content/what-is-a-container/"
+    },
+    "https://owasp.org/API-Security/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://api-security.owasp.org/"
+    },
+    "https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://istio.io/latest/docs/ambient/overview/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://leetcode.com/discuss/career/229177/My-System-Design-Template": {
+      "status": "blocked",
+      "httpStatus": 403
+    },
+    "http://queue.acm.org/detail.cfm?id=988407": {
+      "status": "blocked",
+      "httpStatus": 403
+    },
+    "https://www.rfc-editor.org/rfc/rfc6749": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc6749/"
+    },
+    "https://www.brendangregg.com/usemethod.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://code.google.com/p/google-mobwrite/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://code.google.com/archive/p/google-mobwrite"
+    },
+    "https://en.wikipedia.org/wiki/Double-checked_locking": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.ardendertat.com/2012/01/11/implementing-search-engines/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.ardendertat.com/2012/01/11/implementing-search-engines/"
+    },
+    "http://codecapsule.com/2012/11/07/ikvs-implementing-a-key-value-store-table-of-contents/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://codecapsule.com/2012/11/07/ikvs-implementing-a-key-value-store-table-of-contents/"
+    },
+    "http://ijcai13.org/files/tutorial_slides/td3.pdf": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://ijcai13.org/files/tutorial_slides/td3.pdf"
+    },
+    "http://snikolov.wordpress.com/2012/11/14/early-detection-of-twitter-trends/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://snikolov.wordpress.com/2012/11/14/early-detection-of-twitter-trends/"
+    },
+    "https://en.wikipedia.org/wiki/Google_File_System": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://n00tc0d3r.blogspot.com/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.cs.ucsb.edu/sites/default/files/documents/2005-23.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://buildnewgames.com/real-time-multiplayer/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://davis.wpi.edu/xmdv/docs/EDBT11-diyang.pdf": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://davis.wpi.edu/xmdv/docs/EDBT11-diyang.pdf"
+    },
+    "https://en.wikipedia.org/wiki/Merkle_tree": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://youtu.be/b1e4t2k2KJY": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://www.youtube.com/watch?v=b1e4t2k2KJY&feature=youtu.be"
+    },
+    "https://around25.com/blog/building-a-trading-engine-for-a-crypto-exchange/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.around25.com/blog/building-a-trading-engine-for-a-crypto-exchange"
+    },
+    "http://journal.stuffwithstuff.com/2013/12/08/babys-first-garbage-collector/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://journal.stuffwithstuff.com/2013/12/08/babys-first-garbage-collector/"
+    },
+    "https://peps.python.org/pep-0703/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://bhomnick.net/building-a-simple-limit-order-in-go/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://bhomnick.net/building-a-simple-limit-order-in-go/"
+    },
+    "https://en.wikipedia.org/wiki/Spanner_(database)": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc7636": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc7636/"
+    },
+    "http://nerds.airbnb.com/": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://medium.com/airbnb-engineering"
+    },
+    "http://word.bitly.com/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://word.bitly.com/"
+    },
+    "http://courses.cs.washington.edu/courses/csep521/07wi/prj/rick.pdf": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://courses.cs.washington.edu/shibboleth-ds/?entityID=https%3A%2F%2Fcourses.cs.washington.edu%2Fshibboleth&return=https%3A%2F%2Fcourses.cs.washington.edu%2FShibboleth.sso%2FLogin%3FSAMLDS%3D1%26target%3Dss%253Amem%253A1e4bfbf6caf7d63651b2357fba8d8d6220f4210b665a5215c49589a72cb3606d"
+    },
+    "https://en.wikipedia.org/wiki/MD5": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://developer.atlassian.com/blog/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://atlassianblog.wpengine.com/"
+    },
+    "https://blog.box.com/blog/category/engineering": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://blog.box.com/category/engineering"
+    },
+    "https://en.wikipedia.org/wiki/Six_degrees_of_separation": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://blog.cloudera.com/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://www.cloudera.com/blog.html"
+    },
+    "https://tech.dropbox.com/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://dropbox.tech/"
+    },
+    "https://en.wikipedia.org/wiki/Search_engine_indexing": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.ebaytechblog.com/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://innovation.ebayinc.com/stories/"
+    },
+    "https://blog.evernote.com/tech/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://evernote.com/en-us/blog"
+    },
+    "http://engineering.foursquare.com/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://foursquare.com/resources/"
+    },
+    "https://github.blog/category/engineering": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://blog.github.com/engineering/"
+    },
+    "http://codeascraft.com/": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://www.etsy.com/codeascraft"
+    },
+    "http://infolab.stanford.edu/~backrub/google.html": {
+      "status": "unreachable",
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "archived": {
+        "url": "https://web.archive.org/web/20261019213708/http://infolab.stanford.edu/~backrub/google.html",
+        "timestamp": "20261019213708"
+      }
+    },
+    "https://en.wikipedia.org/wiki/Jaccard_index": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://engineering.groupon.com/": {
+      "status": "unreachable",
+      "error": "ECONNRESET",
+      "archived": {
+        "url": "https://web.archive.org/web/20180620170416/https://engineering.groupon.com/",
+        "timestamp": "20180620170416"
+      }
+    },
+    "https://en.wikipedia.org/wiki/Cosine_similarity": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://software.intel.com/en-us/blogs/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://www.intel.com/content/www/us/en/developer/technical-library/overview.html"
+    },
+    "https://blogs.janestreet.com/category/ocaml/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://blog.janestreet.com/"
+    },
+    "https://engineering.heroku.com/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://www.heroku.com/blog/category/engineering/?utm_source=redirect&utm_campaign=engineering"
+    },
+    "http://product.hubspot.com/blog/topic/engineering": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://hubspot.engineering/blog/"
+    },
+    "https://en.wikipedia.org/wiki/Optimistic_concurrency_control": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://engineering.microsoft.com/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://learn.microsoft.com/en-us/devops/"
+    },
+    "https://blogs.msdn.microsoft.com/pythonengineering/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://devblogs.microsoft.com/python/"
+    },
+    "https://en.wikipedia.org/wiki/Overbooking": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://techblog.netflix.com/": {
+      "status": "blocked",
+      "httpStatus": 403,
+      "finalUrl": "https://netflixtechblog.com/"
+    },
+    "http://googleresearch.blogspot.com/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://research.google/blog/"
+    },
+    "https://slack.engineering/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.redditblog.com/": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://redditinc.com/news"
+    },
+    "https://labs.spotify.com/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://developer.paypal.com/community/blog/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Haversine_formula": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://eng.uber.com/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://eng.uber.com/"
+    },
+    "https://web.archive.org/web/20220926171507/https://www.lecloud.net/post/9699762917/scalability-for-dummies-part-4-asynchronism": {
+      "status": "blocked",
+      "httpStatus": 429
+    },
+    "http://yahooeng.tumblr.com/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://yahooeng.tumblr.com/"
+    },
+    "https://developer.salesforce.com/blogs/engineering/": {
+      "status": "not-found",
+      "httpStatus": 404,
+      "archived": {
+        "url": "https://web.archive.org/web/20211025075209/https://developer.salesforce.com/blogs/engineering/",
+        "timestamp": "20211025075209"
+      }
+    },
+    "http://engineeringblog.yelp.com/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://engineeringblog.yelp.com/"
+    },
+    "http://engineering.linkedin.com/blog": {
+      "status": "redirected",
+      "httpStatus": 200,
+      "finalUrl": "https://www.linkedin.com/blog/engineering"
+    },
+    "https://en.wikipedia.org/wiki/Skip_list": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.zynga.com/blogs/engineering": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://mrjob.readthedocs.io/en/latest/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.twilio.com/engineering": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.twilio.com/en-us/blog"
+    },
+    "http://dancres.github.io/Pages/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://hbase.apache.org/book.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://apps.ankiweb.net/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://cassandra.apache.org/doc/latest/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.microsoft.com/en-us/research/wp-content/uploads/2017/09/Kafka.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://www.dmoz.org/": {
+      "status": "unreachable",
+      "error": "ENOTFOUND",
+      "archived": {
+        "url": "https://web.archive.org/web/20250305234014/http://www.dmoz.org/",
+        "timestamp": "20250305234014"
+      }
+    },
+    "https://www.yahoo.com/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.kerstner.at/2012/07/shortening-strings-using-base-62-encoding/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Trie": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://postgis.net/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://datatracker.ietf.org/doc/draft-ietf-httpapi-ratelimit-headers/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://developer.apple.com/documentation/usernotifications": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://discord.com/blog/how-discord-stores-billions-of-messages": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://signal.org/docs/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://michael-noll.com/blog/2013/01/18/implementing-real-time-trending-topics-in-storm/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.yjs.dev/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Operational_transformation": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://firebase.google.com/docs/cloud-messaging": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://firebase.google.com/docs/cloud-messaging?hl=ru"
+    },
+    "https://automerge.org/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.inkandswitch.com/essay/local-first/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://rsync.samba.org/tech_report/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://openconnect.netflix.com/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://ffmpeg.org/documentation.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Cron": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.pcisecuritystandards.org/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://dropbox.tech/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Gossip_protocol": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Rolling_hash": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "http://nutch.apache.org/": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://nutch.apache.org/"
+    },
+    "https://en.wikipedia.org/wiki/Rabin_fingerprint": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Double-entry_bookkeeping": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Payment_service_provider": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Hungarian_algorithm": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Finite-state_machine": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc9700": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc9700/"
+    },
+    "https://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Adaptive_bitrate_streaming": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Circular_buffer": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc7519": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc7519/"
+    },
+    "https://en.wikipedia.org/wiki/Tic-tac-toe": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Minimax": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc6585": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc6585/"
+    },
+    "https://en.wikipedia.org/wiki/International_Standard_Book_Number": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/State_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://web.archive.org/web/20240117134735/https://www.nginx.com/resources/glossary/layer-4-load-balancing/": {
+      "status": "blocked",
+      "httpStatus": 429
+    },
+    "https://www.rfc-editor.org/rfc/rfc8058": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc8058/"
+    },
+    "https://en.wikipedia.org/wiki/Change-making_problem": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Automated_teller_machine": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Elevator_algorithm": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Strategy_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc8030": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc8030/"
+    },
+    "https://en.wikipedia.org/wiki/Largest_remainder_method": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://web.archive.org/web/20170325173707/https://blog.twitter.com/2010/announcing-snowflake": {
+      "status": "blocked",
+      "httpStatus": 429
+    },
+    "https://www.rfc-editor.org/rfc/rfc8216": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc8216/"
+    },
+    "https://web.archive.org/web/20240105095933/https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying": {
+      "status": "blocked",
+      "httpStatus": 429
+    },
+    "https://www.rfc-editor.org/rfc/rfc6585#section-4": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc6585/"
+    },
+    "https://web.archive.org/web/20170608193645/http://etherealbits.com/2012/12/debunking-the-myths-of-rpc-rest/": {
+      "status": "blocked",
+      "httpStatus": 429
+    },
+    "https://web.archive.org/web/20210505130322/https://www.palantir.com/2011/10/how-to-rock-a-systems-design-interview/": {
+      "status": "blocked",
+      "httpStatus": 429
+    },
+    "https://web.archive.org/web/20170406065247/http://tech.hulu.com/blog/2011/09/19/recommendation-system.html": {
+      "status": "blocked",
+      "httpStatus": 429
+    },
+    "https://web.archive.org/web/20180929181117/http://www.indieflashblog.com/how-to-create-an-asynchronous-multiplayer-game.html": {
+      "status": "blocked",
+      "httpStatus": 429
+    }
+  }
+}

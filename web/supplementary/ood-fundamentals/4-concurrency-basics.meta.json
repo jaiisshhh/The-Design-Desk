@@ -1,0 +1,48 @@
+{
+  "id": "concurrency-basics",
+  "title": "Concurrency Basics: Threads, Locks and Race Conditions",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "design-patterns"
+  ],
+  "tags": [
+    "interview",
+    "object-oriented-design",
+    "concurrency"
+  ],
+  "takeaways": [
+    "Race conditions come from check-then-act and read-modify-write sequences on shared state; make the whole sequence atomic with a lock of the smallest sensible scope.",
+    "Deadlock needs mutual exclusion, hold and wait, no preemption and circular wait; a global lock-acquisition order or timeouts with back-off break it.",
+    "queue.Queue gives a thread-safe producer-consumer channel with back pressure, and the Python GIL does not make your own code thread-safe."
+  ],
+  "checks": [
+    {
+      "q": "Two threads each run `if balance >= 100: balance -= 100` on a balance of 100. Why can the balance end at -100 even in CPython with the GIL?",
+      "options": [
+        "The GIL is released only for CPU-bound code",
+        "A thread switch can happen between the check and the subtraction",
+        "Integers are not thread-safe objects",
+        "Python threads run on separate copies of memory"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Which technique prevents deadlock when transferring money between two accounts that each have a lock?",
+      "options": [
+        "Acquire the two locks in a fixed global order, e.g. by account id",
+        "Use a semaphore with two permits",
+        "Make both accounts Singletons",
+        "Release the GIL before locking"
+      ],
+      "answer": 0
+    }
+  ],
+  "placement": {
+    "module": "object-oriented-design",
+    "chapter": {
+      "id": "ood-fundamentals",
+      "title": "OOD fundamentals (supplementary)"
+    },
+    "beforeChapter": "ood-problems"
+  }
+}

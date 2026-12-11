@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-distributed-message-queue",
+  "title": "Design a Distributed Message Queue (Kafka-style)",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["message-task-queues", "event-driven-architecture", "consensus-quorums", "distributed-transactions", "back-pressure", "sharding"],
+  "takeaways": [
+    "A topic is a set of partitioned, replicated, append-only logs: ordering holds within a partition, and the partition count caps consumer parallelism.",
+    "acks=all with min.insync.replicas and leader election from the in-sync replica set prevents loss of acknowledged messages; the high watermark hides uncommitted data from consumers.",
+    "Consumer groups track their own offsets, so many readers and replay are cheap; process-then-commit gives at-least-once, which needs idempotent consumers.",
+    "Segment files, sequential I/O, batching and the page cache make the broker fast; retention times replication factor, not throughput, often sizes the cluster."
+  ]
+}

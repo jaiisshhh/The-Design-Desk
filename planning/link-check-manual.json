@@ -1,0 +1,223 @@
+{
+  "about": "Hand-verified link results that override planning/link-check.json (automated checks are refused by some sites). Kept separate so re-running npm run check-links does not erase them.",
+  "results": {
+    "http://stackoverflow.com/questions/5970383/difference-between-tcp-and-udp": {
+      "status": "ok",
+      "verifiedVia": "Stack Exchange API",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "http://stackoverflow.com/questions/5145637/querying-data-by-joining-two-tables-in-two-database-on-different-servers": {
+      "status": "ok",
+      "verifiedVia": "Stack Exchange API",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "http://stackoverflow.com/questions/1017239/how-do-null-values-affect-performance-in-a-database-search": {
+      "status": "ok",
+      "verifiedVia": "Stack Exchange API",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "http://stackoverflow.com/questions/1217466/is-there-a-good-reason-i-see-varchar255-used-so-often-as-opposed-to-another-l": {
+      "status": "ok",
+      "verifiedVia": "Stack Exchange API",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "http://stackoverflow.com/questions/3342497/explanation-of-base-terminology": {
+      "status": "ok",
+      "verifiedVia": "Stack Exchange API",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "http://stackoverflow.com/questions/4056093/what-are-the-disadvantages-of-using-a-key-value-table-over-nullable-columns-or": {
+      "status": "ok",
+      "verifiedVia": "Stack Exchange API",
+      "note": "Question is closed but still readable",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "http://stackoverflow.com/questions/15056878/rest-vs-json-rpc": {
+      "status": "ok",
+      "verifiedVia": "Stack Exchange API",
+      "note": "Question is closed but still readable",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "http://stackoverflow.com/questions/742013/how-to-code-a-url-shortener": {
+      "status": "ok",
+      "verifiedVia": "Stack Exchange API",
+      "note": "Question is closed but still readable",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "http://programmers.stackexchange.com/a/181186": {
+      "status": "ok",
+      "verifiedVia": "Stack Exchange API",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "http://programmers.stackexchange.com/questions/38324/interview-question-how-would-you-implement-google-search": {
+      "status": "ok",
+      "verifiedVia": "Stack Exchange API",
+      "note": "Question is closed but still readable",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "http://superuser.com/questions/472695/who-controls-the-dns-servers/472729": {
+      "status": "ok",
+      "verifiedVia": "Stack Exchange API",
+      "note": "Question is closed but still readable",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "http://queue.acm.org/detail.cfm?id=988407": {
+      "status": "ok",
+      "verifiedVia": "manual check in a real browser",
+      "note": "Redirects to the article on its new ACM DOI address",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "https://community.cadence.com/cadence_blogs_8/b/fv/posts/understanding-latency-vs-throughput": {
+      "status": "ok",
+      "verifiedVia": "manual check in a real browser",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "http://www.cyberciti.biz/faq/key-differences-between-tcp-and-udp-protocols/": {
+      "status": "ok",
+      "verifiedVia": "manual check in a real browser",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "https://www.cloudflare.com/learning/dns/what-is-dns/": {
+      "status": "ok",
+      "verifiedVia": "manual check in a real browser",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "https://medium.com/@Pinterest_Engineering": {
+      "status": "ok",
+      "verifiedVia": "manual check in a real browser",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "https://medium.com/baqend-blog/nosql-databases-a-survey-and-decision-guidance-ea7823a822d#.wskogqenq": {
+      "status": "ok",
+      "verifiedVia": "manual check in a real browser",
+      "note": "Automated check was refused by Medium; the article loads",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "https://leetcode.com/discuss/career/229177/My-System-Design-Template": {
+      "status": "ok",
+      "verifiedVia": "manual check in a real browser",
+      "note": "Moved within LeetCode; the old address redirects to it",
+      "verifiedAt": "2026-12-11T14:15:22.408Z"
+    },
+    "http://codeascraft.com/": {
+      "status": "moved",
+      "verifiedVia": "manual check in a real browser",
+      "note": "Now redirects to the Etsy home page; the blog is no longer at this address",
+      "verifiedAt": "2026-12-11T14:15:22.408Z",
+      "archived": {
+        "url": "https://web.archive.org/web/20220227104817/https://codeascraft.com/",
+        "timestamp": "20220227104817"
+      }
+    },
+    "http://nerds.airbnb.com/": {
+      "status": "moved",
+      "verifiedVia": "manual check in a real browser",
+      "note": "Now redirects to the Medium home page",
+      "verifiedAt": "2026-12-11T14:15:22.408Z",
+      "archived": {
+        "url": "https://web.archive.org/web/20170403163302/http://nerds.airbnb.com/",
+        "timestamp": "20170403163302"
+      }
+    },
+    "https://engineering.groupon.com/": {
+      "status": "moved",
+      "verifiedVia": "manual check in a real browser",
+      "note": "Now redirects to the Medium home page",
+      "verifiedAt": "2026-12-11T14:15:22.408Z",
+      "archived": {
+        "url": "https://web.archive.org/web/20180620170416/https://engineering.groupon.com/",
+        "timestamp": "20180620170416"
+      }
+    },
+    "https://blog.twitter.com/2010/announcing-snowflake": {
+      "status": "moved",
+      "verifiedVia": "manual check in a real browser",
+      "note": "Now redirects to the X blog home page; the article is gone",
+      "verifiedAt": "2026-12-11T14:15:22.408Z",
+      "archived": {
+        "url": "https://web.archive.org/web/20170325173707/https://blog.twitter.com/2010/announcing-snowflake",
+        "timestamp": "20170325173707"
+      }
+    },
+    "https://blog.twitter.com/2010/introducing-flockdb": {
+      "status": "moved",
+      "verifiedVia": "manual check in a real browser",
+      "note": "Now redirects to the X blog home page; the article is gone",
+      "verifiedAt": "2026-12-11T14:15:22.408Z",
+      "archived": {
+        "url": "https://web.archive.org/web/20170407041322/https://blog.twitter.com/2010/introducing-flockdb",
+        "timestamp": "20170407041322"
+      }
+    },
+    "https://web.archive.org/web/20220530193911/https://www.lecloud.net/post/7295452622/scalability-for-dummies-part-1-clones": {
+      "status": "ok",
+      "verifiedVia": "Wayback Machine availability API",
+      "note": "Snapshot exists (20220530); the archive rate-limits automated page requests",
+      "verifiedAt": "2026-12-11T14:23:29.730Z"
+    },
+    "https://web.archive.org/web/20230126233752/https://www.lecloud.net/post/9246290032/scalability-for-dummies-part-3-cache": {
+      "status": "ok",
+      "verifiedVia": "Wayback Machine availability API",
+      "note": "Snapshot exists (20230126); the archive rate-limits automated page requests",
+      "verifiedAt": "2026-12-11T14:23:41.257Z"
+    },
+    "https://web.archive.org/web/20220926171507/https://www.lecloud.net/post/9699762917/scalability-for-dummies-part-4-asynchronism": {
+      "status": "ok",
+      "verifiedVia": "Wayback Machine availability API",
+      "note": "Snapshot exists (20220926); the archive rate-limits automated page requests",
+      "verifiedAt": "2026-12-11T14:23:45.817Z"
+    },
+    "https://web.archive.org/web/20240117134735/https://www.nginx.com/resources/glossary/layer-4-load-balancing/": {
+      "status": "ok",
+      "verifiedVia": "Wayback Machine availability API",
+      "note": "Snapshot exists (20240117); the archive rate-limits automated page requests",
+      "verifiedAt": "2026-12-11T14:23:49.522Z"
+    },
+    "https://web.archive.org/web/20170325173707/https://blog.twitter.com/2010/announcing-snowflake": {
+      "status": "ok",
+      "verifiedVia": "Wayback Machine availability API",
+      "note": "Snapshot exists (20170325); the archive rate-limits automated page requests",
+      "verifiedAt": "2026-12-11T14:23:52.870Z"
+    },
+    "https://web.archive.org/web/20240105095933/https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying": {
+      "status": "ok",
+      "verifiedVia": "Wayback Machine availability API",
+      "note": "Snapshot exists (20240105); the archive rate-limits automated page requests",
+      "verifiedAt": "2026-12-11T14:23:58.175Z"
+    },
+    "https://web.archive.org/web/20170608193645/http://etherealbits.com/2012/12/debunking-the-myths-of-rpc-rest/": {
+      "status": "ok",
+      "verifiedVia": "Wayback Machine availability API",
+      "note": "Snapshot exists (20170608); the archive rate-limits automated page requests",
+      "verifiedAt": "2026-12-11T14:24:01.604Z"
+    },
+    "https://web.archive.org/web/20210505130322/https://www.palantir.com/2011/10/how-to-rock-a-systems-design-interview/": {
+      "status": "ok",
+      "verifiedVia": "Wayback Machine availability API",
+      "note": "Snapshot exists (20210505); the archive rate-limits automated page requests",
+      "verifiedAt": "2026-12-11T14:24:04.674Z"
+    },
+    "https://web.archive.org/web/20170406065247/http://tech.hulu.com/blog/2011/09/19/recommendation-system.html": {
+      "status": "ok",
+      "verifiedVia": "Wayback Machine availability API",
+      "note": "Snapshot exists (20170406); the archive rate-limits automated page requests",
+      "verifiedAt": "2026-12-11T14:24:08.691Z"
+    },
+    "https://web.archive.org/web/20180929181117/http://www.indieflashblog.com/how-to-create-an-asynchronous-multiplayer-game.html": {
+      "status": "ok",
+      "verifiedVia": "Wayback Machine availability API",
+      "note": "Snapshot exists (20180929); the archive rate-limits automated page requests",
+      "verifiedAt": "2026-12-11T14:24:12.117Z"
+    },
+    "https://web.archive.org/web/20221030091841/http://www.lecloud.net/tagged/scalability/chrono": {
+      "status": "ok",
+      "verifiedVia": "single direct request (HTTP 200, title \"Le Cloud Blog\")",
+      "verifiedAt": "2026-12-11T14:25:39.185Z"
+    },
+    "https://web.archive.org/web/20220602114024/https://www.lecloud.net/post/7994751381/scalability-for-dummies-part-2-database": {
+      "status": "ok",
+      "verifiedVia": "single direct request (HTTP 200, title \"Scalability for Dummies - Part 2: Database\")",
+      "verifiedAt": "2026-12-11T14:25:39.185Z"
+    }
+  }
+}

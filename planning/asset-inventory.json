@@ -1,0 +1,2509 @@
+{
+  "generatedAt": "2026-12-11T14:25:55.182Z",
+  "summary": {
+    "total": 61,
+    "byResolution": {
+      "camo-mapped-to-local": 43,
+      "local-relative": 5,
+      "remote-only": 2,
+      "unreferenced-local": 11
+    }
+  },
+  "assets": [
+    {
+      "key": "images/jj3A5N8.png",
+      "localPath": "images/jj3A5N8.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/jj3A5N8.png",
+      "bytes": 322689,
+      "width": 1234,
+      "height": 1666,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/jj3A5N8.png",
+        "http://i.imgur.com/jj3A5N8.png",
+        "https://camo.githubusercontent.com/e45e39c36eebcc4c66e1aecd4e4145112d8e88e3/687474703a2f2f692e696d6775722e636f6d2f6a6a3341354e382e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "welcome",
+          "section": "README.md#the-system-design-primer",
+          "line": 5
+        },
+        {
+          "file": "README.md",
+          "owner": "sd-questions-overview",
+          "section": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-system-that-scales-to-millions-of-users-on-aws",
+          "line": 347
+        },
+        {
+          "file": "solutions/system_design/scaling_aws/README.md",
+          "owner": "sd-scaling-aws",
+          "section": "solutions/system_design/scaling_aws/README.md#design-a-system-that-scales-to-millions-of-users-on-aws/step-4-scale-the-design/users~13",
+          "line": 298
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門",
+          "line": 3
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/システム設計課題例とその解答/aws上で100万人規模のユーザーを捌くサービスを設計する",
+          "line": 343
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门",
+          "line": 8
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/系统设计的面试题和解答/在-aws-上设计一个百万用户级别的系统",
+          "line": 348
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門",
+          "line": 3
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/系統設計面試問題與解答/在-aws-上設計一個百萬用戶等級的系統",
+          "line": 343
+        },
+        {
+          "file": "solutions/system_design/scaling_aws/README-zh-Hans.md",
+          "owner": "doc:solution-scaling-aws-zh-hans",
+          "section": "solutions/system_design/scaling_aws/README-zh-Hans.md#在-aws-上设计支持百万级到千万级用户的系统/第-4-步扩展设计/用户~13",
+          "line": 298
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/jrUBAF7.png",
+      "localPath": "images/jrUBAF7.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/jrUBAF7.png",
+      "bytes": 342123,
+      "width": 1348,
+      "height": 1390,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/jrUBAF7.png",
+        "http://i.imgur.com/jrUBAF7.png",
+        "https://camo.githubusercontent.com/14f76dab28dfbfa12ea6b02c6bd0ec726fc17306/687474703a2f2f692e696d6775722e636f6d2f6a7255424146372e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "topic-index",
+          "section": "README.md#the-system-design-primer/index-of-system-design-topics",
+          "line": 89
+        },
+        {
+          "file": "README.md",
+          "owner": "sd-questions-overview",
+          "section": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-twitter-timeline-and-search-or-facebook-feed-and-search",
+          "line": 311
+        },
+        {
+          "file": "solutions/system_design/twitter/README.md",
+          "owner": "sd-twitter",
+          "section": "solutions/system_design/twitter/README.md#design-the-twitter-timeline-and-search/step-4-scale-the-design",
+          "line": 222
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/システム設計目次",
+          "line": 87
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/システム設計課題例とその解答/twitterタイムライン検索-もしくはfacebookフィード検索を設計する",
+          "line": 307
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/系统设计主题的索引",
+          "line": 92
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/系统设计的面试题和解答/设计-twitter-时间线和搜索-或者-facebook-feed-和搜索",
+          "line": 312
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/系統設計主題的索引",
+          "line": 87
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/系統設計面試問題與解答/設計一個像是-twitter-的-timeline-或-facebook-feed設計一個-twitter-搜尋功能-or-facebook-搜尋功能",
+          "line": 307
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/OfVllex.png",
+      "localPath": "images/OfVllex.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/OfVllex.png",
+      "bytes": 170685,
+      "width": 1128,
+      "height": 906,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "images/OfVllex.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "study-guide",
+          "section": "README.md#the-system-design-primer/study-guide",
+          "line": 182
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/学習指針",
+          "line": 179
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/学习指引",
+          "line": 185
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/學習指南",
+          "line": 179
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/bgLMI2u.png",
+      "localPath": "images/bgLMI2u.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/bgLMI2u.png",
+      "bytes": 37358,
+      "width": 500,
+      "height": 303,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/bgLMI2u.png",
+        "https://camo.githubusercontent.com/13719354da7dcd34cd79ff5f8b6306a67bc18261/687474703a2f2f692e696d6775722e636f6d2f62674c4d4932752e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "cap-theorem",
+          "section": "README.md#the-system-design-primer/availability-vs-consistency/cap-theorem",
+          "line": 440
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/可用性-vs-一貫性/cap-理論",
+          "line": 436
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/可用性与一致性/cap-理论",
+          "line": 441
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/可用性與一致性/cap-理論",
+          "line": 435
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/5KeocQs.jpg",
+      "localPath": "images/5KeocQs.jpg",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/5KeocQs.jpg",
+      "bytes": 171836,
+      "width": 710,
+      "height": 619,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/5KeocQs.jpg",
+        "https://camo.githubusercontent.com/1d761d5688d28ce1fb12a0f1c8191bca96eece4c/687474703a2f2f692e696d6775722e636f6d2f354b656f6351732e6a7067"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "communication-osi",
+          "section": "README.md#the-system-design-primer/communication",
+          "line": 1370
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/通信",
+          "line": 1321
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/通讯",
+          "line": 1330
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/通訊",
+          "line": 1322
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/JdAsdvG.jpg",
+      "localPath": "images/JdAsdvG.jpg",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/JdAsdvG.jpg",
+      "bytes": 21072,
+      "width": 495,
+      "height": 188,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/JdAsdvG.jpg",
+        "https://camo.githubusercontent.com/821620cf6aa83566f4def561e754e5991480ca8d/687474703a2f2f692e696d6775722e636f6d2f4a6441736476472e6a7067"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "tcp",
+          "section": "README.md#the-system-design-primer/communication/transmission-control-protocol-tcp",
+          "line": 1402
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/通信/伝送制御プロトコル-tcp",
+          "line": 1353
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/通讯/传输控制协议tcp",
+          "line": 1365
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/通訊/傳輸控制通訊協定tcp",
+          "line": 1354
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/yzDrJtA.jpg",
+      "localPath": "images/yzDrJtA.jpg",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/yzDrJtA.jpg",
+      "bytes": 20669,
+      "width": 495,
+      "height": 173,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/yzDrJtA.jpg",
+        "https://camo.githubusercontent.com/47eb14c0a2dff2166f8781a6ce8c7f33d4c33da8/687474703a2f2f692e696d6775722e636f6d2f797a44724a74412e6a7067"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "udp",
+          "section": "README.md#the-system-design-primer/communication/user-datagram-protocol-udp",
+          "line": 1426
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/通信/ユーザデータグラムプロトコル-udp",
+          "line": 1377
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/通讯/用户数据报协议udp",
+          "line": 1389
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/通訊/使用者資料流通訊協定-udp",
+          "line": 1378
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/IOyLj4i.jpg",
+      "localPath": "images/IOyLj4i.jpg",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/IOyLj4i.jpg",
+      "bytes": 67239,
+      "width": 638,
+      "height": 449,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/IOyLj4i.jpg",
+        "https://camo.githubusercontent.com/fae27d1291ed38dd120595d692eacd2505cd3a9c/687474703a2f2f692e696d6775722e636f6d2f494f794c6a34692e6a7067"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "dns",
+          "section": "README.md#the-system-design-primer/domain-name-system",
+          "line": 581
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/ドメインネームシステム",
+          "line": 530
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/域名系统",
+          "line": 536
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/域名系統",
+          "line": 529
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/h9TAuGI.jpg",
+      "localPath": "images/h9TAuGI.jpg",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/h9TAuGI.jpg",
+      "bytes": 63663,
+      "width": 1000,
+      "height": 555,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/h9TAuGI.jpg",
+        "https://camo.githubusercontent.com/853a8603651149c686bf3c504769fc594ff08849/687474703a2f2f692e696d6775722e636f6d2f683954417547492e6a7067"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "cdn",
+          "section": "README.md#the-system-design-primer/content-delivery-network",
+          "line": 619
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/コンテンツデリバリーネットワークcontent-delivery-network",
+          "line": 568
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/内容分发网络cdn",
+          "line": 574
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/內容傳遞網路cdn",
+          "line": 567
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/h81n9iK.png",
+      "localPath": "images/h81n9iK.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/h81n9iK.png",
+      "bytes": 41959,
+      "width": 1019,
+      "height": 681,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/h81n9iK.png",
+        "https://camo.githubusercontent.com/21caea3d7f67f451630012f657ae59a56709365c/687474703a2f2f692e696d6775722e636f6d2f6838316e39694b2e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "load-balancer",
+          "section": "README.md#the-system-design-primer/load-balancer",
+          "line": 660
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/ロードバランサー",
+          "line": 609
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/负载均衡器",
+          "line": 613
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/負載平衡器",
+          "line": 608
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/n41Azff.png",
+      "localPath": "images/n41Azff.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/n41Azff.png",
+      "bytes": 18456,
+      "width": 421,
+      "height": 161,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "images/n41Azff.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "reverse-proxy",
+          "section": "README.md#the-system-design-primer/reverse-proxy-web-server",
+          "line": 730
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/リバースプロキシwebサーバー",
+          "line": 679
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/反向代理web-服务器",
+          "line": 682
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/反向代理網頁伺服器",
+          "line": 678
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/yB5SYwm.png",
+      "localPath": "images/yB5SYwm.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/yB5SYwm.png",
+      "bytes": 150899,
+      "width": 1000,
+      "height": 300,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/yB5SYwm.png",
+        "https://camo.githubusercontent.com/feeb549c5b6e94f65c613635f7166dc26e0c7de7/687474703a2f2f692e696d6775722e636f6d2f7942355359776d2e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "application-layer",
+          "section": "README.md#the-system-design-primer/application-layer",
+          "line": 773
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/アプリケーション層",
+          "line": 722
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/应用层",
+          "line": 726
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/應用層",
+          "line": 721
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/Xkm5CXz.png",
+      "localPath": "images/Xkm5CXz.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/Xkm5CXz.png",
+      "bytes": 1883180,
+      "width": 2184,
+      "height": 1276,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/Xkm5CXz.png",
+        "https://camo.githubusercontent.com/15a7553727e6da98d0de5e9ca3792f6d2b5e92d4/687474703a2f2f692e696d6775722e636f6d2f586b6d3543587a2e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "rdbms-acid",
+          "section": "README.md#the-system-design-primer/database",
+          "line": 808
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/データベース",
+          "line": 759
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/数据库",
+          "line": 764
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/資料庫",
+          "line": 758
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/C9ioGtn.png",
+      "localPath": "images/C9ioGtn.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/C9ioGtn.png",
+      "bytes": 248408,
+      "width": 1246,
+      "height": 839,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/C9ioGtn.png",
+        "https://camo.githubusercontent.com/6a097809b9690236258747d969b1d3e0d93bb8ca/687474703a2f2f692e696d6775722e636f6d2f4339696f47746e2e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "master-slave-replication",
+          "section": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-slave-replication",
+          "line": 829
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/データベース/リレーショナルデータベースマネジメントシステム-rdbms/マスタースレーブ-レプリケーション",
+          "line": 780
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/数据库/关系型数据库管理系统rdbms",
+          "line": 772
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/資料庫/關連式資料庫管理系統rdbms/主從複寫",
+          "line": 779
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/krAHLGg.png",
+      "localPath": "images/krAHLGg.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/krAHLGg.png",
+      "bytes": 183931,
+      "width": 1028,
+      "height": 610,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/krAHLGg.png",
+        "https://camo.githubusercontent.com/5862604b102ee97d85f86f89edda44bde85a5b7f/687474703a2f2f692e696d6775722e636f6d2f6b7241484c47672e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "master-master-replication",
+          "section": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/master-master-replication",
+          "line": 844
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/データベース/リレーショナルデータベースマネジメントシステム-rdbms/マスターマスター-レプリケーション",
+          "line": 795
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/数据库/关系型数据库管理系统rdbms/主从复制/不利之处主从复制",
+          "line": 797
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/資料庫/關連式資料庫管理系統rdbms/主動模式複寫",
+          "line": 794
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/U3qV33e.png",
+      "localPath": "images/U3qV33e.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/U3qV33e.png",
+      "bytes": 255079,
+      "width": 594,
+      "height": 768,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/U3qV33e.png",
+        "https://camo.githubusercontent.com/6eb6570a8b6b4e1d52e3d7cc07e7959ea5dac75f/687474703a2f2f692e696d6775722e636f6d2f553371563333652e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "federation",
+          "section": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/federation",
+          "line": 874
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/データベース/リレーショナルデータベースマネジメントシステム-rdbms/federation",
+          "line": 825
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/数据库/关系型数据库管理系统rdbms/联合",
+          "line": 835
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/資料庫/關連式資料庫管理系統rdbms/聯邦式資料庫",
+          "line": 824
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/wU8x5Id.png",
+      "localPath": "images/wU8x5Id.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/wU8x5Id.png",
+      "bytes": 148666,
+      "width": 642,
+      "height": 728,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/wU8x5Id.png",
+        "https://camo.githubusercontent.com/1df78be67b749171569a0e11a51aa76b3b678d4f/687474703a2f2f692e696d6775722e636f6d2f775538783549642e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "sharding",
+          "section": "README.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding",
+          "line": 895
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/データベース/リレーショナルデータベースマネジメントシステム-rdbms/シャーディング",
+          "line": 846
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/数据库/关系型数据库管理系统rdbms/分片",
+          "line": 857
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/資料庫/關連式資料庫管理系統rdbms/分片",
+          "line": 845
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/n16iOGk.png",
+      "localPath": "images/n16iOGk.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/n16iOGk.png",
+      "bytes": 22528,
+      "width": 581,
+      "height": 231,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/n16iOGk.png",
+        "https://camo.githubusercontent.com/823668b07b4bff50574e934273c9244e4e5017d6/687474703a2f2f692e696d6775722e636f6d2f6e3136694f476b2e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "wide-column-store",
+          "section": "README.md#the-system-design-primer/database/nosql/wide-column-store",
+          "line": 1039
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/データベース/nosql/ワイドカラムストア",
+          "line": 990
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/数据库/nosql/列型存储",
+          "line": 1001
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/資料庫/nosql/列儲存型資料庫",
+          "line": 991
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/fNcl65g.png",
+      "localPath": "images/fNcl65g.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/fNcl65g.png",
+      "bytes": 164341,
+      "width": 616,
+      "height": 436,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/fNcl65g.png",
+        "https://camo.githubusercontent.com/bf6508b65e98a7210d9861515833afa0d9434436/687474703a2f2f692e696d6775722e636f6d2f664e636c3635672e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "graph-database",
+          "section": "README.md#the-system-design-primer/database/nosql/graph-database",
+          "line": 1062
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/データベース/nosql/グラフデータベース",
+          "line": 1013
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/数据库/nosql/图数据库",
+          "line": 1024
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/資料庫/nosql/圖形資料庫",
+          "line": 1014
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/wXGqG5f.png",
+      "localPath": "images/wXGqG5f.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/wXGqG5f.png",
+      "bytes": 59143,
+      "width": 553,
+      "height": 316,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/wXGqG5f.png",
+        "https://camo.githubusercontent.com/a6e2e844765c9d5382d9c9b64ef7693977981646/687474703a2f2f692e696d6775722e636f6d2f775847714735662e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "sql-or-nosql",
+          "section": "README.md#the-system-design-primer/database/sql-or-nosql",
+          "line": 1090
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/データベース/sqlかnosqlか",
+          "line": 1041
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/数据库/sql-还是-nosql",
+          "line": 1051
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/資料庫/sql-或-nosql",
+          "line": 1042
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/Q6z24La.png",
+      "localPath": "images/Q6z24La.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/Q6z24La.png",
+      "bytes": 45525,
+      "width": 1032,
+      "height": 596,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/Q6z24La.png",
+        "https://camo.githubusercontent.com/7acedde6aa7853baf2eb4a53f88e2595ebe43756/687474703a2f2f692e696d6775722e636f6d2f51367a32344c612e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "cache-fundamentals",
+          "section": "README.md#the-system-design-primer/cache",
+          "line": 1132
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/キャッシュ",
+          "line": 1083
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/缓存",
+          "line": 1092
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/快取",
+          "line": 1084
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/ONjORqk.png",
+      "localPath": "images/ONjORqk.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/ONjORqk.png",
+      "bytes": 193579,
+      "width": 1290,
+      "height": 494,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/ONjORqk.png",
+        "https://camo.githubusercontent.com/7f5934e49a678b67f65e5ed53134bc258b007ebb/687474703a2f2f692e696d6775722e636f6d2f4f4e6a4f52716b2e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "cache-aside",
+          "section": "README.md#the-system-design-primer/cache/when-to-update-the-cache/cache-aside",
+          "line": 1203
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/キャッシュ/いつキャッシュを更新するか/キャッシュアサイド",
+          "line": 1154
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/缓存/何时更新缓存/缓存模式",
+          "line": 1163
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/快取/什麼時候要更新快取/快取模式",
+          "line": 1155
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/0vBc0hN.png",
+      "localPath": "images/0vBc0hN.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/0vBc0hN.png",
+      "bytes": 102879,
+      "width": 514,
+      "height": 728,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/0vBc0hN.png",
+        "https://camo.githubusercontent.com/56b870f4d199335ccdbc98b989ef6511ed14f0e2/687474703a2f2f692e696d6775722e636f6d2f3076426330684e2e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "write-through",
+          "section": "README.md#the-system-design-primer/cache/when-to-update-the-cache/write-through",
+          "line": 1239
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/キャッシュ/いつキャッシュを更新するか/ライトスルー",
+          "line": 1190
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/缓存/何时更新缓存/直写模式",
+          "line": 1199
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/快取/什麼時候要更新快取/寫入模式",
+          "line": 1191
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/rgSrvjG.png",
+      "localPath": "images/rgSrvjG.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/rgSrvjG.png",
+      "bytes": 142491,
+      "width": 786,
+      "height": 728,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/rgSrvjG.png",
+        "https://camo.githubusercontent.com/8aa9f1a2f050c1422898bb5e82f1f01773334e22/687474703a2f2f692e696d6775722e636f6d2f72675372766a472e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "write-behind",
+          "section": "README.md#the-system-design-primer/cache/when-to-update-the-cache/write-behind-write-back",
+          "line": 1274
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/キャッシュ/いつキャッシュを更新するか/ライトビハインド-ライトバック",
+          "line": 1225
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/缓存/何时更新缓存/回写模式",
+          "line": 1234
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/快取/什麼時候要更新快取/事後寫入回寫",
+          "line": 1226
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/kxtjqgE.png",
+      "localPath": "images/kxtjqgE.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/kxtjqgE.png",
+      "bytes": 113844,
+      "width": 1290,
+      "height": 296,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/kxtjqgE.png",
+        "https://camo.githubusercontent.com/49dcb54307763b4f56d61a4a1369826e2e7d52e4/687474703a2f2f692e696d6775722e636f6d2f6b78746a7167452e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "refresh-ahead",
+          "section": "README.md#the-system-design-primer/cache/when-to-update-the-cache/refresh-ahead",
+          "line": 1292
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/キャッシュ/いつキャッシュを更新するか/リフレッシュアヘッド",
+          "line": 1243
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/缓存/何时更新缓存/刷新",
+          "line": 1252
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/快取/什麼時候要更新快取/更新式快取",
+          "line": 1244
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/54GYsSx.png",
+      "localPath": "images/54GYsSx.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/54GYsSx.png",
+      "bytes": 88910,
+      "width": 1000,
+      "height": 228,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/54GYsSx.png",
+        "https://camo.githubusercontent.com/c01ec137453216bbc188e3a8f16da39ec9131234/687474703a2f2f692e696d6775722e636f6d2f353447597353782e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "asynchronism-overview",
+          "section": "README.md#the-system-design-primer/asynchronism",
+          "line": 1324
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/非同期処理",
+          "line": 1275
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/异步",
+          "line": 1284
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/非同步機制",
+          "line": 1276
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/iF4Mkb5.png",
+      "localPath": "images/iF4Mkb5.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/iF4Mkb5.png",
+      "bytes": 107611,
+      "width": 762,
+      "height": 294,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/iF4Mkb5.png",
+        "https://camo.githubusercontent.com/1a3d7771c0b0a7816d0533fffeb6eeeb442d9945/687474703a2f2f692e696d6775722e636f6d2f6946344d6b62352e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "rpc",
+          "section": "README.md#the-system-design-primer/communication/remote-procedure-call-rpc",
+          "line": 1455
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/通信/遠隔手続呼出-rpc",
+          "line": 1406
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/通讯/远程过程调用协议rpc",
+          "line": 1418
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/通訊/遠端程式呼叫-rpc",
+          "line": 1407
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "https://i.imgur.com/k0t1e.png",
+      "localPath": null,
+      "remoteUrl": "https://i.imgur.com/k0t1e.png",
+      "publicUrl": null,
+      "animated": false,
+      "resolution": "remote-only",
+      "originalRefs": [
+        "https://camo.githubusercontent.com/77f72259e1eb58596b564d1ad823af1853bc60a3/687474703a2f2f692e696d6775722e636f6d2f6b307431652e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "latency-numbers",
+          "section": "README.md#the-system-design-primer/appendix/latency-numbers-every-programmer-should-know/latency-numbers-visualized",
+          "line": 1637
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/補遺/全てのプログラマーが知るべきレイテンシー値/レイテンシーの視覚的表",
+          "line": 1587
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/附录/每个程序员都应该知道的延迟数/延迟数可视化",
+          "line": 1598
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/附錄/每個開發者都應該知道的延遲數量級/視覺化延遲數",
+          "line": 1588
+        },
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/4edXG0T.png",
+      "localPath": "images/4edXG0T.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/4edXG0T.png",
+      "bytes": 215313,
+      "width": 936,
+      "height": 1360,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/4edXG0T.png",
+        "http://i.imgur.com/4edXG0T.png",
+        "https://camo.githubusercontent.com/4aee2d26ebedc20e7fa07a2c30780e332fa29f2c/687474703a2f2f692e696d6775722e636f6d2f346564584730542e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "sd-questions-overview",
+          "section": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-pastebincom-or-bitly",
+          "line": 305
+        },
+        {
+          "file": "solutions/system_design/pastebin/README.md",
+          "owner": "sd-pastebin",
+          "section": "solutions/system_design/pastebin/README.md#design-pastebincom-or-bitly/step-4-scale-the-design",
+          "line": 234
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/システム設計課題例とその解答/pastebincom-もしくは-bitly-を設計する",
+          "line": 301
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/系统设计的面试题和解答/设计-pastebincom-或者-bitly",
+          "line": 306
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/系統設計面試問題與解答/設計-pastebincom-或-bitly",
+          "line": 301
+        },
+        {
+          "file": "solutions/system_design/pastebin/README-zh-Hans.md",
+          "owner": "doc:solution-pastebin-zh-hans",
+          "section": "solutions/system_design/pastebin/README-zh-Hans.md#设计-pastebincom-或者-bitly/第四步扩展这个设计",
+          "line": 232
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/bWxPtQA.png",
+      "localPath": "images/bWxPtQA.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/bWxPtQA.png",
+      "bytes": 198105,
+      "width": 1078,
+      "height": 1304,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/bWxPtQA.png",
+        "http://i.imgur.com/bWxPtQA.png",
+        "https://camo.githubusercontent.com/ba21a95852d1cf7bb64c8c4622a79d1d5a20d344/687474703a2f2f692e696d6775722e636f6d2f625778507451412e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "sd-questions-overview",
+          "section": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-web-crawler",
+          "line": 317
+        },
+        {
+          "file": "solutions/system_design/web_crawler/README.md",
+          "owner": "sd-web-crawler",
+          "section": "solutions/system_design/web_crawler/README.md#design-a-web-crawler/step-4-scale-the-design",
+          "line": 255
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/システム設計課題例とその解答/ウェブクローラーの設計",
+          "line": 313
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/系统设计的面试题和解答/设计一个网页爬虫",
+          "line": 318
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/系統設計面試問題與解答/設計一個爬蟲系統",
+          "line": 313
+        },
+        {
+          "file": "solutions/system_design/web_crawler/README-zh-Hans.md",
+          "owner": "doc:solution-web-crawler-zh-hans",
+          "section": "solutions/system_design/web_crawler/README-zh-Hans.md#设计一个网页爬虫/第四步架构扩展",
+          "line": 254
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/V5q57vU.png",
+      "localPath": "images/V5q57vU.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/V5q57vU.png",
+      "bytes": 296637,
+      "width": 1308,
+      "height": 1332,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/V5q57vU.png",
+        "http://i.imgur.com/V5q57vU.png",
+        "https://camo.githubusercontent.com/12fea5f9324f74189a9cd983b02239c68615b67e/687474703a2f2f692e696d6775722e636f6d2f563571353776552e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "sd-questions-overview",
+          "section": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-mintcom",
+          "line": 323
+        },
+        {
+          "file": "solutions/system_design/mint/README.md",
+          "owner": "sd-mint",
+          "section": "solutions/system_design/mint/README.md#design-mintcom/step-4-scale-the-design",
+          "line": 326
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/システム設計課題例とその解答/mintcomの設計",
+          "line": 319
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/系统设计的面试题和解答/设计-mintcom",
+          "line": 324
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/系統設計面試問題與解答/設計-mintcom-網站",
+          "line": 319
+        },
+        {
+          "file": "solutions/system_design/mint/README-zh-Hans.md",
+          "owner": "doc:solution-mint-zh-hans",
+          "section": "solutions/system_design/mint/README-zh-Hans.md#设计-mintcom/第四步设计扩展",
+          "line": 326
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/cdCv5g7.png",
+      "localPath": "images/cdCv5g7.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/cdCv5g7.png",
+      "bytes": 130386,
+      "width": 774,
+      "height": 1042,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/cdCv5g7.png",
+        "http://i.imgur.com/cdCv5g7.png",
+        "https://camo.githubusercontent.com/16d78e51c2e2949e23122f4c26afe5886f82a96f/687474703a2f2f692e696d6775722e636f6d2f636443763567372e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "sd-questions-overview",
+          "section": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-the-data-structures-for-a-social-network",
+          "line": 329
+        },
+        {
+          "file": "solutions/system_design/social_graph/README.md",
+          "owner": "sd-social-graph",
+          "section": "solutions/system_design/social_graph/README.md#design-the-data-structures-for-a-social-network/step-4-scale-the-design",
+          "line": 249
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/システム設計課題例とその解答/snsサービスのデータ構造を設計する",
+          "line": 325
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/系统设计的面试题和解答/为一个社交网络设计数据结构",
+          "line": 330
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/系統設計面試問題與解答/設計一個社交網站的資料結構",
+          "line": 325
+        },
+        {
+          "file": "solutions/system_design/social_graph/README-zh-Hans.md",
+          "owner": "doc:solution-social-graph-zh-hans",
+          "section": "solutions/system_design/social_graph/README-zh-Hans.md#为社交网络设计数据结构/第-4-步扩展设计",
+          "line": 248
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/4j99mhe.png",
+      "localPath": "images/4j99mhe.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/4j99mhe.png",
+      "bytes": 110567,
+      "width": 542,
+      "height": 1096,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/4j99mhe.png",
+        "http://i.imgur.com/4j99mhe.png",
+        "https://camo.githubusercontent.com/b6439861687b9a0fc62d0149a364082643ebaf86/687474703a2f2f692e696d6775722e636f6d2f346a39396d68652e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "sd-questions-overview",
+          "section": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-a-key-value-store-for-a-search-engine",
+          "line": 335
+        },
+        {
+          "file": "solutions/system_design/query_cache/README.md",
+          "owner": "sd-query-cache",
+          "section": "solutions/system_design/query_cache/README.md#design-a-key-value-cache-to-save-the-results-of-the-most-recent-web-server-queries/step-4-scale-the-design",
+          "line": 211
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/システム設計課題例とその解答/検索エンジンのキーバリュー構造を設計する",
+          "line": 331
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/系统设计的面试题和解答/为搜索引擎设计一个-key-value-储存",
+          "line": 336
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/系統設計面試問題與解答/設計一個搜尋引擎使用的鍵值儲存資料結構",
+          "line": 331
+        },
+        {
+          "file": "solutions/system_design/query_cache/README-zh-Hans.md",
+          "owner": "doc:solution-query-cache-zh-hans",
+          "section": "solutions/system_design/query_cache/README-zh-Hans.md#设计一个键-值缓存来存储最近-web-服务查询的结果/第四步架构扩展",
+          "line": 211
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/MzExP06.png",
+      "localPath": "images/MzExP06.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/MzExP06.png",
+      "bytes": 217417,
+      "width": 924,
+      "height": 1376,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "images/MzExP06.png",
+        "http://i.imgur.com/MzExP06.png",
+        "https://camo.githubusercontent.com/a56f5600f7ae29dc0c2e436b8e4e4b55c44d6894/687474703a2f2f692e696d6775722e636f6d2f4d7a45785030362e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "sd-questions-overview",
+          "section": "README.md#the-system-design-primer/system-design-interview-questions-with-solutions/design-amazons-sales-ranking-by-category-feature",
+          "line": 341
+        },
+        {
+          "file": "solutions/system_design/sales_rank/README.md",
+          "owner": "sd-sales-rank",
+          "section": "solutions/system_design/sales_rank/README.md#design-amazons-sales-rank-by-category-feature/step-4-scale-the-design",
+          "line": 238
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/システム設計課題例とその解答/amazonのカテゴリ毎の売り上げランキングを設計する",
+          "line": 337
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/系统设计的面试题和解答/设计按类别分类的-amazon-销售排名",
+          "line": 342
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/系統設計面試問題與解答/設計一個根據產品分類的亞馬遜銷售排名",
+          "line": 337
+        },
+        {
+          "file": "solutions/system_design/sales_rank/README-zh-Hans.md",
+          "owner": "doc:solution-sales-rank-zh-hans",
+          "section": "solutions/system_design/sales_rank/README-zh-Hans.md#为-amazon-设计分类售卖排行/第四步架构扩展",
+          "line": 239
+        },
+        {
+          "file": "solutions/system_design/twitter/README-zh-Hans.md",
+          "owner": "doc:solution-twitter-zh-hans",
+          "section": "solutions/system_design/twitter/README-zh-Hans.md#设计推特时间轴与搜索功能/第四步架构扩展",
+          "line": 221
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/TcUo2fw.png",
+      "localPath": "images/TcUo2fw.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/TcUo2fw.png",
+      "bytes": 493992,
+      "width": 1475,
+      "height": 1101,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "images/TcUo2fw.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "real-world-architectures",
+          "section": "README.md#the-system-design-primer/appendix/real-world-architectures",
+          "line": 1679
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/補遺/実世界のアーキテクチャ",
+          "line": 1627
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/附录/真实架构",
+          "line": 1638
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/附錄/真實世界的架構",
+          "line": 1628
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/zdCAkB3.png",
+      "localPath": "images/zdCAkB3.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/zdCAkB3.png",
+      "bytes": 1397556,
+      "width": 2880,
+      "height": 2560,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "images/zdCAkB3.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "anki-flashcards",
+          "section": "README.md#the-system-design-primer/anki-flashcards",
+          "line": 46
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/暗記カード",
+          "line": 44
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/抽认卡",
+          "line": 49
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/學習單字卡",
+          "line": 44
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "images/b4YtAEN.png",
+      "localPath": "images/b4YtAEN.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/images/b4YtAEN.png",
+      "bytes": 556323,
+      "width": 2926,
+      "height": 2560,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "images/b4YtAEN.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "README.md",
+          "owner": "anki-flashcards",
+          "section": "README.md#the-system-design-primer/anki-flashcards/coding-resource-interactive-coding-challenges",
+          "line": 61
+        },
+        {
+          "file": "README-ja.md",
+          "owner": "doc:readme-ja",
+          "section": "README-ja.md#システム設計入門/暗記カード/コーディング技術課題用の問題-練習用インタラクティブアプリケーション",
+          "line": 59
+        },
+        {
+          "file": "README-zh-Hans.md",
+          "owner": "doc:readme-zh-hans",
+          "section": "README-zh-Hans.md#系统设计入门/抽认卡/代码资源互动式编程挑战",
+          "line": 64
+        },
+        {
+          "file": "README-zh-TW.md",
+          "owner": "doc:readme-zh-tw",
+          "section": "README-zh-TW.md#系統設計入門/學習單字卡/程式設計學習資源互動式程式學習設計",
+          "line": 59
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "solutions/system_design/scaling_aws/scaling_aws_1.png",
+      "localPath": "solutions/system_design/scaling_aws/scaling_aws_1.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/scaling_aws/scaling_aws_1.png",
+      "bytes": 23604,
+      "width": 494,
+      "height": 354,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "http://i.imgur.com/B8LDKD7.png",
+        "https://camo.githubusercontent.com/19e81d65d7ced13c58952f72fe1002e0f8c5798c/687474703a2f2f692e696d6775722e636f6d2f42384c444b44372e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "solutions/system_design/scaling_aws/README.md",
+          "owner": "sd-scaling-aws",
+          "section": "solutions/system_design/scaling_aws/README.md#design-a-system-that-scales-to-millions-of-users-on-aws/step-2-create-a-high-level-design",
+          "line": 63
+        },
+        {
+          "file": "solutions/system_design/scaling_aws/README-zh-Hans.md",
+          "owner": "doc:solution-scaling-aws-zh-hans",
+          "section": "solutions/system_design/scaling_aws/README-zh-Hans.md#在-aws-上设计支持百万级到千万级用户的系统/第-2-步创建高级设计方案",
+          "line": 63
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "solutions/system_design/scaling_aws/scaling_aws_2.png",
+      "localPath": "solutions/system_design/scaling_aws/scaling_aws_2.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/scaling_aws/scaling_aws_2.png",
+      "bytes": 44368,
+      "width": 494,
+      "height": 524,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "http://i.imgur.com/rrfjMXB.png",
+        "https://camo.githubusercontent.com/91df3093298a51bf3b70a2e24622f37d5ee19d0f/687474703a2f2f692e696d6775722e636f6d2f7272666a4d58422e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "solutions/system_design/scaling_aws/README.md",
+          "owner": "sd-scaling-aws",
+          "section": "solutions/system_design/scaling_aws/README.md#design-a-system-that-scales-to-millions-of-users-on-aws/step-4-scale-the-design/users",
+          "line": 140
+        },
+        {
+          "file": "solutions/system_design/scaling_aws/README-zh-Hans.md",
+          "owner": "doc:solution-scaling-aws-zh-hans",
+          "section": "solutions/system_design/scaling_aws/README-zh-Hans.md#在-aws-上设计支持百万级到千万级用户的系统/第-4-步扩展设计/用户",
+          "line": 140
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "solutions/system_design/scaling_aws/scaling_aws_3.png",
+      "localPath": "solutions/system_design/scaling_aws/scaling_aws_3.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/scaling_aws/scaling_aws_3.png",
+      "bytes": 119535,
+      "width": 488,
+      "height": 1098,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "http://i.imgur.com/raoFTXM.png",
+        "https://camo.githubusercontent.com/0a8044552aafe305f21804e136aa3d69e08e958a/687474703a2f2f692e696d6775722e636f6d2f72616f4654584d2e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "solutions/system_design/scaling_aws/README.md",
+          "owner": "sd-scaling-aws",
+          "section": "solutions/system_design/scaling_aws/README.md#design-a-system-that-scales-to-millions-of-users-on-aws/step-4-scale-the-design/users~2",
+          "line": 192
+        },
+        {
+          "file": "solutions/system_design/scaling_aws/README-zh-Hans.md",
+          "owner": "doc:solution-scaling-aws-zh-hans",
+          "section": "solutions/system_design/scaling_aws/README-zh-Hans.md#在-aws-上设计支持百万级到千万级用户的系统/第-4-步扩展设计/用户~2",
+          "line": 192
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "solutions/system_design/scaling_aws/scaling_aws_4.png",
+      "localPath": "solutions/system_design/scaling_aws/scaling_aws_4.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/scaling_aws/scaling_aws_4.png",
+      "bytes": 177570,
+      "width": 636,
+      "height": 1322,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "http://i.imgur.com/OZCxJr0.png",
+        "https://camo.githubusercontent.com/45ccce17b66f6089bc014a2c9ed538753df69ed9/687474703a2f2f692e696d6775722e636f6d2f4f5a43784a72302e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "solutions/system_design/scaling_aws/README.md",
+          "owner": "sd-scaling-aws",
+          "section": "solutions/system_design/scaling_aws/README.md#design-a-system-that-scales-to-millions-of-users-on-aws/step-4-scale-the-design/users~5",
+          "line": 221
+        },
+        {
+          "file": "solutions/system_design/scaling_aws/README-zh-Hans.md",
+          "owner": "doc:solution-scaling-aws-zh-hans",
+          "section": "solutions/system_design/scaling_aws/README-zh-Hans.md#在-aws-上设计支持百万级到千万级用户的系统/第-4-步扩展设计/用户~5",
+          "line": 221
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "solutions/system_design/scaling_aws/scaling_aws_5.png",
+      "localPath": "solutions/system_design/scaling_aws/scaling_aws_5.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/scaling_aws/scaling_aws_5.png",
+      "bytes": 184111,
+      "width": 680,
+      "height": 1322,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "http://i.imgur.com/3X8nmdL.png",
+        "https://camo.githubusercontent.com/2b12de3a8a5c67a6bccadee0061bdb3d2c02c9d0/687474703a2f2f692e696d6775722e636f6d2f3358386e6d644c2e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "solutions/system_design/scaling_aws/README.md",
+          "owner": "sd-scaling-aws",
+          "section": "solutions/system_design/scaling_aws/README.md#design-a-system-that-scales-to-millions-of-users-on-aws/step-4-scale-the-design/users~9",
+          "line": 259
+        },
+        {
+          "file": "solutions/system_design/scaling_aws/README-zh-Hans.md",
+          "owner": "doc:solution-scaling-aws-zh-hans",
+          "section": "solutions/system_design/scaling_aws/README-zh-Hans.md#在-aws-上设计支持百万级到千万级用户的系统/第-4-步扩展设计/用户~9",
+          "line": 259
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "solutions/system_design/pastebin/pastebin_basic.png",
+      "localPath": "solutions/system_design/pastebin/pastebin_basic.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/pastebin/pastebin_basic.png",
+      "bytes": 84925,
+      "width": 790,
+      "height": 888,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "http://i.imgur.com/BKsBnmG.png",
+        "https://camo.githubusercontent.com/2e0371e591b8311e36f5f5fa6ae18711f252b1f8/687474703a2f2f692e696d6775722e636f6d2f424b73426e6d472e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "solutions/system_design/pastebin/README.md",
+          "owner": "sd-pastebin",
+          "section": "solutions/system_design/pastebin/README.md#design-pastebincom-or-bitly/step-2-create-a-high-level-design",
+          "line": 78
+        },
+        {
+          "file": "solutions/system_design/pastebin/README-zh-Hans.md",
+          "owner": "doc:solution-pastebin-zh-hans",
+          "section": "solutions/system_design/pastebin/README-zh-Hans.md#设计-pastebincom-或者-bitly/第二步创建一个高层次设计",
+          "line": 78
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "solutions/system_design/query_cache/query_cache_basic.png",
+      "localPath": "solutions/system_design/query_cache/query_cache_basic.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/query_cache/query_cache_basic.png",
+      "bytes": 60915,
+      "width": 490,
+      "height": 812,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "http://i.imgur.com/KqZ3dSx.png",
+        "https://camo.githubusercontent.com/57223dafbceaf008d0fcec518ff40932f504b985/687474703a2f2f692e696d6775722e636f6d2f4b715a336453782e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "solutions/system_design/query_cache/README.md",
+          "owner": "sd-query-cache",
+          "section": "solutions/system_design/query_cache/README.md#design-a-key-value-cache-to-save-the-results-of-the-most-recent-web-server-queries/step-2-create-a-high-level-design",
+          "line": 57
+        },
+        {
+          "file": "solutions/system_design/query_cache/README-zh-Hans.md",
+          "owner": "doc:solution-query-cache-zh-hans",
+          "section": "solutions/system_design/query_cache/README-zh-Hans.md#设计一个键-值缓存来存储最近-web-服务查询的结果/第二步概要设计",
+          "line": 57
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "solutions/system_design/social_graph/social_graph_basic.png",
+      "localPath": "solutions/system_design/social_graph/social_graph_basic.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/social_graph/social_graph_basic.png",
+      "bytes": 60670,
+      "width": 734,
+      "height": 594,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "http://i.imgur.com/wxXyq2J.png",
+        "https://camo.githubusercontent.com/75bd95a4871663004787cfb1737704918886121b/687474703a2f2f692e696d6775722e636f6d2f7778587971324a2e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "solutions/system_design/social_graph/README.md",
+          "owner": "sd-social-graph",
+          "section": "solutions/system_design/social_graph/README.md#design-the-data-structures-for-a-social-network/step-2-create-a-high-level-design",
+          "line": 49
+        },
+        {
+          "file": "solutions/system_design/social_graph/README-zh-Hans.md",
+          "owner": "doc:solution-social-graph-zh-hans",
+          "section": "solutions/system_design/social_graph/README-zh-Hans.md#为社交网络设计数据结构/第-2-步创建高级设计方案",
+          "line": 49
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "solutions/system_design/web_crawler/web_crawler_basic.png",
+      "localPath": "solutions/system_design/web_crawler/web_crawler_basic.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/web_crawler/web_crawler_basic.png",
+      "bytes": 110131,
+      "width": 1014,
+      "height": 912,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "http://i.imgur.com/xjdAAUv.png",
+        "https://camo.githubusercontent.com/379e7661ccfd4303985ca8b90f1ce7e9e664d3ab/687474703a2f2f692e696d6775722e636f6d2f786a64414155762e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "solutions/system_design/web_crawler/README.md",
+          "owner": "sd-web-crawler",
+          "section": "solutions/system_design/web_crawler/README.md#design-a-web-crawler/step-2-create-a-high-level-design",
+          "line": 68
+        },
+        {
+          "file": "solutions/system_design/web_crawler/README-zh-Hans.md",
+          "owner": "doc:solution-web-crawler-zh-hans",
+          "section": "solutions/system_design/web_crawler/README-zh-Hans.md#设计一个网页爬虫/第二步-概要设计",
+          "line": 66
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "solutions/system_design/twitter/twitter_basic.png",
+      "localPath": "solutions/system_design/twitter/twitter_basic.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/twitter/twitter_basic.png",
+      "bytes": 189613,
+      "width": 1222,
+      "height": 1032,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "http://i.imgur.com/48tEA2j.png",
+        "https://camo.githubusercontent.com/f7f74718418c9b3d552d1f061cce920d2f50e81c/687474703a2f2f692e696d6775722e636f6d2f3438744541326a2e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "solutions/system_design/twitter/README.md",
+          "owner": "sd-twitter",
+          "section": "solutions/system_design/twitter/README.md#design-the-twitter-timeline-and-search/step-2-create-a-high-level-design",
+          "line": 92
+        },
+        {
+          "file": "solutions/system_design/twitter/README-zh-Hans.md",
+          "owner": "doc:solution-twitter-zh-hans",
+          "section": "solutions/system_design/twitter/README-zh-Hans.md#设计推特时间轴与搜索功能/第二步概要设计",
+          "line": 91
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "solutions/system_design/mint/mint_basic.png",
+      "localPath": "solutions/system_design/mint/mint_basic.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/mint/mint_basic.png",
+      "bytes": 121534,
+      "width": 978,
+      "height": 912,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "http://i.imgur.com/E8klrBh.png",
+        "https://camo.githubusercontent.com/a1129136225c67ce2a92f4b15a7a27653b6257b1/687474703a2f2f692e696d6775722e636f6d2f45386b6c7242682e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "solutions/system_design/mint/README.md",
+          "owner": "sd-mint",
+          "section": "solutions/system_design/mint/README.md#design-mintcom/step-2-create-a-high-level-design",
+          "line": 79
+        },
+        {
+          "file": "solutions/system_design/mint/README-zh-Hans.md",
+          "owner": "doc:solution-mint-zh-hans",
+          "section": "solutions/system_design/mint/README-zh-Hans.md#设计-mintcom/第二步概要设计",
+          "line": 79
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "solutions/system_design/sales_rank/sales_rank_basic.png",
+      "localPath": "solutions/system_design/sales_rank/sales_rank_basic.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/sales_rank/sales_rank_basic.png",
+      "bytes": 80084,
+      "width": 692,
+      "height": 864,
+      "animated": false,
+      "resolution": "camo-mapped-to-local",
+      "originalRefs": [
+        "http://i.imgur.com/vwMa1Qu.png",
+        "https://camo.githubusercontent.com/4dde26cbd75416ff93313d00ac6d7c1e4200064a/687474703a2f2f692e696d6775722e636f6d2f76774d613151752e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "solutions/system_design/sales_rank/README.md",
+          "owner": "sd-sales-rank",
+          "section": "solutions/system_design/sales_rank/README.md#design-amazons-sales-rank-by-category-feature/step-2-create-a-high-level-design",
+          "line": 69
+        },
+        {
+          "file": "solutions/system_design/sales_rank/README-zh-Hans.md",
+          "owner": "doc:solution-sales-rank-zh-hans",
+          "section": "solutions/system_design/sales_rank/README-zh-Hans.md#为-amazon-设计分类售卖排行/第二步概要设计",
+          "line": 69
+        },
+        {
+          "file": "resources/flash_cards/System Design Exercises.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": true
+    },
+    {
+      "key": "https://i.imgur.com/p7xHS4Z.png",
+      "localPath": null,
+      "remoteUrl": "https://i.imgur.com/p7xHS4Z.png",
+      "publicUrl": null,
+      "animated": false,
+      "resolution": "remote-only",
+      "originalRefs": [
+        "https://camo.githubusercontent.com/a66e9f885b04db69638825c6a98f42e5570a83f3/687474703a2f2f692e696d6775722e636f6d2f7037784853345a2e706e67"
+      ],
+      "referencedBy": [
+        {
+          "file": "resources/flash_cards/System Design.apkg",
+          "owner": "flashcards",
+          "section": null,
+          "line": null
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "resources/study_guide.png",
+      "localPath": "resources/study_guide.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/resources/study_guide.png",
+      "bytes": 171187,
+      "width": 1128,
+      "height": 906,
+      "animated": false,
+      "resolution": "unreferenced-local",
+      "originalRefs": [],
+      "referencedBy": [],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "solutions/system_design/mint/mint.png",
+      "localPath": "solutions/system_design/mint/mint.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/mint/mint.png",
+      "bytes": 297118,
+      "width": 1308,
+      "height": 1332,
+      "animated": false,
+      "resolution": "unreferenced-local",
+      "originalRefs": [],
+      "referencedBy": [],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "solutions/system_design/pastebin/pastebin.png",
+      "localPath": "solutions/system_design/pastebin/pastebin.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/pastebin/pastebin.png",
+      "bytes": 215794,
+      "width": 936,
+      "height": 1360,
+      "animated": false,
+      "resolution": "unreferenced-local",
+      "originalRefs": [],
+      "referencedBy": [],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "solutions/system_design/query_cache/query_cache.png",
+      "localPath": "solutions/system_design/query_cache/query_cache.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/query_cache/query_cache.png",
+      "bytes": 111048,
+      "width": 542,
+      "height": 1096,
+      "animated": false,
+      "resolution": "unreferenced-local",
+      "originalRefs": [],
+      "referencedBy": [],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "solutions/system_design/sales_rank/sales_rank.png",
+      "localPath": "solutions/system_design/sales_rank/sales_rank.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/sales_rank/sales_rank.png",
+      "bytes": 217898,
+      "width": 924,
+      "height": 1376,
+      "animated": false,
+      "resolution": "unreferenced-local",
+      "originalRefs": [],
+      "referencedBy": [],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "solutions/system_design/scaling_aws/scaling_aws.png",
+      "localPath": "solutions/system_design/scaling_aws/scaling_aws.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/scaling_aws/scaling_aws.png",
+      "bytes": 286708,
+      "width": 1092,
+      "height": 1364,
+      "animated": false,
+      "resolution": "unreferenced-local",
+      "originalRefs": [],
+      "referencedBy": [],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "solutions/system_design/scaling_aws/scaling_aws_6.png",
+      "localPath": "solutions/system_design/scaling_aws/scaling_aws_6.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/scaling_aws/scaling_aws_6.png",
+      "bytes": 195648,
+      "width": 1138,
+      "height": 1144,
+      "animated": false,
+      "resolution": "unreferenced-local",
+      "originalRefs": [],
+      "referencedBy": [],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "solutions/system_design/scaling_aws/scaling_aws_7.png",
+      "localPath": "solutions/system_design/scaling_aws/scaling_aws_7.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/scaling_aws/scaling_aws_7.png",
+      "bytes": 323170,
+      "width": 1234,
+      "height": 1666,
+      "animated": false,
+      "resolution": "unreferenced-local",
+      "originalRefs": [],
+      "referencedBy": [],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "solutions/system_design/social_graph/social_graph.png",
+      "localPath": "solutions/system_design/social_graph/social_graph.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/social_graph/social_graph.png",
+      "bytes": 130867,
+      "width": 774,
+      "height": 1042,
+      "animated": false,
+      "resolution": "unreferenced-local",
+      "originalRefs": [],
+      "referencedBy": [],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "solutions/system_design/twitter/twitter.png",
+      "localPath": "solutions/system_design/twitter/twitter.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/twitter/twitter.png",
+      "bytes": 342625,
+      "width": 1348,
+      "height": 1390,
+      "animated": false,
+      "resolution": "unreferenced-local",
+      "originalRefs": [],
+      "referencedBy": [],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "solutions/system_design/web_crawler/web_crawler.png",
+      "localPath": "solutions/system_design/web_crawler/web_crawler.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/solutions/system_design/web_crawler/web_crawler.png",
+      "bytes": 198607,
+      "width": 1078,
+      "height": 1304,
+      "animated": false,
+      "resolution": "unreferenced-local",
+      "originalRefs": [],
+      "referencedBy": [],
+      "sharedAcrossOwners": false
+    }
+  ]
+}

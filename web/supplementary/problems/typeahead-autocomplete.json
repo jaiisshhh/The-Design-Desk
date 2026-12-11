@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-typeahead-autocomplete",
+  "title": "Design Search Autocomplete (Typeahead)",
+  "difficulty": "intermediate",
+  "solvingMinutes": 45,
+  "prerequisites": ["cache-locations", "batch-stream-processing", "probabilistic-data-structures", "sharding", "back-of-the-envelope", "sd-query-cache"],
+  "takeaways": [
+    "Precompute: store the top-k completions at every prefix so serving is a single in-memory lookup, never a ranking pass.",
+    "Build suggestions offline from logs with time-decayed scores and a minimum-count filter, publish immutable snapshots, and swap them atomically.",
+    "Add a streaming overlay (count-min sketch + heavy hitters) for trending queries, and enforce the blocklist at serve time.",
+    "Debounce and cache on the client and at the CDN; shard by traffic-balanced prefix ranges, not by first letter."
+  ]
+}

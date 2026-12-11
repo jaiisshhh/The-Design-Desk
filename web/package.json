@@ -1,0 +1,51 @@
+{
+  "name": "system-design-academy",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "A structured, interactive learning platform built on the System Design Primer.",
+  "scripts": {
+    "content": "node scripts/build-content.mjs",
+    "validate": "node scripts/validate-content.mjs",
+    "predev": "node scripts/ensure-content.mjs",
+    "dev": "vite",
+    "build": "npm run content && npm run validate && vite build && node scripts/offline-manifest.mjs",
+    "build:app": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "api:migrate:local": "wrangler d1 migrations apply sda-sync --local",
+    "api:dev": "npm run api:migrate:local && wrangler pages dev dist --port 8788",
+    "deploy": "npm run build && wrangler d1 migrations apply sda-sync --remote && wrangler pages deploy dist",
+    "check-links": "node scripts/check-links.mjs && npm run content",
+    "check-supplementary": "node scripts/check-supplementary.mjs"
+  },
+  "dependencies": {
+    "hast-util-to-jsx-runtime": "^2.3.7",
+    "lucide-react": "^1.90.0",
+    "minisearch": "^7.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "fflate": "^0.8.4",
+    "github-slugger": "^2.0.0",
+    "hast-util-from-html": "^2.1.0",
+    "hast-util-sanitize": "^5.0.2",
+    "hast-util-to-string": "^3.0.1",
+    "jsdom": "^31.2.0",
+    "lowlight": "^3.3.0",
+    "mdast-util-to-string": "^4.0.0",
+    "rehype-raw": "^7.0.0",
+    "rehype-sanitize": "^6.0.0",
+    "remark-gfm": "^4.0.1",
+    "remark-parse": "^11.0.0",
+    "remark-rehype": "^11.1.2",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.2.0",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.173.1"
+  }
+}

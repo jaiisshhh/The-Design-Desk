@@ -1,0 +1,31 @@
+{
+  "id": "url-to-page",
+  "title": "What Happens When You Type a URL",
+  "difficulty": "beginner",
+  "prerequisites": ["dns", "tcp", "http", "cdn"],
+  "tags": ["interview"],
+  "takeaways": [
+    "A page load walks every layer: URL parsing and local caches, DNS, TCP, TLS, HTTP, CDN edge, load balancer, reverse proxy, application, cache and database, then rendering.",
+    "DNS answers are cached at every level for their TTL; a recursive resolver walks root → TLD → authoritative servers only when its cache is empty.",
+    "Round trips dominate a cold visit: TCP + TLS 1.3 cost two before the request, while HTTP/3 over QUIC combines transport and TLS setup into one.",
+    "Rendering is blocked by CSS and by synchronous scripts, so the critical rendering path decides how soon users see something."
+  ],
+  "checks": [
+    {
+      "q": "Which part of https://shop.example.com/products/42?ref=home#reviews is never sent to the server?",
+      "options": ["The query string", "The path", "The fragment (#reviews)", "The host name"],
+      "answer": 2
+    },
+    {
+      "q": "Why does HTTP/3 avoid the head-of-line blocking that HTTP/2 still suffers from?",
+      "options": [
+        "It uses a text format instead of binary frames",
+        "It runs over QUIC, where packet loss on one stream does not stall the other streams",
+        "It opens six TCP connections per host",
+        "It disables encryption"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": { "after": "cdn" }
+}

@@ -1,0 +1,8 @@
+.sync-indicator.ok svg { color: var(--success); }
+.sync-indicator.warn svg { color: var(--warning); }
+.sync-indicator.bad svg { color: var(--danger); }
+.sync-indicator.spin svg { animation: spin 1s linear infinite; }
+.account-card { display: grid; gap: 14px; }
+.account-row { display: flex; gap: 12px; align-items: center; }
+.account-row > svg { width: 22px; height: 22px; color: var(--accent); flex: none; }
+.account-form { display: grid; gap: 14px; max-width: 420px; }

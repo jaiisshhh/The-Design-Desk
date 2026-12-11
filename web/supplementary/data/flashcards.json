@@ -1,0 +1,902 @@
+[
+  {
+    "id": "sx-001",
+    "front": "With `hash(key) mod N`, roughly what fraction of keys move when you go from N to N + 1 servers?",
+    "back": "About **N/(N+1)** of them, i.e. almost all. Going from 4 to 5 servers moves ~80% of keys, which causes a cache miss storm or a near-total data reshuffle.",
+    "lessonId": "consistent-hashing"
+  },
+  {
+    "id": "sx-002",
+    "front": "On a consistent hash ring, which server stores a key?",
+    "back": "The key's **successor**: the first server position found moving clockwise from `hash(key)`, wrapping around at the end of the ring.",
+    "lessonId": "consistent-hashing"
+  },
+  {
+    "id": "sx-003",
+    "front": "How many keys move when one server is added to a consistent hash ring of N servers holding K keys?",
+    "back": "About **K/(N+1) ≈ K/N** on average: the new server takes over only the keys between its predecessor and itself.",
+    "lessonId": "consistent-hashing"
+  },
+  {
+    "id": "sx-004",
+    "front": "What problems do virtual nodes solve?",
+    "back": "* Even out key distribution across servers\n* Spread a failed server's load over many servers instead of one neighbour\n* Give bigger machines proportionally more keys (more vnodes)",
+    "lessonId": "consistent-hashing"
+  },
+  {
+    "id": "sx-005",
+    "front": "How do you replicate a key R times on a hash ring?",
+    "back": "Store it on its successor, then keep walking clockwise until **R distinct physical servers** are found, skipping extra virtual nodes of servers already chosen. Dynamo calls this the *preference list*.",
+    "lessonId": "consistent-hashing"
+  },
+  {
+    "id": "sx-006",
+    "front": "What is the bit layout of a Snowflake ID?",
+    "back": "1 sign bit (0) + **41 bits** of milliseconds since a custom epoch + **10 bits** worker id + **12 bits** per-millisecond sequence = 64 bits.",
+    "lessonId": "unique-id-generation"
+  },
+  {
+    "id": "sx-007",
+    "front": "How many IDs can one Snowflake worker generate per millisecond, and how long does the timestamp last?",
+    "back": "**4,096** per millisecond (12 sequence bits, about 4 million per second). 41 bits of milliseconds last about **69 years** from the chosen epoch.",
+    "lessonId": "unique-id-generation"
+  },
+  {
+    "id": "sx-008",
+    "front": "Why can random UUIDv4 primary keys hurt write performance in a B-tree database?",
+    "back": "Inserts land at random positions across the index, causing page splits and poor cache locality. Time-ordered ids (Snowflake, UUIDv7, ULID) append near the right edge instead.",
+    "lessonId": "unique-id-generation"
+  },
+  {
+    "id": "sx-009",
+    "front": "What should a Snowflake generator do if the clock moves backwards?",
+    "back": "Refuse to issue ids (or wait) until time catches up with the last timestamp used; issuing ids anyway could produce duplicates.",
+    "lessonId": "unique-id-generation"
+  },
+  {
+    "id": "sx-010",
+    "front": "How does range (block) allocation of IDs work, and what is its downside?",
+    "back": "A central service hands each server a block of ids (e.g. 1,000) to issue locally, so coordination happens once per block. If a server crashes, the unused part of its block is lost, leaving **gaps**.",
+    "lessonId": "unique-id-generation"
+  },
+  {
+    "id": "sx-011",
+    "front": "Which HTTP status and header should a rate limiter return?",
+    "back": "**429 Too Many Requests** with a `Retry-After` header telling the client when to try again (often plus `X-RateLimit-*` headers).",
+    "lessonId": "rate-limiting"
+  },
+  {
+    "id": "sx-012",
+    "front": "What is the boundary-burst problem of a fixed window counter?",
+    "back": "A client can send the full limit at the end of one window and again at the start of the next, getting up to **2x the limit** in a short time.",
+    "lessonId": "rate-limiting"
+  },
+  {
+    "id": "sx-013",
+    "front": "How does a token bucket work?",
+    "back": "Tokens refill at `rate` per second up to `capacity`; each request takes a token and is rejected if none are left. It allows bursts up to `capacity` while enforcing the average `rate`, with only two numbers stored per key.",
+    "lessonId": "rate-limiting"
+  },
+  {
+    "id": "sx-014",
+    "front": "How does the sliding window counter approximate a true sliding window?",
+    "back": "`estimate = current_count + previous_count x (1 - elapsed fraction of current window)`. Two counters per key, and it smooths the fixed-window boundary burst.",
+    "lessonId": "rate-limiting"
+  },
+  {
+    "id": "sx-015",
+    "front": "Why must a distributed rate limiter use atomic operations in Redis?",
+    "back": "Otherwise two servers can both read 99 and both allow request 100. Use `INCR` with `EXPIRE`, or a Lua script for read-modify-write algorithms such as the token bucket.",
+    "lessonId": "rate-limiting"
+  },
+  {
+    "id": "sx-016",
+    "front": "What is a cache stampede and how do you prevent it?",
+    "back": "A hot key expires and many requests rebuild it at once from the database. Fixes: request coalescing (single flight), leases or locks, serve stale while revalidating, probabilistic early refresh, refresh-ahead.",
+    "lessonId": "cache-eviction-failures"
+  },
+  {
+    "id": "sx-017",
+    "front": "What is a cache avalanche?",
+    "back": "Many keys expire together (same TTL) or a cache restarts empty, so the full read load hits the database. Fix with TTL jitter, cache warming, and protection such as rate limiting and circuit breakers.",
+    "lessonId": "cache-eviction-failures"
+  },
+  {
+    "id": "sx-018",
+    "front": "What is cache penetration and how is it mitigated?",
+    "back": "Requests for keys that **do not exist** always miss and hit the database. Mitigate with negative caching (short TTL), a Bloom filter of existing keys, input validation and rate limiting.",
+    "lessonId": "cache-eviction-failures"
+  },
+  {
+    "id": "sx-019",
+    "front": "How can you handle a hot key that one cache node cannot serve?",
+    "back": "* Local (near) cache in each app server for a few seconds\n* Replicate it as `key#1..key#N` on different shards and read a random copy\n* Read replicas for the cache\n* Detect hot keys with sampling or a count-min sketch",
+    "lessonId": "cache-eviction-failures"
+  },
+  {
+    "id": "sx-020",
+    "front": "LRU vs LFU: when does each struggle?",
+    "back": "**LRU** is flushed by one-off scans of many keys. **LFU** keeps once-popular entries too long without decay. Hybrids such as W-TinyLFU combine recency and frequency.",
+    "lessonId": "cache-eviction-failures"
+  },
+  {
+    "id": "sx-021",
+    "front": "What are the three phases of MapReduce?",
+    "back": "**Map** each record to key/value pairs, **shuffle** (partition, group and sort by key across all mappers), **reduce** each key's list of values to output.",
+    "lessonId": "batch-stream-processing"
+  },
+  {
+    "id": "sx-022",
+    "front": "What does a combiner do in MapReduce?",
+    "back": "A local mini-reduce on each mapper (e.g. summing counts per word) that shrinks the data sent through the shuffle. Only valid when the reduce is associative and commutative.",
+    "lessonId": "batch-stream-processing"
+  },
+  {
+    "id": "sx-023",
+    "front": "Event time vs processing time?",
+    "back": "**Event time** is when something happened; **processing time** is when the system saw it. Late-arriving events (e.g. from offline mobile clients) mean aggregations should use event time.",
+    "lessonId": "batch-stream-processing"
+  },
+  {
+    "id": "sx-024",
+    "front": "What is a watermark in stream processing?",
+    "back": "The processor's estimate that no more events older than time T will arrive. It decides when a window's result can be emitted; events arriving later are **late data** and need a policy.",
+    "lessonId": "batch-stream-processing"
+  },
+  {
+    "id": "sx-025",
+    "front": "Lambda vs Kappa architecture?",
+    "back": "**Lambda**: batch layer (accurate) + speed layer (fast), merged at query time; logic is written twice. **Kappa**: only a stream processor over a replayable log; reprocess by replaying.",
+    "lessonId": "batch-stream-processing"
+  },
+  {
+    "id": "sx-026",
+    "front": "How do you compute a global top-k over sharded data?",
+    "back": "If each item lives on exactly one shard (items partitioned by id), ask every shard for its **local top k**, then merge the `shards x k` results and keep the best k: the global top k is always contained in the union of the local lists. If one item's count is spread across shards, local top-k lists are not enough; aggregate per item first (or use a sketch).",
+    "lessonId": "scatter-gather"
+  },
+  {
+    "id": "sx-027",
+    "front": "If each shard is slow on 1% of requests, how often is a 100-shard fan-out slow?",
+    "back": "`1 - 0.99^100 ≈ 63%` of requests hit at least one slow shard. Fan-out turns rare tail latency into common latency.",
+    "lessonId": "scatter-gather"
+  },
+  {
+    "id": "sx-028",
+    "front": "What is a hedged request?",
+    "back": "If a shard has not answered by about its p95 latency, send the same request to a replica and use whichever answers first. Cuts tail latency for a few percent extra load.",
+    "lessonId": "scatter-gather"
+  },
+  {
+    "id": "sx-029",
+    "front": "Local vs global secondary index on sharded data?",
+    "back": "**Local**: each shard indexes its own rows; writes touch one shard but reads by the secondary key scatter to all shards. **Global**: index partitioned by term; reads hit one index shard but writes may touch several and are often async.",
+    "lessonId": "scatter-gather"
+  },
+  {
+    "id": "sx-030",
+    "front": "Why must you not average averages when gathering results?",
+    "back": "Shards hold different numbers of items. Return partial **sums and counts** and compute `total_sum / total_count` at the aggregator.",
+    "lessonId": "scatter-gather"
+  },
+  {
+    "id": "sx-031",
+    "front": "How many failures can a cluster of 2f + 1 nodes tolerate, and why are even sizes avoided?",
+    "back": "It tolerates **f** failures while keeping a majority. An even size (e.g. 4) needs a larger majority (3) but tolerates no more failures than 3 nodes, so it adds cost without tolerance.",
+    "lessonId": "consensus-quorums"
+  },
+  {
+    "id": "sx-032",
+    "front": "What does W + R > N guarantee in leaderless replication?",
+    "back": "Every read quorum overlaps every successful write quorum, so a read sees at least one copy of the latest successful write. It does **not** by itself make the system linearizable.",
+    "lessonId": "consensus-quorums"
+  },
+  {
+    "id": "sx-033",
+    "front": "What is a fencing token?",
+    "back": "A number that increases with each new lock or leadership grant. Storage rejects writes carrying an older token, so a paused old leader cannot corrupt data after its lease expired.",
+    "lessonId": "consensus-quorums"
+  },
+  {
+    "id": "sx-034",
+    "front": "Summarize Raft leader election.",
+    "back": "A follower that hears no heartbeat within a randomized timeout becomes a candidate, increments the **term** and requests votes. Nodes vote once per term, only for candidates with logs at least as up to date. A majority makes it leader.",
+    "lessonId": "consensus-quorums"
+  },
+  {
+    "id": "sx-035",
+    "front": "When is an entry committed in Raft?",
+    "back": "When the leader has stored it on a **majority** of nodes. It is then applied to the state machine and the client is answered.",
+    "lessonId": "consensus-quorums"
+  },
+  {
+    "id": "sx-036",
+    "front": "What is linearizability?",
+    "back": "Every operation appears to take effect instantly at some point between its start and end; once any read sees a new value, all later reads do. It needs coordination (a single leader or consensus) on writes and on reads that must be up to date.",
+    "lessonId": "consistency-models"
+  },
+  {
+    "id": "sx-037",
+    "front": "Name the four session guarantees.",
+    "back": "* Read your writes\n* Monotonic reads\n* Monotonic writes\n* Writes follow reads",
+    "lessonId": "consistency-models"
+  },
+  {
+    "id": "sx-038",
+    "front": "How can you provide read-your-writes on top of async replicas?",
+    "back": "Read the user's own data from the leader for a short time after they write, or remember the version/timestamp of their last write and only read from replicas that have caught up.",
+    "lessonId": "consistency-models"
+  },
+  {
+    "id": "sx-039",
+    "front": "State PACELC.",
+    "back": "If there is a **P**artition, choose **A**vailability or **C**onsistency; **E**lse choose **L**atency or **C**onsistency. It adds the always-present latency cost of replication to CAP.",
+    "lessonId": "consistency-models"
+  },
+  {
+    "id": "sx-040",
+    "front": "What anomaly does snapshot isolation still allow?",
+    "back": "**Write skew**: two transactions read overlapping data, each makes a decision, and both write different rows, violating an invariant (e.g. both on-call doctors go off call).",
+    "lessonId": "consistency-models"
+  },
+  {
+    "id": "sx-041",
+    "front": "Why is two-phase commit called blocking?",
+    "back": "A participant that voted yes must hold its locks until it hears the decision. If the coordinator crashes then, participants stay **in doubt** until it recovers.",
+    "lessonId": "distributed-transactions"
+  },
+  {
+    "id": "sx-042",
+    "front": "What is a saga?",
+    "back": "A sequence of local transactions, each with a **compensating action**. If a step fails, compensations run in reverse order for the completed steps. Coordinated by orchestration or choreography.",
+    "lessonId": "distributed-transactions"
+  },
+  {
+    "id": "sx-043",
+    "front": "Orchestration vs choreography in sagas?",
+    "back": "**Orchestration**: a central coordinator tells each service what to do; easy to follow and monitor. **Choreography**: services react to each other's events; loosely coupled but harder to trace.",
+    "lessonId": "distributed-transactions"
+  },
+  {
+    "id": "sx-044",
+    "front": "What is the dual-write problem and the fix?",
+    "back": "Updating a database and publishing an event separately can leave them inconsistent after a crash. The **transactional outbox** writes the change and an outbox row in one local transaction; a relay publishes the rows.",
+    "lessonId": "distributed-transactions"
+  },
+  {
+    "id": "sx-045",
+    "front": "How does an idempotency key work?",
+    "back": "The client sends a unique key with a non-idempotent request (e.g. create payment). The server stores key + result; a retry with the same key returns the stored result instead of repeating the action.",
+    "lessonId": "distributed-transactions"
+  },
+  {
+    "id": "sx-046",
+    "front": "Why is last-write-wins risky?",
+    "back": "Clocks drift and can jump backwards, so a later write may carry an earlier timestamp. With concurrent writes, LWW **silently drops** one of them.",
+    "lessonId": "conflict-resolution"
+  },
+  {
+    "id": "sx-047",
+    "front": "What can Lamport timestamps not tell you?",
+    "back": "Whether two events are **concurrent**. If A happened before B then L(A) < L(B), but L(A) < L(B) does not mean A caused B.",
+    "lessonId": "conflict-resolution"
+  },
+  {
+    "id": "sx-048",
+    "front": "How do you compare two vector clocks?",
+    "back": "If every counter in A is <= the matching counter in B, B descends from A (keep B), and vice versa. If neither dominates, the versions are **concurrent** and must be merged.",
+    "lessonId": "conflict-resolution"
+  },
+  {
+    "id": "sx-049",
+    "front": "What properties must a CRDT merge function have?",
+    "back": "For state-based CRDTs it must be **commutative, associative and idempotent**, so replicas converge regardless of merge order or repeated merges.",
+    "lessonId": "conflict-resolution"
+  },
+  {
+    "id": "sx-050",
+    "front": "How does a G-Counter merge?",
+    "back": "Each node keeps its own count; merging takes the **per-node maximum**; the value is the sum of all per-node counts.",
+    "lessonId": "conflict-resolution"
+  },
+  {
+    "id": "sx-051",
+    "front": "How does an LSM-tree handle writes?",
+    "back": "Append to a WAL and insert into a sorted in-memory **memtable**; when full, flush it as an immutable sorted **SSTable**; background **compaction** merges SSTables and drops overwritten values and tombstones.",
+    "lessonId": "storage-engines"
+  },
+  {
+    "id": "sx-052",
+    "front": "Why do LSM-tree reads use Bloom filters?",
+    "back": "A read may check the memtable and several SSTables. A per-file Bloom filter tells the engine which files **definitely do not** contain the key, so it can skip them.",
+    "lessonId": "storage-engines"
+  },
+  {
+    "id": "sx-053",
+    "front": "B-tree vs LSM-tree in one line each?",
+    "back": "**B-tree**: in-place page updates, fast predictable reads and range scans, random write I/O. **LSM-tree**: sequential writes and high write throughput, reads merge several files, compaction can cause latency spikes.",
+    "lessonId": "storage-engines"
+  },
+  {
+    "id": "sx-054",
+    "front": "Which queries can use a composite index on (country, city, created_at)?",
+    "back": "Queries filtering on a **leftmost prefix**: `country`, or `country + city`, or all three. Not queries on `city` alone.",
+    "lessonId": "storage-engines"
+  },
+  {
+    "id": "sx-055",
+    "front": "What is an inverted index?",
+    "back": "A map from each **term** to the sorted list of documents containing it (its postings list). Search engines add analysis (stemming), positions for phrases and ranking such as BM25.",
+    "lessonId": "storage-engines"
+  },
+  {
+    "id": "sx-056",
+    "front": "Command vs event?",
+    "back": "A **command** asks one specific service to do something and may be rejected. An **event** states that something already happened; the producer does not know who listens.",
+    "lessonId": "event-driven-architecture"
+  },
+  {
+    "id": "sx-057",
+    "front": "What decides maximum parallelism of a Kafka consumer group?",
+    "back": "The **number of partitions**: within a group each partition is read by one consumer, so extra consumers beyond the partition count sit idle.",
+    "lessonId": "event-driven-architecture"
+  },
+  {
+    "id": "sx-058",
+    "front": "How do you keep related events in order in a log-based broker?",
+    "back": "Give them the same **partition key** (e.g. order id). Order is guaranteed within a partition only.",
+    "lessonId": "event-driven-architecture"
+  },
+  {
+    "id": "sx-059",
+    "front": "What is event sourcing?",
+    "back": "Storing the sequence of events as the source of truth and deriving current state by folding over them. Benefits: audit trail, rebuildable views. Costs: snapshots needed, schema evolution, corrections by compensating events.",
+    "lessonId": "event-driven-architecture"
+  },
+  {
+    "id": "sx-060",
+    "front": "What is CQRS and its main consequence?",
+    "back": "Separate models for writes (commands, invariants) and reads (projections optimized for queries). Read models update asynchronously, so they are **eventually consistent**.",
+    "lessonId": "event-driven-architecture"
+  },
+  {
+    "id": "sx-061",
+    "front": "Describe the three states of a circuit breaker.",
+    "back": "**Closed**: calls pass, failures counted. **Open**: fail fast after too many failures. **Half-open**: after a reset timeout, let a trial request through; success closes it, failure reopens it.",
+    "lessonId": "resilience-patterns"
+  },
+  {
+    "id": "sx-062",
+    "front": "When should you retry a failed call?",
+    "back": "Only when the error is **transient** (timeout, reset, 503, 429) and the operation is **idempotent** or carries an idempotency key. Use exponential backoff with jitter and cap attempts.",
+    "lessonId": "resilience-patterns"
+  },
+  {
+    "id": "sx-063",
+    "front": "What is retry amplification?",
+    "back": "Retries at several layers multiply: 3 layers x 3 attempts can turn one request into 27 calls at the bottom. Retry at one layer and use a retry budget.",
+    "lessonId": "resilience-patterns"
+  },
+  {
+    "id": "sx-064",
+    "front": "What is a bulkhead?",
+    "back": "Isolating resources (thread pools, connection pools, instances) per dependency so one slow dependency can only exhaust its own pool, not the threads serving everything else.",
+    "lessonId": "resilience-patterns"
+  },
+  {
+    "id": "sx-065",
+    "front": "Liveness vs readiness probe?",
+    "back": "**Liveness**: is the process stuck? If it fails, restart it. **Readiness**: should it get traffic now? If it fails, stop routing to it. Confusing them causes restart loops during dependency outages.",
+    "lessonId": "resilience-patterns"
+  },
+  {
+    "id": "sx-066",
+    "front": "How does long polling work?",
+    "back": "The client sends a request; the server holds it open until data arrives or a timeout (e.g. 30 s), then responds; the client immediately sends the next request.",
+    "lessonId": "real-time-communication"
+  },
+  {
+    "id": "sx-067",
+    "front": "When would you choose SSE over WebSockets?",
+    "back": "When data flows **server to client only** (notifications, feeds, progress). SSE is plain HTTP, built into browsers via `EventSource`, and reconnects automatically with `Last-Event-ID`.",
+    "lessonId": "real-time-communication"
+  },
+  {
+    "id": "sx-068",
+    "front": "How does a backend deliver a message to a user connected to one of many WebSocket gateways?",
+    "back": "Keep a **connection registry** (user to gateway, e.g. in Redis) and publish the message on a pub/sub channel that the owning gateway subscribes to.",
+    "lessonId": "real-time-communication"
+  },
+  {
+    "id": "sx-069",
+    "front": "Why do persistent connections need heartbeats?",
+    "back": "Periodic ping/pong detects dead connections that TCP may not notice for a long time, and keeps idle connections from being closed by proxies.",
+    "lessonId": "real-time-communication"
+  },
+  {
+    "id": "sx-070",
+    "front": "How should clients reconnect after a gateway restart?",
+    "back": "With **exponential backoff and jitter** to avoid a reconnect storm, resuming from the last message id they received so nothing is missed.",
+    "lessonId": "real-time-communication"
+  },
+  {
+    "id": "sx-071",
+    "front": "Why is cursor pagination preferred over offset pagination for feeds?",
+    "back": "Offset pagination reads and discards skipped rows (slow deep pages) and shifts when items are inserted. A cursor encodes the last sort key, so each page is an index seek and stable under inserts.",
+    "lessonId": "api-design-practices"
+  },
+  {
+    "id": "sx-072",
+    "front": "How do ETags give optimistic concurrency?",
+    "back": "The server returns `ETag: \"v7\"`; the client updates with `If-Match: \"v7\"`. If the resource changed meanwhile, the server returns **412 Precondition Failed** instead of overwriting.",
+    "lessonId": "api-design-practices"
+  },
+  {
+    "id": "sx-073",
+    "front": "How should an API handle a long-running operation?",
+    "back": "Return **202 Accepted** with a status resource (`Location: /operations/123`) that the client polls, or notify via webhook or server-sent events.",
+    "lessonId": "api-design-practices"
+  },
+  {
+    "id": "sx-074",
+    "front": "What are gRPC's main properties?",
+    "back": "Protocol Buffers schemas, generated clients, binary encoding over **HTTP/2**, four call types including bidirectional streaming, deadline propagation. Best for internal service-to-service calls.",
+    "lessonId": "api-design-practices"
+  },
+  {
+    "id": "sx-075",
+    "front": "What is the N+1 problem in GraphQL and the fix?",
+    "back": "Resolving a list then fetching a related object per item triggers one query per item. Batch the loads (the **DataLoader** pattern).",
+    "lessonId": "api-design-practices"
+  },
+  {
+    "id": "sx-076",
+    "front": "How should passwords be stored?",
+    "back": "With a **slow, salted** password hashing function: Argon2id (preferred), scrypt or bcrypt. Never plain text or a fast hash like SHA-256 alone.",
+    "lessonId": "authentication-authorization"
+  },
+  {
+    "id": "sx-077",
+    "front": "What are the trade-offs of JWTs vs server-side sessions?",
+    "back": "JWTs are verified without a lookup (good across services) but are hard to revoke until expiry. Sessions need a store lookup but revoke instantly. Use short-lived JWTs plus revocable refresh tokens.",
+    "lessonId": "authentication-authorization"
+  },
+  {
+    "id": "sx-078",
+    "front": "What does PKCE protect against?",
+    "back": "An intercepted authorization code being redeemed by an attacker: only the client holding the original **code verifier** can exchange the code for tokens.",
+    "lessonId": "authentication-authorization"
+  },
+  {
+    "id": "sx-079",
+    "front": "OAuth 2.0 vs OpenID Connect?",
+    "back": "OAuth 2.0 is **delegated authorization** (access tokens for APIs). OpenID Connect adds **authentication** on top: an ID token (a JWT) that says who the user is.",
+    "lessonId": "authentication-authorization"
+  },
+  {
+    "id": "sx-080",
+    "front": "What is broken object level authorization?",
+    "back": "The API checks the user is logged in but not that the requested object (`GET /invoices/1043`) belongs to them. Check ownership on every request; it tops the OWASP API Security Top 10.",
+    "lessonId": "authentication-authorization"
+  },
+  {
+    "id": "sx-081",
+    "front": "RTO vs RPO?",
+    "back": "**RTO**: how long the service may be down after a disaster. **RPO**: how much data, measured in time, may be lost. RPO = 0 needs synchronous replication; RTO near 0 needs capacity already running.",
+    "lessonId": "multi-region-dr"
+  },
+  {
+    "id": "sx-082",
+    "front": "List the four DR strategies from cheapest to most expensive.",
+    "back": "Backup and restore, pilot light, warm standby, multi-site active-active.",
+    "lessonId": "multi-region-dr"
+  },
+  {
+    "id": "sx-083",
+    "front": "Why are replicas not a substitute for backups?",
+    "back": "Replication copies mistakes too: an accidental `DELETE` or corrupting bug reaches every replica in seconds. Keep point-in-time backups, follow 3-2-1, and test restores.",
+    "lessonId": "multi-region-dr"
+  },
+  {
+    "id": "sx-084",
+    "front": "What does two independent regions at 99.9% each give, and why is it optimistic?",
+    "back": "`1 - 0.001^2 = 99.9999%`. Regions share deployments, config pushes and dependencies, so failures are correlated; treat it as an upper bound.",
+    "lessonId": "multi-region-dr"
+  },
+  {
+    "id": "sx-085",
+    "front": "How do you make active-active writes manageable?",
+    "back": "Give each user a **home region** for writes, use a globally consistent database (paying consensus latency), or use CRDTs for counters and sets.",
+    "lessonId": "multi-region-dr"
+  },
+  {
+    "id": "sx-086",
+    "front": "Why upload large files with pre-signed URLs?",
+    "back": "The client uploads directly to the object store with a time-limited URL authorized by the API, so gigabytes do not stream through application servers.",
+    "lessonId": "object-storage"
+  },
+  {
+    "id": "sx-087",
+    "front": "How does erasure coding compare with 3x replication?",
+    "back": "Data is split into k data + m parity fragments; any k rebuild it. RS(6,3) tolerates 3 lost fragments with **1.5x** storage instead of 3x, at the cost of CPU and network during reconstruction.",
+    "lessonId": "object-storage"
+  },
+  {
+    "id": "sx-088",
+    "front": "Where should file metadata and file bytes live?",
+    "back": "Metadata (id, owner, size, object key) in a database for queries; the bytes in an object store. Databases handle large blobs poorly.",
+    "lessonId": "object-storage"
+  },
+  {
+    "id": "sx-089",
+    "front": "How do file-sync services avoid re-uploading unchanged data?",
+    "back": "Split files into **chunks** identified by a hash of their content and upload only chunks the server lacks, which also deduplicates across users.",
+    "lessonId": "object-storage"
+  },
+  {
+    "id": "sx-090",
+    "front": "Why are multipart uploads used for large objects?",
+    "back": "Parts upload in parallel and only failed parts are retried. (S3 requires parts of at least 5 MiB except the last, up to 10,000 parts.)",
+    "lessonId": "object-storage"
+  },
+  {
+    "id": "sx-091",
+    "front": "Why query the eight neighbouring geohash cells?",
+    "back": "Two nearby points can sit on opposite sides of a cell boundary and share no prefix. Querying the target cell plus its 8 neighbours avoids missing them.",
+    "lessonId": "geospatial-indexing"
+  },
+  {
+    "id": "sx-092",
+    "front": "Geohash vs quadtree?",
+    "back": "Geohash cells are fixed-size strings usable in any store. A quadtree splits cells into four when they get too full, so it **adapts to density**, but is usually kept in memory.",
+    "lessonId": "geospatial-indexing"
+  },
+  {
+    "id": "sx-093",
+    "front": "What is the standard pattern for a 'nearby' query?",
+    "back": "Use the spatial index to fetch **candidates** in nearby cells, then filter and sort them by exact (haversine) distance.",
+    "lessonId": "geospatial-indexing"
+  },
+  {
+    "id": "sx-094",
+    "front": "Why does Uber's H3 use hexagons?",
+    "back": "Every neighbour of a hexagon is the same distance from its centre, which simplifies smoothing, zones such as surge pricing and movement analysis.",
+    "lessonId": "geospatial-indexing"
+  },
+  {
+    "id": "sx-095",
+    "front": "1 million drivers update their location every 4 seconds. What write rate is that and how do you store it?",
+    "back": "**250,000 updates/s.** Keep current positions in an in-memory index (cell to drivers) with a short TTL, shard by region, and persist history asynchronously.",
+    "lessonId": "geospatial-indexing"
+  },
+  {
+    "id": "sx-096",
+    "front": "What errors can a Bloom filter make?",
+    "back": "**False positives only**: 'probably present' may be wrong, but 'definitely not present' is always right. Standard Bloom filters cannot delete items.",
+    "lessonId": "probabilistic-data-structures"
+  },
+  {
+    "id": "sx-097",
+    "front": "How big is a Bloom filter for 1 million items at a 1% false-positive rate?",
+    "back": "About **9.6 bits per item** with **7 hash functions**: roughly 1.2 MB, regardless of item size.",
+    "lessonId": "probabilistic-data-structures"
+  },
+  {
+    "id": "sx-098",
+    "front": "What does HyperLogLog estimate and with what memory?",
+    "back": "The number of **distinct** items. Redis uses 12 KB per counter with about 0.81% standard error; sketches merge with a register-wise max.",
+    "lessonId": "probabilistic-data-structures"
+  },
+  {
+    "id": "sx-099",
+    "front": "How does a count-min sketch estimate a count?",
+    "back": "Increment one counter per row (d rows, one hash each); the estimate is the **minimum** of the item's d counters. It never undercounts.",
+    "lessonId": "probabilistic-data-structures"
+  },
+  {
+    "id": "sx-100",
+    "front": "How do you track heavy hitters (top-k trending items) in a stream?",
+    "back": "A **count-min sketch** for approximate frequencies plus a small **min-heap** of the current top k items.",
+    "lessonId": "probabilistic-data-structures"
+  },
+  {
+    "id": "sx-101",
+    "front": "Container vs virtual machine?",
+    "back": "Containers isolate processes on a **shared host kernel** (namespaces + cgroups): start in seconds, megabytes in size, higher density, weaker isolation. VMs run a full guest OS on a hypervisor.",
+    "lessonId": "containers-orchestration"
+  },
+  {
+    "id": "sx-102",
+    "front": "Kubernetes HPA: 4 pods at 90% CPU with a 60% target become how many?",
+    "back": "`ceil(4 x 90 / 60) = 6` pods.",
+    "lessonId": "containers-orchestration"
+  },
+  {
+    "id": "sx-103",
+    "front": "Rolling vs blue-green vs canary?",
+    "back": "* **Rolling**: replace instances a few at a time\n* **Blue-green**: full new environment, switch at once, instant rollback\n* **Canary**: small traffic share first, expand if metrics stay healthy",
+    "lessonId": "containers-orchestration"
+  },
+  {
+    "id": "sx-104",
+    "front": "Why must schema changes be backward compatible during deploys?",
+    "back": "Old and new versions run side by side during rollouts. Use **expand, migrate, contract**: add new structures, migrate data and code, then remove old ones.",
+    "lessonId": "containers-orchestration"
+  },
+  {
+    "id": "sx-105",
+    "front": "What does a service mesh provide?",
+    "back": "A proxy beside each service handling mTLS, retries, timeouts, traffic splitting and uniform telemetry, at the cost of another infrastructure layer and some latency per hop.",
+    "lessonId": "containers-orchestration"
+  },
+  {
+    "id": "sx-106",
+    "front": "Metrics vs logs vs traces?",
+    "back": "* **Metrics**: cheap aggregated numbers for dashboards and alerts\n* **Logs**: discrete event records for debugging\n* **Traces**: one request's path across services as timed spans",
+    "lessonId": "observability"
+  },
+  {
+    "id": "sx-107",
+    "front": "Why report percentiles instead of averages?",
+    "back": "Averages hide the tail: 99 requests at 10 ms and one at 5 s average about 60 ms. Report p50, p95 and p99, aggregated from histograms (percentiles cannot be averaged).",
+    "lessonId": "observability"
+  },
+  {
+    "id": "sx-108",
+    "front": "What are the four golden signals?",
+    "back": "Latency, traffic, errors and saturation.",
+    "lessonId": "observability"
+  },
+  {
+    "id": "sx-109",
+    "front": "SLI vs SLO vs SLA?",
+    "back": "**SLI**: what you measure. **SLO**: internal target for it over a window (99.9% in 30 days). **SLA**: contractual promise with consequences, usually looser than the SLO.",
+    "lessonId": "observability"
+  },
+  {
+    "id": "sx-110",
+    "front": "What is an error budget?",
+    "back": "`1 - SLO`. With a 99.9% monthly SLO it is 0.1%, about **43 minutes** of downtime a month. Ship features while budget remains; prioritize reliability when it runs out.",
+    "lessonId": "observability"
+  },
+  {
+    "id": "sx-111",
+    "front": "Which part of a URL is never sent to the server?",
+    "back": "The **fragment** (`#section`); the browser uses it locally, e.g. to scroll to an element.",
+    "lessonId": "url-to-page"
+  },
+  {
+    "id": "sx-112",
+    "front": "What steps does a recursive DNS resolver take on a cache miss?",
+    "back": "Ask a **root** server (refers to the TLD), the **TLD** server (refers to the domain's name servers), then the **authoritative** server for the record. Each answer is cached for its TTL.",
+    "lessonId": "url-to-page"
+  },
+  {
+    "id": "sx-113",
+    "front": "How many round trips do TCP + TLS 1.3 need before the first HTTP request is sent?",
+    "back": "**Two**: one for the TCP handshake and one for the TLS 1.3 handshake. TLS 1.2 needed two for TLS alone; QUIC combines transport and TLS into one.",
+    "lessonId": "url-to-page"
+  },
+  {
+    "id": "sx-114",
+    "front": "What does a browser check when validating a TLS certificate?",
+    "back": "* Chain to a trusted root CA with valid signatures\n* Host name in the Subject Alternative Names\n* Within validity dates and not revoked\n* Certificate Transparency proof",
+    "lessonId": "url-to-page"
+  },
+  {
+    "id": "sx-115",
+    "front": "HTTP/1.1 vs HTTP/2 vs HTTP/3 in one line each?",
+    "back": "* **1.1**: text, one request at a time per connection\n* **2**: binary multiplexed streams over one TCP connection; TCP loss stalls all streams\n* **3**: streams over QUIC/UDP; loss stalls only the affected stream",
+    "lessonId": "url-to-page"
+  },
+  {
+    "id": "sx-116",
+    "front": "Why is 0-RTT resumption limited to safe requests?",
+    "back": "Early data sent with the ClientHello can be **replayed** by an attacker, so only idempotent requests should use it.",
+    "lessonId": "url-to-page"
+  },
+  {
+    "id": "sx-117",
+    "front": "Why are CSS and plain scripts said to block rendering?",
+    "back": "The browser waits for needed CSS before painting (to avoid unstyled content), and a plain `<script>` stops HTML parsing while it downloads and runs. Use `defer`/`async` and inline critical CSS.",
+    "lessonId": "url-to-page"
+  },
+  {
+    "id": "sx-118",
+    "front": "How does a CDN become the server the browser connects to?",
+    "back": "The site's DNS returns a **CNAME** to the CDN, whose DNS answers with a nearby edge address (geo-DNS) or an **anycast** IP routed to the closest edge.",
+    "lessonId": "url-to-page"
+  },
+  {
+    "id": "sx-119",
+    "front": "Sketch a 45-minute system design time plan.",
+    "back": "* 0-5 requirements\n* 5-10 estimates + API\n* 10-20 high-level design\n* 20-35 deep dives\n* 35-42 scale, failures, trade-offs\n* 42-45 summary",
+    "lessonId": "interview-strategy"
+  },
+  {
+    "id": "sx-120",
+    "front": "What seven dimensions do system design interviews typically evaluate?",
+    "back": "Requirements & scope, estimation, high-level design, deep dive, scalability & bottlenecks (including failures), trade-offs, and communication.",
+    "lessonId": "interview-strategy"
+  },
+  {
+    "id": "sx-121",
+    "front": "How should you respond to interviewer pushback?",
+    "back": "Restate the concern, evaluate it honestly, and either adjust (explaining why) or defend your choice with reasons and the condition under which you would switch.",
+    "lessonId": "interview-strategy"
+  },
+  {
+    "id": "sx-122",
+    "front": "What usually distinguishes senior and staff answers?",
+    "back": "Senior: leads the interview, finds the hard part early, quantifies bottlenecks, covers failures. Staff: also weighs evolution, cost, migration, team boundaries and reversibility.",
+    "lessonId": "interview-strategy"
+  },
+  {
+    "id": "sx-123",
+    "front": "Give a template sentence for stating a trade-off.",
+    "back": "\"We could do A or B. A gives us X at the cost of Y; B is the opposite. Given that we're read-heavy, I'd choose A, and I'd revisit it if writes grew.\"",
+    "lessonId": "interview-strategy"
+  },
+  {
+    "id": "sx-124",
+    "front": "Name three common system design interview mistakes.",
+    "back": "* Drawing boxes before clarifying requirements\n* Computing numbers that never influence the design\n* Naming technologies without explaining the properties that make them fit",
+    "lessonId": "interview-strategy"
+  },
+  {
+    "id": "sx-125",
+    "front": "What chunk size and replication did GFS use?",
+    "back": "**64 MB chunks**, each replicated on **three** chunkservers by default, placed across racks.",
+    "lessonId": "paper-gfs"
+  },
+  {
+    "id": "sx-126",
+    "front": "How does GFS order concurrent mutations to a chunk?",
+    "back": "The master grants a **lease** (60 s, renewable) to one replica, the primary, which assigns a serial order that all secondaries apply.",
+    "lessonId": "paper-gfs"
+  },
+  {
+    "id": "sx-127",
+    "front": "What guarantee does GFS record append give?",
+    "back": "The record is appended **atomically at least once** at an offset GFS chooses; retries can leave duplicates or padding, which applications filter with checksums and record ids.",
+    "lessonId": "paper-gfs"
+  },
+  {
+    "id": "sx-128",
+    "front": "How does GFS keep its single master from being a bottleneck?",
+    "back": "Clients ask the master only for metadata, cache it, and move data directly with chunkservers. Metadata is held in memory (under 64 bytes per chunk).",
+    "lessonId": "paper-gfs"
+  },
+  {
+    "id": "sx-129",
+    "front": "How does MapReduce handle stragglers?",
+    "back": "Near the end of a job it launches **backup copies** of the remaining in-progress tasks and takes whichever finishes first. In the paper's sort benchmark, disabling this made the job 44% slower.",
+    "lessonId": "paper-mapreduce"
+  },
+  {
+    "id": "sx-130",
+    "front": "Why does MapReduce schedule map tasks near their input?",
+    "back": "**Data locality**: input lives in GFS with three replicas, so running the map task on (or near) a replica avoids moving data across the network.",
+    "lessonId": "paper-mapreduce"
+  },
+  {
+    "id": "sx-131",
+    "front": "Why are completed map tasks re-run after a worker failure?",
+    "back": "Map output is stored on the worker's **local disk**, which is now unreachable. Completed reduce output is already in GFS, so it is not re-run.",
+    "lessonId": "paper-mapreduce"
+  },
+  {
+    "id": "sx-132",
+    "front": "What is Bigtable's data model?",
+    "back": "A sparse, persistent, sorted map from **(row key, column key, timestamp)** to uninterpreted bytes; columns are grouped into column families; single-row operations are atomic.",
+    "lessonId": "paper-bigtable"
+  },
+  {
+    "id": "sx-133",
+    "front": "What does Bigtable use Chubby for?",
+    "back": "Ensuring at most one active master, storing the bootstrap location of the root tablet, discovering tablet servers, and holding schema and access-control information.",
+    "lessonId": "paper-bigtable"
+  },
+  {
+    "id": "sx-134",
+    "front": "Minor vs major compaction in Bigtable?",
+    "back": "**Minor**: flush the memtable to a new SSTable. **Major**: rewrite all of a tablet's SSTables into one, finally dropping deleted data.",
+    "lessonId": "paper-bigtable"
+  },
+  {
+    "id": "sx-135",
+    "front": "How do clients find which tablet server holds a row?",
+    "back": "A three-level hierarchy: a Chubby file points to the **root tablet**, which indexes **METADATA tablets**, which index user tablets. Clients cache locations.",
+    "lessonId": "paper-bigtable"
+  },
+  {
+    "id": "sx-136",
+    "front": "What were Dynamo's five core techniques?",
+    "back": "* Consistent hashing with virtual nodes\n* Vector clocks with read-time reconciliation\n* Sloppy quorum + hinted handoff\n* Merkle-tree anti-entropy\n* Gossip membership and failure detection",
+    "lessonId": "paper-dynamo"
+  },
+  {
+    "id": "sx-137",
+    "front": "What is a typical Dynamo (N, R, W) configuration and why?",
+    "back": "**(3, 2, 2)**: R + W > N so read and write sets overlap, while tolerating one slow or failed replica for both reads and writes.",
+    "lessonId": "paper-dynamo"
+  },
+  {
+    "id": "sx-138",
+    "front": "Why can deleted items reappear in a Dynamo shopping cart?",
+    "back": "Concurrent versions are merged by taking the **union** of items, so a deletion in one version can be undone by an add-only sibling.",
+    "lessonId": "paper-dynamo"
+  },
+  {
+    "id": "sx-139",
+    "front": "Why do sloppy quorums weaken R + W > N?",
+    "back": "Writes may land on substitute nodes outside the key's usual replicas, so a later read quorum may not overlap them until hints are handed back and anti-entropy runs.",
+    "lessonId": "paper-dynamo"
+  },
+  {
+    "id": "sx-140",
+    "front": "What did Cassandra take from Dynamo and from Bigtable?",
+    "back": "From **Dynamo**: ring partitioning, gossip, replication and quorums. From **Bigtable**: column families and the commit log + memtable + SSTable storage engine.",
+    "lessonId": "paper-cassandra"
+  },
+  {
+    "id": "sx-141",
+    "front": "How does the original Cassandra paper balance load without virtual nodes?",
+    "back": "It analyzes load on the ring and **moves lightly loaded nodes** to relieve heavily loaded ones (later versions added vnodes).",
+    "lessonId": "paper-cassandra"
+  },
+  {
+    "id": "sx-142",
+    "front": "What failure detector does Cassandra use?",
+    "back": "A modified **Φ accrual** detector: a suspicion level computed from heartbeat inter-arrival times, compared with a threshold, instead of a fixed timeout.",
+    "lessonId": "paper-cassandra"
+  },
+  {
+    "id": "sx-143",
+    "front": "How does Cassandra resolve concurrent updates?",
+    "back": "Per column by **timestamp (last write wins)**, not vector clocks: simpler, but concurrent updates can be silently lost.",
+    "lessonId": "paper-cassandra"
+  },
+  {
+    "id": "sx-144",
+    "front": "How does a Kafka consumer track what it has read?",
+    "back": "By a **logical offset** in each partition. The broker keeps no per-consumer state; in the original design offsets were stored in ZooKeeper.",
+    "lessonId": "paper-kafka"
+  },
+  {
+    "id": "sx-145",
+    "front": "Why is Kafka fast on ordinary disks?",
+    "back": "Sequential appends to segment files, batching, relying on the **OS page cache** instead of an in-process cache, and **zero-copy** `sendfile` from file to socket.",
+    "lessonId": "paper-kafka"
+  },
+  {
+    "id": "sx-146",
+    "front": "What delivery and ordering guarantees did the 2011 Kafka give?",
+    "back": "**At-least-once** delivery and ordering **within a partition** only; no replication, so a failed broker's unconsumed data was unavailable.",
+    "lessonId": "paper-kafka"
+  },
+  {
+    "id": "sx-147",
+    "front": "What does TrueTime's TT.now() return?",
+    "back": "An interval **[earliest, latest]** guaranteed to contain the true time; its uncertainty was typically about 1-7 ms, backed by GPS and atomic clocks.",
+    "lessonId": "paper-spanner"
+  },
+  {
+    "id": "sx-148",
+    "front": "How does Spanner run transactions across shards?",
+    "back": "Each shard is a **Paxos group**; a read-write transaction uses two-phase locking at group leaders and **two-phase commit** across the groups involved.",
+    "lessonId": "paper-spanner"
+  },
+  {
+    "id": "sx-149",
+    "front": "Why can Spanner's read-only transactions avoid locks?",
+    "back": "Data is **multi-versioned**: a read at a chosen timestamp sees a consistent snapshot and can be served by any replica whose safe time is at or past that timestamp.",
+    "lessonId": "paper-spanner"
+  },
+  {
+    "id": "sx-150",
+    "front": "Is Spanner CP or AP?",
+    "back": "**CP**: a Paxos group without a majority cannot write. It reaches high practical availability by replicating across zones and regions.",
+    "lessonId": "paper-spanner"
+  }
+]

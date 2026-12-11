@@ -1,0 +1,33 @@
+{
+  "id": "paper-bigtable",
+  "title": "Paper Notes: Bigtable",
+  "difficulty": "advanced",
+  "prerequisites": [
+    "wide-column-store",
+    "storage-engines",
+    "sharding"
+  ],
+  "tags": [
+    "interview"
+  ],
+  "takeaways": [
+    "Bigtable is a sparse, sorted map from (row, column, timestamp) to bytes; single-row operations are atomic and rows are range-partitioned into tablets.",
+    "Each tablet is served by one tablet server using a commit log, an in-memory memtable and immutable SSTables in GFS, merged by compactions (an LSM-tree).",
+    "Chubby guarantees a single master and stores the root of a three-level tablet location hierarchy; clients talk to tablet servers directly."
+  ],
+  "checks": [
+    {
+      "q": "Why does Webtable store pages under reversed host names such as com.cnn.www?",
+      "options": [
+        "To compress keys",
+        "So pages from the same domain are adjacent in the sorted row order and can be scanned together",
+        "To hash keys evenly across servers",
+        "Because Bigtable requires it"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "newModule": "paper-notes"
+  }
+}

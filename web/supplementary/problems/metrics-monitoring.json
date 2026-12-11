@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-metrics-monitoring",
+  "title": "Design a Metrics Monitoring and Alerting System",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["observability", "storage-engines", "sharding", "message-task-queues", "object-storage", "scatter-gather"],
+  "takeaways": [
+    "Pull collection gives free liveness signals and load control; push is needed for short-lived jobs and unreachable sources, so real systems support both.",
+    "A time-series database appends to an in-memory head block with a WAL, cuts immutable compressed blocks with an inverted label index, and deletes whole blocks for retention.",
+    "Downsampled rollups (min, max, sum, count) keep long-range queries cheap; cardinality limits keep memory bounded.",
+    "Alerting needs a pending/firing state machine plus deduplication, grouping, inhibition and silences, and must be independent of dashboards, with a dead man's switch watching it."
+  ]
+}

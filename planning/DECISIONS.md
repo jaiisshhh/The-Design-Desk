@@ -1,0 +1,79 @@
+# Architectural Decisions
+
+Each decision: context → decision → consequences. Newest last.
+
+### D-001 — Keep the original repository untouched; build in `web/` and `planning/`
+The workspace root *is* the primer. All app code lives in `web/`, all plans in `planning/`. The pipeline only reads repository files and writes to `web/src/content/generated`, `web/public/content-assets`, `web/public/downloads` and `planning/`.
+
+### D-002 — Section-level content mapping with GitHub-compatible anchors
+The README is one 1,839-line file covering ~65 topics. Lessons reference heading anchors (`github-slugger`, identical to GitHub). Each section is owned by the most specific reference (nearest ancestor-or-self), so every section has exactly one owner and coverage is auditable. Unmapped sections fail the build.
+
+### D-003 — Build-time Markdown → sanitized HAST, rendered with `hast-util-to-jsx-runtime`
+Parsing, sanitizing raw HTML (`rehype-raw` + `rehype-sanitize`), syntax highlighting (`lowlight`), link and image resolution all happen in Node. The browser receives JSON HAST per lesson (code-split via `import.meta.glob`) and maps elements to React components (diagram viewer, code block, router links). No Markdown parser or highlighter ships to the client; no untrusted HTML is injected.
+
+### D-004 — JavaScript + React + Vite + React Router, plain CSS with design tokens
+Per the brief. No TypeScript, no Next.js, no global state library: React Context for catalog/progress/preferences. Plain CSS with custom properties (one tokens file + component styles) instead of Tailwind to keep long-form typography and theming centralized.
+
+### D-005 — Curriculum order differs from README order where pedagogy requires it
+Networking protocols (HTTP/TCP/UDP) move before load balancing because layer 4/7 balancing depends on them; RPC/REST stay later with API design. Estimation references (powers of two, latency numbers) join the interview-methodology module. Appendix material gets dedicated lessons (never optional).
+
+### D-006 — Canonical item IDs shared by all learning paths
+Paths are lists of item IDs. Progress is keyed by item ID, so completing a lesson in one path completes it everywhere. IDs are permanent; renames use `aliases` which the progress layer migrates.
+
+### D-007 — Reading-time heuristic (configurable in `curriculum.mjs → estimation`)
+**Revised 2026-12-11 at the owner's request to overestimate.** `(prose words / 130 wpm + code lines / 8 lpm + 75 s per simple diagram + 180 s per complex diagram (≥180 KB PNG, and every interactive diagram) + 10 s per table row + 3 s per external link) × 1.15`, always rounded **up**, minimum 2 min. Code and table text are excluded from prose counts. Problems report statement reading, independent solving (per-problem config) and solution review (solution reading × 1.5) separately. Study time for lessons = reading × 2. (Previously 190 wpm, 15 lpm, 45/120 s, 6 s, 2 s, nearest minute, × 1.5 / × 1.3; the revision roughly doubles every estimate: total reading ≈ 37 h instead of ≈ 19 h.)
+
+### D-008 — Progress behind a repository interface with a versioned localStorage adapter
+`ProgressRepository` exposes domain methods; `LocalStorageAdapter` persists a versioned document (`sda.progress.v1`). Malformed data is quarantined (backed up) and reset; older versions migrate. A future `ApiAdapter` can implement the same interface (see `planning/architecture.md`).
+
+### D-009 — Study timer with visibility, inactivity and cross-tab ownership
+Time accrues only while the tab is visible, the user was active within the inactivity window (default 3 min) and this tab holds the timer lease (`localStorage` heartbeat, 4 s). Time is flushed every 5 s and on `pagehide`, so refreshes lose at most a few seconds and multiple tabs never double count.
+
+### D-010 — Supplementary content is always labelled
+Key takeaways, knowledge checks, module "why/outcomes", hints (derived from solution headings), simulations and calculators are platform content. They render with a "Supplementary" badge and never inside the original-content block.
+
+### D-011 — Normalize unquoted `href` attributes before parsing
+GitHub accepts `<a href=http://x>1</a>`; micromark does not and would autolink `http://x>1`. The pipeline quotes such attribute values before parsing (`normalizeHtmlCompat`). Content is unchanged.
+
+### D-012 — Remote Imgur/camo diagrams mapped to local copies
+Solution READMEs and Anki cards point at Imgur (directly or via camo). Identical images ship locally, so the app serves local copies (offline-capable, no third-party requests). Two images exist only remotely and are loaded from the original URL with a fallback.
+
+### D-013 — OOD notebooks and `.py` files are shown separately when they differ
+Five of six differ. Merging would misrepresent the source; both are shown with a clear label, and stub methods are reported ("partial implementation").
+
+### D-014 — No link checking without explicit action
+External resources are marked `not-checked`. The brief forbids claiming verification that did not happen.
+_Superseded by D-022 for the resource library: the owner asked for a link checker, which is run explicitly (`npm run check-links`)._
+
+### D-015 — Custom SVG roadmap and charts instead of React Flow / Recharts
+The roadmap is a layered DAG of ~80 nodes; a small custom layout (longest-path layering) with SVG edges and an accessible list fallback on mobile is lighter and more controllable than a graph library. Dashboard charts are simple SVG/CSS bars and a calendar heatmap.
+
+### D-016 — Search: MiniSearch index built lazily in the browser from pre-extracted documents
+The pipeline emits ~800 section-level documents (lessons, problem sections, OOD, flashcards, resources, definitions). The client loads them on first search (`Ctrl/Cmd+K`) and builds a fuzzy, prefix-enabled MiniSearch index (~100 ms). No server or third-party service.
+
+### D-017 — Supplementary lessons live outside the repository and outside the coverage metrics
+At the owner's request, 22 lessons were added for topics the primer lacks (Tier 1: consistent hashing, unique IDs, rate limiting, cache failure modes, batch/stream processing, scatter-gather; Tier 2: quorums/consensus, consistency models/PACELC, distributed transactions/idempotency, conflict resolution/CRDTs, storage engines/indexes, event-driven architecture; Tier 3: resilience, observability, real-time communication, API design, authn/authz, multi-region/DR, object storage, geospatial indexing, probabilistic data structures, containers/orchestration).
+- Text is original platform writing in `web/supplementary/*.md`, never added to the primer repository. Curriculum placement is in `web/curriculum/supplementary.mjs` (two new modules + placements in existing modules + a "Beyond the Primer" path).
+- Items are flagged `supplementary: true`; the UI shows a badge, a banner, sidebar/roadmap markers and a distinct source note. They are excluded from glossary extraction ("verbatim primer definitions") and from every coverage metric; the coverage report lists them separately.
+- Each lesson cites external sources and links to related primer lessons (`primer:` and `supp:` link schemes resolved by the pipeline; broken links fail validation).
+- New tools: rate limiter simulator and Bloom filter calculator.
+- The added ordering test caught a pre-existing curriculum bug (Write-Behind required Message Queues, which come later); the queue lesson is now a related topic instead.
+
+### D-018 — Cross-device sync on Cloudflare Pages Functions + D1
+Owner chose Cloudflare. One progress document per user (whole-document sync, local-first, optimistic concurrency with merge on conflict); username + PBKDF2 hash only; HttpOnly session cookie; same-origin check; login rate limit; `ALLOW_SIGNUP` switch. Details: `planning/sync.md`.
+
+### D-019 — Supplementary problems, OOD problems, extra lessons and paper notes are discovered from sidecar files
+`web/supplementary/problems/*.json|md`, `ood/*.json|md|py` and `**/*.meta.json` declare their own id, title, difficulty, placement and related ids; `applyDiscovered` in `curriculum/supplementary.mjs` places them (new chapters "Supplementary worked problems" and "Supplementary OOD problems", a "Paper Notes" module, a "Problem Practice" path). Authors follow `web/supplementary/AUTHORING.md`; `npm run check-supplementary` lints ids, links, diagrams and runs each `.py` file with `python -I` (each solution has an assertion-based `__main__` block). Supplementary OOD routes use an `x-` slug prefix so they can never collide with primer problems.
+
+### D-020 — Architecture diagrams as data, not images
+Supplementary problems draw their diagrams as ```` ```diagram ```` JSON (typed nodes on a 10×8 grid + labelled edges). The pipeline turns them into `figure.arch-diagram`; the app renders them as SVG with the same component as the drawing board, so a reader can open any diagram on the board and modify it. No image files are created and no external diagram service is used.
+
+### D-021 — Practice features are local, deterministic and labelled
+Mock interviews (timed phases, follow-up prompts, 7-dimension rubric), daily review (SM-2 for flashcards *and* knowledge-check questions, first due one day after completing a lesson), weak areas (only from real activity: wrong answers, forgotten cards, low rubric scores, revision marks), weekly goals, highlights (CSS Custom Highlight API — the rendered lesson DOM is never mutated), pins/cheat sheet and notebook export all live in the progress document (new fields merged on import) and therefore sync with D-018. No AI grading or external API.
+
+### D-022 — Offline support and link checking are explicit actions
+A service worker is registered in production builds only (never in `npm run dev`). It caches the shell and hashed assets as they are used; a "Download for offline use" button in Settings fills a separate cache from `dist/offline-manifest.json` (generated after `vite build`, excludes the large downloadable originals). Link checking (`npm run check-links`) sends one HEAD (fallback GET) request per external resource with a generic user agent, writes `planning/link-check.json`, and the pipeline attaches the status; the UI distinguishes "broken" from "could not verify" because many sites block automated requests.
+
+### D-023 — Dead links are flagged, never rewritten; hand-verified results are kept separately
+Primer text is never edited, so a dead primer link stays as written. When the last link check found it dead (404/410, unreachable, server error, or "moved" to a generic home page), the pipeline marks the anchor (`data-link-status`) and attaches the closest Wayback Machine snapshot (`data-archive`); the lesson shows a dashed link plus an "[archived copy]" link, and the Resources page shows the status badge and the snapshot year. Sites that refuse automated checks (Cloudflare/Quora/Stack Overflow, archive.org rate limits) are verified by other legitimate means — the Stack Exchange API, the Wayback availability API, or opening the page in a real browser without interacting with any bot challenge — and recorded in `planning/link-check-manual.json`, which overrides `link-check.json` and survives re-runs. Links that could not be verified either way stay labelled "could not verify". Dead links cited only by supplementary content are replaced with working sources or confirmed snapshots in the supplementary Markdown itself.
+

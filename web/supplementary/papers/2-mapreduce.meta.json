@@ -1,0 +1,33 @@
+{
+  "id": "paper-mapreduce",
+  "title": "Paper Notes: MapReduce",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "batch-stream-processing",
+    "object-storage",
+    "horizontal-scaling"
+  ],
+  "tags": [
+    "interview"
+  ],
+  "takeaways": [
+    "Programmers write map and reduce functions; the runtime handles splitting, scheduling, shuffling by key, and failures.",
+    "Fault tolerance is re-execution: failed tasks (and completed map tasks on a dead machine) simply run again, which works because tasks are deterministic.",
+    "Data locality, many more tasks than machines, combiners and backup tasks for stragglers are the performance ideas worth reusing."
+  ],
+  "checks": [
+    {
+      "q": "When a worker dies, why must its completed map tasks be re-executed but not its completed reduce tasks?",
+      "options": [
+        "Map tasks are cheaper",
+        "Map output lives on the failed machine's local disk, while reduce output is already in the global file system",
+        "Reduce tasks are never retried",
+        "The master keeps copies of reduce output only"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "newModule": "paper-notes"
+  }
+}

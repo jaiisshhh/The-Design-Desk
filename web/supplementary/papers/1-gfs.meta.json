@@ -1,0 +1,33 @@
+{
+  "id": "paper-gfs",
+  "title": "Paper Notes: The Google File System",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "object-storage",
+    "master-slave-replication",
+    "availability-patterns"
+  ],
+  "tags": [
+    "interview"
+  ],
+  "takeaways": [
+    "GFS splits files into 64 MB chunks replicated (three copies by default) across chunkservers and racks, with one master holding all metadata in memory.",
+    "Clients get chunk locations from the master and then move data directly with chunkservers; leases let a primary replica order mutations without involving the master.",
+    "GFS trades strict consistency for simplicity: record append is atomic but at-least-once, so applications must tolerate duplicates and padding."
+  ],
+  "checks": [
+    {
+      "q": "Why does the single GFS master not become a bandwidth bottleneck?",
+      "options": [
+        "It stores data on SSDs",
+        "Clients only ask it for metadata and then read and write data directly with chunkservers",
+        "It is replicated with Paxos",
+        "It caches every chunk in memory"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "newModule": "paper-notes"
+  }
+}
