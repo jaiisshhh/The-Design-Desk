@@ -2,8 +2,6 @@
 
 **A structured, interactive place to learn system design — from your first load balancer to a full mock interview.**
 
-Live site: **https://system-design-academy-5yh.pages.dev**
-
 The Design Desk turns [The System Design Primer](https://github.com/donnemartin/system-design-primer) by Donne Martin and contributors into a guided course. Every topic, diagram, interview question and solution from the primer is here, reorganized into a prerequisite-ordered curriculum with time estimates, practice tools and progress tracking. Topics the primer doesn't cover are added as clearly labelled supplementary lessons.
 
 > The primer's original README now lives in [`PRIMER.md`](PRIMER.md). The website's lessons are generated from it.
@@ -80,7 +78,8 @@ The Design Desk turns [The System Design Primer](https://github.com/donnemartin/
 |---|---|
 | Website | React 19 + Vite + React Router, plain CSS, lucide icons, MiniSearch (all search runs in the browser) |
 | Content | A build-time pipeline turns the primer's Markdown, notebooks and Anki decks into lesson data (`web/scripts/build-content.mjs`) |
-| Hosting & sync | Cloudflare Pages (static site) + Pages Functions (the `/api`) + D1 (SQLite) for accounts and progress |
+| Hosting | Vercel serves the site (deployed automatically when `main` is pushed) |
+| Sync | Cloudflare Pages Functions (the `/api`) + D1 (SQLite) for accounts and progress; Vercel proxies `/api` to it so everything stays on one domain |
 
 ```
 PRIMER.md, solutions/, images/, resources/   ← the System Design Primer (source of truth, unchanged)
@@ -104,7 +103,7 @@ npm test               # unit tests
 npm run build          # content + validation + production build
 ```
 
-For sync locally (site + API at http://127.0.0.1:8788): `npm run build:app && npm run api:dev`. To deploy: `npm run deploy`. Full developer documentation is in [`web/README.md`](web/README.md); sync details are in [`planning/sync.md`](planning/sync.md).
+For sync locally (site + API at http://127.0.0.1:8788): `npm run build:app && npm run api:dev`. Deploying: pushing `main` to GitHub redeploys the site on Vercel; `npm run deploy` redeploys the sync API on Cloudflare. Full developer documentation is in [`web/README.md`](web/README.md); sync details are in [`planning/sync.md`](planning/sync.md).
 
 ---
 
