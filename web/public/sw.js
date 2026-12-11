@@ -1,4 +1,4 @@
-/* System Design Academy service worker: offline support (production builds only).
+/* The Design Desk service worker: offline support (production builds only).
  * - Navigations: network first, falling back to the cached app shell.
  * - Built assets, content chunks and images: cache first (file names are content-hashed).
  * - "Download for offline" in Settings fills the "sda-offline" cache from /offline-manifest.json.

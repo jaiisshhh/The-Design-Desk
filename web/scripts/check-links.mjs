@@ -18,7 +18,7 @@ const SAME_HOST_GAP_MS = 1200;
 // Hosts that rate-limit aggressively get a longer pause between requests.
 const HOST_GAP_MS = { 'web.archive.org': 6000, 'www.rfc-editor.org': 3000, 'medium.com': 3000 };
 const MAX_RETRY_WAIT_MS = 20_000;
-const UA = 'Mozilla/5.0 (compatible; SystemDesignAcademy-LinkCheck/1.1)';
+const UA = 'Mozilla/5.0 (compatible; TheDesignDesk-LinkCheck/1.1)';
 const BROWSER_HEADERS = {
   'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',
   accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',

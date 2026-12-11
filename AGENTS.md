@@ -3,7 +3,7 @@
 Read this file, then `planning/implementation-status.md`, before changing anything.
 
 ## Project
-**System Design Academy**: a React/Vite learning platform built on the System Design Primer, which is the repository at this folder's root. The app lives in `web/`; planning documents live in `planning/`.
+**The Design Desk** (formerly "System Design Academy"; internal ids such as the `sda.*` storage keys, the export format id and the Cloudflare project name keep the old name for compatibility): a React/Vite learning platform built on the System Design Primer, which is the repository at this folder's root. The app lives in `web/`; planning documents live in `planning/`.
 
 ## Hard constraints
 1. **Never modify, move or delete original repository files** (`README*.md`, `images/`, `solutions/`, `resources/`, `LICENSE.txt`, etc.). They are the source of truth.
