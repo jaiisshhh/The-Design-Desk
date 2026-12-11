@@ -30,8 +30,8 @@ export default function PrintModule() {
         <p>{m.summary}</p>
         <p className="faint" style={{ fontSize: 12 }}>
           {m.supplementary
-            ? 'Supplementary module written for System Design Academy.'
-            : 'Content from The System Design Primer by Donne Martin and contributors (CC BY 4.0), reorganized by System Design Academy.'}
+            ? 'Supplementary module written for The Design Desk.'
+            : 'Content from The System Design Primer by Donne Martin and contributors (CC BY 4.0), reorganized by The Design Desk.'}
         </p>
       </header>
       {loading && <Loading label="Preparing the module…" />}
@@ -39,7 +39,7 @@ export default function PrintModule() {
         <section key={it.id} className={i ? 'print-break' : ''} style={{ marginTop: 28 }}>
           <h2 style={{ fontSize: 22, marginBottom: 4 }}>{it.title}</h2>
           <p className="faint" style={{ fontSize: 12, marginBottom: 12 }}>
-            {it.supplementary ? 'Supplementary lesson (System Design Academy)' : `Source: System Design Primer — ${it.source?.heading || it.title}`}
+            {it.supplementary ? 'Supplementary lesson (The Design Desk)' : `Source: System Design Primer — ${it.source?.heading || it.title}`}
           </p>
           {p.body && <HastRenderer nodes={p.body} />}
           {p.steps && p.steps.map((s) => <HastRenderer key={s.id} nodes={s.body} />)}

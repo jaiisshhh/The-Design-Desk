@@ -1,4 +1,4 @@
-# System Design Academy (web)
+# The Design Desk (web)
 
 A structured, interactive learning platform built on [The System Design Primer](https://github.com/donnemartin/system-design-primer) (CC BY 4.0, Donne Martin and contributors). The primer — the repository one folder up — is the single source of truth; this app reorganizes it into a prerequisite-ordered curriculum with progress tracking, practice mode, flashcards and simulations.
 

@@ -1,6 +1,6 @@
 # Authoring guide for supplementary content
 
-Supplementary content is **original writing for System Design Academy**. It is never copied from the System Design Primer or any other source, and it is always shown with a "Supplementary" label. The content pipeline (`web/scripts/build-content.mjs`) reads these files; `npm run validate` fails on broken links.
+Supplementary content is **original writing for The Design Desk**. It is never copied from the System Design Primer or any other source, and it is always shown with a "Supplementary" label. The content pipeline (`web/scripts/build-content.mjs`) reads these files; `npm run validate` fails on broken links.
 
 **Ground rules**
 

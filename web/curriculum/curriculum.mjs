@@ -1,5 +1,5 @@
 // =============================================================================
-// System Design Academy — curriculum definition (hand-authored source of truth)
+// The Design Desk — curriculum definition (hand-authored source of truth)
 // =============================================================================
 // This file decides HOW the original System Design Primer content is organized.
 // It never contains original repository prose: lessons reference source sections

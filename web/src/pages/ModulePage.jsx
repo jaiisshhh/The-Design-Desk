@@ -49,7 +49,7 @@ export default function ModulePage() {
         <div className="supp-banner" role="note" style={{ marginTop: 16 }}>
           <Sparkles aria-hidden="true" />
           <div>
-            <strong>Supplementary module.</strong> Every lesson here was written for System Design Academy to cover topics the System Design Primer does not include. None of it is original repository content.
+            <strong>Supplementary module.</strong> Every lesson here was written for The Design Desk to cover topics the System Design Primer does not include. None of it is original repository content.
           </div>
         </div>
       )}

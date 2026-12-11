@@ -21,7 +21,7 @@ export function collectNotebook(progress) {
 }
 
 export function notebookMarkdown(entries) {
-  let md = `# My System Design Notebook\n\n_Exported ${new Date().toLocaleString()} from System Design Academy._\n`;
+  let md = `# My System Design Notebook\n\n_Exported ${new Date().toLocaleString()} from The Design Desk._\n`;
   let lastModule = null;
   for (const e of entries) {
     const m = getModule(e.it.moduleId);

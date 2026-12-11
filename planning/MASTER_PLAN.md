@@ -1,4 +1,4 @@
-# Master Plan — System Design Academy
+# Master Plan — The Design Desk
 
 ## Goal
 Turn the System Design Primer repository into a structured, interactive learning platform with complete, auditable content coverage. Phase 1 (analysis + curriculum) and Phase 2 (frontend + local progress) are in scope now. Phase 3 (accounts + database) and Phase 4 (deployment) wait for the owner's approval.

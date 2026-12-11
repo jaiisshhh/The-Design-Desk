@@ -136,11 +136,11 @@ function MobileDrawer({ open, onClose }) {
 
 function Brand() {
   return (
-    <Link to="/" className="brand" aria-label="System Design Academy home">
+    <Link to="/" className="brand" aria-label="The Design Desk home">
       <span className="brand-mark" aria-hidden="true">
         <Network />
       </span>
-      <span>System Design Academy</span>
+      <span>The Design Desk</span>
     </Link>
   );
 }

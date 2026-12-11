@@ -104,7 +104,7 @@ export function SupplementaryBanner({ item }) {
     <div className="supp-banner" role="note">
       <Sparkles aria-hidden="true" />
       <div>
-        <strong>Supplementary {item.type === 'lesson' ? 'lesson' : 'problem'}.</strong> Written for System Design Academy to cover a topic the System Design Primer does not
+        <strong>Supplementary {item.type === 'lesson' ? 'lesson' : 'problem'}.</strong> Written for The Design Desk to cover a topic the System Design Primer does not
         include (or lists as “under development”). It is <em>not</em> part of the original repository. Claims are backed by the sources under “Further reading”, and links to primer lessons
         point back to the original content.
       </div>
@@ -117,7 +117,7 @@ export function SourceNote({ item }) {
   if (item.supplementary)
     return (
       <div className="source-note">
-        Source: <strong>System Design Academy (supplementary)</strong> · <code>{item.source.file}</code> · not from the System Design Primer
+        Source: <strong>The Design Desk (supplementary)</strong> · <code>{item.source.file}</code> · not from the System Design Primer
       </div>
     );
   return (

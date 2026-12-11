@@ -16,7 +16,7 @@ export default function About() {
     <div className="page page-narrow">
       <header className="page-header">
         <div className="eyebrow">About</div>
-        <h1>About System Design Academy</h1>
+        <h1>About The Design Desk</h1>
         <p>
           A structured learning platform built on <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">The System Design Primer</a>, the open-source guide by{' '}
           <strong>Donne Martin</strong> and its contributors.

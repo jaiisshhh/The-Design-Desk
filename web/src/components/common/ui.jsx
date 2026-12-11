@@ -203,6 +203,6 @@ export function Tabs({ tabs, value, onChange, label }) {
 
 export function useDocumentTitle(title) {
   useEffect(() => {
-    document.title = title ? `${title} · System Design Academy` : 'System Design Academy';
+    document.title = title ? `${title} · The Design Desk` : 'The Design Desk';
   }, [title]);
 }
