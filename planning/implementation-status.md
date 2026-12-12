@@ -17,7 +17,7 @@ _Last updated: 2026-12-11 — **Phases 1–2, supplementary lessons (2b), cross-
 - Phase 4: deployed on Vercel at https://the-design-desk-pink.vercel.app (auto-deploys from `main`); sync API on Cloudflare via proxy (`planning/sync.md`).
 
 ## Important decisions
-- See `DECISIONS.md` (D-001 … D-023). Reading times were revised to deliberately overestimate (D-007).
+- See `DECISIONS.md` (D-001 … D-025). Reading times were revised to deliberately overestimate (D-007).
 
 ## Known issues / limitations
 - Two images are remote-only (latency visualization; an older reverse-proxy diagram used by one flashcard).

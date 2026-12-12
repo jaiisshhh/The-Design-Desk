@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T14:52:57.708Z",
+  "generatedAt": "2026-12-12T16:32:07.788Z",
   "repositoryRoot": ".",
   "files": [
     {
@@ -3037,6 +3037,16 @@
       "status": "translation-of-integrated-resource",
       "destination": "/docs/readme-zh-tw",
       "translationOf": "README.md"
+    },
+    {
+      "id": "file:README.md",
+      "path": "README.md",
+      "bytes": 7146,
+      "type": "markdown",
+      "role": "project-readme",
+      "unique": true,
+      "status": "non-educational-metadata",
+      "note": "README describing The Design Desk website (not primer content)"
     },
     {
       "id": "file:TRANSLATIONS.md",

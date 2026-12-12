@@ -83,7 +83,7 @@ function loadSource(file) {
   return src;
 }
 // The primer's main document. It lives in PRIMER.md (moved from README.md so the repository's
-// README can describe the website — DECISIONS D-019). Links that still say "README.md"
+// README can describe the website — DECISIONS D-025). Links that still say "README.md"
 // (translations, GitHub URLs) are treated as pointing here.
 const README = 'PRIMER.md';
 const PRIMER_ALIASES = new Set(['README.md', README]);
