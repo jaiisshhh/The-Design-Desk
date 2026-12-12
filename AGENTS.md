@@ -7,6 +7,7 @@ Read this file, then `planning/implementation-status.md`, before changing anythi
 
 ## Hard constraints
 1. **Never modify, move or delete original repository files** (`README*.md`, `images/`, `solutions/`, `resources/`, `LICENSE.txt`, etc.). They are the source of truth.
+   - One exception, approved by the owner (DECISIONS D-025): the primer's original `README.md` was moved unchanged to `PRIMER.md`, and the root `README.md` now describes The Design Desk. `PRIMER.md` is covered by this rule; do not edit it and do not move it back.
 2. Never paste original prose into React components or the curriculum file. Content flows only through the pipeline (`web/scripts/build-content.mjs`).
 3. Every source section must have exactly one owner in `web/curriculum/curriculum.mjs`. `npm run validate` must pass (0 problems).
 4. Supplementary content (takeaways, checks, hints, simulations) must be grounded in the source and rendered with the "Supplementary" label.
