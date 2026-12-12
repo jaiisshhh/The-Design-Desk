@@ -1,6 +1,6 @@
 # Implementation Status
 
-_Last updated: 2026-12-11 — **Phases 1–2, supplementary lessons (2b), cross-device sync (D-018) and practice features + content expansion (2c) complete; awaiting owner review.** Public deployment (Phase 4) still requires approval._
+_Last updated: 2026-12-11 — **Phases 1–2, supplementary lessons (2b), cross-device sync (D-018) and practice features + content expansion (2c) complete; awaiting owner review.** Live at https://the-design-desk-pink.vercel.app (Vercel; sync API on Cloudflare, D-024)._
 
 ## Completed
 - **Phase 1:** repository analysis (`repository-analysis.md`), content pipeline, inventories (`content-inventory.json`, `asset-inventory.json`, `external-resources.json`, `CONTENT_MAP.json`), curriculum (`curriculum.md`, 14 modules / 25 chapters / 79 items), dependency graph (`topic-dependencies.json`), coverage verification (`coverage-report.md`, 0 blocking problems).
@@ -14,7 +14,7 @@ _Last updated: 2026-12-11 — **Phases 1–2, supplementary lessons (2b), cross-
 
 ## Remaining (after approval)
 - Phase 3: cross-device sync implemented (D-018, `planning/sync.md`).
-- Phase 4: hosting choice and deployment (static frontend; SPA fallback already configured).
+- Phase 4: deployed on Vercel at https://the-design-desk-pink.vercel.app (auto-deploys from `main`); sync API on Cloudflare via proxy (`planning/sync.md`).
 
 ## Important decisions
 - See `DECISIONS.md` (D-001 … D-023). Reading times were revised to deliberately overestimate (D-007).
