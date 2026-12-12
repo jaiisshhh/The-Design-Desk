@@ -1,20 +1,20 @@
 # Implementation Status
 
-_Last updated: 2026-12-11 — **Phases 1–2, supplementary lessons (2b), cross-device sync (D-018) and practice features + content expansion (2c) complete; awaiting owner review.** Live at https://the-design-desk-pink.vercel.app (Vercel; sync API on Cloudflare, D-024)._
+_Last updated: 2026-12-11 — **Phases 1–2, supplementary lessons (2b), cross-device sync (D-018) and practice features + content expansion (2c) complete; awaiting owner review.** Live at https://the-design-desk-sd.vercel.app (Vercel; sync API on Cloudflare, D-024)._
 
 ## Completed
 - **Phase 1:** repository analysis (`repository-analysis.md`), content pipeline, inventories (`content-inventory.json`, `asset-inventory.json`, `external-resources.json`, `CONTENT_MAP.json`), curriculum (`curriculum.md`, 14 modules / 25 chapters / 79 items), dependency graph (`topic-dependencies.json`), coverage verification (`coverage-report.md`, 0 blocking problems).
 - **Phase 2:** React/Vite app in `web/` with home, roadmap (graph + stages), learning paths, learn/module/lesson pages (3-column, sidebar, scroll-spy TOC, focus mode, timer, reading-position restore, notes, takeaways, knowledge checks), interview catalog + solution pages + practice mode, OOD pages (object model, notebook vs .py), resource library, revision center, flashcards with SRS, bookmarks/notes, dashboard, toolkit (4 calculators, 7 simulations), study planner, settings (theme, reading, timer, export/import/reset), about/license/translations/downloads, repository documents and translations, dev coverage inspector, 404.
 - Phase 2b: 22 supplementary lessons in `web/supplementary/` (two new modules: Distributed Systems Deep Dive, Reliability & Operations; placements in existing modules; "Beyond the Primer" path), rate limiter simulator, Bloom filter calculator. See DECISIONS D-017.
 - Phase 2c (owner request "add all the features"): 17 supplementary worked SD problems, 4 OOD fundamentals lessons, 9 OOD problems (incl. the primer's unsolved circular array) with runnable Python, "What happens when you type a URL" and interview-strategy lessons, 7 paper notes (new Paper Notes module), 237-term supplementary glossary (A–Z with the primer's), 150 supplementary flashcards, 25 estimation exercises. Features: drawing board (toolkit, practice mode, mock interviews; JSON diagrams in content), mock interview mode with rubric, daily review, weak areas, weekly goals, highlights + inline notes, notebook export, cheat-sheet pins, read-aloud, print/PDF + module print view, "where this is used", offline (PWA), link checker. See DECISIONS D-019 … D-022.
-- Tests: 75 unit tests passing (previously 48); route smoke test (38 routes, 0 console errors); functional and responsive checks — see `TEST_REPORT.md`.
+- Tests: 76 unit tests passing (previously 48); live-site robustness check 2026-12-12 (TEST_REPORT §8): 255 pages, phone layouts, accessibility (0 axe violations, both themes), layout shift 0, sync end to end; route smoke test (38 routes, 0 console errors); functional and responsive checks — see `TEST_REPORT.md`.
 
 ## Current task
 - None. Waiting for owner review of the website.
 
 ## Remaining (after approval)
 - Phase 3: cross-device sync implemented (D-018, `planning/sync.md`).
-- Phase 4: deployed on Vercel at https://the-design-desk-pink.vercel.app (auto-deploys from `main`); sync API on Cloudflare via proxy (`planning/sync.md`).
+- Phase 4: deployed on Vercel at https://the-design-desk-sd.vercel.app (auto-deploys from `main`); sync API on Cloudflare via proxy (`planning/sync.md`).
 
 ## Important decisions
 - See `DECISIONS.md` (D-001 … D-025). Reading times were revised to deliberately overestimate (D-007).

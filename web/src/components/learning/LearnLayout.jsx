@@ -19,7 +19,7 @@ export function LearnLayout({ currentId, toc = [], activeHeading, rail, children
       <aside className="learn-sidebar" aria-label="Curriculum navigation">
         {!collapsed && <CurriculumSidebar currentId={currentId} />}
       </aside>
-      <main className="learn-main">
+      <div className="learn-main">
         <div className="learn-mobile-bar">
           <button className="btn btn-sm" onClick={() => setDrawer(true)}>
             <List /> Curriculum
@@ -29,11 +29,19 @@ export function LearnLayout({ currentId, toc = [], activeHeading, rail, children
               <PanelLeftOpen /> Show curriculum
             </button>
           )}
-          {toc.length > 0 && (
-            <button className="btn btn-sm toc-toggle" aria-expanded={tocOpen} onClick={() => setTocOpen((o) => !o)}>
-              On this page <ChevronDown />
-            </button>
-          )}
+          {/* Always rendered so the bar keeps its height while the lesson loads (no layout shift);
+              invisible and disabled until the table of contents is known. */}
+          <button
+            className="btn btn-sm toc-toggle"
+            aria-expanded={tocOpen}
+            onClick={() => setTocOpen((o) => !o)}
+            disabled={!toc.length}
+            aria-hidden={!toc.length || undefined}
+            tabIndex={toc.length ? undefined : -1}
+            style={toc.length ? undefined : { visibility: 'hidden' }}
+          >
+            On this page <ChevronDown />
+          </button>
         </div>
         {tocOpen && (
           <div className="toc-inline card">
@@ -41,7 +49,7 @@ export function LearnLayout({ currentId, toc = [], activeHeading, rail, children
           </div>
         )}
         {children}
-      </main>
+      </div>
       {rail && (
         <aside className="learn-toc" aria-label="On this page">
           {rail}

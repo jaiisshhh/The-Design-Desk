@@ -167,6 +167,8 @@ export class SyncEngine {
     clearTimeout(this.timer);
     const wait = Math.max(0, Math.min(this.debounceMs, this.firstDirtyAt + this.maxWaitMs - now));
     this.timer = setTimeout(() => this.sync(), wait);
+    // Show that local changes are waiting, instead of a stale "Synced just now".
+    if (this.state.status === 'idle') this.set({ status: 'pending' });
   }
 
   /** Pull then push. Concurrent calls share one run. */

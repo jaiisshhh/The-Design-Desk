@@ -37,7 +37,7 @@ export default function Account() {
               <div style={{ fontWeight: 650 }}>Signed in as {username}</div>
               <div className="muted" style={{ fontSize: 13.5 }}>
                 {status === 'syncing' && 'Syncing…'}
-                {status === 'idle' && `Last synced ${lastSyncedAt ? new Date(lastSyncedAt).toLocaleString() : '—'}`}
+                {(status === 'idle' || status === 'pending') && `Last synced ${lastSyncedAt ? new Date(lastSyncedAt).toLocaleString() : '—'}`}
                 {status === 'offline' && 'You are offline. Changes are saved here and will sync when you reconnect.'}
                 {status === 'error' && `Sync problem: ${error}`}
               </div>

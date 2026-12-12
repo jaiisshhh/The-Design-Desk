@@ -138,7 +138,7 @@ export function ArchDiagram({ board }) {
   const navigate = useNavigate();
   return (
     <figure className="arch-figure">
-      <div className="arch-frame">
+      <div className="arch-frame" tabIndex={0} role="region" aria-label={`Diagram: ${board.title || 'architecture'}`}>
         <BoardSvg board={board} />
       </div>
       <figcaption>
@@ -325,7 +325,7 @@ export function BoardEditor({ value, onChange, title = 'My design', height }) {
           </div>
         )}
       </div>
-      <div className="board-canvas" style={height ? { maxHeight: height } : undefined}>
+      <div className="board-canvas" tabIndex={0} role="region" aria-label="Drawing board canvas" style={height ? { maxHeight: height } : undefined}>
         {!board.nodes.length && (
           <div className="board-empty">
             <PencilRuler aria-hidden="true" /> Add components from the palette, drag them onto the grid, then use <strong>Connect</strong> to draw arrows.

@@ -51,11 +51,12 @@ export function Ring({ value, size = 44 }) {
   );
 }
 
-export function EmptyState({ icon: Icon, title, children, action }) {
+export function EmptyState({ icon: Icon, title, children, action, level = 2 }) {
+  const H = `h${level}`;
   return (
     <div className="empty">
       {Icon && <Icon aria-hidden="true" />}
-      <h3>{title}</h3>
+      <H className="empty-title">{title}</H>
       {children && <p>{children}</p>}
       {action}
     </div>
@@ -174,7 +175,7 @@ export function Segmented({ value, onChange, options, label }) {
   );
 }
 
-export function Tabs({ tabs, value, onChange, label }) {
+export function Tabs({ tabs, value, onChange, label, panels = false }) {
   return (
     <div className="tabs" role="tablist" aria-label={label}>
       {tabs.map((t) => (
@@ -183,7 +184,7 @@ export function Tabs({ tabs, value, onChange, label }) {
           role="tab"
           id={`tab-${t.id}`}
           aria-selected={value === t.id}
-          aria-controls={`panel-${t.id}`}
+          aria-controls={panels && value === t.id ? `panel-${t.id}` : undefined}
           className="tab"
           onClick={() => onChange(t.id)}
           onKeyDown={(e) => {

@@ -168,7 +168,7 @@ function ObjectModel({ files }) {
       <p className="muted" style={{ fontSize: 14 }}>
         Classes and responsibilities extracted from the original code (declarations only).
       </p>
-      <div className="table-wrap">
+      <div className="table-wrap" tabIndex={0} role="region" aria-label="Table: classes in the object model">
         <table>
           <thead>
             <tr>

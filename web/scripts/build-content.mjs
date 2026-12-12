@@ -802,8 +802,10 @@ const stats = {
 // -----------------------------------------------------------------------------
 // 16. Write app data
 // -----------------------------------------------------------------------------
+// The catalog ships in the main bundle, so it only carries what the app reads.
+// sourceSections (about half the catalog) is used only by the coverage reports, which keep their own copy.
 const publicItem = (i) => {
-  const { refs, ...rest } = i;
+  const { refs, sourceSections, ...rest } = i;
   return rest;
 };
 const moduleOut = modules.map((m) => ({

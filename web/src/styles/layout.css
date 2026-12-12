@@ -393,3 +393,96 @@
     padding: 20px 16px 56px;
   }
 }
+
+/* The skip link focuses <main>; the whole page does not need a focus ring. */
+main#main:focus {
+  outline: none;
+}
+
+/* ---- Small screens: nothing may push the page wider than the viewport ---- */
+/* Grid items default to min-width:auto, so a wide table inside a card stretched the
+   whole grid (Revision page); let them shrink so tables scroll inside .table-wrap. */
+.grid > *,
+.dash-grid > *,
+.cheatsheet-grid > * {
+  min-width: 0;
+}
+/* Long URLs, file names and method lists must wrap instead of overflowing. */
+.source-note,
+.source-note a,
+.callout,
+.callout code,
+.card-sub,
+.resource-title,
+.gallery-cap,
+.mono,
+.downloads-row .btn {
+  overflow-wrap: anywhere;
+}
+.downloads-row .btn {
+  white-space: normal;
+  max-width: 100%;
+  height: auto;
+  text-align: left;
+}
+/* Screen-reader-only labels (e.g. "opens in a new tab") are absolutely positioned. Without a
+   positioned ancestor they escape a scrolling table and widen the page on phones, so the
+   scroll containers become their containing block. */
+.table-wrap,
+.arch-frame {
+  position: relative;
+}
+/* Page-level loading states take up a screen's height, so the footers below them do not
+   appear near the top and then jump away when the content arrives (layout shift). */
+main#main > .loading,
+.learn-main .loading,
+.page > .loading {
+  min-height: 70vh;
+  align-items: flex-start;
+}
+/* The main area is always at least one screen tall: the footer never shows (and then jumps)
+   while a page loads, and it sits at the bottom of short pages. */
+main#main {
+  min-height: calc(100vh - 56px);
+}
+/* Reserve the scrollbar's width so content doesn't shift sideways when a page becomes scrollable. */
+html {
+  scrollbar-gutter: stable;
+}
+/* Flex/grid rows that must shrink or wrap on narrow screens (flex items default to min-width:auto). */
+.module-hero {
+  flex-wrap: wrap;
+}
+.module-hero > *,
+.learn-summary > *,
+.slider > * {
+  min-width: 0;
+  max-width: 100%;
+}
+.learn-summary .btn {
+  white-space: normal;
+  height: auto;
+  text-align: left;
+}
+.slider input[type='range'] {
+  width: 100%;
+}
+/* Buttons never exceed their container; on narrow screens long labels wrap instead of overflowing. */
+.btn {
+  max-width: 100%;
+}
+.segmented {
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+@media (max-width: 600px) {
+  .btn-row > .btn,
+  .btn-row > a.btn {
+    white-space: normal;
+    height: auto;
+    min-height: 36px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    text-align: left;
+  }
+}

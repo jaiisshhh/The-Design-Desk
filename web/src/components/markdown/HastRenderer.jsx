@@ -45,9 +45,22 @@ function SmartLink({ href = '', node: _node, children, ...props }) {
   );
 }
 
-function TableWrap({ node: _node, ...props }) {
+/** Text of the first table row that has any, so each scrollable table region gets a distinct name. */
+function headerText(table) {
+  const textOf = (n) => (n?.type === 'text' ? n.value : (n?.children || []).map(textOf).join(' '));
+  const rows = [];
+  const collect = (n) => (n?.tagName === 'tr' ? rows.push(n) : (n?.children || []).forEach(collect));
+  collect(table);
+  const rowText = (row) => (row.children || []).filter((c) => c.tagName === 'th' || c.tagName === 'td').map((c) => textOf(c).replace(/\s+/g, ' ').trim()).filter(Boolean).join(', ');
+  const withText = rows.map(rowText).filter(Boolean);
+  // Header row plus the first data row, so tables with identical headers still get distinct names.
+  return withText.slice(0, 2).join(' — ').slice(0, 110);
+}
+
+function TableWrap({ node, ...props }) {
+  const h = headerText(node);
   return (
-    <div className="table-wrap" tabIndex={0} role="region" aria-label="Scrollable table">
+    <div className="table-wrap" tabIndex={0} role="region" aria-label={h ? `Table: ${h}` : 'Scrollable table'}>
       <table {...props} />
     </div>
   );
@@ -92,9 +105,16 @@ function Heading(Tag) {
   };
 }
 
+/** Some primer tables leave a header cell blank; give screen readers a label (nothing visible changes). */
+function Th({ node, children, ...props }) {
+  const hasText = (function has(n) { return n?.type === 'text' ? n.value.trim() !== '' : (n?.children || []).some(has); })(node);
+  return <th {...props}>{hasText ? children : <span className="sr-only">(no heading)</span>}</th>;
+}
+
 const components = {
   a: SmartLink,
   table: TableWrap,
+  th: Th,
   figure: Figure,
   img: Img,
   pre: Pre,

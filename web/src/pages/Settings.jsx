@@ -113,7 +113,7 @@ export default function Settings() {
             <div className="label">Pause after inactivity</div>
             <div className="hint">No mouse, keyboard, scroll or touch activity for this long pauses the timer.</div>
           </div>
-          <select className="select" style={{ width: 'auto' }} value={prefs.inactivityMinutes} onChange={(e) => update({ inactivityMinutes: Number(e.target.value) })}>
+          <select className="select" style={{ width: 'auto' }} aria-label="Pause after inactivity" value={prefs.inactivityMinutes} onChange={(e) => update({ inactivityMinutes: Number(e.target.value) })}>
             {[1, 2, 3, 5, 10, 15].map((m) => (
               <option key={m} value={m}>
                 {m} min

@@ -131,6 +131,20 @@ describe('sync engine (two devices)', () => {
     expect(laptop.repo.getLessonProgress('cdn').status).toBe('completed');
   });
 
+  it('reports local changes as pending until they are pushed', async () => {
+    const laptop = device(env);
+    expect(await laptop.engine.register('pending-user', 'password123')).toBe(true);
+    laptop.engine.debounceMs = 60_000; // keep the scheduled push from firing during the test
+    laptop.engine.start();
+    expect(laptop.engine.state.status).toBe('idle');
+    laptop.repo.markLessonComplete('dns');
+    expect(laptop.engine.state.status).toBe('pending');
+    await laptop.engine.sync();
+    expect(laptop.engine.state.status).toBe('idle');
+    laptop.engine.stop?.();
+    clearTimeout(laptop.engine.timer);
+  });
+
   it('propagates deletions when the other device has no unsynced changes', async () => {
     const a = device(env);
     const b = device(env);

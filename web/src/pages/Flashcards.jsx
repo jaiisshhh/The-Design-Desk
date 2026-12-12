@@ -188,7 +188,7 @@ export default function Flashcards() {
               {Math.min(idx, queue.length - 1) + 1} / {queue.length}
             </span>
           </div>
-          <button className={`fc-card${revealed ? ' revealed' : ''}`} onClick={() => setRevealed((r) => !r)} aria-expanded={revealed} aria-label={revealed ? 'Hide answer' : 'Reveal answer'}>
+          <button className={`fc-card${revealed ? ' revealed' : ''}`} onClick={() => setRevealed((r) => !r)} aria-expanded={revealed}>
             <span className="fc-q">{card.front}</span>
             {!revealed && (
               <span className="fc-hint">
@@ -221,7 +221,7 @@ export default function Flashcards() {
           )}
           <div className="fc-bottom">
             <button className="btn btn-sm btn-ghost" onClick={() => go(-1)} disabled={idx === 0} aria-label="Previous card">
-              <ChevronLeft /> Prev
+              <ChevronLeft /> Previous
             </button>
             <button className={`btn btn-sm ${st?.known ? 'is-active' : ''}`} onClick={() => repo.updateFlashcard(card.id, { known: !st?.known })} aria-pressed={Boolean(st?.known)}>
               <Check /> {st?.known ? 'Known' : 'Mark as known'}

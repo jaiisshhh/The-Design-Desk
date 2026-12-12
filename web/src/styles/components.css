@@ -517,7 +517,8 @@ input[type='range'] {
   color: var(--faint);
   margin-bottom: 8px;
 }
-.empty h3 {
+.empty h3,
+.empty .empty-title {
   font-size: 15px;
   color: var(--text);
   margin-bottom: 4px;

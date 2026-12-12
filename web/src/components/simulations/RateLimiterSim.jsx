@@ -99,7 +99,7 @@ export default function RateLimiterSim() {
                   {a.id === 'token' && ` · tokens ${s.limiters.token.tokens.toFixed(1)}`}
                 </span>
               </div>
-              <div className="rl-strip" aria-label={`${a.label}: recent decisions`}>
+              <div className="rl-strip" role="img" aria-label={`${a.label}: recent decisions`}>
                 {st.recent.map((r, i) => (
                   <span key={i} className={`rl-dot ${r}`} />
                 ))}

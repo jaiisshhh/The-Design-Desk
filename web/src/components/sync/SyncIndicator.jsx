@@ -17,6 +17,7 @@ export function SyncIndicator() {
     'signed-out': { icon: LogIn, label: 'Sign in to sync', cls: '' },
     syncing: { icon: RefreshCw, label: 'Syncing…', cls: 'spin' },
     idle: { icon: Cloud, label: `Synced ${ago(lastSyncedAt)}`, cls: 'ok' },
+    pending: { icon: Cloud, label: 'Changes waiting to sync', cls: '' },
     offline: { icon: CloudOff, label: 'Offline — will sync later', cls: 'warn' },
     error: { icon: TriangleAlert, label: 'Sync problem', cls: 'bad' },
   };

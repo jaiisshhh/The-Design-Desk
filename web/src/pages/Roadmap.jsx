@@ -229,11 +229,11 @@ export default function Roadmap() {
                     onFocus={() => setHover(it.id)}
                     onBlur={() => setHover(null)}
                     onClick={() => navigate(it.route)}
-                    aria-label={`${it.title}. ${st.replace('-', ' ')}. ${it.difficulty}. ${it.readingMinutes} minutes.${it.prerequisites.length ? ` Prerequisites: ${it.prerequisites.map((x) => getItem(x)?.title).join(', ')}` : ''}`}
+                    aria-label={`${it.title} ${it.supplementary ? 'Supplementary · ' : ''}${it.type === 'problem' ? 'System design problem · ' : it.type === 'ood' ? 'OOD problem · ' : ''}${it.type === 'lesson' ? `${it.readingMinutes} min` : `~${it.studyMinutes} min`}. ${st.replace('-', ' ')}. ${it.difficulty}.${it.prerequisites.length ? ` Prerequisites: ${it.prerequisites.map((x) => getItem(x)?.title).join(', ')}` : ''}`}
                   >
                     <StatusIcon status={st} size={15} label={false} />
                     <span className="rm-node-text">
-                      <span className="rm-node-title">{it.title}</span>
+                      <span className="rm-node-title">{it.title}</span>{' '}
                       <span className="rm-node-meta">
                         {it.supplementary ? 'Supplementary · ' : ''}
                         {it.type === 'problem' ? 'System design problem · ' : it.type === 'ood' ? 'OOD problem · ' : ''}

@@ -2,7 +2,7 @@
 
 _Run on 2026-12-11, Windows 10, Node 26.14, built-in browser pane (Chromium) via the Claude desktop app._
 
-## 1. Automated tests — `npm test` (Vitest): **75 passed, 0 failed** (48 before Phase 2c)
+## 1. Automated tests — `npm test` (Vitest): **76 passed, 0 failed** (48 before Phase 2c)
 
 | Suite | Tests | Covers |
 |---|---|---|
@@ -98,4 +98,26 @@ A bug found and fixed during validation: GitHub-style unquoted `href` attributes
 **Links.** `check-links.mjs` was rewritten to be polite and accurate (one request at a time per host, longer gaps for rate-limited hosts, Retry-After handling, browser-like retry on 403, Wayback lookups for dead links). Sites that refuse automated checks were verified legitimately: 11 Stack Exchange links via the official Stack Exchange API (all exist; 5 closed), 12 Wayback snapshots via the availability API or a single direct request, and a handful of pages opened in a real browser (no bot challenge was interacted with; Cloudflare-challenged, refused or unapproved sites were left unverified). Result for 570 resources: **501 OK, 41 redirected, 16 dead or moved** (all primer links; every one has an archived copy shown next to it in lessons and on the Resources page), **12 could not be verified** (Quora ×7, Sitepoint, wildbunny, aiddroid, the old Netflix and Twitter engineering blog home pages). Reviewers also replaced or confirmed every external source in the supplementary files.
 
 **Reading times.** Re-tuned to overestimate (D-007): 130 wpm, 8 code lines/min, 75/180 s per diagram, 10 s per table row, ×1.15 margin, always rounded up; study time = reading × 2. Every estimate grew ×1.5–3 (median ×2); total reading ≈ 37 h (was ≈ 19 h), total study ≈ 89 h (was ≈ 55 h).
+
+## 8. Robustness check of the live site (2026-12-12)
+
+Site: https://the-design-desk-sd.vercel.app (Vercel; `/api` proxied to the Cloudflare sync backend).
+
+**Serving.** All 366 files the app can request (the 316 in `offline-manifest.json` plus the downloadable originals) return 200 with correct content types; text assets are Brotli-compressed; hashed assets are cached for a year, the service worker and manifests are `no-cache`, `/api` is `no-store`; security headers present. `/api/me` → 401 through the proxy.
+
+**Every page.** 255 routes (all 140 items, practice modes of all 25 problems, 17 module pages and their print views, 6 paths, 13 documents, every app page, all 14 tools, an unknown URL) rendered in the live app with a heading and no console errors. The unknown URL shows the app's own "page does not exist" page.
+
+**Features (live, real browser).** Bookmark, knowledge check, notes, highlighting, mark complete, search (4 queries, relevant results), theme toggle, flashcard grading, estimation answer (correctly graded "not within tolerance"), drawing board, mock interview start, daily review, dashboard and notebook — each verified by reading the saved progress. All test data was removed afterwards.
+
+**Sync end to end (local backend, throwaway accounts).** Two simulated devices: register, duplicate username → 409, wrong password → 401, save on A → pull on B, save on B, stale save on A → 409 with the server copy (no silent overwrite), anonymous read → 401, logout invalidates only that device, 1.6 MB document → 413, 10 failed logins → 429 with Retry-After 900. Through the real Account page: create account, complete a lesson + bookmark, automatic push, sign out, wipe local data, sign in → progress restored. Test accounts deleted afterwards. *Found:* the local test database had never been migrated (every call → 500); fixed with `wrangler d1 migrations apply --local` — local-environment only, production applies migrations on deploy. *Not tested on the live site:* creating an account (would write to the production database).
+
+**Phones (375 px).** All 254 pages checked for horizontal overflow. Fixed: comparison tables stretching cards (grid items now shrink), long URLs/file paths/method lists (now wrap), screen-reader-only labels escaping table scroll boxes (scroll boxes are now positioned), path headers and progress summaries (now wrap), long "Start: …" / "Next: …" buttons (now wrap on phones), the load-balancer option buttons (now wrap). Result: **0 pages overflow**.
+
+**Accessibility (axe-core 4.14, 24 pages × light and dark themes).** Before: colour contrast (`--faint` 2.4–3.7:1 in both themes, light `--muted` and syntax colours slightly under 4.5:1, a badge at 1.7:1), links in text distinguishable by colour only, accessible names not matching visible text (search button, roadmap nodes, flashcard), keyboard-inaccessible scrollable diagrams/board/OOD table, invalid `aria-controls`, an unlabeled select, `aria-label` on a plain div, duplicate region names, empty table headers, a skipped heading level, and no `<main>` landmark on most pages. After the fixes: **0 violations** in both themes. (Measured with CSS transitions disabled; the hidden browser pane pauses transitions, which otherwise produces false contrast readings mid-theme-switch.)
+
+**Performance.** First contentful paint 0.37 s and largest contentful paint 1.6 s on a repeat visit (served from the offline cache). Cumulative layout shift was **0.69 ("poor")**; causes: footers visible while content loaded, the "On this page" button appearing late, diagrams without reserved space, scrollbar appearance. After fixes: **0** on lesson and problem pages. The catalog no longer ships the unused `sourceSections` field: main bundle 638 → 347 KB (118 → 90 KB gzip).
+
+**Small fixes found along the way.** Prerequisite tooltips showed internal ids instead of titles; the sync indicator said "Synced just now" while changes were still waiting (new "Changes waiting to sync" state + unit test).
+
+**Not covered.** Real iOS/Android devices and Safari/Firefox (Chromium only); screen-reader walkthrough (automated audit only); load testing of the sync backend.
 

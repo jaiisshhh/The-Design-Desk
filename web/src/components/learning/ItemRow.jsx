@@ -1,3 +1,4 @@
+import { getItem } from '../../content/catalog.js';
 import { Link } from 'react-router';
 import { Clock, MessageSquare, Boxes, BookOpen, TriangleAlert } from 'lucide-react';
 import { useProgress } from '../../context/ProgressContext.jsx';
@@ -29,7 +30,7 @@ export function ItemRow({ item, index, showModule, module }) {
           {showModule && module && <span>{module.title}</span>}
           {item.supplementary && <SupplementaryBadge title="Supplementary lesson written for this platform; not part of the System Design Primer." />}
           {!ready && status !== 'completed' && (
-            <span className="warn" title={`Prerequisites: ${item.prerequisites.join(', ')}`}>
+            <span className="warn" title={`Prerequisites: ${item.prerequisites.map((id) => getItem(id)?.title || id).join(', ')}`}>
               <TriangleAlert className="inline-icon" /> prerequisites not completed
             </span>
           )}

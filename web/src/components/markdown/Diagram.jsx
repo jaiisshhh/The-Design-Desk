@@ -30,9 +30,16 @@ export function Diagram({ img, caption, inline = false }) {
     );
   }
 
+  // Reserve the image's box before it loads (prevents layout shift): the frame gets the width the
+  // image will have (capped by the 560px max height and the column width) and the image keeps its
+  // aspect ratio. Frame padding (2 x 10px) + border (2 x 1px) = 22px.
+  const w = Number(img.width);
+  const h = Number(img.height);
+  const sized = w > 0 && h > 0;
+  const displayW = sized ? Math.min(w, Math.round((560 * w) / h)) : 0;
   const frame = (
-    <button type="button" className="diagram-frame" onClick={() => setOpen(true)} aria-label={`Enlarge diagram: ${alt}`}>
-      <img src={src} alt={alt} width={img.width} height={img.height} loading="lazy" decoding="async" onError={() => setFailed(true)} />
+    <button type="button" className="diagram-frame" style={sized ? { width: `min(100%, ${displayW + 22}px)` } : undefined} onClick={() => setOpen(true)} aria-label={`Enlarge diagram: ${alt}`}>
+      <img src={src} alt={alt} width={img.width} height={img.height} style={sized ? { width: '100%', height: 'auto', aspectRatio: `${w} / ${h}` } : undefined} loading="lazy" decoding="async" onError={() => setFailed(true)} />
       <span className="diagram-zoom-hint">
         <Maximize2 width={12} height={12} aria-hidden="true" /> Enlarge
       </span>

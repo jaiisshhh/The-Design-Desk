@@ -53,7 +53,7 @@ export function CodeBlock({ node, fileName, download, defaultExpanded, showLineN
           {copied ? <Check /> : <Copy />} {copied ? 'Copied' : 'Copy'}
         </button>
       </div>
-      <div className={`code-body${!expanded ? ' collapsed' : ''}`} tabIndex={0} role="region" aria-label={`${LANG_LABEL[lang] || lang} code${fileName ? ` ${fileName}` : ''}`}>
+      <div className={`code-body${!expanded ? ' collapsed' : ''}`} tabIndex={0} role="region" aria-label={`${LANG_LABEL[lang] || lang} code${fileName ? ` ${fileName}` : `: ${text.trim().split(/\r?\n/)[0].slice(0, 50)}`}`}>
         {numbers && (
           <div className="code-gutter" aria-hidden="true">
             {Array.from({ length: lines }, (_, i) => i + 1).join('\n')}

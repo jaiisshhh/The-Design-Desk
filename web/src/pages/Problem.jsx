@@ -319,7 +319,7 @@ function CodeFiles({ files }) {
       <p className="muted" style={{ fontSize: 13.5, margin: '4px 0 10px' }}>
         Original Python files shipped with this solution. Shown as-is (not executed, not modernized).
       </p>
-      <Tabs tabs={files.map((x) => ({ id: x.name, label: x.name }))} value={tab} onChange={setTab} label="Source files" />
+      <Tabs tabs={files.map((x) => ({ id: x.name, label: x.name }))} value={tab} onChange={setTab} label="Source files" panels />
       <div role="tabpanel" id={`panel-${f.name}`} aria-labelledby={`tab-${f.name}`}>
         <CodeBlock node={f.code} fileName={f.path} download={f.download} defaultExpanded />
       </div>

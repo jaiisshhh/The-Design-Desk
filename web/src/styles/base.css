@@ -123,3 +123,13 @@ hr {
     scroll-behavior: auto !important;
   }
 }
+
+/* Links inside running text must be distinguishable without colour (WCAG 1.4.1). */
+:where(p, li, dd, dt, td, th, figcaption, blockquote, label, small, span) > a:not([class]),
+.prose a:not([class]),
+.source-note a,
+.site-footer a {
+  text-decoration: underline;
+  text-decoration-thickness: from-font;
+  text-underline-offset: 0.18em;
+}

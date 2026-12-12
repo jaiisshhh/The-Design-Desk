@@ -27,7 +27,7 @@ export default function Doc() {
           <TocList toc={toc} active={active} />
         </div>
       </aside>
-      <main className="learn-main">
+      <div className="learn-main">
         <article className="learn-content" lang={meta.lang || 'en'}>
           <Breadcrumbs trail={[{ label: 'About', to: '/about' }, { label: meta.title }]} />
           <div className="callout" style={{ marginBottom: 18 }}>
@@ -55,7 +55,7 @@ export default function Doc() {
           {loading && <Loading />}
           {data && <HastRenderer nodes={data.body} />}
         </article>
-      </main>
+      </div>
     </div>
   );
 }

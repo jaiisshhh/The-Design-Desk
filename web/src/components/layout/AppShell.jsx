@@ -179,9 +179,9 @@ export function AppShell() {
           ))}
         </nav>
         <span className="nav-spacer" />
-        <button className="search-trigger" onClick={() => openSearch()} aria-label="Search (Ctrl+K)">
+        <button className="search-trigger" onClick={() => openSearch()} aria-label={`Search topics… ${isMac ? '⌘' : 'Ctrl'} K`}>
           <Search aria-hidden="true" />
-          <span className="label">Search topics…</span>
+          <span className="label">Search topics…</span>{' '}
           <span className="kbd">{isMac ? '⌘' : 'Ctrl'} K</span>
         </button>
         <div className="nav-actions">
@@ -196,11 +196,12 @@ export function AppShell() {
         </div>
       </header>
       <MobileDrawer open={drawer} onClose={() => setDrawer(false)} />
-      <div id="main">
+      {/* The single "main" landmark for every page; tabIndex lets the skip link move focus here. */}
+      <main id="main" tabIndex={-1}>
         <Suspense fallback={<Loading />}>
           <Outlet />
         </Suspense>
-      </div>
+      </main>
       <footer className="site-footer">
         <div className="site-footer-inner">
           <span>

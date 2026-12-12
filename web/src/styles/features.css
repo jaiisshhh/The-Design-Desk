@@ -542,3 +542,8 @@ a.link-archive {
   color: var(--text-3, var(--muted));
   white-space: nowrap;
 }
+/* Cards without a diagram use the theme surface (the light diagram background is only for
+   the primer's diagrams), so the badge keeps its contrast in dark mode. */
+.problem-card-top:has(.supp-thumb) {
+  background: var(--surface-2);
+}

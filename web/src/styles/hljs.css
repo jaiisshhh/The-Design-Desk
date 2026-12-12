@@ -1,7 +1,7 @@
 /* Syntax highlighting (highlight.js classes produced at build time by lowlight). */
 .hljs-comment,
 .hljs-quote {
-  color: #6a737d;
+  color: #5c6670; /* ≥4.5:1 on the code background */
   font-style: italic;
 }
 .hljs-keyword,
@@ -18,13 +18,13 @@
 }
 .hljs-title.class_,
 .hljs-built_in {
-  color: #b35900;
+  color: #9c4d00;
 }
 .hljs-string,
 .hljs-regexp,
 .hljs-addition,
 .hljs-attribute {
-  color: #22863a;
+  color: #1b7a33;
 }
 .hljs-number,
 .hljs-symbol,
@@ -41,7 +41,7 @@
   color: #0b6e8a;
 }
 .hljs-meta {
-  color: #8a6d00;
+  color: #7a6100;
 }
 .hljs-deletion {
   color: #b31d28;
