@@ -102,6 +102,8 @@ function enhance(tree, section, ctx) {
     if (info.repoPath) node.properties.dataRepoPath = info.repoPath;
     if (info.bytes) node.properties.dataBytes = String(info.bytes);
     if (info.remoteUrl) node.properties.dataRemote = info.remoteUrl;
+    if (info.originalUrl) node.properties.dataOriginalUrl = info.originalUrl;
+    if (info.missingUpstream) node.properties.dataMissing = 'upstream';
     ctx.images.push({ ...info, sectionKey: section.key, sectionTitle: section.title });
   });
 
@@ -114,7 +116,8 @@ function enhance(tree, section, ctx) {
     if (res.kind === 'external') {
       node.properties.target = '_blank';
       node.properties.rel = 'noopener noreferrer';
-      ctx.externalLinks.push({
+      // Links into a vendored source's non-vendored files (res.upstream) are not cited reading.
+      if (!res.upstream) ctx.externalLinks.push({
         url: res.href,
         text: hastToString(node).trim(),
         sectionKey: section.key,

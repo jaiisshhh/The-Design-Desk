@@ -60,3 +60,12 @@ Status: `[x]` done · `[~]` in progress · `[ ]` pending. Verification commands 
 - [x] **T-411 Link checker** — `scripts/check-links.mjs`, status on the Resources page.
 - [x] **T-412 Tests** — `tests/practice.test.js`.
 
+## Phase 2d — Low-level design (owner request, D-027)
+- [x] **T-501 Vendor the source** — `sources/awesome-low-level-design` (byte-identical subset of commit `965c735`), `sources/README.md`.
+- [x] **T-502 Licensing** — `web/LICENSE` (GPL-3.0), `LICENSING.md`, package license, credits in footer, About, source notes and print view.
+- [x] **T-503 Curriculum** — `web/curriculum/lld.mjs`: OOP lessons, patterns index, 22 patterns, 33 problems, "Low-Level Design" path.
+- [x] **T-504 Pattern notes** — `web/supplementary/lld-patterns/*.md` (22, supplementary, sourced).
+- [x] **T-505 Pipeline** — `file:` lesson sources, LLD problem/pattern builder, link mapping (pinned-commit fallback), file classification, separate LLD metrics, missing-upstream image handling.
+- [x] **T-506 UI** — `/ood` regrouped (primer, LLD by difficulty, patterns, OOP), LLD-aware problem page (file picker, known issues, no-code pages), nav label "LLD".
+- [x] **T-507 Tests** — `tests/lld.test.js`; axe, mobile and route sweeps (TEST_REPORT §10).
+

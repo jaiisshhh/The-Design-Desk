@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-12-14T08:34:36.139Z",
+  "generatedAt": "2026-12-14T13:05:30.437Z",
   "summary": {
-    "total": 61,
+    "total": 96,
     "byResolution": {
       "camo-mapped-to-local": 43,
-      "local-relative": 5,
+      "local-relative": 39,
       "remote-only": 2,
+      "missing-upstream": 1,
       "unreferenced-local": 11
     }
   },
@@ -2330,6 +2331,808 @@
         }
       ],
       "sharedAcrossOwners": true
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/parkinglot-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/parkinglot-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/parkinglot-class-diagram.png",
+      "bytes": 247357,
+      "width": 2029,
+      "height": 1735,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/parkinglot-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/parking-lot.md",
+          "owner": "lld-parking-lot",
+          "section": "sources/awesome-low-level-design/problems/parking-lot.md#designing-a-parking-lot-system/uml-class-diagram",
+          "line": 11
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/stackoverflow-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/stackoverflow-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/stackoverflow-class-diagram.png",
+      "bytes": 366365,
+      "width": 2511,
+      "height": 1521,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/stackoverflow-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/stack-overflow.md",
+          "owner": "lld-stack-overflow",
+          "section": "sources/awesome-low-level-design/problems/stack-overflow.md#designing-stack-overflow/uml-class-diagram",
+          "line": 11
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/vendingmachine-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/vendingmachine-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/vendingmachine-class-diagram.png",
+      "bytes": 210173,
+      "width": 1629,
+      "height": 1526,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/vendingmachine-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/vending-machine.md",
+          "owner": "lld-vending-machine",
+          "section": "sources/awesome-low-level-design/problems/vending-machine.md#designing-a-vending-machine/uml-class-diagram",
+          "line": 12
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/loggingframework-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/loggingframework-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/loggingframework-class-diagram.png",
+      "bytes": 325668,
+      "width": 1825,
+      "height": 2492,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/loggingframework-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/logging-framework.md",
+          "owner": "lld-logging-framework",
+          "section": "sources/awesome-low-level-design/problems/logging-framework.md#designing-a-logging-framework/uml-class-diagram",
+          "line": 11
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/trafficsignalsystem-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/trafficsignalsystem-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": null,
+      "animated": false,
+      "resolution": "missing-upstream",
+      "originalRefs": [
+        "../class-diagrams/trafficsignalsystem-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/traffic-signal.md",
+          "owner": "lld-traffic-signal",
+          "section": "sources/awesome-low-level-design/problems/traffic-signal.md#designing-a-traffic-signal-control-system/uml-class-diagram",
+          "line": 11
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/coffeevendingmachine-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/coffeevendingmachine-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/coffeevendingmachine-class-diagram.png",
+      "bytes": 278207,
+      "width": 1896,
+      "height": 1777,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/coffeevendingmachine-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/coffee-vending-machine.md",
+          "owner": "lld-coffee-vending-machine",
+          "section": "sources/awesome-low-level-design/problems/coffee-vending-machine.md#designing-a-coffee-vending-machine/uml-class-diagram",
+          "line": 12
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/taskmanagementsystem-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/taskmanagementsystem-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/taskmanagementsystem-class-diagram.png",
+      "bytes": 269708,
+      "width": 1480,
+      "height": 1658,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/taskmanagementsystem-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/task-management-system.md",
+          "owner": "lld-task-management-system",
+          "section": "sources/awesome-low-level-design/problems/task-management-system.md#designing-a-task-management-system/uml-class-diagram",
+          "line": 12
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/atm-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/atm-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/atm-class-diagram.png",
+      "bytes": 229098,
+      "width": 1787,
+      "height": 1639,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/atm-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/atm.md",
+          "owner": "lld-atm",
+          "section": "sources/awesome-low-level-design/problems/atm.md#designing-an-atm-system/uml-class-diagram",
+          "line": 11
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/linkedin-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/linkedin-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/linkedin-class-diagram.png",
+      "bytes": 420379,
+      "width": 2409,
+      "height": 2309,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/linkedin-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/linkedin.md",
+          "owner": "lld-linkedin",
+          "section": "sources/awesome-low-level-design/problems/linkedin.md#designing-a-professional-networking-platform-like-linkedin/uml-class-diagram",
+          "line": 30
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/lrucache-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/lrucache-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/lrucache-class-diagram.png",
+      "bytes": 100946,
+      "width": 979,
+      "height": 1159,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/lrucache-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/lru-cache.md",
+          "owner": "lld-lru-cache",
+          "section": "sources/awesome-low-level-design/problems/lru-cache.md#designing-a-lru-cache/uml-class-diagram",
+          "line": 11
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/tictactoe-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/tictactoe-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/tictactoe-class-diagram.png",
+      "bytes": 329001,
+      "width": 2361,
+      "height": 2600,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/tictactoe-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/tic-tac-toe.md",
+          "owner": "lld-tic-tac-toe",
+          "section": "sources/awesome-low-level-design/problems/tic-tac-toe.md#designing-a-tic-tac-toe-game/uml-class-diagram",
+          "line": 12
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/pubsubsystem-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/pubsubsystem-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/pubsubsystem-class-diagram.png",
+      "bytes": 103114,
+      "width": 997,
+      "height": 1011,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/pubsubsystem-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/pub-sub-system.md",
+          "owner": "lld-pub-sub-system",
+          "section": "sources/awesome-low-level-design/problems/pub-sub-system.md#designing-a-pub-sub-system-in-java/uml-class-diagram",
+          "line": 11
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/elevatorsystem-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/elevatorsystem-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/elevatorsystem-class-diagram.png",
+      "bytes": 292486,
+      "width": 2339,
+      "height": 1768,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/elevatorsystem-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/elevator-system.md",
+          "owner": "lld-elevator-system",
+          "section": "sources/awesome-low-level-design/problems/elevator-system.md#designing-an-elevator-system/uml-class-diagram",
+          "line": 12
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/carrentalsystem-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/carrentalsystem-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/carrentalsystem-class-diagram.png",
+      "bytes": 197379,
+      "width": 1727,
+      "height": 1066,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/carrentalsystem-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/car-rental-system.md",
+          "owner": "lld-car-rental-system",
+          "section": "sources/awesome-low-level-design/problems/car-rental-system.md#designing-a-car-rental-system/uml-class-diagram",
+          "line": 13
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/onlineauctionsystem-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/onlineauctionsystem-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/onlineauctionsystem-class-diagram.png",
+      "bytes": 167301,
+      "width": 1205,
+      "height": 1229,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/onlineauctionsystem-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/online-auction-system.md",
+          "owner": "lld-online-auction-system",
+          "section": "sources/awesome-low-level-design/problems/online-auction-system.md#designing-an-online-auction-system/uml-class-diagram",
+          "line": 16
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/hotelmanagementsystem-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/hotelmanagementsystem-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/hotelmanagementsystem-class-diagram.png",
+      "bytes": 208109,
+      "width": 1720,
+      "height": 1257,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/hotelmanagementsystem-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/hotel-management-system.md",
+          "owner": "lld-hotel-management-system",
+          "section": "sources/awesome-low-level-design/problems/hotel-management-system.md#designing-a-hotel-management-system/uml-class-diagram",
+          "line": 13
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/digitalwalletservice-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/digitalwalletservice-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/digitalwalletservice-class-diagram.png",
+      "bytes": 253501,
+      "width": 1909,
+      "height": 1306,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/digitalwalletservice-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/digital-wallet-service.md",
+          "owner": "lld-digital-wallet-service",
+          "section": "sources/awesome-low-level-design/problems/digital-wallet-service.md#designing-a-digital-wallet-service/uml-class-diagram",
+          "line": 13
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/airlinemanagementsystem-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/airlinemanagementsystem-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/airlinemanagementsystem-class-diagram.png",
+      "bytes": 318202,
+      "width": 2353,
+      "height": 1323,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/airlinemanagementsystem-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/airline-management-system.md",
+          "owner": "lld-airline-management-system",
+          "section": "sources/awesome-low-level-design/problems/airline-management-system.md#designing-an-airline-management-system/uml-class-diagram",
+          "line": 14
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/librarymanagementsystem-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/librarymanagementsystem-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/librarymanagementsystem-class-diagram.png",
+      "bytes": 248774,
+      "width": 1898,
+      "height": 1744,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/librarymanagementsystem-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/library-management-system.md",
+          "owner": "lld-library-management-system",
+          "section": "sources/awesome-low-level-design/problems/library-management-system.md#designing-a-library-management-system/uml-class-diagram",
+          "line": 13
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/socialnetworkingservice-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/socialnetworkingservice-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/socialnetworkingservice-class-diagram.png",
+      "bytes": 408502,
+      "width": 2633,
+      "height": 2055,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/socialnetworkingservice-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/social-networking-service.md",
+          "owner": "lld-social-networking-service",
+          "section": "sources/awesome-low-level-design/problems/social-networking-service.md#designing-a-social-network-like-facebook/uml-class-diagram",
+          "line": 31
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/restaurantmanagementsystem-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/restaurantmanagementsystem-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/restaurantmanagementsystem-class-diagram.png",
+      "bytes": 438701,
+      "width": 2432,
+      "height": 2242,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/restaurantmanagementsystem-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/restaurant-management-system.md",
+          "owner": "lld-restaurant-management-system",
+          "section": "sources/awesome-low-level-design/problems/restaurant-management-system.md#designing-restaurant-management-system/uml-class-diagram",
+          "line": 12
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/concertticketbookingsystem-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/concertticketbookingsystem-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/concertticketbookingsystem-class-diagram.png",
+      "bytes": 176708,
+      "width": 854,
+      "height": 1514,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/concertticketbookingsystem-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/concert-ticket-booking-system.md",
+          "owner": "lld-concert-ticket-booking-system",
+          "section": "sources/awesome-low-level-design/problems/concert-ticket-booking-system.md#designing-a-concert-ticket-booking-system/uml-class-diagram",
+          "line": 13
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/cricinfo-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/cricinfo-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/cricinfo-class-diagram.png",
+      "bytes": 398697,
+      "width": 2292,
+      "height": 2372,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/cricinfo-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/cricinfo.md",
+          "owner": "lld-cricinfo",
+          "section": "sources/awesome-low-level-design/problems/cricinfo.md#designing-a-cricket-information-system-like-cricinfo/uml-class-diagram",
+          "line": 13
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/splitwise-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/splitwise-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/splitwise-class-diagram.png",
+      "bytes": 225702,
+      "width": 2402,
+      "height": 984,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/splitwise-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/splitwise.md",
+          "owner": "lld-splitwise",
+          "section": "sources/awesome-low-level-design/problems/splitwise.md#designing-splitwise/uml-class-diagram",
+          "line": 13
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/chessgame-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/chessgame-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/chessgame-class-diagram.png",
+      "bytes": 170567,
+      "width": 2348,
+      "height": 1168,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/chessgame-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/chess-game.md",
+          "owner": "lld-chess-game",
+          "section": "sources/awesome-low-level-design/problems/chess-game.md#designing-a-chess-game/uml-class-diagram",
+          "line": 13
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/snakeandladdergame-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/snakeandladdergame-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/snakeandladdergame-class-diagram.png",
+      "bytes": 105993,
+      "width": 1104,
+      "height": 1204,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/snakeandladdergame-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/snake-and-ladder.md",
+          "owner": "lld-snake-and-ladder",
+          "section": "sources/awesome-low-level-design/problems/snake-and-ladder.md#designing-snake-and-ladder-game/uml-class-diagram",
+          "line": 13
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/ridesharingservice-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/ridesharingservice-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/ridesharingservice-class-diagram.png",
+      "bytes": 414922,
+      "width": 2379,
+      "height": 2119,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/ridesharingservice-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/ride-sharing-service.md",
+          "owner": "lld-ride-sharing-service",
+          "section": "sources/awesome-low-level-design/problems/ride-sharing-service.md#designing-a-ride-sharing-service-like-uber/uml-class-diagram",
+          "line": 13
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/courseregistrationsystem-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/courseregistrationsystem-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/courseregistrationsystem-class-diagram.png",
+      "bytes": 136363,
+      "width": 881,
+      "height": 984,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/courseregistrationsystem-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/course-registration-system.md",
+          "owner": "lld-course-registration-system",
+          "section": "sources/awesome-low-level-design/problems/course-registration-system.md#designing-a-university-course-registration-system/uml-class-diagram",
+          "line": 12
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/movieticketbookingsystem-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/movieticketbookingsystem-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/movieticketbookingsystem-class-diagram.png",
+      "bytes": 510192,
+      "width": 3077,
+      "height": 2856,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/movieticketbookingsystem-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/movie-ticket-booking-system.md",
+          "owner": "lld-movie-ticket-booking-system",
+          "section": "sources/awesome-low-level-design/problems/movie-ticket-booking-system.md#designing-a-movie-ticket-booking-system-like-bookmyshow/uml-class-diagram",
+          "line": 13
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/onlineshoppingservice-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/onlineshoppingservice-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/onlineshoppingservice-class-diagram.png",
+      "bytes": 580578,
+      "width": 3651,
+      "height": 3195,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/onlineshoppingservice-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/online-shopping-service.md",
+          "owner": "lld-online-shopping-service",
+          "section": "sources/awesome-low-level-design/problems/online-shopping-service.md#designing-an-online-shopping-system-like-amazon/uml-class-diagram",
+          "line": 13
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/onlinestockbrokeragesystem-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/onlinestockbrokeragesystem-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/onlinestockbrokeragesystem-class-diagram.png",
+      "bytes": 351347,
+      "width": 2163,
+      "height": 2363,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/onlinestockbrokeragesystem-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/online-stock-brokerage-system.md",
+          "owner": "lld-online-stock-brokerage-system",
+          "section": "sources/awesome-low-level-design/problems/online-stock-brokerage-system.md#designing-an-online-stock-brokerage-system/uml-class-diagram",
+          "line": 13
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/musicstreamingservice-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/musicstreamingservice-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/musicstreamingservice-class-diagram.png",
+      "bytes": 464556,
+      "width": 2869,
+      "height": 2493,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/musicstreamingservice-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/music-streaming-service.md",
+          "owner": "lld-music-streaming-service",
+          "section": "sources/awesome-low-level-design/problems/music-streaming-service.md#designing-an-online-music-streaming-service-like-spotify/uml-class-diagram",
+          "line": 13
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/class-diagrams/fooddeliveryservice-class-diagram.png",
+      "localPath": "sources/awesome-low-level-design/class-diagrams/fooddeliveryservice-class-diagram.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/class-diagrams/fooddeliveryservice-class-diagram.png",
+      "bytes": 359850,
+      "width": 2788,
+      "height": 2233,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "../class-diagrams/fooddeliveryservice-class-diagram.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/problems/food-delivery-service.md",
+          "owner": "lld-food-delivery-service",
+          "section": "sources/awesome-low-level-design/problems/food-delivery-service.md#designing-an-online-food-delivery-service-like-swiggy/uml-class-diagram",
+          "line": 13
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/images/lld-repo-logo.png",
+      "localPath": "sources/awesome-low-level-design/images/lld-repo-logo.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/images/lld-repo-logo.png",
+      "bytes": 102093,
+      "width": 786,
+      "height": 496,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "images/lld-repo-logo.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/README.md",
+          "owner": "doc:awesome-low-level-design",
+          "section": "sources/awesome-low-level-design/README.md#_preamble",
+          "line": 1
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-low-level-design/images/interview-template.png",
+      "localPath": "sources/awesome-low-level-design/images/interview-template.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-low-level-design/images/interview-template.png",
+      "bytes": 275678,
+      "width": 2526,
+      "height": 1572,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "images/interview-template.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-low-level-design/README.md",
+          "owner": "doc:awesome-low-level-design",
+          "section": "sources/awesome-low-level-design/README.md#-how-to-answer-a-lld-interview-problem",
+          "line": 82
+        }
+      ],
+      "sharedAcrossOwners": false
     },
     {
       "key": "https://i.imgur.com/p7xHS4Z.png",

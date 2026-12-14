@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-14T08:34:36.141Z",
+  "generatedAt": "2026-12-14T13:05:30.438Z",
   "note": "Link status is \"not-checked\": no automated link checking has been performed.",
   "totalLinkOccurrences": 405,
-  "supplementaryLinkOccurrences": 354,
-  "uniqueResources": 570,
+  "supplementaryLinkOccurrences": 408,
+  "uniqueResources": 609,
   "byType": {
     "video": 12,
-    "article": 183,
+    "article": 197,
     "slides": 13,
     "repository": 38,
     "q&a": 17,
-    "reference": 105,
-    "documentation": 93,
+    "reference": 124,
+    "documentation": 99,
     "paper": 34,
     "architecture": 33,
     "book": 2,
@@ -8409,7 +8409,8 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/ood-fundamentals/1-approaching-ood-interviews.md",
-        "supplementary/ood-fundamentals/2-oo-principles.md"
+        "supplementary/ood-fundamentals/2-oo-principles.md",
+        "supplementary/lld-patterns/templatemethod.md"
       ],
       "associatedTopics": [
         "object-oriented-design"
@@ -8422,6 +8423,11 @@
         },
         {
           "owner": "oo-principles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-templatemethod",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -8619,6 +8625,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/strategy.md",
         "supplementary/ood/tic-tac-toe.md",
         "supplementary/ood/library-management.md",
         "supplementary/ood/elevator-system.md",
@@ -8630,6 +8637,11 @@
       "occurrences": [
         {
           "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-strategy",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         },
@@ -8665,6 +8677,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/observer.md",
         "supplementary/ood/library-management.md",
         "supplementary/ood/logger.md"
       ],
@@ -8674,6 +8687,11 @@
       "occurrences": [
         {
           "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-observer",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         },
@@ -8691,14 +8709,15 @@
     },
     {
       "id": "res-d20b95222a",
-      "title": "Factory Method",
+      "title": "Factory Method — Refactoring.Guru",
       "url": "https://refactoring.guru/design-patterns/factory-method",
       "type": "article",
       "host": "refactoring.guru",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md"
+        "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/factory.md"
       ],
       "associatedTopics": [
         "object-oriented-design"
@@ -8708,19 +8727,25 @@
           "owner": "design-patterns",
           "section": "Source(s) and further reading",
           "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-factory",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
         }
       ]
     },
     {
       "id": "res-b6a65634f6",
-      "title": "Singleton",
+      "title": "Singleton — Refactoring.Guru",
       "url": "https://refactoring.guru/design-patterns/singleton",
       "type": "article",
       "host": "refactoring.guru",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md"
+        "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/singleton.md"
       ],
       "associatedTopics": [
         "object-oriented-design"
@@ -8728,6 +8753,11 @@
       "occurrences": [
         {
           "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-singleton",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -8743,6 +8773,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/state.md",
         "supplementary/ood/vending-machine.md",
         "supplementary/ood/atm.md"
       ],
@@ -8752,6 +8783,11 @@
       "occurrences": [
         {
           "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-state",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         },
@@ -8777,6 +8813,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/decorator.md",
         "supplementary/ood/logger.md"
       ],
       "associatedTopics": [
@@ -8789,6 +8826,11 @@
           "role": "further-reading"
         },
         {
+          "owner": "lld-pattern-decorator",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
           "owner": "ood-x-logger",
           "section": "Source(s) and further reading",
           "role": "further-reading"
@@ -8797,14 +8839,15 @@
     },
     {
       "id": "res-fb68a50af2",
-      "title": "Adapter",
+      "title": "Adapter — Refactoring.Guru",
       "url": "https://refactoring.guru/design-patterns/adapter",
       "type": "article",
       "host": "refactoring.guru",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md"
+        "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/adapter.md"
       ],
       "associatedTopics": [
         "object-oriented-design"
@@ -8812,6 +8855,11 @@
       "occurrences": [
         {
           "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-adapter",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -8827,6 +8875,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/command.md",
         "supplementary/ood/tic-tac-toe.md"
       ],
       "associatedTopics": [
@@ -8839,6 +8888,11 @@
           "role": "further-reading"
         },
         {
+          "owner": "lld-pattern-command",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
           "owner": "ood-x-tic-tac-toe",
           "section": "Source(s) and further reading",
           "role": "further-reading"
@@ -8847,14 +8901,15 @@
     },
     {
       "id": "res-ae0c01e68a",
-      "title": "Builder",
+      "title": "Builder — Refactoring.Guru",
       "url": "https://refactoring.guru/design-patterns/builder",
       "type": "article",
       "host": "refactoring.guru",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md"
+        "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/builder.md"
       ],
       "associatedTopics": [
         "object-oriented-design"
@@ -8862,6 +8917,11 @@
       "occurrences": [
         {
           "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-builder",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -8898,7 +8958,8 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md"
+        "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/singleton.md"
       ],
       "associatedTopics": [
         "object-oriented-design"
@@ -8906,6 +8967,11 @@
       "occurrences": [
         {
           "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-singleton",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -9146,7 +9212,8 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/ood-fundamentals/4-concurrency-basics.md"
+        "supplementary/ood-fundamentals/4-concurrency-basics.md",
+        "supplementary/lld-patterns/singleton.md"
       ],
       "associatedTopics": [
         "object-oriented-design"
@@ -9154,6 +9221,11 @@
       "occurrences": [
         {
           "owner": "concurrency-basics",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-singleton",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -12887,6 +12959,987 @@
       ]
     },
     {
+      "id": "res-2f10cd2b91",
+      "title": "Factory method pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Factory_method_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/factory.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-factory",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-96bb60b20f",
+      "title": "Abstract Factory — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/abstract-factory",
+      "type": "article",
+      "host": "refactoring.guru",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/abstractfactory.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-abstractfactory",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-aa2f033c55",
+      "title": "Abstract factory pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Abstract_factory_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/abstractfactory.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-abstractfactory",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ed4be461a4",
+      "title": "Builder pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Builder_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/builder.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-builder",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-092c4b4ee2",
+      "title": "dataclasses — Python documentation",
+      "url": "https://docs.python.org/3/library/dataclasses.html",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/builder.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-builder",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-de51ad371e",
+      "title": "Prototype — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/prototype",
+      "type": "article",
+      "host": "refactoring.guru",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/prototype.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-prototype",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-f66c708a73",
+      "title": "Prototype pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Prototype_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/prototype.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-prototype",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-3c60eb492f",
+      "title": "copy — Python documentation",
+      "url": "https://docs.python.org/3/library/copy.html",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/prototype.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-prototype",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-68adf5952f",
+      "title": "How do I share global variables across modules? — Python FAQ",
+      "url": "https://docs.python.org/3/faq/programming.html#how-do-i-share-global-variables-across-modules",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/singleton.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-singleton",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ef3c97a6ee",
+      "title": "Adapter pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Adapter_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/adapter.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-adapter",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0d3b2066fc",
+      "title": "Bridge — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/bridge",
+      "type": "article",
+      "host": "refactoring.guru",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/bridge.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-bridge",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-01b7f8a8b5",
+      "title": "Bridge pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bridge_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/bridge.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-bridge",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-4a14d77e3e",
+      "title": "Composite — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/composite",
+      "type": "article",
+      "host": "refactoring.guru",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/composite.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-composite",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-2e7e6ceec2",
+      "title": "Composite pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Composite_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/composite.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-composite",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0d3a94c088",
+      "title": "Decorator pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Decorator_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/decorator.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-decorator",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5b226cceab",
+      "title": "PEP 318 — Decorators for Functions and Methods",
+      "url": "https://peps.python.org/pep-0318/",
+      "type": "article",
+      "host": "peps.python.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/decorator.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-decorator",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-9d9fd866e6",
+      "title": "Facade — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/facade",
+      "type": "article",
+      "host": "refactoring.guru",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/facade.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-facade",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b661d92988",
+      "title": "Facade pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Facade_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/facade.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-facade",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b9365e9fd6",
+      "title": "Flyweight — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/flyweight",
+      "type": "article",
+      "host": "refactoring.guru",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/flyweight.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-flyweight",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-2218152164",
+      "title": "Flyweight pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Flyweight_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/flyweight.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-flyweight",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0edc15b5f9",
+      "title": "sys.intern — Python documentation",
+      "url": "https://docs.python.org/3/library/sys.html#sys.intern",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/flyweight.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-flyweight",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-fcec1c2f5c",
+      "title": "Proxy — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/proxy",
+      "type": "article",
+      "host": "refactoring.guru",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/proxy.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-proxy",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b36673339c",
+      "title": "Proxy pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Proxy_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/proxy.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-proxy",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ee899606bd",
+      "title": "Chain of Responsibility pattern — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/chain-of-responsibility",
+      "type": "article",
+      "host": "refactoring.guru",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/lld-patterns/chainofresponsibility.md",
+        "supplementary/ood/atm.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-chainofresponsibility",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-atm",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-4c8acfa02c",
+      "title": "Chain-of-responsibility pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chain-of-responsibility_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/chainofresponsibility.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-chainofresponsibility",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d820d021a0",
+      "title": "Command pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Command_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/command.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-command",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0164a867af",
+      "title": "Iterator — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/iterator",
+      "type": "article",
+      "host": "refactoring.guru",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/iterator.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-iterator",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-a432c77ea7",
+      "title": "Iterator — Python glossary",
+      "url": "https://docs.python.org/3/glossary.html#term-iterator",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/iterator.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-iterator",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-e3702b6d73",
+      "title": "PEP 255 — Simple Generators",
+      "url": "https://peps.python.org/pep-0255/",
+      "type": "article",
+      "host": "peps.python.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/iterator.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-iterator",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-147abeccf4",
+      "title": "Mediator — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/mediator",
+      "type": "article",
+      "host": "refactoring.guru",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/mediator.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-mediator",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-25ca565286",
+      "title": "Mediator pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mediator_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/mediator.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-mediator",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0af854508f",
+      "title": "Memento — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/memento",
+      "type": "article",
+      "host": "refactoring.guru",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/memento.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-memento",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5c12fba68e",
+      "title": "Memento pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Memento_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/memento.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-memento",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-8cae66d512",
+      "title": "Observer pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Observer_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/observer.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-observer",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d56641917f",
+      "title": "Publish–subscribe pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/observer.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-observer",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c1895c1497",
+      "title": "State pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/State_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/lld-patterns/state.md",
+        "supplementary/ood/vending-machine.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-state",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-vending-machine",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-93dd6ca8b4",
+      "title": "Strategy pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Strategy_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/lld-patterns/strategy.md",
+        "supplementary/ood/elevator-system.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-strategy",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-elevator-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-329753e25c",
+      "title": "Template Method — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/template-method",
+      "type": "article",
+      "host": "refactoring.guru",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/templatemethod.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-templatemethod",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-1b68a12887",
+      "title": "Template method pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Template_method_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/templatemethod.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-templatemethod",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-4e43bc16cd",
+      "title": "Visitor — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/visitor",
+      "type": "article",
+      "host": "refactoring.guru",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/visitor.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-visitor",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-14fc0da3c1",
+      "title": "Visitor pattern — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visitor_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/visitor.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-visitor",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-f96c82943e",
+      "title": "functools.singledispatch — Python documentation",
+      "url": "https://docs.python.org/3/library/functools.html#functools.singledispatch",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/lld-patterns/visitor.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-visitor",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
       "id": "res-7b5434429b",
       "title": "Circular buffer — Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Circular_buffer",
@@ -13195,28 +14248,6 @@
       ]
     },
     {
-      "id": "res-c1895c1497",
-      "title": "State pattern — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/State_pattern",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood/vending-machine.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "ood-x-vending-machine",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
       "id": "res-d7e303dbf6",
       "title": "Change-making problem — Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Change-making_problem",
@@ -13233,28 +14264,6 @@
       "occurrences": [
         {
           "owner": "ood-x-vending-machine",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-ee899606bd",
-      "title": "Chain of Responsibility pattern — Refactoring.Guru",
-      "url": "https://refactoring.guru/design-patterns/chain-of-responsibility",
-      "type": "article",
-      "host": "refactoring.guru",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood/atm.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "ood-x-atm",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -13330,28 +14339,6 @@
       "id": "res-54fe76011f",
       "title": "Elevator algorithm (SCAN and LOOK) — Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Elevator_algorithm",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood/elevator-system.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "ood-x-elevator-system",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-93dd6ca8b4",
-      "title": "Strategy pattern — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Strategy_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
       "priority": "further-reading",

@@ -98,8 +98,22 @@ export function Breadcrumbs({ trail }) {
   );
 }
 
+// awesome-low-level-design (GPL-3.0), vendored unmodified in sources/ (DECISIONS D-027).
+export const LLD_CREDIT = 'awesome-low-level-design by Ashish Pratap Singh and contributors';
+export const LLD_REPO_URL = 'https://github.com/ashishps1/awesome-low-level-design';
+
 export function SupplementaryBanner({ item }) {
   if (!item?.supplementary) return null;
+  if (item.origin === 'awesome-lld')
+    return (
+      <div className="supp-banner" role="note">
+        <Sparkles aria-hidden="true" />
+        <div>
+          <strong>Supplementary note, upstream code.</strong> The explanation on this page was written for The Design Desk; it is not part of either source repository. The example
+          code below it comes unmodified from {LLD_CREDIT} (GPL-3.0). Claims in the note are backed by the sources listed under “Source(s) and further reading”.
+        </div>
+      </div>
+    );
   return (
     <div className="supp-banner" role="note">
       <Sparkles aria-hidden="true" />
@@ -114,6 +128,34 @@ export function SupplementaryBanner({ item }) {
 
 export function SourceNote({ item }) {
   if (!item?.source) return null;
+  if (item.origin === 'awesome-lld') {
+    const code = item.codeSource && (
+      <>
+        {item.supplementary ? 'Example code' : 'Code'}:{' '}
+        <a href={item.codeSource.url} target="_blank" rel="noopener noreferrer">
+          <code>{item.codeSource.dir}</code> on GitHub <ExternalLink className="inline-icon" />
+        </a>
+      </>
+    );
+    return (
+      <div className="source-note">
+        {item.supplementary ? (
+          <>
+            Note: <strong>The Design Desk (supplementary)</strong> · <code>{item.source.file}</code>
+          </>
+        ) : (
+          <>
+            Source: <strong>awesome-low-level-design</strong> by Ashish Pratap Singh and contributors (GPL-3.0) —{' '}
+            <a href={item.source.url} target="_blank" rel="noopener noreferrer">
+              <code>{item.source.file}</code> on GitHub <ExternalLink className="inline-icon" />
+            </a>
+          </>
+        )}
+        {code && <> · {code}</>}
+        {item.supplementary && <> · from {LLD_CREDIT} (GPL-3.0)</>}
+      </div>
+    );
+  }
   if (item.supplementary)
     return (
       <div className="source-note">

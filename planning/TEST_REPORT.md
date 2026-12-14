@@ -149,3 +149,17 @@ Site: https://the-design-desk-sd.vercel.app (Vercel; `/api` proxied to the Cloud
 
 **Live site after deploy (https://the-design-desk-sd.vercel.app):** URL and page change together on every tested nav link (0 samples of a new URL over the old page on 4 of 5, one 5 ms sample on the fifth), progress bar shown while code loads; with code prefetched, navigations take 22–48 ms on all 8 main sections; a fresh lesson load paints at 0.55 s (0.26 s of it network) with layout shift 0. Test data removed afterwards.
 
+
+## 10. Low-level design section (2026-12-14)
+
+**Pipeline:** `npm run content` and `npm run validate`: 0 problems; primer sections 376/376, awesome-low-level-design sections 508/508, all 764 repository files classified (every vendored file is presented on a page, downloadable, or a package marker). `npm run check-supplementary` passes (134 files, including the 22 pattern notes). `npm run build` succeeds. The main-bundle catalog stays at 407 KB (LLD file paths and downloads are kept out of it).
+
+**Unit tests:** 84 passed (8 new in `tests/lld.test.js`: item counts and licensing, pinned-commit links, every problem has requirements, code and a class diagram, the one missing-upstream diagram, pattern notes and known issues, coverage of every LLD section and file, primer metrics unaffected, paths and prerequisite order).
+
+**Browser (development build):**
+- All 65 LLD pages render (problems, patterns, OOP lessons, patterns index) with no console errors; the upstream README renders as a document with its two images and 33 links to the problem pages.
+- Accessibility (axe-core): 0 violations on `/ood`, two LLD problems, three pattern pages (including Visitor with no code), an OOP lesson, the patterns index, the upstream README and `/about`. Fixed during testing: skipped heading levels on LLD problem pages (upstream h4 links under an h2) and a missing page heading on the README document.
+- Phone width (375 px): no page-level horizontal overflow on `/ood`, problem and pattern pages, the README and `/about`. Fixed: long file paths pushed the code block's Download button out of view (the header now wraps).
+- Navigation: opening a problem from the scrolled list starts at the top; Back returns to the previous position.
+
+**Not tested:** the LLD Python code is not executed (upstream ships no tests; known defects are documented from reading the code); no human review of the 22 pattern notes beyond the source checks done while writing them.

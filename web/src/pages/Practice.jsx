@@ -13,7 +13,7 @@ export default function Practice() {
     { to: '/review', icon: Brain, title: 'Daily review', text: today ? `Done today: ${today.cards} cards, ${today.questions} questions` : 'Due flashcards + spaced quiz questions + one estimate' },
     { to: '/mock', icon: Swords, title: 'Mock interview', text: `${progress.mocks.length} sessions so far · timed phases, follow-ups and a rubric` },
     { to: '/interview', icon: MessageSquare, title: 'System design problems', text: `${problemItems.length} worked problems with practice mode` },
-    { to: '/ood', icon: Boxes, title: 'Object-oriented design', text: `${oodItems.length} problems with runnable Python` },
+    { to: '/ood', icon: Boxes, title: 'Low-level design', text: `${oodItems.filter((i) => i.lld?.kind !== 'pattern').length} problems with Python solutions, plus ${catalog.stats.lldPatterns || 0} design patterns` },
     { to: '/practice/estimation', icon: Calculator, title: 'Estimation practice', text: `${catalog.stats.estimationExercises || 0} back-of-the-envelope exercises` },
     { to: '/toolkit/board', icon: PencilRuler, title: 'Drawing board', text: 'Sketch architectures, export SVG/JSON' },
     { to: '/flashcards', icon: Brain, title: 'Flashcards', text: `${catalog.stats.flashcards + (catalog.stats.supplementaryFlashcards || 0)} cards with spaced repetition` },

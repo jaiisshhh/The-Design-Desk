@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:34:36.151Z",
+  "generatedAt": "2026-12-14T13:05:30.454Z",
   "note": "Generated from web/curriculum/curriculum.mjs. \"prerequisites\" are mandatory; \"related\" and \"recommendedNext\" are recommended.",
   "topics": [
     {
@@ -2671,7 +2671,40 @@
       ],
       "related": [],
       "recommendedNext": [
-        "design-patterns"
+        "design-patterns",
+        "lld-parking-lot",
+        "lld-stack-overflow",
+        "lld-vending-machine",
+        "lld-logging-framework",
+        "lld-traffic-signal",
+        "lld-coffee-vending-machine",
+        "lld-task-management-system",
+        "lld-atm",
+        "lld-linkedin",
+        "lld-lru-cache",
+        "lld-tic-tac-toe",
+        "lld-pub-sub-system",
+        "lld-elevator-system",
+        "lld-car-rental-system",
+        "lld-online-auction-system",
+        "lld-hotel-management-system",
+        "lld-digital-wallet-service",
+        "lld-airline-management-system",
+        "lld-library-management-system",
+        "lld-social-networking-service",
+        "lld-restaurant-management-system",
+        "lld-concert-ticket-booking-system",
+        "lld-cricinfo",
+        "lld-splitwise",
+        "lld-chess-game",
+        "lld-snake-and-ladder",
+        "lld-ride-sharing-service",
+        "lld-course-registration-system",
+        "lld-movie-ticket-booking-system",
+        "lld-online-shopping-service",
+        "lld-online-stock-brokerage-system",
+        "lld-music-streaming-service",
+        "lld-food-delivery-service"
       ]
     },
     {
@@ -2689,7 +2722,56 @@
       ],
       "related": [],
       "recommendedNext": [
-        "concurrency-basics"
+        "concurrency-basics",
+        "lld-patterns-index",
+        "lld-pattern-factory",
+        "lld-pattern-abstractfactory",
+        "lld-pattern-builder",
+        "lld-pattern-prototype",
+        "lld-pattern-singleton",
+        "lld-pattern-adapter",
+        "lld-pattern-bridge",
+        "lld-pattern-composite",
+        "lld-pattern-decorator",
+        "lld-pattern-facade",
+        "lld-pattern-flyweight",
+        "lld-pattern-proxy",
+        "lld-pattern-chainofresponsibility",
+        "lld-pattern-command",
+        "lld-pattern-iterator",
+        "lld-pattern-mediator",
+        "lld-pattern-memento",
+        "lld-pattern-observer",
+        "lld-pattern-state",
+        "lld-pattern-strategy",
+        "lld-pattern-templatemethod",
+        "lld-pattern-visitor",
+        "lld-atm",
+        "lld-linkedin",
+        "lld-lru-cache",
+        "lld-tic-tac-toe",
+        "lld-pub-sub-system",
+        "lld-elevator-system",
+        "lld-car-rental-system",
+        "lld-online-auction-system",
+        "lld-hotel-management-system",
+        "lld-digital-wallet-service",
+        "lld-airline-management-system",
+        "lld-library-management-system",
+        "lld-social-networking-service",
+        "lld-restaurant-management-system",
+        "lld-concert-ticket-booking-system",
+        "lld-cricinfo",
+        "lld-splitwise",
+        "lld-chess-game",
+        "lld-snake-and-ladder",
+        "lld-ride-sharing-service",
+        "lld-course-registration-system",
+        "lld-movie-ticket-booking-system",
+        "lld-online-shopping-service",
+        "lld-online-stock-brokerage-system",
+        "lld-music-streaming-service",
+        "lld-food-delivery-service"
       ]
     },
     {
@@ -2698,6 +2780,554 @@
       "type": "lesson",
       "module": "object-oriented-design",
       "chapter": "ood-fundamentals",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-lru-cache",
+        "lld-pub-sub-system",
+        "lld-elevator-system",
+        "lld-online-auction-system",
+        "lld-digital-wallet-service",
+        "lld-concert-ticket-booking-system",
+        "lld-ride-sharing-service",
+        "lld-movie-ticket-booking-system",
+        "lld-online-stock-brokerage-system"
+      ]
+    },
+    {
+      "id": "lld-oop-classesandobjects",
+      "title": "Classes and Objects",
+      "type": "lesson",
+      "module": "object-oriented-design",
+      "chapter": "lld-oop",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "lld-oop-encapsulation"
+      ]
+    },
+    {
+      "id": "lld-oop-encapsulation",
+      "title": "Encapsulation in Python",
+      "type": "lesson",
+      "module": "object-oriented-design",
+      "chapter": "lld-oop",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "lld-oop-abstraction"
+      ]
+    },
+    {
+      "id": "lld-oop-abstraction",
+      "title": "Abstraction in Python",
+      "type": "lesson",
+      "module": "object-oriented-design",
+      "chapter": "lld-oop",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "lld-oop-inheritance"
+      ]
+    },
+    {
+      "id": "lld-oop-inheritance",
+      "title": "Inheritance in Python",
+      "type": "lesson",
+      "module": "object-oriented-design",
+      "chapter": "lld-oop",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "lld-oop-polymorphism"
+      ]
+    },
+    {
+      "id": "lld-oop-polymorphism",
+      "title": "Polymorphism in Python",
+      "type": "lesson",
+      "module": "object-oriented-design",
+      "chapter": "lld-oop",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "lld-oop-interfaces"
+      ]
+    },
+    {
+      "id": "lld-oop-interfaces",
+      "title": "Interfaces in Python",
+      "type": "lesson",
+      "module": "object-oriented-design",
+      "chapter": "lld-oop",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "lld-oop-association"
+      ]
+    },
+    {
+      "id": "lld-oop-association",
+      "title": "Association in Python",
+      "type": "lesson",
+      "module": "object-oriented-design",
+      "chapter": "lld-oop",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "lld-oop-aggregation"
+      ]
+    },
+    {
+      "id": "lld-oop-aggregation",
+      "title": "Aggregation in Python",
+      "type": "lesson",
+      "module": "object-oriented-design",
+      "chapter": "lld-oop",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "lld-oop-composition"
+      ]
+    },
+    {
+      "id": "lld-oop-composition",
+      "title": "Composition in Python",
+      "type": "lesson",
+      "module": "object-oriented-design",
+      "chapter": "lld-oop",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "lld-patterns-index"
+      ]
+    },
+    {
+      "id": "lld-patterns-index",
+      "title": "Design Patterns in Python: Index",
+      "type": "lesson",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-factory"
+      ]
+    },
+    {
+      "id": "lld-pattern-factory",
+      "title": "Factory Method Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-abstractfactory"
+      ]
+    },
+    {
+      "id": "lld-pattern-abstractfactory",
+      "title": "Abstract Factory Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-builder"
+      ]
+    },
+    {
+      "id": "lld-pattern-builder",
+      "title": "Builder Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-prototype"
+      ]
+    },
+    {
+      "id": "lld-pattern-prototype",
+      "title": "Prototype Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-singleton"
+      ]
+    },
+    {
+      "id": "lld-pattern-singleton",
+      "title": "Singleton Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-adapter"
+      ]
+    },
+    {
+      "id": "lld-pattern-adapter",
+      "title": "Adapter Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-bridge"
+      ]
+    },
+    {
+      "id": "lld-pattern-bridge",
+      "title": "Bridge Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-composite"
+      ]
+    },
+    {
+      "id": "lld-pattern-composite",
+      "title": "Composite Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-decorator"
+      ]
+    },
+    {
+      "id": "lld-pattern-decorator",
+      "title": "Decorator Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-facade"
+      ]
+    },
+    {
+      "id": "lld-pattern-facade",
+      "title": "Facade Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-flyweight"
+      ]
+    },
+    {
+      "id": "lld-pattern-flyweight",
+      "title": "Flyweight Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-proxy"
+      ]
+    },
+    {
+      "id": "lld-pattern-proxy",
+      "title": "Proxy Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-chainofresponsibility"
+      ]
+    },
+    {
+      "id": "lld-pattern-chainofresponsibility",
+      "title": "Chain of Responsibility Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-command"
+      ]
+    },
+    {
+      "id": "lld-pattern-command",
+      "title": "Command Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-iterator"
+      ]
+    },
+    {
+      "id": "lld-pattern-iterator",
+      "title": "Iterator Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-mediator"
+      ]
+    },
+    {
+      "id": "lld-pattern-mediator",
+      "title": "Mediator Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-memento"
+      ]
+    },
+    {
+      "id": "lld-pattern-memento",
+      "title": "Memento Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-observer"
+      ]
+    },
+    {
+      "id": "lld-pattern-observer",
+      "title": "Observer Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-state"
+      ]
+    },
+    {
+      "id": "lld-pattern-state",
+      "title": "State Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-strategy"
+      ]
+    },
+    {
+      "id": "lld-pattern-strategy",
+      "title": "Strategy Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-templatemethod"
+      ]
+    },
+    {
+      "id": "lld-pattern-templatemethod",
+      "title": "Template Method Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "oo-principles"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-pattern-visitor"
+      ]
+    },
+    {
+      "id": "lld-pattern-visitor",
+      "title": "Visitor Pattern",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-patterns",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -2968,6 +3598,655 @@
         "distributed-transactions",
         "concurrency-basics"
       ],
+      "recommendedNext": [
+        "lld-parking-lot"
+      ]
+    },
+    {
+      "id": "lld-parking-lot",
+      "title": "Design Parking Lot",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-easy",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "oo-principles"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [
+        "ood-parking-lot"
+      ],
+      "recommendedNext": [
+        "lld-stack-overflow"
+      ]
+    },
+    {
+      "id": "lld-stack-overflow",
+      "title": "Design Stack Overflow",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-easy",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "oo-principles"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-vending-machine"
+      ]
+    },
+    {
+      "id": "lld-vending-machine",
+      "title": "Design a Vending Machine",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-easy",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "oo-principles"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [
+        "ood-x-vending-machine"
+      ],
+      "recommendedNext": [
+        "lld-logging-framework"
+      ]
+    },
+    {
+      "id": "lld-logging-framework",
+      "title": "Design Logging Framework",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-easy",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "oo-principles"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [
+        "ood-x-logger"
+      ],
+      "recommendedNext": [
+        "lld-traffic-signal"
+      ]
+    },
+    {
+      "id": "lld-traffic-signal",
+      "title": "Design Traffic Signal Control System",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-easy",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "oo-principles"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-coffee-vending-machine"
+      ]
+    },
+    {
+      "id": "lld-coffee-vending-machine",
+      "title": "Design Coffee Vending Machine",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-easy",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "oo-principles"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [
+        "ood-x-vending-machine"
+      ],
+      "recommendedNext": [
+        "lld-task-management-system"
+      ]
+    },
+    {
+      "id": "lld-task-management-system",
+      "title": "Design a Task Management System",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-easy",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "oo-principles"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-atm"
+      ]
+    },
+    {
+      "id": "lld-atm",
+      "title": "Design ATM",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-medium",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [
+        "ood-x-atm"
+      ],
+      "recommendedNext": [
+        "lld-linkedin"
+      ]
+    },
+    {
+      "id": "lld-linkedin",
+      "title": "Design LinkedIn",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-medium",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-lru-cache"
+      ]
+    },
+    {
+      "id": "lld-lru-cache",
+      "title": "Design LRU Cache",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-medium",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns",
+        "concurrency-basics"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [
+        "ood-lru-cache"
+      ],
+      "recommendedNext": [
+        "lld-tic-tac-toe"
+      ]
+    },
+    {
+      "id": "lld-tic-tac-toe",
+      "title": "Design Tic Tac Toe Game",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-medium",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [
+        "ood-x-tic-tac-toe"
+      ],
+      "recommendedNext": [
+        "lld-pub-sub-system"
+      ]
+    },
+    {
+      "id": "lld-pub-sub-system",
+      "title": "Design Pub Sub System",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-medium",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns",
+        "concurrency-basics"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-elevator-system"
+      ]
+    },
+    {
+      "id": "lld-elevator-system",
+      "title": "Design an Elevator System",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-medium",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns",
+        "concurrency-basics"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [
+        "ood-x-elevator-system"
+      ],
+      "recommendedNext": [
+        "lld-car-rental-system"
+      ]
+    },
+    {
+      "id": "lld-car-rental-system",
+      "title": "Design Car Rental System",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-medium",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-online-auction-system"
+      ]
+    },
+    {
+      "id": "lld-online-auction-system",
+      "title": "Design an Online Auction System",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-medium",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns",
+        "concurrency-basics"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-hotel-management-system"
+      ]
+    },
+    {
+      "id": "lld-hotel-management-system",
+      "title": "Design Hotel Management System",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-medium",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-digital-wallet-service"
+      ]
+    },
+    {
+      "id": "lld-digital-wallet-service",
+      "title": "Design a Digital Wallet Service",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-medium",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns",
+        "concurrency-basics"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-airline-management-system"
+      ]
+    },
+    {
+      "id": "lld-airline-management-system",
+      "title": "Design Airline Management System",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-medium",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-library-management-system"
+      ]
+    },
+    {
+      "id": "lld-library-management-system",
+      "title": "Design a Library Management System",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-medium",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [
+        "ood-x-library-management"
+      ],
+      "recommendedNext": [
+        "lld-social-networking-service"
+      ]
+    },
+    {
+      "id": "lld-social-networking-service",
+      "title": "Design a Social Network like Facebook",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-medium",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-restaurant-management-system"
+      ]
+    },
+    {
+      "id": "lld-restaurant-management-system",
+      "title": "Design Restaurant Management System",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-medium",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-concert-ticket-booking-system"
+      ]
+    },
+    {
+      "id": "lld-concert-ticket-booking-system",
+      "title": "Design a Concert Ticket Booking System",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-medium",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns",
+        "concurrency-basics"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-cricinfo"
+      ]
+    },
+    {
+      "id": "lld-cricinfo",
+      "title": "Design CricInfo",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-hard",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-splitwise"
+      ]
+    },
+    {
+      "id": "lld-splitwise",
+      "title": "Design Splitwise",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-hard",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [
+        "ood-x-splitwise"
+      ],
+      "recommendedNext": [
+        "lld-chess-game"
+      ]
+    },
+    {
+      "id": "lld-chess-game",
+      "title": "Design Chess Game",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-hard",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-snake-and-ladder"
+      ]
+    },
+    {
+      "id": "lld-snake-and-ladder",
+      "title": "Design a Snake and Ladder game",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-hard",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-ride-sharing-service"
+      ]
+    },
+    {
+      "id": "lld-ride-sharing-service",
+      "title": "Design Ride-Sharing Service like Uber",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-hard",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns",
+        "concurrency-basics"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-course-registration-system"
+      ]
+    },
+    {
+      "id": "lld-course-registration-system",
+      "title": "Design Course Registration System",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-hard",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-movie-ticket-booking-system"
+      ]
+    },
+    {
+      "id": "lld-movie-ticket-booking-system",
+      "title": "Design Movie Ticket Booking System",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-hard",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns",
+        "concurrency-basics"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-online-shopping-service"
+      ]
+    },
+    {
+      "id": "lld-online-shopping-service",
+      "title": "Design Online Shopping System like Amazon",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-hard",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-online-stock-brokerage-system"
+      ]
+    },
+    {
+      "id": "lld-online-stock-brokerage-system",
+      "title": "Design Online Stock Brokerage System",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-hard",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns",
+        "concurrency-basics"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-music-streaming-service"
+      ]
+    },
+    {
+      "id": "lld-music-streaming-service",
+      "title": "Design Music Streaming Service like Spotify",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-hard",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "lld-food-delivery-service"
+      ]
+    },
+    {
+      "id": "lld-food-delivery-service",
+      "title": "Design Online Food Delivery Service like Swiggy",
+      "type": "ood",
+      "module": "object-oriented-design",
+      "chapter": "lld-problems-hard",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "oo-principles",
+        "design-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "ood-approach"
+      ],
+      "related": [],
       "recommendedNext": [
         "real-world-architectures"
       ]

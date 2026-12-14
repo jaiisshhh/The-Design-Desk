@@ -293,6 +293,41 @@
   color: var(--text);
   border-bottom-color: var(--accent);
 }
+/* File picker for multi-file code samples (wraps instead of scrolling like .tabs) */
+.file-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.file-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 30px;
+  padding: 4px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text-2);
+  font: 500 13px/1.2 var(--font-mono, ui-monospace, monospace);
+  cursor: pointer;
+}
+.file-chip svg {
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+.file-chip:hover {
+  color: var(--text);
+  border-color: var(--border-strong, var(--border));
+}
+.file-chip[aria-pressed='true'] {
+  color: var(--text);
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
 .segmented {
   display: inline-flex;
   padding: 3px;

@@ -4,7 +4,8 @@ import coverage from '../src/content/generated/coverage.json';
 import { FixedWindow, SlidingWindowLog, SlidingWindowCounter, TokenBucket, LeakyBucket, bloomSize, bloomFalsePositiveRate } from '../src/services/rateLimiters.js';
 
 describe('supplementary lessons', () => {
-  const supp = catalog.items.filter((i) => i.supplementary);
+  // Pattern pages pair a supplementary note with awesome-low-level-design code; they are counted in tests/lld.test.js.
+  const supp = catalog.items.filter((i) => i.supplementary && !i.origin);
   const count = (type) => supp.filter((i) => i.type === type).length;
   it('adds 35 lessons, 17 problems and 9 OOD problems, flagged and sourced from web/supplementary', () => {
     // 22 topic lessons + 4 OOD fundamentals + 2 extra lessons + 7 paper notes

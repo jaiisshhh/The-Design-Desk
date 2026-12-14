@@ -27,9 +27,9 @@ export default function Home() {
   const statTiles = [
     { label: 'Modules', value: stats.modules },
     { label: 'Chapters', value: stats.chapters },
-    { label: 'Lessons', value: stats.lessons, hint: `${stats.primerLessons} from the primer + ${stats.supplementaryLessons} supplementary` },
+    { label: 'Lessons', value: stats.lessons, hint: `${stats.primerLessons} from the primer + ${stats.supplementaryLessons} supplementary + ${stats.lessons - stats.primerLessons - stats.supplementaryLessons} low-level design` },
     { label: 'Interview questions', value: stats.systemDesignProblems + stats.additionalQuestions, hint: `${stats.systemDesignProblems - (stats.supplementaryProblems || 0)} from the primer + ${stats.supplementaryProblems || 0} supplementary worked + ${stats.additionalQuestions} listed` },
-    { label: 'Full solutions', value: stats.systemDesignSolutions + stats.oodSolutions, hint: `${stats.systemDesignSolutions} system design + ${stats.oodSolutions} OOD (${(stats.supplementaryProblems || 0) + (stats.supplementaryOod || 0)} supplementary)` },
+    { label: 'Full solutions', value: stats.systemDesignSolutions + stats.oodSolutions + (stats.lldProblems || 0), hint: `${stats.systemDesignSolutions} system design + ${stats.oodSolutions} OOD (${(stats.supplementaryProblems || 0) + (stats.supplementaryOod || 0)} supplementary) + ${stats.lldProblems || 0} low-level design` },
     { label: 'Diagrams', value: stats.diagrams },
     { label: 'External resources', value: stats.externalResources },
     { label: 'Flashcards', value: stats.flashcards + (stats.supplementaryFlashcards || 0), hint: `${stats.flashcards} original Anki + ${stats.supplementaryFlashcards || 0} supplementary` },

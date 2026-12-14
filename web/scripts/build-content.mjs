@@ -13,6 +13,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { modules, pages, documents, paths, estimation } from '../curriculum/curriculum.mjs';
 import { discoveryWarnings } from '../curriculum/supplementary.mjs';
+import { LLD_ROOT, LLD_REPO, LLD_COMMIT, lldWarnings } from '../curriculum/lld.mjs';
 import { parseMarkdown, splitSections, mdToString } from './lib/markdown.mjs';
 import { renderSection, highlightFile, measure, plainText, sectionKind } from './lib/render.mjs';
 import { AssetRegistry } from './lib/assets.mjs';
@@ -27,6 +28,18 @@ const t0 = Date.now();
 const errors = [];
 const warnings = [];
 const log = (...a) => console.log('[content]', ...a);
+
+// Low-Level Design source: a vendored, unmodified copy of awesome-low-level-design (GPL-3.0).
+// Links into parts that are not vendored go to GitHub at the pinned commit (DECISIONS D-027).
+const isLld = (rel) => typeof rel === 'string' && rel.startsWith(`${LLD_ROOT}/`);
+const lldUrl = (rel) => {
+  const inner = rel === LLD_ROOT ? '' : rel.slice(LLD_ROOT.length + 1);
+  if (!inner) return LLD_REPO;
+  return `${LLD_REPO}/${path.posix.extname(inner) ? 'blob' : 'tree'}/${LLD_COMMIT}/${inner.split('/').map(encodeURIComponent).join('/')}`;
+};
+const LLD_ORIGIN = 'awesome-lld';
+// The file a curriculum ref points to (primer refs point into PRIMER.md).
+const refFile = (r) => (r.startsWith('supp:') ? `supplementary/${r.slice(5)}.md` : r.startsWith('file:') ? r.slice(5) : 'PRIMER.md');
 
 // Output folders (generated data only — never touches the original repo). Files are
 // overwritten in place and stale ones are pruned at the end of the run.
@@ -166,9 +179,39 @@ for (const src of sources.values()) {
   }
 }
 const problemByDir = new Map(items.filter((i) => i.type === 'problem' && i.refs[0].startsWith('file:')).map((i) => [path.posix.dirname(i.refs[0].slice(5)), i]));
-const oodByDir = new Map(items.filter((i) => i.type === 'ood').map((i) => [`solutions/object_oriented_design/${i.dir}`, i]));
+const oodByDir = new Map(items.filter((i) => i.type === 'ood' && i.dir).map((i) => [`solutions/object_oriented_design/${i.dir}`, i]));
 const docByFile = new Map(documents.map((d) => [d.file, d]));
 const downloads = new Map(); // repo path -> public url
+// LLD repo paths (Markdown files and folders) -> the item that presents them.
+const lldTargets = new Map();
+for (const it of items.filter((i) => i.origin === LLD_ORIGIN)) {
+  const add = (p) => p && !lldTargets.has(p) && lldTargets.set(p, it);
+  for (const r of it.refs || []) {
+    if (!r.startsWith('file:')) continue;
+    add(r.slice(5));
+    if (it.lld?.kind !== 'problem') add(path.posix.dirname(r.slice(5)));
+  }
+  add(it.lld?.pyDir);
+  add(it.lld?.pyLink);
+  add(it.lld?.codeDir);
+}
+function lldTargetOf(rel) {
+  for (let p = rel; p.length > LLD_ROOT.length; p = path.posix.dirname(p)) if (lldTargets.has(p)) return lldTargets.get(p);
+  return null;
+}
+function resolveLldPath(rel, hash, original) {
+  if (rel === LLD_ROOT || rel === `${LLD_ROOT}/README.md`) return { href: `/docs/awesome-low-level-design${hash ? `#${hash}` : ''}`, kind: 'internal' };
+  const target = lldTargetOf(rel);
+  if (target) {
+    const hit = hash && anchorMap.get(`${rel}#${hash}`);
+    return { href: hit ? hit.href : target.route, kind: 'internal' };
+  }
+  if (docByFile.has(rel)) return { href: `/docs/${docByFile.get(rel).id}${hash ? `#${hash}` : ''}`, kind: 'internal' };
+  if (fs.existsSync(path.join(REPO_ROOT, rel)) && fs.statSync(path.join(REPO_ROOT, rel)).isFile()) return { href: publishDownload(rel), kind: 'download' };
+  // Not vendored (other languages, other folders): the upstream file at the pinned commit.
+  // Kept out of the resource library, which lists cited reading, not source folders.
+  return { href: lldUrl(rel) + (hash ? `#${hash}` : ''), kind: 'external', upstream: true, original };
+}
 
 function publishDownload(rel) {
   if (!downloads.has(rel)) {
@@ -180,6 +223,7 @@ function publishDownload(rel) {
 
 function resolveRepoPath(rel, hash, original) {
   rel = rel.replace(/\/$/, '');
+  if (rel === LLD_ROOT || isLld(rel)) return resolveLldPath(rel, hash, original);
   if (PRIMER_ALIASES.has(rel)) {
     if (!hash) return { href: '/learn', kind: 'internal' };
     const hit = anchorMap.get(`${README}#${hash}`);
@@ -219,9 +263,11 @@ function resolveLink(href, fromFile) {
   if (href.startsWith('#')) {
     const anchor = decodeURIComponent(href.slice(1));
     if (docByFile.has(fromFile) || fromFile.endsWith('.apkg')) return { href, kind: 'anchor' };
-    const hit = anchorMap.get(`${fromFile}#${anchor}`) || (fromFile !== README && anchorMap.get(`${README}#${anchor}`));
+    const hit = anchorMap.get(`${fromFile}#${anchor}`) || (fromFile !== README && !isLld(fromFile) && anchorMap.get(`${README}#${anchor}`));
     return hit ? { href: hit.href, kind: 'internal' } : { href, kind: 'broken', original, reason: `anchor ${href} not found in ${fromFile}` };
   }
+  const lgh = /^https?:\/\/github\.com\/ashishps1\/awesome-low-level-design(?:\/(?:tree|blob)\/[^/]+\/([^#?]*))?\/?(?:#(.*))?$/i.exec(href);
+  if (lgh) return resolveRepoPath(lgh[1] ? `${LLD_ROOT}/${decodeURIComponent(lgh[1])}` : LLD_ROOT, lgh[2] ? decodeURIComponent(lgh[2]) : null, original);
   const gh = /^https?:\/\/github\.com\/donnemartin\/system-design-primer(?:\/(?:tree|blob)\/master\/([^#?]*))?\/?(?:#(.*))?$/i.exec(href);
   if (gh) {
     const rel = gh[1] ? decodeURIComponent(gh[1]) : README;
@@ -234,7 +280,18 @@ function resolveLink(href, fromFile) {
 }
 
 const assets = new AssetRegistry();
-const resolveImage = (src, fromFile, usage) => assets.resolveImage(src, fromFile, usage);
+// Images an upstream source references but does not contain (documented in sources/README.md).
+const KNOWN_MISSING_UPSTREAM = new Set([`${LLD_ROOT}/class-diagrams/trafficsignalsystem-class-diagram.png`]);
+const resolveImage = (src, fromFile, usage) => {
+  const info = assets.resolveImage(src, fromFile, usage);
+  if (info.resolution === 'missing' && KNOWN_MISSING_UPSTREAM.has(info.repoPath)) {
+    assets.assets.get(info.repoPath).resolution = 'missing-upstream';
+    info.resolution = 'missing-upstream';
+    info.missingUpstream = true;
+  }
+  if (isLld(info.repoPath)) info.originalUrl = lldUrl(info.repoPath);
+  return info;
+};
 
 // -----------------------------------------------------------------------------
 // 6. Rendering helpers
@@ -313,7 +370,10 @@ function extractGlossary(section, ownerId) {
 
 for (const it of items.filter((i) => i.type === 'lesson')) {
   const suppFile = it.supplementary ? `supplementary/${it.refs[0].slice(5)}.md` : null;
-  const secs = sectionsOwnedBy(it.id, suppFile || README);
+  const lldFile = it.origin === LLD_ORIGIN ? refFile(it.refs[0]) : null;
+  const secs = lldFile
+    ? [...new Set(it.refs.map(refFile))].flatMap((f) => sectionsOwnedBy(it.id, f)).filter((s) => s.heading || s.nodes.length)
+    : sectionsOwnedBy(it.id, suppFile || README);
   if (!secs.length) {
     errors.push(`Lesson ${it.id} has no content`);
     continue;
@@ -326,12 +386,13 @@ for (const it of items.filter((i) => i.type === 'lesson')) {
   const offset = hideFirst && first.depth === baseDepth ? baseDepth + 1 : baseDepth;
   const ctx = makeCtx(it.id, (s) => (s === first && hideFirst ? null : Math.min(6, Math.max(2, 2 + s.depth - offset))));
   const body = secs.map((s) => renderSection(s, ctx));
-  finishCtx(ctx, it.supplementary ? { supplementary: true } : {});
+  finishCtx(ctx, it.supplementary ? { supplementary: true } : lldFile ? { origin: LLD_ORIGIN } : {});
   const m = measure(body);
   const est = estimateMinutes(m, it.estimateOverride);
-  if (!it.supplementary) secs.forEach((s) => extractGlossary(s, it.id));
+  // The glossary and the Revision comparison tables are built from the primer only.
+  if (!it.supplementary && !lldFile) secs.forEach((s) => extractGlossary(s, it.id));
   // tables for revision
-  body.forEach((sec, i) => {
+  if (!lldFile) body.forEach((sec, i) => {
     const walk = (n) => {
       if (n.type !== 'element') return;
       if (n.tagName === 'table') comparisonTables.push({ ownerId: it.id, sectionTitle: secs[i].title, anchor: secs[i].anchor, table: n, supplementary: it.supplementary });
@@ -345,7 +406,10 @@ for (const it of items.filter((i) => i.type === 'lesson')) {
   it.sourceSections = secs.map((s) => ({ key: s.key, file: s.file, anchor: s.anchor, title: s.title, line: s.startLine }));
   it.source = it.supplementary
     ? { file: `web/${suppFile}`, heading: first.title, anchor: first.anchor, url: null, line: 1, supplementary: true }
-    : { file: README, heading: first.title, anchor: first.anchor, url: `${GITHUB_BASE}#${first.anchor}`, line: first.startLine };
+    : lldFile
+      ? { file: lldFile.slice(LLD_ROOT.length + 1), heading: first.title, anchor: first.anchor, url: lldUrl(lldFile), line: first.startLine, origin: LLD_ORIGIN }
+      : { file: README, heading: first.title, anchor: first.anchor, url: `${GITHUB_BASE}#${first.anchor}`, line: first.startLine };
+  if (lldFile) it.license = 'GPL-3.0';
   it.diagrams = ctx.images.map((i) => ({ src: i.src, sectionTitle: i.sectionTitle, resolution: i.resolution }));
   it.externalCount = ctx.externalLinks.length;
   it.codeCount = ctx.codeBlocks.length;
@@ -355,7 +419,7 @@ for (const it of items.filter((i) => i.type === 'lesson')) {
   secs.forEach((s, i) => {
     const text = plainText(body[i]);
     if (!text) return;
-    searchDocs.push({ id: `${it.id}#${s.anchor}`, kind: 'lesson', itemId: it.id, title: it.title, section: s === first ? '' : s.title, route: `${it.route}${s === first ? '' : `#${s.anchor}`}`, text: text.slice(0, 2500), ...(it.supplementary ? { supplementary: true } : {}) });
+    searchDocs.push({ id: `${it.id}#${s.anchor}`, kind: 'lesson', itemId: it.id, title: it.title, section: s === first ? '' : s.title, route: `${it.route}${s === first ? '' : `#${s.anchor}`}`, text: text.slice(0, 2500), ...(it.supplementary ? { supplementary: true } : {}), ...(lldFile ? { origin: LLD_ORIGIN } : {}) });
   });
 }
 
@@ -509,7 +573,89 @@ function buildSupplementaryOod(it) {
   searchDocs.push({ id: it.id, kind: 'ood', itemId: it.id, title: it.title, section: '', route: it.route, supplementary: true, text: [...intro, ...constraints, ...other].map(plainText).join(' ').slice(0, 4000) + ' ' + classes.map((c) => c.name).join(' ') });
 }
 
+// LLD problems and design patterns (awesome-low-level-design). A pattern page pairs a supplementary
+// note (web/supplementary/lld-patterns) with the upstream example code, shown unmodified.
+const lldShownFiles = new Set();
+const isDemoFile = (name) => /(^|_)(demo|main|app|client)\.py$|^demo_/i.test(name);
+function buildLldOod(it) {
+  const files = [...new Set(it.refs.map(refFile))];
+  const primary = files[0];
+  const secs = files.flatMap((f) => sectionsOwnedBy(it.id, f)).filter((s) => s.heading || s.nodes.length);
+  const titleSec = secs.find((s) => s.file === primary && s.depth === 1);
+  const reqKeys = new Set();
+  for (const s of secs) if (/^requirements\b/i.test(s.title || '') || (s.parentKey && reqKeys.has(s.parentKey))) reqKeys.add(s.key);
+  // Heading levels never skip (upstream problem files put h4 links under an h2).
+  const byKey = new Map(secs.map((s) => [s.key, s]));
+  const levels = new Map();
+  const level = (s) => {
+    if (s === titleSec) return null;
+    if (!levels.has(s.key)) {
+      const base = s.file === primary ? Math.max(2, s.depth) : s.depth + 1;
+      const parent = byKey.get(s.parentKey);
+      const parentLevel = parent && parent !== titleSec ? level(parent) : null;
+      levels.set(s.key, Math.min(6, parentLevel ? Math.min(base, parentLevel + 1) : Math.min(base, 2)));
+    }
+    return levels.get(s.key);
+  };
+  const suppCtx = makeCtx(it.id, level);
+  const srcCtx = makeCtx(it.id, level);
+  const render = (s) => renderSection(s, isSupplementary(s.file) ? suppCtx : srcCtx);
+  const intro = titleSec && titleSec.nodes.length ? [render(titleSec)] : [];
+  const constraintSecs = secs.filter((s) => reqKeys.has(s.key));
+  const constraints = constraintSecs.map(render);
+  const other = secs.filter((s) => s !== titleSec && !reqKeys.has(s.key)).map(render);
+  finishCtx(suppCtx, { supplementary: true });
+  finishCtx(srcCtx, { origin: LLD_ORIGIN });
+  const dir = it.lld.pyDir || it.lld.codeDir;
+  const codeFiles = dir
+    ? repoFiles
+        .filter((f) => f.startsWith(`${dir}/`) && f.endsWith('.py') && !f.endsWith('__init__.py'))
+        .map((f) => ({ f, name: f.slice(dir.length + 1) }))
+        .sort((a, b) => Number(isDemoFile(path.posix.basename(a.name))) - Number(isDemoFile(path.posix.basename(b.name))) || a.name.localeCompare(b.name))
+    : [];
+  const out = codeFiles.map(({ f, name }) => {
+    const text = readRepo(f);
+    publishDownload(f);
+    lldShownFiles.add(f);
+    // Upstream files are shown exactly as vendored; an empty file is still listed so the page matches the repository.
+    return {
+      name, path: f.slice(LLD_ROOT.length + 1), lines: text ? text.split('\n').length : 0,
+      code: highlightFile(text.trim() ? text.replace(/\n$/, '') : '# (this file is empty in the upstream repository)', 'python'),
+      download: downloads.get(f), matchesNotebook: null, notebookCode: null, classes: scanPythonClasses(text), empty: !text.trim(),
+    };
+  });
+  const m = measure([...intro, ...constraints, ...other]);
+  const est = estimateMinutes({ ...m, codeLines: m.codeLines + out.reduce((a, f) => a + f.lines, 0) });
+  it.readingMinutes = est.minutes;
+  it.statementMinutes = estimateMinutes(measure(constraints.length ? constraints : intro)).minutes;
+  it.solutionReviewMinutes = Math.max(1, Math.ceil((est.minutes - it.statementMinutes) * estimation.problemReviewMultiplier));
+  it.studyMinutes = it.statementMinutes + it.solvingMinutes + it.solutionReviewMinutes;
+  it.constraintsList = constraintSecs.flatMap((s) => listItemsText(s));
+  it.summary = (intro.length ? plainText(intro[0]) : constraints.length ? plainText(constraints[0]).replace(/^requirements\s*/i, '') : '').slice(0, 280);
+  it.source = isSupplementary(primary)
+    ? { file: `web/${primary}`, heading: titleSec?.title, url: null, line: 1, supplementary: true }
+    : { file: primary.slice(LLD_ROOT.length + 1), heading: titleSec?.title, url: lldUrl(primary), line: 1, origin: LLD_ORIGIN };
+  it.codeSource = dir ? { dir: dir.slice(LLD_ROOT.length + 1), url: lldUrl(dir) } : null;
+  it.license = 'GPL-3.0';
+  it.sourceSections = secs.map((s) => ({ key: s.key, file: s.file, anchor: s.anchor, title: s.title, line: s.startLine }));
+  const classes = out.flatMap((f) => f.classes);
+  it.classCount = classes.length;
+  it.stubMethods = [...new Set(classes.flatMap((c) => c.methods.filter((mm) => mm.stub).map((mm) => `${c.name}.${mm.name}`)))];
+  it.implementation = !out.length ? 'none' : it.stubMethods.length ? 'partial' : 'complete';
+  it.emptyFiles = out.filter((f) => f.empty).map((f) => f.name);
+  it.codeCount = out.length;
+  it.solutionAvailable = out.length > 0;
+  it.notebook = null;
+  it.diagrams = [...suppCtx.images, ...srcCtx.images].map((i) => ({ src: i.src, sectionTitle: i.sectionTitle, resolution: i.resolution }));
+  itemPayloads.set(it.id, { id: it.id, attribution: [], intro, constraints, other, files: out, toc: tocOf(other) });
+  searchDocs.push({ id: it.id, kind: 'ood', itemId: it.id, title: it.title, section: '', route: it.route, origin: LLD_ORIGIN, ...(it.supplementary ? { supplementary: true } : {}), text: [...intro, ...constraints, ...other].map(plainText).join(' ').slice(0, 4000) + ' ' + classes.map((c) => c.name).join(' ') });
+}
+
 for (const it of items.filter((i) => i.type === 'ood')) {
+  if (it.lld) {
+    buildLldOod(it);
+    continue;
+  }
   if (it.supplementary) {
     buildSupplementaryOod(it);
     continue;
@@ -597,7 +743,7 @@ for (const d of documents) {
   finishCtx(ctx, { document: d.id });
   const toc = tocOf(body);
   writeJson(path.join(GENERATED_DIR, 'docs', `${d.id}.json`), { ...d, body, toc });
-  docMeta.push({ ...d, sections: src.sections.length, words: words(src.text), url: `${GITHUB_BLOB}/${d.file}` });
+  docMeta.push({ ...d, sections: src.sections.length, words: words(src.text), hasTitle: src.sections.some((s) => s.depth === 1), url: isLld(d.file) ? lldUrl(d.file) : `${GITHUB_BLOB}/${d.file}`, ...(isLld(d.file) ? { license: 'GPL-3.0' } : {}) });
 }
 
 // -----------------------------------------------------------------------------
@@ -666,7 +812,13 @@ for (const deck of decks) for (const c of deck.cards) searchDocs.push({ id: `car
 // 12. Downloadable originals: diagram sources, study guide, template
 // -----------------------------------------------------------------------------
 for (const f of repoFiles.filter((x) => /\.(graffle)$/i.test(x) || x === 'resources/study_guide.png')) publishDownload(f);
-assets.registerUnreferenced(repoFiles);
+// LLD files no page presents (code without a problem statement, unused class diagrams, the license)
+// stay downloadable. LLD diagrams are kept out of the primer's Revision diagram library.
+for (const f of repoFiles.filter((x) => isLld(x))) {
+  const shown = lldShownFiles.has(f) || (/\.png$/i.test(f) && assets.assets.get(f)?.usages.length);
+  if (!shown && (/\.(py|png)$/i.test(f) || f === `${LLD_ROOT}/LICENSE`) && !f.endsWith('__init__.py')) publishDownload(f);
+}
+assets.registerUnreferenced(repoFiles.filter((x) => !isLld(x)));
 
 // -----------------------------------------------------------------------------
 // 13. External resource library
@@ -710,7 +862,7 @@ for (const l of allExternal) {
   // Prefer a descriptive title over generic ones such as "Wikipedia" or a hostname.
   if (l.text && l.text.length > r.title.length && !/^(wikipedia|slideshare\.net|highscalability\.com|youtube\.com)$/i.test(l.text)) r.title = l.text;
   const role = l.inFigureCaption ? 'diagram-credit' : l.sectionKind === 'sources' ? 'further-reading' : /^(step-1-review|step-2-review)/.test(l.sectionKey.split('/').pop()) ? 'essential' : 'inline-reference';
-  r.occurrences.push({ ownerId: l.ownerId, ownerTitle: owner?.title || l.ownerId, route: owner?.route || null, sectionTitle: l.sectionTitle, sectionKey: l.sectionKey, role, ...(l.supplementary ? { supplementary: true } : {}) });
+  r.occurrences.push({ ownerId: l.ownerId, ownerTitle: owner?.title || l.ownerId, route: owner?.route || null, sectionTitle: l.sectionTitle, sectionKey: l.sectionKey, role, ...(l.supplementary ? { supplementary: true } : {}), ...(l.origin ? { origin: l.origin } : {}) });
 }
 const resources = [...resourceMap.values()].map((r) => {
   const roles = new Set(r.occurrences.map((o) => o.role));
@@ -720,6 +872,8 @@ const resources = [...resourceMap.values()].map((r) => {
   const lc = linkCheck?.results?.[r.url];
   if (lc) Object.assign(r, { status: lc.status, httpStatus: lc.httpStatus, finalUrl: lc.finalUrl, archived: lc.archived, checkedAt: lc.verifiedAt || linkCheck.checkedAt, verifiedVia: lc.verifiedVia, linkNote: lc.note });
   r.supplementaryOnly = r.occurrences.every((o) => o.supplementary);
+  // Cited only by awesome-low-level-design pages (not by the primer or by supplementary lessons).
+  r.lldOnly = r.occurrences.every((o) => o.origin === LLD_ORIGIN);
   r.citedBySupplementary = r.occurrences.some((o) => o.supplementary);
   return r;
 });
@@ -768,30 +922,39 @@ const additionalQuestions = (() => {
   const t = s.nodes.find((n) => n.type === 'table');
   return t.children.slice(1).map((r) => ({ title: mdToString(r.children[0]).trim(), refs: r.children[1] ? r.children[1].children.filter((c) => c.type === 'link').map((c) => ({ url: c.url, text: mdToString(c) })) : [] })).filter((q) => !/^add a system design question/i.test(q.title));
 })();
-const diagramAssets = assets.list().filter((a) => a.usages.length || a.resolution === 'unreferenced-local');
+const diagramAssets = assets.list().filter((a) => !isLld(a.local) && (a.usages.length || a.resolution === 'unreferenced-local'));
+const primerOod = oodItems.filter((i) => !i.lld);
+const lldItems = items.filter((i) => i.origin === LLD_ORIGIN);
 const stats = {
   modules: modules.length,
   chapters: modules.reduce((a, m) => a + m.chapters.length, 0),
   lessons: lessonItems.length,
-  primerLessons: lessonItems.filter((i) => !i.supplementary).length,
+  primerLessons: lessonItems.filter((i) => !i.supplementary && !i.origin).length,
   supplementaryLessons: lessonItems.filter((i) => i.supplementary).length,
   learningItems: items.length,
   systemDesignProblems: problemItems.length,
   systemDesignSolutions: problemItems.filter((p) => p.solutionAvailable).length,
   additionalQuestions: additionalQuestions.length,
-  oodProblems: oodItems.length,
-  oodSolutions: oodItems.filter((p) => p.solutionAvailable).length,
+  oodProblems: primerOod.length,
+  oodSolutions: primerOod.filter((p) => p.solutionAvailable).length,
+  lldProblems: lldItems.filter((i) => i.lld?.kind === 'problem').length,
+  lldPatterns: lldItems.filter((i) => i.lld?.kind === 'pattern').length,
+  lldOopLessons: lldItems.filter((i) => i.lld?.kind === 'oop').length,
+  lldItems: lldItems.length,
+  lldCodeFiles: lldItems.reduce((a, i) => a + (itemPayloads.get(i.id).files?.length || 0), 0),
+  lldClassDiagrams: assets.list().filter((a) => isLld(a.local) && a.usages.length).length,
   diagrams: diagramAssets.filter((a) => a.publicUrl || a.remoteUrl).length,
   localDiagrams: diagramAssets.filter((a) => a.publicUrl).length,
-  externalResources: resources.filter((r) => !r.supplementaryOnly).length,
+  externalResources: resources.filter((r) => !r.supplementaryOnly && !r.lldOnly).length,
+  lldResources: resources.filter((r) => r.lldOnly).length,
   supplementaryResources: resources.filter((r) => r.supplementaryOnly).length,
   flashcards: decks.filter((d) => !d.supplementary).reduce((a, d) => a + d.cards.length, 0),
   supplementaryFlashcards: decks.filter((d) => d.supplementary).reduce((a, d) => a + d.cards.length, 0),
   supplementaryProblems: problemItems.filter((i) => i.supplementary).length,
-  supplementaryOod: oodItems.filter((i) => i.supplementary).length,
+  supplementaryOod: primerOod.filter((i) => i.supplementary).length,
   supplementaryGlossaryTerms: suppGlossary.length,
   estimationExercises: estimationBank.length,
-  codeExamples: allCode.filter((c) => !c.ownerId.startsWith('doc:') && !itemById.get(c.ownerId)?.supplementary).length + problemItems.reduce((a, p) => a + itemPayloads.get(p.id).codeFiles.length, 0) + oodItems.reduce((a, p) => a + itemPayloads.get(p.id).files.length, 0),
+  codeExamples: allCode.filter((c) => !c.ownerId.startsWith('doc:') && !itemById.get(c.ownerId)?.supplementary && !itemById.get(c.ownerId)?.origin).length + problemItems.reduce((a, p) => a + itemPayloads.get(p.id).codeFiles.length, 0) + primerOod.reduce((a, p) => a + itemPayloads.get(p.id).files.length, 0),
   glossaryTerms: glossary.length,
   resourceTypes: resources.reduce((a, r) => ((a[r.type] = (a[r.type] || 0) + 1), a), {}),
   comparisonTables: comparisonTables.length,
@@ -806,6 +969,11 @@ const stats = {
 // sourceSections (about half the catalog) is used only by the coverage reports, which keep their own copy.
 const publicItem = (i) => {
   const { refs, sourceSections, ...rest } = i;
+  // LLD build paths are only needed here; the page needs the kind, level, category and known issues.
+  if (rest.lld) {
+    const { md, pyDir, pyLink, codeDir, ...lld } = rest.lld;
+    rest.lld = lld;
+  }
   return rest;
 };
 const moduleOut = modules.map((m) => ({
@@ -831,6 +999,10 @@ for (const i of items) for (const a of i.aliases || []) aliases[a] = i.id;
 // every code chunk on every deploy (breaking navigation in tabs opened before the deploy).
 writeJson(path.join(GENERATED_DIR, 'catalog.json'), {
   source: { repository: GITHUB_BASE, license: 'CC BY 4.0', author: 'Donne Martin' },
+  sources: [
+    { id: 'primer', title: 'System Design Primer', repository: GITHUB_BASE, license: 'CC BY 4.0', author: 'Donne Martin' },
+    { id: LLD_ORIGIN, title: 'awesome-low-level-design', repository: LLD_REPO, commit: LLD_COMMIT, license: 'GPL-3.0', author: 'Ashish Pratap Singh and contributors', licenseUrl: downloads.get(`${LLD_ROOT}/LICENSE`) || null },
+  ],
   stats,
   modules: moduleOut,
   items: items.map(publicItem),
@@ -840,7 +1012,8 @@ writeJson(path.join(GENERATED_DIR, 'catalog.json'), {
   additionalQuestions,
   documents: docMeta,
   decks: decks.map((d) => ({ id: d.id, title: d.title, file: d.file, download: d.download, count: d.cards.length, supplementary: Boolean(d.supplementary) })),
-  downloads: [...downloads.entries()].map(([p, url]) => ({ path: p, url, bytes: fs.statSync(repoPath(p)).size })),
+  // The About page lists the primer's downloads; LLD files are downloadable from their own pages.
+  downloads: [...downloads.entries()].filter(([p]) => !isLld(p)).map(([p, url]) => ({ path: p, url, bytes: fs.statSync(repoPath(p)).size })),
   license: readRepo('LICENSE.txt'),
 });
 // Mark external links found dead by the last link check, and attach an archived copy when one exists.
@@ -882,7 +1055,26 @@ writeJson(path.join(GENERATED_DIR, 'toolkit-data.json'), { latency, powersOfTwo,
 // -----------------------------------------------------------------------------
 // 17. Planning artifacts (inventories, content map, dependencies, curriculum)
 // -----------------------------------------------------------------------------
+function classifyLld(f) {
+  if (f === 'sources/README.md') return { type: 'markdown', role: 'vendoring-note', unique: true, status: 'non-educational-metadata', note: 'Provenance of the vendored sources (upstream, commit, license, subset)' };
+  if (f === `${LLD_ROOT}/LICENSE`) return { type: 'text', role: 'license', unique: true, status: 'preserved-as-downloadable', download: downloads.get(f), note: 'GPL-3.0 license of awesome-low-level-design; linked from the About page' };
+  if (docByFile.has(f)) return { type: 'markdown', role: 'repository-document', unique: true, status: 'fully-integrated', destination: `/docs/${docByFile.get(f).id}`, note: 'awesome-low-level-design README (resource list)' };
+  if (f.endsWith('__init__.py')) return { type: 'python', role: 'package-marker', unique: false, status: 'non-educational-metadata', note: 'Python package marker (upstream)' };
+  const target = lldTargetOf(f);
+  if (/\.md$/.test(f)) return target ? { type: 'markdown', role: target.lld?.kind === 'problem' ? 'lld-problem' : 'lld-lesson', unique: true, status: 'fully-integrated', destination: target.route } : { type: 'markdown', role: 'lld-markdown', unique: true, status: 'UNMAPPED' };
+  if (/\.py$/.test(f)) {
+    if (lldShownFiles.has(f)) return { type: 'python', role: 'lld-solution-code', unique: true, status: 'fully-integrated', destination: target?.route, download: downloads.get(f) };
+    return { type: 'python', role: 'lld-solution-code', unique: true, status: 'preserved-as-downloadable', download: downloads.get(f), note: 'Not presented on a page (no problem statement or pattern folder upstream); downloadable' };
+  }
+  if (/\.png$/i.test(f)) {
+    const a = assets.assets.get(f);
+    if (a?.usages.length) return { type: 'image', role: 'lld-class-diagram', unique: true, status: 'fully-integrated', destination: a.publicUrl, note: `Class diagram, referenced ${a.usages.length} time(s)` };
+    return { type: 'image', role: 'lld-class-diagram', unique: true, status: 'preserved-as-downloadable', download: downloads.get(f), note: 'Class diagram no problem page references upstream; downloadable' };
+  }
+  return { type: path.extname(f).slice(1) || 'file', role: 'lld-file', unique: true, status: 'UNMAPPED' };
+}
 function classifyFile(f) {
+  if (isLld(f) || f === 'sources/README.md') return classifyLld(f);
   if (f === README) return { type: 'markdown', role: 'primary-educational-source', unique: true, status: 'fully-integrated', destination: 'Lessons across all modules (section-level mapping in CONTENT_MAP.json)', note: 'The primer’s original README.md, moved to PRIMER.md' };
   if (f === 'README.md') return { type: 'markdown', role: 'project-readme', unique: true, status: 'non-educational-metadata', note: 'README describing The Design Desk website (not primer content)' };
   if (/^README-(ja|zh-Hans|zh-TW)\.md$/.test(f) || /README-zh-Hans\.md$/.test(f)) {
@@ -914,7 +1106,7 @@ function classifyFile(f) {
   }
   if (docByFile.has(f)) return { type: 'markdown', role: 'repository-document', unique: true, status: 'fully-integrated', destination: `/docs/${docByFile.get(f).id}` };
   if (f === 'LICENSE.txt') return { type: 'text', role: 'license', unique: true, status: 'fully-integrated', destination: '/about', note: 'License text rendered on the About page' };
-  return { type: path.extname(f).slice(1) || 'file', role: 'repository-tooling', unique: true, status: 'non-educational-metadata', note: { '.gitattributes': 'Git attributes', '.gitignore': 'Git ignore rules', 'generate-epub.sh': 'EPUB build script (pandoc)', 'epub-metadata.yaml': 'EPUB metadata', '.github/PULL_REQUEST_TEMPLATE.md': 'GitHub pull request template' }[f] || 'Repository tooling' };
+  return { type: path.extname(f).slice(1) || 'file', role: 'repository-tooling', unique: true, status: 'non-educational-metadata', note: { '.gitattributes': 'Git attributes', '.gitignore': 'Git ignore rules', 'generate-epub.sh': 'EPUB build script (pandoc)', 'epub-metadata.yaml': 'EPUB metadata', '.github/PULL_REQUEST_TEMPLATE.md': 'GitHub pull request template', 'LICENSING.md': 'Licensing overview of the website and its sources' }[f] || 'Repository tooling' };
 }
 const inventory = {
   generatedAt: new Date().toISOString(),
@@ -973,7 +1165,7 @@ writeJson(path.join(PLANNING_DIR, 'asset-inventory.json'), {
 writeJson(path.join(PLANNING_DIR, 'external-resources.json'), {
   generatedAt: new Date().toISOString(),
   note: 'Link status is "not-checked": no automated link checking has been performed.',
-  totalLinkOccurrences: allExternal.filter((l) => !l.document && !l.supplementary).length,
+  totalLinkOccurrences: allExternal.filter((l) => !l.document && !l.supplementary && !l.origin).length,
   supplementaryLinkOccurrences: allExternal.filter((l) => l.supplementary).length,
   uniqueResources: resources.length,
   byType: resources.reduce((a, r) => ((a[r.type] = (a[r.type] || 0) + 1), a), {}),
@@ -1050,11 +1242,12 @@ writeJson(path.join(GENERATED_DIR, 'coverage.json'), {
   sections: contentMap.sections,
   files: inventory.files.map((f) => ({ path: f.path, type: f.type, role: f.role, status: f.status, destination: f.destination || f.download || null, note: f.note || null, sectionCount: f.sections?.length || 0 })),
   assets: assets.list().map((a) => ({ key: a.key, resolution: a.resolution, publicUrl: a.publicUrl || null, remoteUrl: a.remoteUrl, uses: a.usages.length })),
-  code: { blocks: allCode.filter((c) => !c.ownerId.startsWith('doc:')).length, problemFiles: problemItems.reduce((a, p) => a + itemPayloads.get(p.id).codeFiles.length, 0), oodFiles: oodItems.reduce((a, p) => a + itemPayloads.get(p.id).files.length, 0) },
-  externalLinkOccurrences: allExternal.filter((l) => !l.document && !l.supplementary).length,
-  resources: resources.filter((r) => !r.supplementaryOnly).length,
+  code: { blocks: allCode.filter((c) => !c.ownerId.startsWith('doc:') && !itemById.get(c.ownerId)?.origin).length, problemFiles: problemItems.reduce((a, p) => a + itemPayloads.get(p.id).codeFiles.length, 0), oodFiles: primerOod.reduce((a, p) => a + itemPayloads.get(p.id).files.length, 0), lldFiles: stats.lldCodeFiles },
+  externalLinkOccurrences: allExternal.filter((l) => !l.document && !l.supplementary && !l.origin).length,
+  resources: resources.filter((r) => !r.supplementaryOnly && !r.lldOnly).length,
+  lld: { items: stats.lldItems, problems: stats.lldProblems, patterns: stats.lldPatterns, oopLessons: stats.lldOopLessons, codeFiles: stats.lldCodeFiles, classDiagrams: stats.lldClassDiagrams, sections: [...sources.values()].filter((x) => isLld(x.file) && !docByFile.has(x.file)).reduce((a, x) => a + x.sections.length, 0), linkOccurrences: allExternal.filter((l) => l.origin === LLD_ORIGIN).length, commit: LLD_COMMIT },
   supplementary: {
-    lessons: items.filter((i) => i.supplementary).map((i) => ({ id: i.id, type: i.type, title: i.title, file: i.source.file, route: i.route, sections: i.sourceSections.length, readingMinutes: i.readingMinutes })),
+    lessons: items.filter((i) => i.supplementary && !i.origin).map((i) => ({ id: i.id, type: i.type, title: i.title, file: i.source.file, route: i.route, sections: i.sourceSections.length, readingMinutes: i.readingMinutes })),
     flashcards: decks.filter((d) => d.supplementary).reduce((a, d) => a + d.cards.length, 0),
     glossaryTerms: suppGlossary.length,
     estimationExercises: estimationBank.length,
@@ -1079,7 +1272,7 @@ if (pruned) log(`pruned ${pruned} stale generated file(s)`);
 
 log(`items: ${items.length} (lessons ${lessonItems.length}, problems ${problemItems.length}, ood ${oodItems.length})`);
 log(`sections mapped: ${ownerOf.size}, unmapped: ${unmapped.length}; images: ${assets.list().length}; resources: ${resources.length}; cards: ${stats.flashcards}; search docs: ${searchDocs.length}`);
-warnings.push(...discoveryWarnings);
+warnings.push(...discoveryWarnings, ...lldWarnings);
 if (warnings.length) warnings.forEach((w) => log('warning:', w));
 if (errors.length) {
   errors.forEach((e) => console.error('[content] ERROR', e));

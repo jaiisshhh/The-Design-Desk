@@ -27,7 +27,7 @@ for (const it of catalog.items) {
   const f = path.join(GENERATED_DIR, 'items', `${it.id}.json`);
   if (!check(fs.existsSync(f), `missing payload for ${it.id}`)) continue;
   const p = JSON.parse(fs.readFileSync(f, 'utf8'));
-  const hasBody = (p.body && p.body.length) || (p.steps && p.steps.length) || (p.files && p.files.length);
+  const hasBody = (p.body && p.body.length) || (p.steps && p.steps.length) || (p.files && p.files.length) || (p.other && p.other.length);
   check(hasBody, `empty content for ${it.id}`);
   check(it.readingMinutes >= 1, `no reading time for ${it.id}`);
 }
@@ -50,8 +50,12 @@ for (const f of cov.files) check(fs.existsSync(path.join(REPO_ROOT, f.path)), `i
 // Metrics
 // ---------------------------------------------------------------------------
 const s = cov.stats;
-const sections = cov.sections;
+// Primer metrics exclude vendored third-party sources (sources/), which are reported separately.
+const allSections = cov.sections;
+const sections = allSections.filter((x) => !x.key.startsWith('sources/'));
 const mapped = sections.filter((x) => x.owner).length;
+const lldSections = allSections.filter((x) => x.key.startsWith('sources/'));
+const lldMapped = lldSections.filter((x) => x.owner).length;
 const educationalFiles = cov.files.filter((f) => !['non-educational-metadata'].includes(f.status));
 const byStatus = cov.files.reduce((a, f) => ((a[f.status] = (a[f.status] || 0) + 1), a), {});
 const localEducational = cov.files.filter((f) => ['fully-integrated', 'preserved-as-downloadable', 'translation-of-integrated-resource'].includes(f.status) || f.status === 'UNMAPPED');
@@ -84,6 +88,22 @@ md += `| Unique external resources (library) | ${cov.resources} | ${cov.resource
 md += `| Flashcards (3 Anki decks) | ${s.flashcards} | ${deckRows.map((d) => `${d.id}: ${d.cards}`).join(', ')} |\n`;
 md += `| Downloadable originals | ${cov.downloads.length} | ${cov.downloads.length} copied to /downloads |\n\n`;
 
+if (cov.lld) {
+  md += `## Low-Level Design source (awesome-low-level-design, GPL-3.0)
+
+Vendored unmodified in \`sources/awesome-low-level-design\` at commit \`${cov.lld.commit}\` (see \`sources/README.md\`). Not part of the System Design Primer and **excluded from the primer metrics above**.
+
+| Resource | Value |
+|---|---|
+| Source sections mapped to a website destination | ${pct(lldMapped, lldSections.length)}% (${lldMapped}/${lldSections.length}) |
+| Learning items | ${cov.lld.items} (${cov.lld.problems} problems, ${cov.lld.patterns} design patterns, ${cov.lld.oopLessons} OOP lessons, plus the patterns index) |
+| Python files shown on pages | ${cov.lld.codeFiles} |
+| Images shown (class diagrams and the README’s two images) | ${cov.lld.classDiagrams} |
+| External link occurrences | ${cov.lld.linkOccurrences} |
+| Images referenced but missing upstream | ${imageRows.filter((a) => a.resolution === 'missing-upstream').map((a) => a.key).join(', ') || 'none'} |
+
+`;
+}
 if (cov.supplementary) {
   md += `## Supplementary lessons (not part of the repository)\n\nThese ${cov.supplementary.lessons.length} lessons were written for this platform to cover topics the primer does not (or lists as "under development"). They live in \`web/supplementary/\`, are labelled "Supplementary" in the UI, and are **excluded from every coverage metric above**. They contain ${cov.supplementary.sections} sections and ${cov.supplementary.linkOccurrences} external citations (${cov.supplementary.resourcesOnlyCitedBySupplementary} resources cited only by supplementary lessons).\n\n| Lesson | Source file | Route | Read |\n|---|---|---|---|\n`;
   for (const l of cov.supplementary.lessons) md += `| ${l.title} | \`${l.file}\` | ${l.route} | ${l.readingMinutes} min |\n`;
@@ -111,7 +131,7 @@ md += `## Warnings\n\n${cov.warnings.map((w) => `- ${w}`).join('\n') || 'None.'}
 md += `## Problems\n\n${problems.map((p) => `- ${p}`).join('\n') || 'None.'}\n`;
 writeText(path.join(PLANNING_DIR, 'coverage-report.md'), md);
 
-console.log(`[validate] sections ${mapped}/${sections.length}, files ${cov.files.length}, images local ${imagesAccessible}/${imageRows.length}, problems ${problems.length}`);
+console.log(`[validate] primer sections ${mapped}/${sections.length}, LLD sections ${lldMapped}/${lldSections.length}, files ${cov.files.length}, images local ${imagesAccessible}/${imageRows.length}, problems ${problems.length}`);
 if (problems.length) {
   problems.slice(0, 40).forEach((p) => console.error('[validate]', p));
   process.exitCode = 1;

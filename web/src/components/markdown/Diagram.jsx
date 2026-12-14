@@ -13,7 +13,19 @@ export function Diagram({ img, caption, inline = false }) {
   const src = img.src;
   const alt = img.alt || 'Diagram';
   const repoPath = img.dataRepoPath;
-  const original = img.dataRemote || (repoPath ? `${GITHUB_URL}/blob/master/${repoPath}` : src);
+  const original = img.dataOriginalUrl || img.dataRemote || (repoPath ? `${GITHUB_URL}/blob/master/${repoPath}` : src);
+
+  if (img.dataMissing === 'upstream') {
+    return (
+      <figure className="diagram">
+        <div className="diagram-fallback" role="note">
+          <ImageOff width={20} height={20} style={{ margin: '0 auto' }} aria-hidden="true" />
+          <span>The source repository references this diagram, but the file does not exist there, so there is nothing to show.</span>
+        </div>
+        {caption && <figcaption>{caption}</figcaption>}
+      </figure>
+    );
+  }
 
   if (failed) {
     return (

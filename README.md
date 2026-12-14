@@ -110,5 +110,7 @@ For sync locally (site + API at http://127.0.0.1:8788): `npm run build:app && np
 ## Credits & license
 
 - **Content**: [The System Design Primer](https://github.com/donnemartin/system-design-primer) © 2017 Donne Martin and contributors, licensed under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/) (see [`LICENSE.txt`](LICENSE.txt)). It has been reorganized into lessons and rendered as a website, and supplementary material is labelled.
-- **Not affiliated**: The Design Desk is an independent learning project. It is not affiliated with or endorsed by the primer's author or contributors.
+- **Low-level design**: problems, class diagrams, Python solutions, OOP notes and design-pattern examples from [awesome-low-level-design](https://github.com/ashishps1/awesome-low-level-design) by Ashish Pratap Singh and contributors, licensed under GPL-3.0. A copy of the parts used is kept unmodified in [`sources/`](sources/README.md).
+- **This site's license**: because it includes GPL-3.0 code, The Design Desk is released under GPL-3.0 ([`web/LICENSE`](web/LICENSE)). [`LICENSING.md`](LICENSING.md) explains which license covers which part.
+- **Not affiliated**: The Design Desk is an independent learning project. It is not affiliated with or endorsed by the authors or contributors of either repository.
 - **Translations**: the primer's translations ([日本語](README-ja.md), [简体中文](README-zh-Hans.md), [繁體中文](README-zh-TW.md)) are available on the site under *About → Translations*.

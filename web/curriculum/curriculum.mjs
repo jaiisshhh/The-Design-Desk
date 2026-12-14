@@ -22,6 +22,7 @@
 // =============================================================================
 
 import { applySupplementary, applyDiscovered } from './supplementary.mjs';
+import { applyLld, lldReadme } from './lld.mjs';
 
 export const modules = [
   {
@@ -1421,6 +1422,7 @@ export const pages = [
 
 // Repository documents rendered on /docs/:id (repository metadata & translations).
 export const documents = [
+  { id: 'awesome-low-level-design', file: lldReadme, title: 'awesome-low-level-design — README (resource list)', kind: 'source-readme', origin: 'awesome-lld' },
   { id: 'contributing-guidelines', file: 'CONTRIBUTING.md', title: 'Contributing Guidelines', kind: 'repository-document' },
   { id: 'translations', file: 'TRANSLATIONS.md', title: 'Translations', kind: 'repository-document' },
   { id: 'readme-ja', file: 'README-ja.md', title: '日本語 (Japanese) — full primer', kind: 'translation', lang: 'ja', translationOf: 'README.md' },
@@ -1512,6 +1514,8 @@ export const paths = [
 applySupplementary(modules, paths);
 // Sidecar-discovered supplementary problems, OOD problems, extra lessons and paper notes.
 applyDiscovered(modules, paths);
+// Low-Level Design track from the vendored awesome-low-level-design (GPL-3.0) — see curriculum/lld.mjs.
+applyLld(modules, paths);
 
 // Reading-time heuristics (configurable). See planning/DECISIONS.md D-007.
 export const estimation = {

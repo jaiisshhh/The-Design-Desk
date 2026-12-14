@@ -30,6 +30,8 @@ export default function Doc() {
       <div className="learn-main">
         <article className="learn-content" lang={meta.lang || 'en'}>
           <Breadcrumbs trail={[{ label: 'About', to: '/about' }, { label: meta.title }]} />
+          {/* Documents that open without a top-level heading (e.g. with a logo) get the page title as their h1. */}
+          {meta.hasTitle === false && <h1 style={{ marginBottom: 14 }}>{meta.title}</h1>}
           <div className="callout" style={{ marginBottom: 18 }}>
             {meta.kind === 'translation' ? <Languages aria-hidden="true" /> : null}
             <span>
@@ -43,12 +45,17 @@ export default function Doc() {
                     </>
                   )}{' '}
                 </>
+              ) : meta.origin === 'awesome-lld' ? (
+                <>
+                  From awesome-low-level-design by Ashish Pratap Singh and contributors (GPL-3.0), shown unmodified; not affiliated with or endorsed by the author. Problems and patterns
+                  it lists that this site covers link to their pages here.{' '}
+                </>
               ) : (
                 <>Repository document. </>
               )}
               Source:{' '}
               <a href={meta.url} target="_blank" rel="noopener noreferrer">
-                <code>{meta.file}</code> <ExternalLink className="inline-icon" />
+                <code>{meta.origin === 'awesome-lld' ? meta.file.replace(/^sources\/awesome-low-level-design\//, '') : meta.file}</code> <ExternalLink className="inline-icon" />
               </a>
             </span>
           </div>

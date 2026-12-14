@@ -27,7 +27,7 @@ export const NAV = [
   { to: '/roadmap', label: 'Roadmap', icon: MapIcon },
   { to: '/learn', label: 'Learn', icon: BookOpen },
   { to: '/interview', label: 'Interview', icon: MessageSquare },
-  { to: '/ood', label: 'OOD', icon: Boxes, title: 'Object-Oriented Design' },
+  { to: '/ood', label: 'LLD', icon: Boxes, title: 'Low-level design (object-oriented design)' },
   { to: '/practice', label: 'Practice', icon: Swords, title: 'Daily review, mock interviews, estimation and drawing board' },
   { to: '/revision', label: 'Revision', icon: Repeat, secondary: true },
   { to: '/resources', label: 'Resources', icon: Library, secondary: true },
@@ -294,7 +294,11 @@ export function AppShell() {
             <a href="https://github.com/donnemartin/system-design-primer" target="_blank" rel="noopener noreferrer">
               The System Design Primer
             </a>{' '}
-            by Donne Martin and contributors · CC BY 4.0 · Reorganized for learning; not affiliated with or endorsed by the author.
+            by Donne Martin and contributors (CC BY 4.0) and{' '}
+            <a href="https://github.com/ashishps1/awesome-low-level-design" target="_blank" rel="noopener noreferrer">
+              awesome-low-level-design
+            </a>{' '}
+            by Ashish Pratap Singh and contributors (GPL-3.0) · Reorganized for learning; not affiliated with or endorsed by either author.
           </span>
           <span>
             <Link to="/about">About</Link> · <Link to="/settings">Settings</Link>

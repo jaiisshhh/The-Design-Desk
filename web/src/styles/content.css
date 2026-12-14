@@ -309,8 +309,9 @@
 }
 .code-head {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
+  gap: 4px 8px;
   padding: 5px 6px 5px 12px;
   border-bottom: 1px solid var(--code-border);
   font-size: 12px;
@@ -326,6 +327,8 @@
 .code-head .file {
   font-family: var(--font-mono);
   color: var(--text-2);
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 .code-head .spacer {
   flex: 1;

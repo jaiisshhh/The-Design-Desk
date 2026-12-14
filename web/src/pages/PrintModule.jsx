@@ -31,7 +31,9 @@ export default function PrintModule() {
         <p className="faint" style={{ fontSize: 12 }}>
           {m.supplementary
             ? 'Supplementary module written for The Design Desk.'
-            : 'Content from The System Design Primer by Donne Martin and contributors (CC BY 4.0), reorganized by The Design Desk.'}
+            : m.itemIds.some((id) => getItem(id)?.origin === 'awesome-lld')
+              ? 'Content from The System Design Primer by Donne Martin and contributors (CC BY 4.0) and awesome-low-level-design by Ashish Pratap Singh and contributors (GPL-3.0), reorganized by The Design Desk.'
+              : 'Content from The System Design Primer by Donne Martin and contributors (CC BY 4.0), reorganized by The Design Desk.'}
         </p>
       </header>
       {loading && <Loading label="Preparing the module…" />}
@@ -40,7 +42,11 @@ export default function PrintModule() {
         <section key={it.id} className={i ? 'print-break' : ''} style={{ marginTop: 28 }}>
           <h2 style={{ fontSize: 22, marginBottom: 4 }}>{it.title}</h2>
           <p className="faint" style={{ fontSize: 12, marginBottom: 12 }}>
-            {it.supplementary ? 'Supplementary lesson (The Design Desk)' : `Source: System Design Primer — ${it.source?.heading || it.title}`}
+            {it.origin === 'awesome-lld'
+              ? `Source: awesome-low-level-design (GPL-3.0) — ${it.source?.heading || it.title}${it.supplementary ? ' · note written for The Design Desk' : ''}`
+              : it.supplementary
+                ? 'Supplementary lesson (The Design Desk)'
+                : `Source: System Design Primer — ${it.source?.heading || it.title}`}
           </p>
           {p.body && <HastRenderer nodes={p.body} />}
           {p.steps && p.steps.map((s) => <HastRenderer key={s.id} nodes={s.body} />)}

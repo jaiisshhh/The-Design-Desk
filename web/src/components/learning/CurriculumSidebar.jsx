@@ -98,7 +98,7 @@ export function CurriculumSidebar({ currentId, onNavigate, showCollapse = true }
                                   {it.title}
                                   {it.supplementary && <Sparkles className="supp-mark" aria-label="Supplementary lesson" />}
                                 </span>
-                                <span className="side-item-min">{it.type === 'lesson' ? `${it.readingMinutes}m` : it.type === 'problem' ? 'SD' : 'OOD'}</span>
+                                <span className="side-item-min">{it.type === 'lesson' ? `${it.readingMinutes}m` : it.type === 'problem' ? 'SD' : it.origin ? 'LLD' : 'OOD'}</span>
                               </Link>
                             </li>
                           ))}

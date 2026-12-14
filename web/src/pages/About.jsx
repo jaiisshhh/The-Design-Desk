@@ -1,5 +1,5 @@
 import { Link } from 'react-router';
-import { ExternalLink, Download, Languages, ShieldCheck, Sparkles, BookOpen, Layers, FileCheck } from 'lucide-react';
+import { ExternalLink, Download, Languages, ShieldCheck, Sparkles, BookOpen, Layers, FileCheck, Boxes } from 'lucide-react';
 import { catalog, loadPages, getItem, GITHUB_URL } from '../content/catalog.js';
 import { useAsync } from '../hooks/useContent.js';
 import { HastRenderer } from '../components/markdown/HastRenderer.jsx';
@@ -11,6 +11,7 @@ export default function About() {
   useDocumentTitle('About & license');
   const { data: pages } = useAsync(() => loadPages(), []);
   const s = catalog.stats;
+  const lld = (catalog.sources || []).find((x) => x.id === 'awesome-lld');
   const showCoverage = import.meta.env.DEV || import.meta.env.VITE_ENABLE_COVERAGE_PAGE === 'true';
   return (
     <div className="page page-narrow">
@@ -19,15 +20,19 @@ export default function About() {
         <h1>About The Design Desk</h1>
         <p>
           A structured learning platform built on <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">The System Design Primer</a>, the open-source guide by{' '}
-          <strong>Donne Martin</strong> and its contributors.
+          <strong>Donne Martin</strong> and its contributors. Its low-level design section also draws on{' '}
+          <a href={lld?.repository} target="_blank" rel="noopener noreferrer">
+            awesome-low-level-design
+          </a>{' '}
+          by <strong>Ashish Pratap Singh</strong> and its contributors.
         </p>
       </header>
 
       <div className="callout callout-info">
         <ShieldCheck aria-hidden="true" />
         <span>
-          This is an independent learning project. It is <strong>not affiliated with, sponsored by or endorsed by</strong> Donne Martin, the primer's contributors, or any company
-          mentioned in the content.
+          This is an independent learning project. It is <strong>not affiliated with, sponsored by or endorsed by</strong> Donne Martin, Ashish Pratap Singh, the contributors to either
+          repository, or any company mentioned in the content.
         </span>
       </div>
 
@@ -37,6 +42,11 @@ export default function About() {
           All educational text, diagrams, interview questions, solutions, code and flashcards are taken from the System Design Primer repository (a local copy is the source of truth
           for this build). The content pipeline parses the original Markdown, notebooks and Anki decks and renders them here without rewriting them. Every lesson shows a source note
           linking to the original file and heading on GitHub.
+        </p>
+        <p>
+          The low-level design problems, their class diagrams and Python solutions, the OOP concept lessons and the design-pattern example code come from awesome-low-level-design.
+          A copy of the parts this site uses is kept unmodified in the repository (<code>sources/awesome-low-level-design</code>, commit <code>{lld?.commit?.slice(0, 7)}</code>) and
+          rendered the same way, with a source note on every page.
         </p>
         <h2>What this platform changes</h2>
         <ul>
@@ -55,7 +65,8 @@ export default function About() {
         <p>
           Anything labelled <span className="badge badge-supplementary"><Sparkles /> Supplementary</span> was written for this platform: key takeaways, knowledge checks, module "why"
           and outcomes, practice hints (derived from solution headings), the derived OOD object model, the study planner, difficulty labels, time estimates, the toolkit's
-          calculators and simulations, and the {s.supplementaryLessons} supplementary lessons and their two modules (Distributed Systems Deep Dive, Reliability & Operations). They are grounded in the original text but are not part of it.
+          calculators and simulations, the {s.supplementaryLessons} supplementary lessons and their two modules (Distributed Systems Deep Dive, Reliability & Operations), and the
+          notes on the {s.lldPatterns || 0} design-pattern pages. They are grounded in the original text but are not part of it.
         </p>
       </section>
 
@@ -69,7 +80,7 @@ export default function About() {
         </p>
         <ul className="plain-list" style={{ columns: '2 280px' }}>
           {catalog.items
-            .filter((i) => i.supplementary)
+            .filter((i) => i.supplementary && !i.origin)
             .map((i) => (
               <li key={i.id}>
                 <Link to={i.route}>{i.title}</Link>
@@ -84,7 +95,7 @@ export default function About() {
             <BookOpen className="inline-icon" /> <strong>{s.primerLessons}</strong> primer lessons + <strong>{s.supplementaryLessons}</strong> supplementary
           </div>
           <div className="card">
-            <Layers className="inline-icon" /> <strong>{s.systemDesignProblems + s.oodProblems}</strong> problems with full solutions
+            <Layers className="inline-icon" /> <strong>{s.systemDesignProblems + s.oodProblems + (s.lldProblems || 0)}</strong> problems with full solutions
           </div>
           <div className="card">
             <FileCheck className="inline-icon" /> <strong>{s.externalResources}</strong> external resources preserved
@@ -107,6 +118,33 @@ export default function About() {
           in the primer. See also <Link to={getItem('credits-license').route}>Credits, contact and license</Link> and the{' '}
           <Link to="/docs/contributing-guidelines">contributing guidelines</Link>.
         </p>
+        {lld && (
+          <>
+            <h3 style={{ fontSize: 17, margin: '22px 0 8px' }}>
+              <Boxes className="inline-icon" /> awesome-low-level-design and this site's license
+            </h3>
+            <p style={{ fontSize: 14.5, color: 'var(--text-2)' }}>
+              awesome-low-level-design by {lld.author} (
+              <a href={lld.repository} target="_blank" rel="noopener noreferrer">
+                {lld.repository}
+              </a>
+              ) is licensed under the GNU General Public License v3.0
+              {lld.licenseUrl && (
+                <>
+                  {' '}
+                  (
+                  <a href={lld.licenseUrl} download>
+                    full license text
+                  </a>
+                  )
+                </>
+              )}
+              . Because this site includes that code, The Design Desk itself is released under GPL-3.0; the primer's text keeps its CC BY 4.0 license. The repository's{' '}
+              <code>LICENSING.md</code> explains which license covers which part. Changes: problems, diagrams and code are presented as web pages with navigation, progress tracking
+              and notes; the files themselves are not modified.
+            </p>
+          </>
+        )}
       </section>
 
       <section className="section" id="translations">
