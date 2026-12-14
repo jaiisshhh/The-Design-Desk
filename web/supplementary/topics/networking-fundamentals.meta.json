@@ -1,0 +1,61 @@
+{
+  "id": "networking-fundamentals",
+  "title": "Networking Fundamentals: OSI, IP, TCP and UDP",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "communication-osi",
+    "latency-vs-throughput"
+  ],
+  "related": [
+    "latency-numbers",
+    "powers-of-two"
+  ],
+  "tags": [
+    "interview",
+    "networking",
+    "tcp",
+    "udp"
+  ],
+  "takeaways": [
+    "Each layer adds its own header (encapsulation): HTTP data inside a TCP segment inside an IP packet inside an Ethernet frame; layer 4 devices see ports and addresses, layer 7 devices see the application message.",
+    "A TCP connection is identified by its 5-tuple; ephemeral ports, NAT gateway ports and TIME_WAIT sockets are finite, so high-volume clients must reuse connections.",
+    "TCP's handshake and slow start cost round trips, and its strict ordering causes head-of-line blocking; flow control protects the receiver while congestion control protects the network.",
+    "Choose UDP when late data is worthless or you build your own transport (QUIC), and then add sequencing, pacing and congestion control yourself.",
+    "The 16-bit TCP/UDP checksum misses some corruption and all tampering, so systems verify data end to end with CRCs or cryptographic hashes; throughput on long paths is capped by the bandwidth-delay product."
+  ],
+  "checks": [
+    {
+      "q": "A service makes many short-lived HTTP calls to one upstream server and starts failing with 'cannot assign requested address'. What is the most likely cause and fix?",
+      "options": [
+        "The upstream's listening port is full; move it to a different port",
+        "Ephemeral ports are exhausted by sockets in TIME_WAIT; reuse connections with keep-alive or a pool",
+        "The TCP checksum is failing; switch to UDP",
+        "The receive window is too small; disable flow control"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the difference between TCP flow control and congestion control?",
+      "options": [
+        "Flow control protects the receiver's buffer via the advertised window; congestion control protects the network via the sender's congestion window",
+        "Flow control is used by UDP and congestion control by TCP",
+        "Flow control retransmits lost segments; congestion control reorders them",
+        "They are two names for the same mechanism"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "A link has 1 Gbps of bandwidth and a 100 ms round-trip time. Roughly how much data must be in flight to keep it full?",
+      "options": [
+        "64 KB",
+        "1.25 MB",
+        "12.5 MB",
+        "100 MB"
+      ],
+      "answer": 2
+    }
+  ],
+  "placement": {
+    "after": "communication-osi"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "messaging-in-depth",
+  "title": "Message Queues, Pub/Sub and Change Data Capture",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "message-task-queues",
+    "consistency-patterns"
+  ],
+  "related": [
+    "back-pressure",
+    "event-driven-architecture",
+    "distributed-transactions"
+  ],
+  "tags": [
+    "interview",
+    "messaging",
+    "kafka",
+    "cdc"
+  ],
+  "takeaways": [
+    "Use a queue broker (RabbitMQ, SQS) for independent tasks that are retried one by one; use a log broker (Kafka) for ordered event streams that several consumer groups read and may replay.",
+    "Duplicates come from producer retries after lost acks, consumer crashes between processing and acknowledging, expired visibility timeouts, rebalances and replays, so aim for effectively-once: at-least-once delivery plus idempotent consumers.",
+    "Retry transient failures with exponential backoff and jitter, and move poison messages to a dead-letter queue after N attempts; retry topics break per-key ordering, and a DLQ needs alerts and a redrive tool.",
+    "Order is guaranteed only within a partition: key by the entity that must stay ordered, size partitions for peak consumer parallelism, and watch consumer lag, which must never exceed retention.",
+    "Log-based CDC (binlog, WAL) captures every committed change including deletes, unlike polling. Running it on an outbox table is the standard way to publish events atomically with a database write."
+  ],
+  "checks": [
+    {
+      "q": "A Kafka topic has 8 partitions and a consumer group runs 12 consumers. How many consumers in that group actively receive messages?",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "All 12, with partitions shared between them"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "A consumer processes a message, writes the result, and crashes before committing its offset. What happens after it restarts?",
+      "options": [
+        "The message is lost",
+        "The broker detects the write and skips the message",
+        "The message is delivered again, so the effect happens twice unless the consumer is idempotent",
+        "The partition is blocked until an operator intervenes"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What is a key weakness of polling-based CDC (SELECT ... WHERE updated_at > last_seen) compared with log-based CDC?",
+      "options": [
+        "It needs write access to the database",
+        "It misses hard deletes and any intermediate updates between polls",
+        "It cannot be used with PostgreSQL",
+        "It delivers changes faster than consumers can handle"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "after": "message-task-queues"
+  }
+}

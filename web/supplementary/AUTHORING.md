@@ -217,9 +217,21 @@ Each of the 22 design-pattern pages pairs this note with the upstream example co
   * It ends with an `if __name__ == "__main__":` demo whose `assert`s prove each fix. `npm run check-supplementary` runs it with `python -I`.
 * Python claims that are not common knowledge cite docs.python.org under "Source(s) and further reading". Internal links use `supp:lld-patterns/<pattern>`.
 
+### F. In-depth topic lesson — `web/supplementary/topics/<name>.md` + `<name>.meta.json`
+
+The Topic map (`/topics`) follows awesome-system-design-resources (vendored in `sources/`, mapped in `web/curriculum/asdr.mjs`). Where the primer is concise, an in-depth topic lesson explains the topic fully. Use format C, with these additions:
+
+* **Length and depth.** 1,600–2,600 words. Cover mechanisms step by step, trade-offs, failure modes, numbers that are well established, and an "In an interview" section. Include at least one comparison table and a diagram or code where it helps.
+* **Links and overlap.** The intro names the primer section(s) it deepens. Link to existing lessons instead of repeating them.
+* **Topic map.** Map the lesson to its README entries in `TOPICS` in `web/curriculum/asdr.mjs`. A primer lesson mapped to the same entry then shows a "Go deeper" link to it.
+* **Third-party articles.** The articles the upstream list links to (mostly algomaster.io) are copyrighted third-party pages. Never copy or paraphrase them. You may list one under "Source(s) and further reading" as `[AlgoMaster: <title>](url)`.
+* **Upstream implementations with bugs.** The implementations shown under a lesson come from `asdr.mjs` `CODE`. A buggy one gets a note there and a corrected version in `web/supplementary/asdr-code/<file>.py`. That version uses the same docstring format as section E ("Corrected version of …", a GPL-3.0 credit, a `What changed:` list) plus asserts under `if __name__ == "__main__":`. Inject the clock so the tests never sleep.
+
 ## Existing item ids (for prerequisites, related, lessonId)
 
 Lessons: welcome, topic-index, study-guide, start-here, performance-vs-scalability, latency-vs-throughput, cap-theorem, consistency-patterns, availability-patterns, availability-in-numbers, communication-osi, http, tcp, udp, dns, cdn, load-balancer, lb-layer-4-7, horizontal-scaling, reverse-proxy, application-layer, microservices, rdbms-acid, master-slave-replication, master-master-replication, replication-tradeoffs, federation, sharding, consistent-hashing, unique-id-generation, scatter-gather, denormalization, sql-tuning, nosql-basics, key-value-store, document-store, wide-column-store, graph-database, sql-or-nosql, storage-engines, object-storage, geospatial-indexing, probabilistic-data-structures, cache-fundamentals, cache-locations, cache-what-to-cache, cache-aside, write-through, write-behind, refresh-ahead, cache-eviction-failures, asynchronism-overview, message-task-queues, back-pressure, event-driven-architecture, batch-stream-processing, consensus-quorums, consistency-models, distributed-transactions, conflict-resolution, rpc, rest, rpc-vs-rest, api-design-practices, real-time-communication, security, authentication-authorization, rate-limiting, resilience-patterns, observability, containers-orchestration, multi-region-dr, interview-approach, interview-design-steps, back-of-the-envelope, powers-of-two, latency-numbers, sd-questions-overview, additional-questions, ood-overview, real-world-architectures, company-architectures, company-engineering-blogs, anki-flashcards, under-development, contributing, credits-license.
+
+Topic lessons: networking-fundamentals, http-and-https, dns-in-depth, load-balancing-algorithms, cdn-in-depth, scaling-in-depth, transactions-isolation, replication-in-depth, partitioning-in-depth, distributed-caching, messaging-in-depth, api-gateway-graphql-webhooks, membership-and-discovery, distributed-locking, reliability-fault-tolerance, architectural-styles, design-tradeoffs. Extra lessons: url-to-page, interview-strategy.
 
 Primer problems: sd-scaling-aws, sd-pastebin, sd-query-cache, sd-social-graph, sd-web-crawler, sd-twitter, sd-mint, sd-sales-rank. Primer OOD: ood-hash-map, ood-lru-cache, ood-deck-of-cards, ood-call-center, ood-parking-lot, ood-online-chat.
 

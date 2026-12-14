@@ -63,14 +63,21 @@ export function runSearch(ms, q, { kind = 'all', limit = 40 } = {}) {
   if (r.length < 5) r = [...r, ...ms.search(q, { combineWith: 'OR' }).map((x) => ({ ...x, score: x.score * 0.5 }))];
   const seen = new Set();
   const out = [];
+  // At most two sections of one item before other items get a turn, so one long lesson whose
+  // every section mentions the query cannot fill the list; its other sections follow afterwards.
+  const perItem = new Map();
+  const later = [];
   for (const x of r) {
     if (kind !== 'all' && x.kind !== kind) continue;
     if (seen.has(x.route)) continue;
     seen.add(x.route);
-    out.push(x);
+    const n = perItem.get(x.itemId) || 0;
+    perItem.set(x.itemId, n + 1);
+    if (x.itemId && n >= 2) later.push(x);
+    else out.push(x);
     if (out.length >= limit) break;
   }
-  return out;
+  return out.concat(later).slice(0, limit);
 }
 
 /** Context builder from a catalog (modules + items). */

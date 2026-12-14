@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:54:12.483Z",
+  "generatedAt": "2026-12-14T16:26:02.220Z",
   "note": "Generated from web/curriculum/curriculum.mjs. \"prerequisites\" are mandatory; \"related\" and \"recommendedNext\" are recommended.",
   "topics": [
     {
@@ -73,7 +73,9 @@
       "recommendedPriorKnowledge": [],
       "related": [],
       "recommendedNext": [
-        "latency-vs-throughput"
+        "latency-vs-throughput",
+        "design-tradeoffs",
+        "scaling-in-depth"
       ]
     },
     {
@@ -90,6 +92,32 @@
         "start-here"
       ],
       "related": [],
+      "recommendedNext": [
+        "design-tradeoffs",
+        "cap-theorem",
+        "networking-fundamentals",
+        "scaling-in-depth"
+      ]
+    },
+    {
+      "id": "design-tradeoffs",
+      "title": "Common System Design Trade-offs",
+      "type": "lesson",
+      "module": "core-tradeoffs",
+      "chapter": "performance-scalability",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "performance-vs-scalability",
+        "latency-vs-throughput"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here"
+      ],
+      "related": [
+        "cap-theorem",
+        "horizontal-scaling",
+        "sql-or-nosql"
+      ],
       "recommendedNext": [
         "cap-theorem"
       ]
@@ -130,7 +158,9 @@
       ],
       "related": [],
       "recommendedNext": [
+        "transactions-isolation",
         "nosql-basics",
+        "messaging-in-depth",
         "consensus-quorums",
         "consistency-models",
         "sd-x-ride-hailing"
@@ -152,7 +182,9 @@
       "related": [],
       "recommendedNext": [
         "availability-in-numbers",
+        "reliability-fault-tolerance",
         "load-balancer",
+        "load-balancing-algorithms",
         "master-slave-replication",
         "resilience-patterns",
         "multi-region-dr",
@@ -174,7 +206,31 @@
       ],
       "related": [],
       "recommendedNext": [
+        "reliability-fault-tolerance",
         "observability"
+      ]
+    },
+    {
+      "id": "reliability-fault-tolerance",
+      "title": "Reliability, Fault Tolerance and Failover",
+      "type": "lesson",
+      "module": "core-tradeoffs",
+      "chapter": "availability-consistency",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "availability-patterns",
+        "availability-in-numbers"
+      ],
+      "recommendedPriorKnowledge": [
+        "cap-theorem"
+      ],
+      "related": [
+        "load-balancer",
+        "master-slave-replication",
+        "resilience-patterns"
+      ],
+      "recommendedNext": [
+        "communication-osi"
       ]
     },
     {
@@ -190,9 +246,33 @@
       "recommendedPriorKnowledge": [],
       "related": [],
       "recommendedNext": [
+        "networking-fundamentals",
         "http",
         "tcp",
         "dns"
+      ]
+    },
+    {
+      "id": "networking-fundamentals",
+      "title": "Networking Fundamentals: OSI, IP, TCP and UDP",
+      "type": "lesson",
+      "module": "networking",
+      "chapter": "protocols",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "communication-osi",
+        "latency-vs-throughput"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here",
+        "performance-vs-scalability"
+      ],
+      "related": [
+        "latency-numbers",
+        "powers-of-two"
+      ],
+      "recommendedNext": [
+        "http"
       ]
     },
     {
@@ -210,6 +290,8 @@
       ],
       "related": [],
       "recommendedNext": [
+        "http-and-https",
+        "cdn-in-depth",
         "url-to-page",
         "lb-layer-4-7",
         "rpc",
@@ -218,6 +300,29 @@
         "security",
         "authentication-authorization",
         "rate-limiting"
+      ]
+    },
+    {
+      "id": "http-and-https",
+      "title": "HTTP Versions and HTTPS",
+      "type": "lesson",
+      "module": "networking",
+      "chapter": "protocols",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "http"
+      ],
+      "recommendedPriorKnowledge": [
+        "communication-osi"
+      ],
+      "related": [
+        "tcp",
+        "udp",
+        "security",
+        "lb-layer-4-7"
+      ],
+      "recommendedNext": [
+        "tcp"
       ]
     },
     {
@@ -257,7 +362,7 @@
       ],
       "related": [],
       "recommendedNext": [
-        "dns"
+        "dns-in-depth"
       ]
     },
     {
@@ -275,11 +380,38 @@
       ],
       "related": [],
       "recommendedNext": [
+        "dns-in-depth",
         "cdn",
+        "cdn-in-depth",
         "url-to-page",
         "load-balancer",
+        "membership-and-discovery",
         "multi-region-dr",
         "sd-scaling-aws"
+      ]
+    },
+    {
+      "id": "dns-in-depth",
+      "title": "DNS in Depth",
+      "type": "lesson",
+      "module": "networking",
+      "chapter": "request-routing",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "dns",
+        "udp"
+      ],
+      "recommendedPriorKnowledge": [
+        "communication-osi",
+        "tcp"
+      ],
+      "related": [
+        "load-balancer",
+        "cdn",
+        "multi-region-dr"
+      ],
+      "recommendedNext": [
+        "cdn"
       ]
     },
     {
@@ -297,11 +429,35 @@
       ],
       "related": [],
       "recommendedNext": [
+        "cdn-in-depth",
         "url-to-page",
         "object-storage",
         "cache-locations",
         "sd-scaling-aws",
         "sd-x-video-streaming"
+      ]
+    },
+    {
+      "id": "cdn-in-depth",
+      "title": "CDNs in Depth",
+      "type": "lesson",
+      "module": "networking",
+      "chapter": "request-routing",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "cdn",
+        "http",
+        "dns"
+      ],
+      "recommendedPriorKnowledge": [
+        "communication-osi"
+      ],
+      "related": [
+        "cache-fundamentals",
+        "object-storage"
+      ],
+      "recommendedNext": [
+        "url-to-page"
       ]
     },
     {
@@ -343,8 +499,12 @@
       "related": [],
       "recommendedNext": [
         "lb-layer-4-7",
+        "load-balancing-algorithms",
         "horizontal-scaling",
+        "scaling-in-depth",
         "reverse-proxy",
+        "membership-and-discovery",
+        "api-gateway-graphql-webhooks",
         "real-time-communication",
         "rate-limiting",
         "sd-scaling-aws"
@@ -369,6 +529,33 @@
       ],
       "related": [],
       "recommendedNext": [
+        "load-balancing-algorithms"
+      ]
+    },
+    {
+      "id": "load-balancing-algorithms",
+      "title": "Load Balancing Algorithms and Proxies",
+      "type": "lesson",
+      "module": "web-tier",
+      "chapter": "load-balancing",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "load-balancer",
+        "lb-layer-4-7",
+        "availability-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "dns",
+        "tcp",
+        "http",
+        "cap-theorem"
+      ],
+      "related": [
+        "reverse-proxy",
+        "horizontal-scaling",
+        "consistent-hashing"
+      ],
+      "recommendedNext": [
         "horizontal-scaling"
       ]
     },
@@ -388,9 +575,36 @@
       ],
       "related": [],
       "recommendedNext": [
+        "scaling-in-depth",
+        "architectural-styles",
         "containers-orchestration",
         "sd-scaling-aws",
         "paper-mapreduce"
+      ]
+    },
+    {
+      "id": "scaling-in-depth",
+      "title": "Scaling: Vertical, Horizontal and Stateless",
+      "type": "lesson",
+      "module": "web-tier",
+      "chapter": "load-balancing",
+      "difficulty": "beginner",
+      "prerequisites": [
+        "performance-vs-scalability",
+        "latency-vs-throughput",
+        "load-balancer",
+        "horizontal-scaling"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here",
+        "dns",
+        "availability-patterns"
+      ],
+      "related": [
+        "cache-fundamentals"
+      ],
+      "recommendedNext": [
+        "reverse-proxy"
       ]
     },
     {
@@ -410,7 +624,8 @@
       "related": [],
       "recommendedNext": [
         "application-layer",
-        "cache-locations"
+        "cache-locations",
+        "api-gateway-graphql-webhooks"
       ]
     },
     {
@@ -429,6 +644,7 @@
       "related": [],
       "recommendedNext": [
         "microservices",
+        "architectural-styles",
         "asynchronism-overview"
       ]
     },
@@ -447,8 +663,35 @@
       ],
       "related": [],
       "recommendedNext": [
+        "architectural-styles",
         "scatter-gather",
+        "membership-and-discovery",
         "containers-orchestration"
+      ]
+    },
+    {
+      "id": "architectural-styles",
+      "title": "Architectural Styles: Monolith, Microservices, Serverless and P2P",
+      "type": "lesson",
+      "module": "web-tier",
+      "chapter": "proxies-application",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "application-layer",
+        "microservices",
+        "horizontal-scaling"
+      ],
+      "recommendedPriorKnowledge": [
+        "reverse-proxy",
+        "load-balancer"
+      ],
+      "related": [
+        "containers-orchestration",
+        "event-driven-architecture",
+        "distributed-transactions"
+      ],
+      "recommendedNext": [
+        "rdbms-acid"
       ]
     },
     {
@@ -464,6 +707,7 @@
       "recommendedPriorKnowledge": [],
       "related": [],
       "recommendedNext": [
+        "transactions-isolation",
         "master-slave-replication",
         "federation",
         "sql-tuning",
@@ -472,6 +716,7 @@
         "object-storage",
         "cache-fundamentals",
         "distributed-transactions",
+        "distributed-locking",
         "sd-pastebin",
         "sd-mint",
         "sd-sales-rank",
@@ -479,6 +724,29 @@
         "sd-x-file-sync",
         "sd-x-ticket-booking",
         "sd-x-payment-system"
+      ]
+    },
+    {
+      "id": "transactions-isolation",
+      "title": "Transactions: ACID and Isolation Levels",
+      "type": "lesson",
+      "module": "relational-databases",
+      "chapter": "rdbms-replication",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "rdbms-acid",
+        "consistency-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "start-here",
+        "cap-theorem"
+      ],
+      "related": [
+        "storage-engines",
+        "consistency-models"
+      ],
+      "recommendedNext": [
+        "master-slave-replication"
       ]
     },
     {
@@ -499,7 +767,11 @@
       "related": [],
       "recommendedNext": [
         "master-master-replication",
+        "replication-in-depth",
+        "partitioning-in-depth",
+        "distributed-caching",
         "consensus-quorums",
+        "distributed-locking",
         "sd-scaling-aws",
         "sd-twitter",
         "sd-x-hotel-reservation",
@@ -525,6 +797,7 @@
       "related": [],
       "recommendedNext": [
         "replication-tradeoffs",
+        "replication-in-depth",
         "conflict-resolution"
       ]
     },
@@ -543,7 +816,32 @@
       ],
       "related": [],
       "recommendedNext": [
+        "replication-in-depth",
         "multi-region-dr"
+      ]
+    },
+    {
+      "id": "replication-in-depth",
+      "title": "Database Replication in Depth",
+      "type": "lesson",
+      "module": "relational-databases",
+      "chapter": "rdbms-replication",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "master-slave-replication",
+        "master-master-replication",
+        "replication-tradeoffs"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid",
+        "availability-patterns"
+      ],
+      "related": [
+        "consistency-models",
+        "consensus-quorums"
+      ],
+      "recommendedNext": [
+        "federation"
       ]
     },
     {
@@ -562,6 +860,7 @@
       "related": [],
       "recommendedNext": [
         "sharding",
+        "partitioning-in-depth",
         "denormalization"
       ]
     },
@@ -580,6 +879,7 @@
       ],
       "related": [],
       "recommendedNext": [
+        "partitioning-in-depth",
         "consistent-hashing",
         "unique-id-generation",
         "scatter-gather",
@@ -604,6 +904,30 @@
       ]
     },
     {
+      "id": "partitioning-in-depth",
+      "title": "Partitioning and Sharding in Depth",
+      "type": "lesson",
+      "module": "relational-databases",
+      "chapter": "scaling-sql",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "sharding",
+        "federation",
+        "master-slave-replication"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid",
+        "availability-patterns"
+      ],
+      "related": [
+        "consistent-hashing",
+        "scatter-gather"
+      ],
+      "recommendedNext": [
+        "consistent-hashing"
+      ]
+    },
+    {
       "id": "consistent-hashing",
       "title": "Consistent Hashing",
       "type": "lesson",
@@ -618,6 +942,7 @@
       ],
       "related": [],
       "recommendedNext": [
+        "distributed-caching",
         "sd-x-chat-system",
         "sd-x-collaborative-editor",
         "sd-x-distributed-key-value-store",
@@ -744,6 +1069,7 @@
         "wide-column-store",
         "storage-engines",
         "probabilistic-data-structures",
+        "distributed-locking",
         "sd-pastebin",
         "sd-query-cache",
         "sd-x-leaderboard-top-k",
@@ -947,6 +1273,7 @@
       "related": [],
       "recommendedNext": [
         "cache-locations",
+        "distributed-caching",
         "sd-scaling-aws",
         "sd-pastebin",
         "sd-social-graph",
@@ -1018,6 +1345,7 @@
       "recommendedNext": [
         "write-through",
         "refresh-ahead",
+        "distributed-caching",
         "cache-eviction-failures",
         "sd-query-cache",
         "sd-x-hotel-reservation",
@@ -1042,7 +1370,8 @@
       ],
       "related": [],
       "recommendedNext": [
-        "write-behind"
+        "write-behind",
+        "distributed-caching"
       ]
     },
     {
@@ -1079,6 +1408,33 @@
         "cache-what-to-cache"
       ],
       "related": [],
+      "recommendedNext": [
+        "cache-eviction-failures"
+      ]
+    },
+    {
+      "id": "distributed-caching",
+      "title": "Distributed Caching",
+      "type": "lesson",
+      "module": "caching",
+      "chapter": "update-strategies",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "cache-fundamentals",
+        "cache-aside",
+        "write-through",
+        "consistent-hashing",
+        "master-slave-replication"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid",
+        "cache-what-to-cache",
+        "sharding",
+        "availability-patterns"
+      ],
+      "related": [
+        "cache-eviction-failures"
+      ],
       "recommendedNext": [
         "cache-eviction-failures"
       ]
@@ -1139,6 +1495,7 @@
       ],
       "related": [],
       "recommendedNext": [
+        "messaging-in-depth",
         "back-pressure",
         "event-driven-architecture",
         "batch-stream-processing",
@@ -1152,6 +1509,30 @@
         "sd-x-metrics-monitoring",
         "sd-x-video-streaming",
         "paper-kafka"
+      ]
+    },
+    {
+      "id": "messaging-in-depth",
+      "title": "Message Queues, Pub/Sub and Change Data Capture",
+      "type": "lesson",
+      "module": "asynchronism",
+      "chapter": "async-workflows",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "message-task-queues",
+        "consistency-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "asynchronism-overview",
+        "cap-theorem"
+      ],
+      "related": [
+        "back-pressure",
+        "event-driven-architecture",
+        "distributed-transactions"
+      ],
+      "recommendedNext": [
+        "back-pressure"
       ]
     },
     {
@@ -1240,13 +1621,43 @@
       ],
       "related": [],
       "recommendedNext": [
+        "membership-and-discovery",
         "consistency-models",
+        "distributed-locking",
         "sd-x-collaborative-editor",
         "sd-x-job-scheduler",
         "sd-x-distributed-key-value-store",
         "sd-x-distributed-message-queue",
         "paper-dynamo",
         "paper-spanner"
+      ]
+    },
+    {
+      "id": "membership-and-discovery",
+      "title": "Heartbeats, Service Discovery and Gossip",
+      "type": "lesson",
+      "module": "distributed-systems",
+      "chapter": "agreement",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "consensus-quorums",
+        "microservices",
+        "dns",
+        "load-balancer"
+      ],
+      "recommendedPriorKnowledge": [
+        "master-slave-replication",
+        "cap-theorem",
+        "consistency-patterns",
+        "application-layer",
+        "communication-osi",
+        "availability-patterns"
+      ],
+      "related": [
+        "containers-orchestration"
+      ],
+      "recommendedNext": [
+        "consistency-models"
       ]
     },
     {
@@ -1289,6 +1700,7 @@
       ],
       "related": [],
       "recommendedNext": [
+        "distributed-locking",
         "sd-x-hotel-reservation",
         "sd-x-notification-system",
         "sd-x-job-scheduler",
@@ -1297,6 +1709,33 @@
         "sd-x-payment-system",
         "sd-x-ride-hailing",
         "paper-spanner"
+      ]
+    },
+    {
+      "id": "distributed-locking",
+      "title": "Distributed Locks and Leases",
+      "type": "lesson",
+      "module": "distributed-systems",
+      "chapter": "correctness",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "consensus-quorums",
+        "distributed-transactions",
+        "key-value-store",
+        "rdbms-acid",
+        "master-slave-replication"
+      ],
+      "recommendedPriorKnowledge": [
+        "cap-theorem",
+        "consistency-patterns",
+        "message-task-queues",
+        "nosql-basics",
+        "start-here",
+        "availability-patterns"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "conflict-resolution"
       ]
     },
     {
@@ -1379,7 +1818,8 @@
       ],
       "related": [],
       "recommendedNext": [
-        "api-design-practices"
+        "api-design-practices",
+        "api-gateway-graphql-webhooks"
       ]
     },
     {
@@ -1399,7 +1839,35 @@
       ],
       "related": [],
       "recommendedNext": [
+        "api-gateway-graphql-webhooks",
         "sd-x-api-rate-limiter"
+      ]
+    },
+    {
+      "id": "api-gateway-graphql-webhooks",
+      "title": "API Gateways, GraphQL and Webhooks",
+      "type": "lesson",
+      "module": "apis-security",
+      "chapter": "api-styles",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "api-design-practices",
+        "rpc-vs-rest",
+        "reverse-proxy",
+        "load-balancer"
+      ],
+      "recommendedPriorKnowledge": [
+        "rest",
+        "rpc",
+        "dns",
+        "availability-patterns"
+      ],
+      "related": [
+        "authentication-authorization",
+        "rate-limiting"
+      ],
+      "recommendedNext": [
+        "real-time-communication"
       ]
     },
     {

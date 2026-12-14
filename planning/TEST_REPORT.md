@@ -170,3 +170,50 @@ Site: https://the-design-desk-sd.vercel.app (Vercel; `/api` proxied to the Cloud
 - Pipeline: validate 0 problems; 85 unit tests pass (new: every flagged pattern has a corrected version with a "What changed" list and a download, kept apart from the upstream files).
 - Browser (development build): the corrected section renders after the upstream code with its "What changed" list and download; the Visitor page shows the new example as "Example code"; `/ood` labels the 13 patterns "Corrected version" / "Example written for this site"; axe: 0 violations on `/ood`, Memento and Visitor.
 - Notes follow-up: the 13 rewritten notes pass `check-supplementary`; a script confirmed every class/method name in their walkthroughs exists in the corrected file; all 64 URLs cited by the pattern notes return OK in `npm run check-links` (run on those URLs only); axe 0 violations on Command, Singleton, Template Method and Visitor.
+
+## 12. Independent review of the LLD pattern work (2026-12-14, owner request)
+
+- A separate reviewer read all 22 upstream pattern folders, the 22 notes and the 13 corrected files. It did not run upstream code; it did run the corrected files and small probes. It confirmed every "broken" and "flawed" claim in `KNOWN_ISSUES` and found the corrected code and its "What changed" lists accurate.
+- 12 findings, all fixed:
+  - One wrong statement: Singleton's upstream demo prints the two constructor messages before failing, rather than failing "before printing anything".
+  - One behaviour fix: the corrected `PlaylistIterator` now stays exhausted after `StopIteration`, even if songs are added later, as the iterator protocol requires. A new assert covers this.
+  - Two upstream documentation defects are now pointed out: the patterns index swaps Adapter and Abstract Factory, and the adapter README disagrees with its code.
+  - Builder: its body-for-POST/PUT rule is labelled as the example's own choice (HTTP allows empty bodies), the query-parameter wording is corrected, and a comment notes that the frozen dataclass is not hashable.
+  - Chain of Responsibility: its "rate limit" is now described as a lifetime quota.
+  - Template Method: the upstream exporters do print the report; what is missing is the saved file.
+  - Composite: "recursed forever" now says Python raises `RecursionError`.
+  - Facade: the `time.sleep` list is corrected.
+  - `sources/README.md` now lists every known upstream defect.
+- After the fixes: `check-supplementary` OK, and every corrected file passes under `python -I`.
+
+## 13. Topic map and in-depth lessons (2026-12-14, D-029)
+
+- **Vendoring:** 26 upstream files were copied and their git blob hashes compared with upstream commit `a2b0517`: 0 mismatches. The Java folder was then removed, leaving 15 vendored files. Nothing under `sources/` was run.
+- **Pipeline:**
+  - The README parses into 17 groups and 141 links, and all are mapped. A README with CRLF line endings first parsed as a single link; this was fixed and is covered by a test that counts the README's list links.
+  - validate: 0 problems; primer 376/376 and LLD 508/508 unchanged; all 779 repository files classified.
+- **Content:** 17 topic lessons (about 2,300–2,700 words each; reading estimates 24–39 min) and 68 flashcards.
+  - `check-supplementary`: 187 files, no issues. This covers headings, sidecars, diagram JSON and link targets.
+  - The 3 corrected implementations pass under `python -I`. Their asserts use an injected clock and cover each bug: the counter after an idle gap, the leaky bucket's fractional leak, and starvation in least response time.
+- **Link check:** the 268 URLs not checked before (lesson sources plus the topic map's links) were run through `npm run check-links`.
+  - 253 OK and 4 redirected.
+  - 7 blocked: Medium and Cloudflare refuse automated requests.
+  - 2 ZooKeeper doc URLs returned 404. They were replaced with the pinned 3.9.3 docs, which return OK.
+  - 2 upstream links are dead: AlgoMaster "Vertical vs Horizontal Scaling" (404) and one Medium API-design post (unreachable). The topic map marks both and links an archived copy.
+- **Unit tests:** 90 pass. They include 5 new topic-map tests:
+  - every link is mapped to existing items;
+  - every concept topic is taught here;
+  - there are 17 lessons with checks;
+  - "Go deeper" only links primer to supplementary lessons;
+  - all 11 implementations are shown, with fixes for the 3 buggy ones.
+
+  Two search behaviours were also checked:
+  - **Per-item cap:** search now shows at most two sections of one item before other items get a turn. Without it, the query "database replication" returned 10 sections of one new lesson.
+  - **Prerequisite order:** some prerequisites appear later in curriculum order. These moved to `related` so that the rule "prerequisites come first" holds.
+- **Browser (dev build):**
+  - All 17 lessons render with the right titles, tables and diagrams.
+  - The topic map renders 141 rows with progress, filter and group jump links. At 375 px there is no horizontal overflow, the jump row scrolls, and `#group` links scroll into place.
+  - DNS shows its "Go deeper" box.
+  - Rate Limiting shows its 5 implementations, with notes and corrected versions.
+  - axe found 0 violations on `/topics`, DNS in Depth, Rate Limiting, the DNS primer lesson and the upstream README page.
+  - The production build passes.

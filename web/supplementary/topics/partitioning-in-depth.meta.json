@@ -1,0 +1,62 @@
+{
+  "id": "partitioning-in-depth",
+  "title": "Partitioning and Sharding in Depth",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "sharding",
+    "federation",
+    "master-slave-replication"
+  ],
+  "related": [
+    "consistent-hashing",
+    "scatter-gather"
+  ],
+  "tags": [
+    "interview",
+    "databases",
+    "sharding",
+    "scalability"
+  ],
+  "takeaways": [
+    "Range partitioning keeps keys sorted for efficient scans but makes sequential keys hot; hash partitioning spreads keys evenly but scatters range queries; directory and geo partitioning trade an extra lookup or uneven sizes for control and locality.",
+    "A good shard key has high cardinality and even frequency, is not monotonic, appears in the most frequent queries, co-locates data used together and rarely changes.",
+    "Hashing balances keys, not load: serve read hot spots from caches and replicas, and salt known write-hot keys into several sub-keys that reads combine.",
+    "hash(key) mod N moves most keys when N changes; fix it with many fixed logical partitions mapped to nodes, dynamic range splitting, or consistent hashing, and route requests through partition-aware clients, a proxy tier or coordinator nodes.",
+    "Reshard live by routing through a layer, streaming changes to the new layout, backfilling with version-checked upserts, verifying with checksums and shadow reads, then cutting over reads before writes."
+  ],
+  "checks": [
+    {
+      "q": "A table is range-partitioned by created_at timestamp. What problem appears under a heavy insert load?",
+      "options": [
+        "Range queries by time must touch every partition",
+        "All new inserts go to the partition holding the latest range, making it a hot spot",
+        "Keys are spread randomly, so ordering is lost",
+        "The partition count cannot exceed the number of distinct timestamps"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "A system hashes keys into 4,096 fixed logical partitions and keeps a map from partition to physical node. What happens when a node is added?",
+      "options": [
+        "Every key is rehashed with the new node count",
+        "The new node takes over whole partitions from existing nodes; no key changes its partition",
+        "The partition count grows to 4,097",
+        "Only new keys are written to the new node; old keys never move"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Users are sharded by user_id, and an eventually consistent global index on email is updated asynchronously. What can happen right after a user changes their email?",
+      "options": [
+        "The user row is written to two shards",
+        "A lookup by the new email may briefly fail to find the user",
+        "All queries by user_id become scatter-gather",
+        "The shard key changes to email"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "after": "sharding"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "api-gateway-graphql-webhooks",
+  "title": "API Gateways, GraphQL and Webhooks",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "api-design-practices",
+    "rpc-vs-rest",
+    "reverse-proxy",
+    "load-balancer"
+  ],
+  "related": [
+    "authentication-authorization",
+    "rate-limiting"
+  ],
+  "tags": [
+    "interview",
+    "api",
+    "graphql",
+    "webhooks"
+  ],
+  "takeaways": [
+    "An API gateway is the single entry point for external API calls: routing, authentication, rate limiting, aggregation, protocol translation and observability. Run it as stateless replicas, roll out its configuration gradually, and keep business logic out of it.",
+    "Load balancers spread traffic over identical servers, gateways handle north-south API traffic, and service meshes handle east-west calls between services; backends-for-frontends give each client experience its own thin backend.",
+    "GraphQL resolves each field with a resolver, so naive servers hit the N+1 problem; per-request DataLoader batching turns 1 + N queries into 2.",
+    "GraphQL needs extra work for caching (persisted queries, normalised client caches) and for safety (depth limits, cost analysis that multiplies list sizes, capped pagination, cost-based rate limits).",
+    "Webhooks push events to subscribers: deliver with retries and backoff, sign the raw body plus a timestamp with HMAC-SHA256, compare signatures in constant time, reject stale timestamps, deduplicate by event id, and never rely on delivery order."
+  ],
+  "checks": [
+    {
+      "q": "A GraphQL query fetches 50 posts and each post's author, and the server runs 51 database queries. What is the standard fix?",
+      "options": [
+        "Switch the endpoint to REST",
+        "Batch the author lookups per request with a DataLoader, so all author ids are loaded in one query",
+        "Add a depth limit of 2",
+        "Cache the whole response at the CDN"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why should a webhook receiver compare signatures with hmac.compare_digest instead of ==?",
+      "options": [
+        "compare_digest is faster for long strings",
+        "== cannot compare hexadecimal strings",
+        "compare_digest takes the same time wherever the strings differ, so response timing does not help an attacker guess a valid signature",
+        "compare_digest also checks the timestamp"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Which component is primarily designed for east-west (service-to-service) traffic, providing mTLS, retries and telemetry between internal services?",
+      "options": [
+        "An API gateway",
+        "A CDN",
+        "A service mesh",
+        "A DNS resolver"
+      ],
+      "answer": 2
+    }
+  ],
+  "placement": {
+    "after": "api-design-practices"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "dns-in-depth",
+  "title": "DNS in Depth",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "dns",
+    "udp"
+  ],
+  "related": [
+    "load-balancer",
+    "cdn",
+    "multi-region-dr"
+  ],
+  "tags": [
+    "interview",
+    "networking",
+    "dns"
+  ],
+  "takeaways": [
+    "A stub resolver asks a recursive resolver for a final answer; the recursive resolver queries root, TLD and authoritative servers iteratively, following referrals, and caches everything it learns.",
+    "TTLs trade speed of change against load and resilience; negative answers are cached too, and clients with open connections do not re-resolve at all.",
+    "A CNAME cannot sit at a zone apex beside SOA and NS records, so providers offer ALIAS records or CNAME flattening to point a bare domain at a load balancer or CDN.",
+    "DNS load balancing (round robin, weighted, latency, geo, failover with health checks) is coarse and only as fast as caches allow; use it for global steering and load balancers for fine-grained balancing.",
+    "Anycast, a second DNS provider and serve-stale improve resilience; DNSSEC authenticates answers but adds outage risk if signatures or DS records break."
+  ],
+  "checks": [
+    {
+      "q": "You switch a record from region A to region B after a failure. The record's TTL is 300 seconds. What should you expect?",
+      "options": [
+        "All traffic moves instantly because the authoritative server changed",
+        "Most traffic moves within minutes as caches expire, but clients with open connections or TTL-ignoring caches keep hitting region A longer",
+        "No traffic moves until you also change the NS records",
+        "Traffic moves only after 24 hours of DNS propagation"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why can't you create a CNAME record for the bare domain example.com?",
+      "options": [
+        "CNAME records only work over TCP",
+        "The apex must hold SOA and NS records, and a CNAME may not coexist with any other record at the same name",
+        "Registrars forbid aliases for security reasons",
+        "CNAME targets must be IP addresses"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "A DNS response is too large for the client's advertised UDP buffer size. What happens?",
+      "options": [
+        "The server splits it across several UDP datagrams",
+        "The server drops the query silently",
+        "The server sets the TC (truncated) bit and the client retries over TCP",
+        "The client switches to DNS over HTTPS automatically"
+      ],
+      "answer": 2
+    }
+  ],
+  "placement": {
+    "after": "dns"
+  }
+}

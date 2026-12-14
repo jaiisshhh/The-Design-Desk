@@ -12,6 +12,7 @@ export default function About() {
   const { data: pages } = useAsync(() => loadPages(), []);
   const s = catalog.stats;
   const lld = (catalog.sources || []).find((x) => x.id === 'awesome-lld');
+  const asdr = (catalog.sources || []).find((x) => x.id === 'awesome-sdr');
   const showCoverage = import.meta.env.DEV || import.meta.env.VITE_ENABLE_COVERAGE_PAGE === 'true';
   return (
     <div className="page page-narrow">
@@ -24,15 +25,19 @@ export default function About() {
           <a href={lld?.repository} target="_blank" rel="noopener noreferrer">
             awesome-low-level-design
           </a>{' '}
-          by <strong>Ashish Pratap Singh</strong> and its contributors.
+          by <strong>Ashish Pratap Singh</strong> and its contributors, and its <Link to="/topics">Topic map</Link> follows{' '}
+          <a href={asdr?.repository} target="_blank" rel="noopener noreferrer">
+            awesome-system-design-resources
+          </a>{' '}
+          by the same author.
         </p>
       </header>
 
       <div className="callout callout-info">
         <ShieldCheck aria-hidden="true" />
         <span>
-          This is an independent learning project. It is <strong>not affiliated with, sponsored by or endorsed by</strong> Donne Martin, Ashish Pratap Singh, the contributors to either
-          repository, or any company mentioned in the content.
+          This is an independent learning project. It is <strong>not affiliated with, sponsored by or endorsed by</strong> Donne Martin, Ashish Pratap Singh, the contributors to these
+          repositories, or any company mentioned in the content.
         </span>
       </div>
 
@@ -47,6 +52,13 @@ export default function About() {
           The low-level design problems, their class diagrams and Python solutions, the OOP concept lessons and the design-pattern example code come from awesome-low-level-design.
           A copy of the parts this site uses is kept unmodified in the repository (<code>sources/awesome-low-level-design</code>, commit <code>{lld?.commit?.slice(0, 7)}</code>) and
           rendered the same way, with a source note on every page.
+        </p>
+        <p>
+          The <Link to="/topics">Topic map</Link> follows the structure of awesome-system-design-resources, a curated list of system design reading (copy kept unmodified in{' '}
+          <code>sources/awesome-system-design-resources</code>, commit <code>{asdr?.commit?.slice(0, 7)}</code>). Each of its topics links to the lessons that teach it here and to
+          the article the list recommends; those articles are third-party pages and are not reproduced. Its Python reference implementations (rate limiting, load balancing,
+          consistent hashing) are shown unmodified under the matching lessons, with notes and corrected versions where they have bugs. The {s.topicLessons || 0} in-depth topic lessons
+          that fill out the map are original writing for this site.
         </p>
         <h2>What this platform changes</h2>
         <ul>

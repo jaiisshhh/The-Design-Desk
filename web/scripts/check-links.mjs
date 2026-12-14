@@ -28,7 +28,10 @@ const only = process.argv.slice(2); // optional: limit to URLs containing these 
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const { resources } = JSON.parse(fs.readFileSync(path.join(GENERATED_DIR, 'resources.json'), 'utf8'));
-let urls = [...new Set(resources.map((r) => r.url))];
+// The Topic map's links (awesome-system-design-resources) are checked too; they are not in the resource library.
+const topicMapPath = path.join(GENERATED_DIR, 'topic-map.json');
+const topicUrls = fs.existsSync(topicMapPath) ? JSON.parse(fs.readFileSync(topicMapPath, 'utf8')).groups.flatMap((g) => g.topics.map((t) => t.url)) : [];
+let urls = [...new Set([...resources.map((r) => r.url), ...topicUrls])];
 if (only.length) urls = urls.filter((u) => only.some((o) => u.includes(o)));
 
 function classify(code) {

@@ -69,4 +69,12 @@ Status: `[x]` done · `[~]` in progress · `[ ]` pending. Verification commands 
 - [x] **T-506 UI** — `/ood` regrouped (primer, LLD by difficulty, patterns, OOP), LLD-aware problem page (file picker, known issues, no-code pages), nav label "LLD".
 - [x] **T-507 Tests** — `tests/lld.test.js`; axe, mobile and route sweeps (TEST_REPORT §10).
 - [x] **T-508 Corrected pattern examples** — 13 files in `web/supplementary/lld-patterns/*.py`, shown after the upstream code (D-028, TEST_REPORT §11).
+- [x] **T-509 LLD review** — independent review of the 22 notes and 13 corrected files; 12 findings fixed (TEST_REPORT §12).
+
+## Phase 2e — Topic map and in-depth lessons (owner request, D-029)
+- [x] **T-601 Vendor awesome-system-design-resources** — README, LICENSE, diagrams, Python implementations (commit `a2b0517`).
+- [x] **T-602 Topic map** — `web/curriculum/asdr.mjs` (141 README links mapped), `/topics` page, README document page, "Go deeper" links on primer lessons.
+- [x] **T-603 In-depth lessons** — 17 lessons in `web/supplementary/topics/` + 68 flashcards.
+- [x] **T-604 Reference implementations** — shown under 3 lessons with notes; 3 corrected versions in `web/supplementary/asdr-code/`.
+- [x] **T-605 Tests and checks** — `tests/topics.test.js`, search per-item cap, axe, mobile, link check (TEST_REPORT §13).
 

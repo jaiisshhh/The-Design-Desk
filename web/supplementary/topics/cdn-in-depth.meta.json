@@ -1,0 +1,63 @@
+{
+  "id": "cdn-in-depth",
+  "title": "CDNs in Depth",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "cdn",
+    "http",
+    "dns"
+  ],
+  "related": [
+    "cache-fundamentals",
+    "object-storage"
+  ],
+  "tags": [
+    "interview",
+    "cdn",
+    "caching",
+    "networking",
+    "web-tier"
+  ],
+  "takeaways": [
+    "Requests reach a nearby PoP either through DNS-based mapping (a CNAME to the CDN, answered per resolver) or anycast (one IP announced everywhere, routed to the nearest PoP).",
+    "The cache key and the Cache-Control, s-maxage and Vary headers decide both correctness and hit ratio: a key that is too broad leaks data, one that is too narrow kills the hit ratio.",
+    "Origin shields, tiered caching and request collapsing turn many edge misses into one origin fetch and protect the origin from a thundering herd.",
+    "Prefer versioned, immutable asset URLs to purges; use tag-based or soft purges and short TTLs with stale-while-revalidate for content whose URL must stay stable.",
+    "Origin load equals total traffic times (1 - hit ratio), so going from a 95% to a 99% byte hit ratio cuts origin traffic fivefold."
+  ],
+  "checks": [
+    {
+      "q": "Which header lets a CDN keep a response longer than browsers do?",
+      "options": [
+        "Cache-Control: private",
+        "Cache-Control: s-maxage=N",
+        "Vary: User-Agent",
+        "Cache-Control: no-store"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "A site serves 10,000 requests/s with a 98% request hit ratio at the CDN. Roughly how many requests per second reach the origin?",
+      "options": [
+        "20",
+        "200",
+        "980",
+        "9,800"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why are fingerprinted asset URLs (app.3f9a1c.js) usually better than purging?",
+      "options": [
+        "They make the CDN fetch every asset on each request",
+        "A new build gets new names, so assets can be cached for a year as immutable with no purge and no mix of old and new versions",
+        "They disable browser caching",
+        "They reduce the size of the files"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "after": "cdn"
+  }
+}

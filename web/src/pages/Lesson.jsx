@@ -18,6 +18,7 @@ import {
 import { Loading, StatusIcon, useDocumentTitle, LoadError } from '../components/common/ui.jsx';
 import { useHighlights, HighlightsPanel, ReadAloud, PrintButton, WhereUsed } from '../components/learning/StudyTools.jsx';
 import { statusOf } from '../services/stats.js';
+import { Implementations, GoDeeper } from '../components/learning/Implementations.jsx';
 import NotFound from './NotFound.jsx';
 
 export default function Lesson() {
@@ -167,6 +168,7 @@ function LessonView({ item }) {
             <SourceNote item={item} />
           </header>
           <SupplementaryBanner item={item} />
+          <GoDeeper item={item} />
 
           {loading && <Loading label="Loading lesson…" />}
           {error && <LoadError what="this lesson" />}
@@ -175,6 +177,7 @@ function LessonView({ item }) {
               <HastRenderer nodes={data.body} />
             </div>
           )}
+          {data?.implementations && <Implementations data={data.implementations} />}
 
           {toolbar}
           <footer className="lesson-footer">

@@ -50,12 +50,17 @@ export default function Doc() {
                   From awesome-low-level-design by Ashish Pratap Singh and contributors (GPL-3.0), shown unmodified; not affiliated with or endorsed by the author. Problems and patterns
                   it lists that this site covers link to their pages here.{' '}
                 </>
+              ) : meta.origin === 'awesome-sdr' ? (
+                <>
+                  From awesome-system-design-resources by Ashish Pratap Singh (GPL-3.0), shown unmodified; not affiliated with or endorsed by the author. The linked articles are
+                  third-party pages. The <Link to="/topics">Topic map</Link> links every entry to the lessons that teach it here.{' '}
+                </>
               ) : (
                 <>Repository document. </>
               )}
               Source:{' '}
               <a href={meta.url} target="_blank" rel="noopener noreferrer">
-                <code>{meta.origin === 'awesome-lld' ? meta.file.replace(/^sources\/awesome-low-level-design\//, '') : meta.file}</code> <ExternalLink className="inline-icon" />
+                <code>{meta.origin ? meta.file.replace(/^sources\/[^/]+\//, '') : meta.file}</code> <ExternalLink className="inline-icon" />
               </a>
             </span>
           </div>

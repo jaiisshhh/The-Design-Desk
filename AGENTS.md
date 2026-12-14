@@ -14,9 +14,9 @@ Read this file, then `planning/implementation-status.md`, before changing anythi
 5. Item IDs are permanent. Renames → add the old ID to `aliases`.
 6. Progress access goes through `src/services/progress/` only — no direct `localStorage` calls from components.
 7. Phase 3/4 (auth, database, deployment, paid services) require explicit owner approval.
-8. Preserve CC BY 4.0 attribution (Donne Martin) and never imply endorsement. The same applies to awesome-low-level-design (GPL-3.0, Ashish Pratap Singh and contributors); because the site includes that code, The Design Desk is GPL-3.0 (`LICENSING.md`, DECISIONS D-027).
+8. Preserve CC BY 4.0 attribution (Donne Martin) and never imply endorsement. The same applies to awesome-low-level-design (GPL-3.0, Ashish Pratap Singh and contributors) and awesome-system-design-resources (GPL-3.0, Ashish Pratap Singh; the algomaster.io articles it links to are copyrighted and must never be copied or paraphrased into the site); because the site includes that code, The Design Desk is GPL-3.0 (`LICENSING.md`, DECISIONS D-027).
 9. Supplementary content (original platform writing: lessons, problems, OOD solutions, paper notes, glossary, flashcards, estimation exercises) lives only in `web/supplementary/` (format: `web/supplementary/AUTHORING.md`) and `web/curriculum/supplementary.mjs`. They must stay labelled, cite sources, and remain excluded from coverage metrics. Never move supplementary text into the primer's files or present it as primer content.
-10. **Never modify files under `sources/`** (vendored third-party sources, currently awesome-low-level-design). They are byte-identical copies of an upstream commit recorded in `sources/README.md`; to update, re-vendor from upstream as that file describes. Show upstream defects as they are and explain them in supplementary notes; never fix vendored code in place. Do not execute vendored code.
+10. **Never modify files under `sources/`** (vendored third-party sources: awesome-low-level-design and awesome-system-design-resources). They are byte-identical copies of an upstream commit recorded in `sources/README.md`; to update, re-vendor from upstream as that file describes. Show upstream defects as they are and explain them in supplementary notes; never fix vendored code in place. Do not execute vendored code.
 
 ## Commands (run in `web/`)
 ```

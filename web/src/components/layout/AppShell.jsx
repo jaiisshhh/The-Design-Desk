@@ -2,7 +2,7 @@ import { Suspense, useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, ScrollRestoration, useLocation, useNavigation } from 'react-router';
 import {
   Network, Map as MapIcon, BookOpen, MessageSquare, Boxes, Repeat, Library, Wrench, LayoutDashboard, Bookmark, Search, Sun, Moon, Monitor,
-  Menu, X, ChevronDown, Settings, Info, CalendarDays, Route as RouteIcon, Layers, Brain, Swords, NotebookText, Pin, PencilRuler,
+  Menu, X, ChevronDown, Settings, Info, CalendarDays, Route as RouteIcon, Layers, Brain, Swords, NotebookText, Pin, PencilRuler, Compass,
 } from 'lucide-react';
 import { usePreferences } from '../../context/PreferencesContext.jsx';
 import { useUi } from '../../context/UiContext.jsx';
@@ -26,6 +26,7 @@ const SearchDialog = lazyComponent(
 export const NAV = [
   { to: '/roadmap', label: 'Roadmap', icon: MapIcon },
   { to: '/learn', label: 'Learn', icon: BookOpen },
+  { to: '/topics', label: 'Topics', icon: Compass, title: 'Topic map: every system design topic, linked to its lessons' },
   { to: '/interview', label: 'Interview', icon: MessageSquare },
   { to: '/ood', label: 'LLD', icon: Boxes, title: 'Low-level design (object-oriented design)' },
   { to: '/practice', label: 'Practice', icon: Swords, title: 'Daily review, mock interviews, estimation and drawing board' },
@@ -294,11 +295,15 @@ export function AppShell() {
             <a href="https://github.com/donnemartin/system-design-primer" target="_blank" rel="noopener noreferrer">
               The System Design Primer
             </a>{' '}
-            by Donne Martin and contributors (CC BY 4.0) and{' '}
+            by Donne Martin and contributors (CC BY 4.0),{' '}
             <a href="https://github.com/ashishps1/awesome-low-level-design" target="_blank" rel="noopener noreferrer">
               awesome-low-level-design
             </a>{' '}
-            by Ashish Pratap Singh and contributors (GPL-3.0) · Reorganized for learning; not affiliated with or endorsed by either author.
+            by Ashish Pratap Singh and contributors (GPL-3.0) and{' '}
+            <a href="https://github.com/ashishps1/awesome-system-design-resources" target="_blank" rel="noopener noreferrer">
+              awesome-system-design-resources
+            </a>{' '}
+            by Ashish Pratap Singh (GPL-3.0) · Reorganized for learning; not affiliated with or endorsed by any of the authors.
           </span>
           <span>
             <Link to="/about">About</Link> · <Link to="/settings">Settings</Link>

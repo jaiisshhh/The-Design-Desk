@@ -1,0 +1,61 @@
+{
+  "id": "reliability-fault-tolerance",
+  "title": "Reliability, Fault Tolerance and Failover",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "availability-patterns",
+    "availability-in-numbers"
+  ],
+  "related": [
+    "load-balancer",
+    "master-slave-replication",
+    "resilience-patterns"
+  ],
+  "tags": [
+    "interview",
+    "reliability",
+    "availability"
+  ],
+  "takeaways": [
+    "Reliability (time between failures), availability (fraction of time or requests served) and durability (acknowledged data is not lost) are different properties; fault tolerance stops component faults from becoming system failures.",
+    "Availability = MTBF / (MTBF + MTTR); cutting MTTR tenfold adds a nine, so fast detection and automated recovery are usually the cheapest lever.",
+    "Serial dependencies multiply availability down (10 services at 99.9% give about 99.0%); redundancy multiplies unavailability, but only for independent failures and only if failover itself works.",
+    "Find SPOFs by asking of every box and arrow what happens if it disappears; fix the weakest serial component first, and look for hidden ones such as DNS, configuration services and a single zone.",
+    "Safe failover means detect, decide by quorum, fence the old primary, promote, redirect clients and verify; cells, shuffle sharding and staged rollouts limit the blast radius of faults redundancy cannot stop."
+  ],
+  "checks": [
+    {
+      "q": "A component has an MTBF of 1,000 hours. Which change gives the higher availability?",
+      "options": [
+        "Doubling MTBF to 2,000 hours while MTTR stays at 1 hour",
+        "Cutting MTTR from 1 hour to 6 minutes while MTBF stays at 1,000 hours",
+        "Both give exactly the same availability",
+        "Neither changes availability"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "A request passes synchronously through 10 services, each 99.9% available. What is the end-to-end availability, roughly?",
+      "options": [
+        "99.9%",
+        "99.99%",
+        "About 99.0%",
+        "About 90%"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "During a database failover, why must the old primary be fenced before the replica is promoted?",
+      "options": [
+        "To copy its data to the new primary faster",
+        "So that it cannot keep accepting writes alongside the new primary (split brain)",
+        "Because replicas cannot be promoted while the old primary has power",
+        "To reset the DNS TTL"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "after": "availability-in-numbers"
+  }
+}

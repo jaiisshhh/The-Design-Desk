@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-14T13:54:12.471Z",
+  "generatedAt": "2026-12-14T16:26:02.205Z",
   "note": "Link status is \"not-checked\": no automated link checking has been performed.",
   "totalLinkOccurrences": 405,
-  "supplementaryLinkOccurrences": 420,
-  "uniqueResources": 618,
+  "supplementaryLinkOccurrences": 642,
+  "uniqueResources": 795,
   "byType": {
     "video": 12,
-    "article": 197,
+    "article": 306,
     "slides": 13,
-    "repository": 38,
+    "documentation": 149,
+    "reference": 137,
+    "repository": 47,
+    "paper": 38,
     "q&a": 17,
-    "reference": 124,
-    "documentation": 108,
-    "paper": 34,
-    "architecture": 33,
+    "architecture": 34,
     "book": 2,
     "engineering-blog": 40
   },
@@ -170,17 +170,19 @@
     },
     {
       "id": "res-2194c18594",
-      "title": "A word on scalability",
+      "title": "A word on scalability (Werner Vogels)",
       "url": "http://www.allthingsdistributed.com/2006/03/a_word_on_scalability.html",
       "type": "article",
       "host": "allthingsdistributed.com",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "PRIMER.md"
+        "PRIMER.md",
+        "supplementary/topics/scaling-in-depth.md"
       ],
       "associatedTopics": [
-        "core-tradeoffs"
+        "core-tradeoffs",
+        "web-tier"
       ],
       "occurrences": [
         {
@@ -190,6 +192,11 @@
         },
         {
           "owner": "performance-vs-scalability",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "scaling-in-depth",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -204,7 +211,8 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "PRIMER.md"
+        "PRIMER.md",
+        "supplementary/topics/replication-in-depth.md"
       ],
       "associatedTopics": [
         "core-tradeoffs",
@@ -230,6 +238,11 @@
         {
           "owner": "replication-tradeoffs",
           "section": "Source(s) and further reading: replication",
+          "role": "further-reading"
+        },
+        {
+          "owner": "replication-in-depth",
+          "section": "Source(s) and further reading",
           "role": "further-reading"
         },
         {
@@ -271,6 +284,297 @@
       "occurrences": [
         {
           "owner": "latency-vs-throughput",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-15aba9fa48",
+      "title": "Concurrency is not parallelism (Rob Pike, Go blog)",
+      "url": "https://go.dev/blog/waza-talk",
+      "type": "article",
+      "host": "go.dev",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/design-tradeoffs.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-tradeoffs",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-f7eb8bad9d",
+      "title": "The WebSocket Protocol (RFC 6455)",
+      "url": "https://datatracker.ietf.org/doc/html/rfc6455",
+      "type": "documentation",
+      "host": "datatracker.ietf.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/design-tradeoffs.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-tradeoffs",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-1f2be9b812",
+      "title": "Prometheus documentation: overview",
+      "url": "https://prometheus.io/docs/introduction/overview/",
+      "type": "documentation",
+      "host": "prometheus.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/design-tradeoffs.md",
+        "supplementary/problems/metrics-monitoring.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs",
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-tradeoffs",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-metrics-monitoring",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-450f16ff96",
+      "title": "Little's law (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Little%27s_law",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/design-tradeoffs.md",
+        "PRIMER.md",
+        "supplementary/topics/messaging-in-depth.md",
+        "supplementary/problems/job-scheduler.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs",
+        "asynchronism",
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-tradeoffs",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "asynchronism-overview",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "messaging-in-depth",
+          "section": "Consumer lag",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-job-scheduler",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-6b5d34f2fb",
+      "title": "PACELC theorem (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/PACELC_theorem",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/design-tradeoffs.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-tradeoffs",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-4751b758f9",
+      "title": "Kafka producer configuration: linger.ms",
+      "url": "https://kafka.apache.org/documentation/#producerconfigs_linger.ms",
+      "type": "documentation",
+      "host": "kafka.apache.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/design-tradeoffs.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-tradeoffs",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-bb7d32f286",
+      "title": "AlgoMaster: Top 15 System Design Trade-offs",
+      "url": "https://blog.algomaster.io/p/system-design-top-15-trade-offs",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/design-tradeoffs.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-tradeoffs",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-14137b5735",
+      "title": "AlgoMaster: Concurrency vs Parallelism",
+      "url": "https://blog.algomaster.io/p/concurrency-vs-parallelism",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/design-tradeoffs.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-tradeoffs",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-4c74c5e1d4",
+      "title": "AlgoMaster: Push vs Pull Architecture",
+      "url": "https://blog.algomaster.io/p/af5fe2fe-9a4f-4708-af43-184945a243af",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/design-tradeoffs.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-tradeoffs",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-a3b1930e3f",
+      "title": "AlgoMaster: Synchronous vs Asynchronous Communication",
+      "url": "https://blog.algomaster.io/p/aec1cebf-6060-45a7-8e00-47364ca70761",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/design-tradeoffs.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-tradeoffs",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-6cc8eac85f",
+      "title": "AlgoMaster: Long Polling vs WebSockets",
+      "url": "https://blog.algomaster.io/p/long-polling-vs-websockets",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/design-tradeoffs.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-tradeoffs",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-a229b8e793",
+      "title": "AWS: Throughput vs Latency",
+      "url": "https://aws.amazon.com/compare/the-difference-between-throughput-and-latency/",
+      "type": "article",
+      "host": "aws.amazon.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/design-tradeoffs.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-tradeoffs",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -399,6 +703,240 @@
       ]
     },
     {
+      "id": "res-fd9638d59c",
+      "title": "AlgoMaster: Availability",
+      "url": "https://algomaster.io/learn/system-design/availability",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/reliability-fault-tolerance.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "reliability-fault-tolerance",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-072b42169f",
+      "title": "AlgoMaster: Reliability",
+      "url": "https://algomaster.io/learn/system-design/reliability",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/reliability-fault-tolerance.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "reliability-fault-tolerance",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b449ebe89d",
+      "title": "AlgoMaster: Single Point of Failure (SPOF)",
+      "url": "https://algomaster.io/learn/system-design/single-point-of-failure-spof",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/reliability-fault-tolerance.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "reliability-fault-tolerance",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b36cebec91",
+      "title": "Cockroach Labs: What is fault tolerance",
+      "url": "https://www.cockroachlabs.com/blog/what-is-fault-tolerance/",
+      "type": "article",
+      "host": "cockroachlabs.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/reliability-fault-tolerance.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "reliability-fault-tolerance",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-8c7047a8ad",
+      "title": "Embracing Risk",
+      "url": "https://sre.google/sre-book/embracing-risk/",
+      "type": "article",
+      "host": "sre.google",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/reliability-fault-tolerance.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "reliability-fault-tolerance",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0a99d406ec",
+      "title": "Service Level Objectives",
+      "url": "https://sre.google/sre-book/service-level-objectives/",
+      "type": "article",
+      "host": "sre.google",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/reliability-fault-tolerance.md",
+        "supplementary/observability.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs",
+        "reliability-operations"
+      ],
+      "occurrences": [
+        {
+          "owner": "reliability-fault-tolerance",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "observability",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b8e52fc523",
+      "title": "Workload isolation using shuffle-sharding (Amazon Builders' Library)",
+      "url": "https://aws.amazon.com/builders-library/workload-isolation-using-shuffle-sharding/",
+      "type": "article",
+      "host": "aws.amazon.com",
+      "priority": "further-reading",
+      "status": "redirected",
+      "sourceFile": [
+        "supplementary/topics/reliability-fault-tolerance.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "reliability-fault-tolerance",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-94f2fc97ba",
+      "title": "Static stability using Availability Zones (Amazon Builders' Library)",
+      "url": "https://aws.amazon.com/builders-library/static-stability-using-availability-zones/",
+      "type": "article",
+      "host": "aws.amazon.com",
+      "priority": "further-reading",
+      "status": "redirected",
+      "sourceFile": [
+        "supplementary/topics/reliability-fault-tolerance.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "reliability-fault-tolerance",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-47c9e5c155",
+      "title": "Principles of Chaos Engineering",
+      "url": "https://principlesofchaos.org/",
+      "type": "article",
+      "host": "principlesofchaos.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/reliability-fault-tolerance.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs"
+      ],
+      "occurrences": [
+        {
+          "owner": "reliability-fault-tolerance",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-1fb8a83f12",
+      "title": "Patroni: PostgreSQL high availability with a distributed configuration store",
+      "url": "https://github.com/patroni/patroni",
+      "type": "repository",
+      "host": "github.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/reliability-fault-tolerance.md",
+        "supplementary/topics/replication-in-depth.md"
+      ],
+      "associatedTopics": [
+        "core-tradeoffs",
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "reliability-fault-tolerance",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "replication-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
       "id": "res-1bfc232d31",
       "title": "Source: OSI 7 layer model",
       "url": "http://www.escotal.com/osilayer.html",
@@ -421,6 +959,402 @@
           "owner": "communication-osi",
           "section": "Communication",
           "role": "diagram-credit"
+        }
+      ]
+    },
+    {
+      "id": "res-9f8dc9f1a5",
+      "title": "RFC 9293: Transmission Control Protocol (TCP)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9293",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-8d986a3407",
+      "title": "RFC 768: User Datagram Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc768",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0e63a56b1e",
+      "title": "RFC 1122: Requirements for Internet Hosts",
+      "url": "https://www.rfc-editor.org/rfc/rfc1122",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-04ec35f483",
+      "title": "RFC 1918: Address Allocation for Private Internets",
+      "url": "https://www.rfc-editor.org/rfc/rfc1918",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0ed7784ecf",
+      "title": "RFC 5681: TCP Congestion Control",
+      "url": "https://www.rfc-editor.org/rfc/rfc5681",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-bfe0e5e99a",
+      "title": "RFC 6298: Computing TCP's Retransmission Timer",
+      "url": "https://www.rfc-editor.org/rfc/rfc6298",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5d49dcd525",
+      "title": "RFC 6928: Increasing TCP's Initial Window",
+      "url": "https://www.rfc-editor.org/rfc/rfc6928",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c76810a091",
+      "title": "RFC 7323: TCP Extensions for High Performance",
+      "url": "https://www.rfc-editor.org/rfc/rfc7323",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-2f681480bd",
+      "title": "RFC 8085: UDP Usage Guidelines",
+      "url": "https://www.rfc-editor.org/rfc/rfc8085",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-f3853584e3",
+      "title": "End-to-end arguments in system design (Saltzer, Reed and Clark)",
+      "url": "https://web.mit.edu/Saltzer/www/publications/endtoend/endtoend.pdf",
+      "type": "paper",
+      "host": "web.mit.edu",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-3245e6f71b",
+      "title": "OSI model (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/OSI_model",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-49831cb7e1",
+      "title": "Bandwidth-delay product (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bandwidth-delay_product",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0b6313173e",
+      "title": "High Performance Browser Networking: Building blocks of TCP (Ilya Grigorik)",
+      "url": "https://hpbn.co/building-blocks-of-tcp/",
+      "type": "article",
+      "host": "hpbn.co",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ed33b66843",
+      "title": "AlgoMaster: OSI Model",
+      "url": "https://algomaster.io/learn/system-design/osi",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-6f77841e83",
+      "title": "AlgoMaster: IP Address",
+      "url": "https://algomaster.io/learn/system-design/ip-address",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0570fb51fb",
+      "title": "AlgoMaster: TCP vs UDP",
+      "url": "https://algomaster.io/learn/system-design/tcp-vs-udp",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-31bf0dc2cb",
+      "title": "AlgoMaster: Checksums",
+      "url": "https://algomaster.io/learn/system-design/checksums",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-85c9d9fc94",
+      "title": "AlgoMaster: Latency vs Throughput",
+      "url": "https://algomaster.io/learn/system-design/latency-vs-throughput",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/networking-fundamentals.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "networking-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
         }
       ]
     },
@@ -486,6 +1420,407 @@
         {
           "owner": "http",
           "section": "Source(s) and further reading: HTTP",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c89900ee7e",
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md",
+        "supplementary/topics/cdn-in-depth.md",
+        "supplementary/api-design-practices.md"
+      ],
+      "associatedTopics": [
+        "networking",
+        "apis-security"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "cdn-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "api-design-practices",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c2a17afea1",
+      "title": "RFC 9111: HTTP Caching",
+      "url": "https://www.rfc-editor.org/rfc/rfc9111",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md",
+        "supplementary/topics/cdn-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "cdn-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-519ba0b77e",
+      "title": "RFC 9112: HTTP/1.1",
+      "url": "https://www.rfc-editor.org/rfc/rfc9112",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0ea9fca017",
+      "title": "RFC 9113: HTTP/2",
+      "url": "https://www.rfc-editor.org/rfc/rfc9113",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md",
+        "supplementary/lessons-extra/url-to-page.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "url-to-page",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c2b4a21de7",
+      "title": "RFC 7541: HPACK",
+      "url": "https://www.rfc-editor.org/rfc/rfc7541",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-9e2ec8eb9b",
+      "title": "RFC 9114: HTTP/3",
+      "url": "https://www.rfc-editor.org/rfc/rfc9114",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md",
+        "supplementary/lessons-extra/url-to-page.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "url-to-page",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-a0bfc637f4",
+      "title": "RFC 9000: QUIC",
+      "url": "https://www.rfc-editor.org/rfc/rfc9000",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md",
+        "supplementary/lessons-extra/url-to-page.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "url-to-page",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-1a9cb861ed",
+      "title": "RFC 9204: QPACK",
+      "url": "https://www.rfc-editor.org/rfc/rfc9204",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ff1504f4ed",
+      "title": "RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md",
+        "supplementary/lessons-extra/url-to-page.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "url-to-page",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-04035438b1",
+      "title": "RFC 8470: Using Early Data in HTTP",
+      "url": "https://www.rfc-editor.org/rfc/rfc8470",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-f255c15273",
+      "title": "RFC 6797: HTTP Strict Transport Security",
+      "url": "https://www.rfc-editor.org/rfc/rfc6797",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-2b8a6a9140",
+      "title": "RFC 6265: HTTP State Management Mechanism (cookies)",
+      "url": "https://www.rfc-editor.org/rfc/rfc6265",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ea95606e4c",
+      "title": "RFC 8555: Automatic Certificate Management Environment (ACME)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8555",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5e9bceb4e2",
+      "title": "HTTP caching (MDN)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+      "type": "documentation",
+      "host": "developer.mozilla.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-dde1a18b89",
+      "title": "High Performance Browser Networking (Ilya Grigorik)",
+      "url": "https://hpbn.co/",
+      "type": "article",
+      "host": "hpbn.co",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md",
+        "supplementary/lessons-extra/url-to-page.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "url-to-page",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d36ba4d3db",
+      "title": "AlgoMaster: HTTP and HTTPS",
+      "url": "https://algomaster.io/learn/system-design/http-https",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
           "role": "further-reading"
         }
       ]
@@ -848,6 +2183,7 @@
       "status": "ok",
       "sourceFile": [
         "PRIMER.md",
+        "supplementary/topics/distributed-caching.md",
         "supplementary/cache-eviction-and-failures.md"
       ],
       "associatedTopics": [
@@ -858,6 +2194,11 @@
         {
           "owner": "udp",
           "section": "Source(s) and further reading: TCP and UDP",
+          "role": "further-reading"
+        },
+        {
+          "owner": "distributed-caching",
+          "section": "Source(s) and further reading",
           "role": "further-reading"
         },
         {
@@ -1164,6 +2505,443 @@
       ]
     },
     {
+      "id": "res-07068c05c1",
+      "title": "RFC 1034: Domain Names, Concepts and Facilities",
+      "url": "https://www.rfc-editor.org/rfc/rfc1034",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-bfea820ae0",
+      "title": "RFC 1035: Domain Names, Implementation and Specification",
+      "url": "https://www.rfc-editor.org/rfc/rfc1035",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-fdf041ca7d",
+      "title": "RFC 2308: Negative Caching of DNS Queries",
+      "url": "https://www.rfc-editor.org/rfc/rfc2308",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-57f89adc94",
+      "title": "RFC 8767: Serving Stale Data to Improve DNS Resiliency",
+      "url": "https://www.rfc-editor.org/rfc/rfc8767",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ca8e016a57",
+      "title": "RFC 2782: DNS SRV records",
+      "url": "https://www.rfc-editor.org/rfc/rfc2782",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md",
+        "supplementary/topics/membership-and-discovery.md"
+      ],
+      "associatedTopics": [
+        "networking",
+        "distributed-systems"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "membership-and-discovery",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-22d3704407",
+      "title": "RFC 8659: DNS CAA records",
+      "url": "https://www.rfc-editor.org/rfc/rfc8659",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d8c68f3014",
+      "title": "RFC 6891: EDNS(0)",
+      "url": "https://www.rfc-editor.org/rfc/rfc6891",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-9b0a9a4c40",
+      "title": "RFC 7766: DNS over TCP",
+      "url": "https://www.rfc-editor.org/rfc/rfc7766",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-858565c222",
+      "title": "RFC 7871: Client Subnet in DNS Queries",
+      "url": "https://www.rfc-editor.org/rfc/rfc7871",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md",
+        "supplementary/topics/cdn-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "cdn-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-f0ed9ea5c7",
+      "title": "RFC 7858: DNS over TLS",
+      "url": "https://www.rfc-editor.org/rfc/rfc7858",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-979401fff6",
+      "title": "RFC 8484: DNS over HTTPS",
+      "url": "https://www.rfc-editor.org/rfc/rfc8484",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-30e1ebfea7",
+      "title": "RFC 4033: DNS Security Introduction and Requirements",
+      "url": "https://www.rfc-editor.org/rfc/rfc4033",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-e0cff7dd99",
+      "title": "How DNS works (Cloudflare Learning Center)",
+      "url": "https://www.cloudflare.com/learning/dns/what-is-dns/",
+      "type": "article",
+      "host": "cloudflare.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md",
+        "supplementary/lessons-extra/url-to-page.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "url-to-page",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-59e89ae53d",
+      "title": "DNS records (Cloudflare Learning Center)",
+      "url": "https://www.cloudflare.com/learning/dns/dns-records/",
+      "type": "article",
+      "host": "cloudflare.com",
+      "priority": "further-reading",
+      "status": "blocked",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-7297d2e97b",
+      "title": "What is DNS cache poisoning? (Cloudflare Learning Center)",
+      "url": "https://www.cloudflare.com/learning/dns/dns-cache-poisoning/",
+      "type": "article",
+      "host": "cloudflare.com",
+      "priority": "further-reading",
+      "status": "blocked",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ea0eefc810",
+      "title": "Route 53 routing policies (AWS documentation)",
+      "url": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-498cafe6dd",
+      "title": "More details about the October 4 outage (Meta Engineering)",
+      "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+      "type": "article",
+      "host": "engineering.fb.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-960df2f6a4",
+      "title": "Root server technical operations (root-servers.org)",
+      "url": "https://root-servers.org/",
+      "type": "article",
+      "host": "root-servers.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-476f27030b",
+      "title": "AlgoMaster: How DNS Actually Works",
+      "url": "https://blog.algomaster.io/p/how-dns-actually-works",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
       "id": "res-f35339062d",
       "title": "Source: Why use a CDN",
       "url": "https://www.creative-artworks.eu/why-use-a-content-delivery-network-cdn/",
@@ -1241,14 +3019,15 @@
     },
     {
       "id": "res-2daa475032",
-      "title": "Wikipedia",
+      "title": "Content delivery network",
       "url": "https://en.wikipedia.org/wiki/Content_delivery_network",
       "type": "reference",
       "host": "en.wikipedia.org",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "PRIMER.md"
+        "PRIMER.md",
+        "supplementary/topics/cdn-in-depth.md"
       ],
       "associatedTopics": [
         "networking"
@@ -1256,6 +3035,216 @@
       "occurrences": [
         {
           "owner": "cdn",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "cdn-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-40dec43c14",
+      "title": "RFC 5861: HTTP Cache-Control Extensions for Stale Content",
+      "url": "https://www.rfc-editor.org/rfc/rfc5861",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/cdn-in-depth.md",
+        "supplementary/cache-eviction-and-failures.md"
+      ],
+      "associatedTopics": [
+        "networking",
+        "caching"
+      ],
+      "occurrences": [
+        {
+          "owner": "cdn-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "cache-eviction-failures",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b9dec13af0",
+      "title": "RFC 8246: HTTP Immutable Responses",
+      "url": "https://www.rfc-editor.org/rfc/rfc8246",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/cdn-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "cdn-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-236db9f1fc",
+      "title": "RFC 9213: Targeted HTTP Cache Control",
+      "url": "https://www.rfc-editor.org/rfc/rfc9213",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/cdn-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "cdn-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-8dd176c1ed",
+      "title": "MDN: HTTP caching",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching",
+      "type": "documentation",
+      "host": "developer.mozilla.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/cdn-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "cdn-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b7cb0c0ece",
+      "title": "Amazon CloudFront: serving private content with signed URLs and signed cookies",
+      "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/PrivateContent.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/cdn-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "cdn-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-8049577168",
+      "title": "Amazon CloudFront: Origin Shield",
+      "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/origin-shield.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/cdn-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "cdn-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ed8915c338",
+      "title": "PortSwigger Web Security Academy: web cache poisoning",
+      "url": "https://portswigger.net/web-security/web-cache-poisoning",
+      "type": "article",
+      "host": "portswigger.net",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/cdn-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "cdn-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5bc843c547",
+      "title": "Anycast",
+      "url": "https://en.wikipedia.org/wiki/Anycast",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/cdn-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "cdn-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-3013f7a58b",
+      "title": "AlgoMaster: Content Delivery Network (CDN)",
+      "url": "https://algomaster.io/learn/system-design/content-delivery-network-cdn",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/cdn-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "cdn-in-depth",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -1267,116 +3256,6 @@
       "url": "https://github.com/alex/what-happens-when",
       "type": "repository",
       "host": "github.com",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/lessons-extra/url-to-page.md"
-      ],
-      "associatedTopics": [
-        "networking"
-      ],
-      "occurrences": [
-        {
-          "owner": "url-to-page",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-e0cff7dd99",
-      "title": "How DNS works (Cloudflare Learning Center)",
-      "url": "https://www.cloudflare.com/learning/dns/what-is-dns/",
-      "type": "article",
-      "host": "cloudflare.com",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/lessons-extra/url-to-page.md"
-      ],
-      "associatedTopics": [
-        "networking"
-      ],
-      "occurrences": [
-        {
-          "owner": "url-to-page",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-ff1504f4ed",
-      "title": "RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3",
-      "url": "https://www.rfc-editor.org/rfc/rfc8446",
-      "type": "article",
-      "host": "rfc-editor.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/lessons-extra/url-to-page.md"
-      ],
-      "associatedTopics": [
-        "networking"
-      ],
-      "occurrences": [
-        {
-          "owner": "url-to-page",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-a0bfc637f4",
-      "title": "RFC 9000: QUIC",
-      "url": "https://www.rfc-editor.org/rfc/rfc9000",
-      "type": "article",
-      "host": "rfc-editor.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/lessons-extra/url-to-page.md"
-      ],
-      "associatedTopics": [
-        "networking"
-      ],
-      "occurrences": [
-        {
-          "owner": "url-to-page",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-9e2ec8eb9b",
-      "title": "RFC 9114: HTTP/3",
-      "url": "https://www.rfc-editor.org/rfc/rfc9114",
-      "type": "article",
-      "host": "rfc-editor.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/lessons-extra/url-to-page.md"
-      ],
-      "associatedTopics": [
-        "networking"
-      ],
-      "occurrences": [
-        {
-          "owner": "url-to-page",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-0ea9fca017",
-      "title": "RFC 9113: HTTP/2",
-      "url": "https://www.rfc-editor.org/rfc/rfc9113",
-      "type": "article",
-      "host": "rfc-editor.org",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
@@ -1421,28 +3300,6 @@
       "url": "https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Critical_rendering_path",
       "type": "documentation",
       "host": "developer.mozilla.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/lessons-extra/url-to-page.md"
-      ],
-      "associatedTopics": [
-        "networking"
-      ],
-      "occurrences": [
-        {
-          "owner": "url-to-page",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-dde1a18b89",
-      "title": "High Performance Browser Networking (Ilya Grigorik)",
-      "url": "https://hpbn.co/",
-      "type": "article",
-      "host": "hpbn.co",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
@@ -1643,14 +3500,15 @@
     },
     {
       "id": "res-41d39ed26d",
-      "title": "Wikipedia",
+      "title": "Load balancing (computing)",
       "url": "https://en.wikipedia.org/wiki/Load_balancing_(computing)",
       "type": "reference",
       "host": "en.wikipedia.org",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "PRIMER.md"
+        "PRIMER.md",
+        "supplementary/topics/load-balancing-algorithms.md"
       ],
       "associatedTopics": [
         "web-tier"
@@ -1658,6 +3516,11 @@
       "occurrences": [
         {
           "owner": "load-balancer",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "load-balancing-algorithms",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -1748,6 +3611,501 @@
           "owner": "lb-layer-4-7",
           "section": "Layer 4 load balancing",
           "role": "inline-reference"
+        }
+      ]
+    },
+    {
+      "id": "res-128e3e7c5f",
+      "title": "NGINX upstream module: ip_hash, random two least_conn, max_fails and fail_timeout",
+      "url": "http://nginx.org/en/docs/http/ngx_http_upstream_module.html",
+      "type": "documentation",
+      "host": "nginx.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/load-balancing-algorithms.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "load-balancing-algorithms",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-59197aefc3",
+      "title": "HAProxy configuration manual",
+      "url": "https://docs.haproxy.org/",
+      "type": "documentation",
+      "host": "docs.haproxy.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/load-balancing-algorithms.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "load-balancing-algorithms",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-9b54020a7d",
+      "title": "Envoy load balancers",
+      "url": "https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/load_balancing/load_balancers",
+      "type": "documentation",
+      "host": "envoyproxy.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/load-balancing-algorithms.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "load-balancing-algorithms",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-3a5fdfc5dc",
+      "title": "panic threshold",
+      "url": "https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/load_balancing/panic_threshold",
+      "type": "documentation",
+      "host": "envoyproxy.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/load-balancing-algorithms.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "load-balancing-algorithms",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-31b56bf355",
+      "title": "Michael Mitzenmacher, The Power of Two Choices in Randomized Load Balancing",
+      "url": "https://www.eecs.harvard.edu/~michaelm/postscripts/mythesis.pdf",
+      "type": "paper",
+      "host": "eecs.harvard.edu",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/load-balancing-algorithms.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "load-balancing-algorithms",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-200c5e4c69",
+      "title": "Maglev: A Fast and Reliable Software Network Load Balancer (NSDI 2016)",
+      "url": "https://www.usenix.org/conference/nsdi16/technical-sessions/presentation/eisenbud",
+      "type": "paper",
+      "host": "usenix.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/load-balancing-algorithms.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "load-balancing-algorithms",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-e6f54a498c",
+      "title": "RFC 5798: Virtual Router Redundancy Protocol (VRRP) Version 3",
+      "url": "https://www.rfc-editor.org/rfc/rfc5798",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/load-balancing-algorithms.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "load-balancing-algorithms",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-9ef97b2388",
+      "title": "RFC 7239: Forwarded HTTP Extension",
+      "url": "https://www.rfc-editor.org/rfc/rfc7239",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/load-balancing-algorithms.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "load-balancing-algorithms",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-15a45f15ff",
+      "title": "Target groups for Application Load Balancers (deregistration delay, slow start, health checks)",
+      "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-target-groups.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/load-balancing-algorithms.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "load-balancing-algorithms",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ff3dce0114",
+      "title": "AlgoMaster: Load Balancing Algorithms Explained with Code",
+      "url": "https://blog.algomaster.io/p/load-balancing-algorithms-explained-with-code",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/load-balancing-algorithms.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "load-balancing-algorithms",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-4db39883fe",
+      "title": "AlgoMaster: Proxy vs Reverse Proxy Explained",
+      "url": "https://blog.algomaster.io/p/proxy-vs-reverse-proxy-explained",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/load-balancing-algorithms.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "load-balancing-algorithms",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-6207026787",
+      "title": "Martin Kleppmann, Designing Data-Intensive Applications",
+      "url": "https://dataintensive.net/",
+      "type": "article",
+      "host": "dataintensive.net",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/scaling-in-depth.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "scaling-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-21e99c60d8",
+      "title": "Jeffrey Dean and Luiz André Barroso, The Tail at Scale",
+      "url": "https://research.google/pubs/the-tail-at-scale/",
+      "type": "paper",
+      "host": "research.google",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/scaling-in-depth.md",
+        "supplementary/scatter-gather.md"
+      ],
+      "associatedTopics": [
+        "web-tier",
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "scaling-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "scatter-gather",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-636b2bf407",
+      "title": "The Scale Cube (microservices.io)",
+      "url": "https://microservices.io/articles/scalecube.html",
+      "type": "article",
+      "host": "microservices.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/scaling-in-depth.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "scaling-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ce7b68b06b",
+      "title": "Amdahl's law",
+      "url": "https://en.wikipedia.org/wiki/Amdahl%27s_law",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/scaling-in-depth.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "scaling-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-4b862b9c22",
+      "title": "Gustafson's law",
+      "url": "https://en.wikipedia.org/wiki/Gustafson%27s_law",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/scaling-in-depth.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "scaling-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-59326be839",
+      "title": "M/M/1 queue",
+      "url": "https://en.wikipedia.org/wiki/M/M/1_queue",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/scaling-in-depth.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "scaling-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d8d4a782c7",
+      "title": "PostgreSQL: connection settings (max_connections)",
+      "url": "https://www.postgresql.org/docs/current/runtime-config-connection.html",
+      "type": "documentation",
+      "host": "postgresql.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/scaling-in-depth.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "scaling-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-df0310edaa",
+      "title": "Scaling cooldowns for Amazon EC2 Auto Scaling",
+      "url": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-scaling-cooldowns.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/scaling-in-depth.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "scaling-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0e24a2fa42",
+      "title": "AlgoMaster: Scalability",
+      "url": "https://algomaster.io/learn/system-design/scalability",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/scaling-in-depth.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "scaling-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-8302e90ac6",
+      "title": "AlgoMaster: Vertical vs Horizontal Scaling",
+      "url": "https://algomaster.io/learn/system-design/vertical-vs-horizontal-scaling",
+      "type": "article",
+      "host": "algomaster.io",
+      "archived": {
+        "url": "https://web.archive.org/web/20260811173024/https://algomaster.io/learn/system-design/vertical-vs-horizontal-scaling",
+        "timestamp": "20260811173024"
+      },
+      "priority": "further-reading",
+      "status": "not-found",
+      "sourceFile": [
+        "supplementary/topics/scaling-in-depth.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "scaling-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ed9d041644",
+      "title": "AlgoMaster: Stateful vs Stateless Architecture",
+      "url": "https://blog.algomaster.io/p/stateful-vs-stateless-architecture",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/scaling-in-depth.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "scaling-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
         }
       ]
     },
@@ -2098,6 +4456,365 @@
       ]
     },
     {
+      "id": "res-c86ec951b9",
+      "title": "Microservices (James Lewis and Martin Fowler)",
+      "url": "https://martinfowler.com/articles/microservices.html",
+      "type": "article",
+      "host": "martinfowler.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-6aeb9865bd",
+      "title": "Strangler Fig Application (Martin Fowler)",
+      "url": "https://martinfowler.com/bliki/StranglerFigApplication.html",
+      "type": "article",
+      "host": "martinfowler.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-f4fee4ada9",
+      "title": "MonolithFirst",
+      "url": "https://martinfowler.com/bliki/MonolithFirst.html",
+      "type": "article",
+      "host": "martinfowler.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d6fdae892d",
+      "title": "MicroservicePremium",
+      "url": "https://martinfowler.com/bliki/MicroservicePremium.html",
+      "type": "article",
+      "host": "martinfowler.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-1950681c5e",
+      "title": "BoundedContext",
+      "url": "https://martinfowler.com/bliki/BoundedContext.html",
+      "type": "article",
+      "host": "martinfowler.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d85dde8533",
+      "title": "Conway's law (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Conway%27s_law",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-3ec0a26678",
+      "title": "AWS Lambda quotas",
+      "url": "https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-1bd7285a06",
+      "title": "AWS Lambda pricing",
+      "url": "https://aws.amazon.com/lambda/pricing/",
+      "type": "article",
+      "host": "aws.amazon.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md",
+        "supplementary/containers-and-orchestration.md"
+      ],
+      "associatedTopics": [
+        "web-tier",
+        "reliability-operations"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "containers-orchestration",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-77b6ac1fed",
+      "title": "The BitTorrent Protocol Specification (BEP 3)",
+      "url": "https://www.bittorrent.org/beps/bep_0003.html",
+      "type": "article",
+      "host": "bittorrent.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-8f5ac8041d",
+      "title": "DHT Protocol (BEP 5)",
+      "url": "https://www.bittorrent.org/beps/bep_0005.html",
+      "type": "article",
+      "host": "bittorrent.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-8727c843ad",
+      "title": "Kademlia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kademlia",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-343eb7b0a1",
+      "title": "Peer-to-peer (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Peer-to-peer",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c77cce3b1f",
+      "title": "AlgoMaster: Client-Server Architecture",
+      "url": "https://algomaster.io/learn/system-design/client-server-architecture",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c53dcbcc13",
+      "title": "Hashmap: The What, Why, and How of a Microservices Architecture",
+      "url": "https://medium.com/hashmapinc/the-what-why-and-how-of-a-microservices-architecture-4179579423a9",
+      "type": "article",
+      "host": "medium.com",
+      "priority": "further-reading",
+      "status": "blocked",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-125a934790",
+      "title": "AlgoMaster: Serverless Architecture",
+      "url": "https://blog.algomaster.io/p/2edeb23b-cfa5-4b24-845e-3f6f7a39d162",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-af3ac4204a",
+      "title": "Confluent: Event-Driven Architecture",
+      "url": "https://www.confluent.io/learn/event-driven-architecture/",
+      "type": "article",
+      "host": "confluent.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
       "id": "res-dce57aec4a",
       "title": "Source: Scaling up to your first 10 million users",
       "url": "https://www.youtube.com/watch?v=kKjm4ehYiMs",
@@ -2137,14 +4854,15 @@
     },
     {
       "id": "res-ffe70384b7",
-      "title": "transactions",
+      "title": "Database transaction",
       "url": "https://en.wikipedia.org/wiki/Database_transaction",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "priority": "inline-reference",
+      "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "PRIMER.md"
+        "PRIMER.md",
+        "supplementary/topics/transactions-isolation.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2154,6 +4872,320 @@
           "owner": "rdbms-acid",
           "section": "Relational database management system (RDBMS)",
           "role": "inline-reference"
+        },
+        {
+          "owner": "transactions-isolation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-24a41baecd",
+      "title": "Transaction isolation (PostgreSQL documentation)",
+      "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+      "type": "documentation",
+      "host": "postgresql.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/transactions-isolation.md",
+        "supplementary/consistency-models-and-pacelc.md",
+        "supplementary/problems/hotel-reservation.md",
+        "supplementary/problems/ticket-booking.md"
+      ],
+      "associatedTopics": [
+        "relational-databases",
+        "distributed-systems",
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "transactions-isolation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "consistency-models",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-hotel-reservation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-ticket-booking",
+          "section": "Use case: User holds seats",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-ticket-booking",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-3b04436585",
+      "title": "PostgreSQL explicit locking (row-level and advisory locks)",
+      "url": "https://www.postgresql.org/docs/current/explicit-locking.html",
+      "type": "documentation",
+      "host": "postgresql.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/transactions-isolation.md",
+        "supplementary/topics/distributed-locking.md",
+        "supplementary/problems/hotel-reservation.md",
+        "supplementary/problems/ticket-booking.md"
+      ],
+      "associatedTopics": [
+        "relational-databases",
+        "distributed-systems",
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "transactions-isolation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "distributed-locking",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-hotel-reservation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-ticket-booking",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-120290827a",
+      "title": "Write-ahead logging (PostgreSQL documentation)",
+      "url": "https://www.postgresql.org/docs/current/wal-intro.html",
+      "type": "documentation",
+      "host": "postgresql.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/transactions-isolation.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "transactions-isolation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-e5272e158b",
+      "title": "Transaction isolation levels (MySQL InnoDB documentation)",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/innodb-transaction-isolation-levels.html",
+      "type": "documentation",
+      "host": "dev.mysql.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/transactions-isolation.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "transactions-isolation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-e5cd61c831",
+      "title": "Deadlock detection",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/innodb-deadlock-detection.html",
+      "type": "documentation",
+      "host": "dev.mysql.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/transactions-isolation.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "transactions-isolation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c7c8fce75e",
+      "title": "A Critique of ANSI SQL Isolation Levels (Berenson, Bernstein, Gray, Melton, O'Neil and O'Neil, 1995)",
+      "url": "https://arxiv.org/abs/cs/0701157",
+      "type": "article",
+      "host": "arxiv.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/transactions-isolation.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "transactions-isolation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-50cdf88b33",
+      "title": "Serializable Snapshot Isolation in PostgreSQL (Ports and Grittner, 2012)",
+      "url": "https://arxiv.org/abs/1208.4179",
+      "type": "article",
+      "host": "arxiv.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/transactions-isolation.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "transactions-isolation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-8bbdd3f961",
+      "title": "Hermitage: testing transaction isolation levels (Kleppmann)",
+      "url": "https://github.com/ept/hermitage",
+      "type": "repository",
+      "host": "github.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/transactions-isolation.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "transactions-isolation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-12d41abb1a",
+      "title": "ARIES recovery algorithm",
+      "url": "https://en.wikipedia.org/wiki/Algorithms_for_Recovery_and_Isolation_Exploiting_Semantics",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/transactions-isolation.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "transactions-isolation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-8056f47a06",
+      "title": "Two-phase locking",
+      "url": "https://en.wikipedia.org/wiki/Two-phase_locking",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/transactions-isolation.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "transactions-isolation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c31d1a96f7",
+      "title": "Multiversion concurrency control",
+      "url": "https://en.wikipedia.org/wiki/Multiversion_concurrency_control",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/transactions-isolation.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "transactions-isolation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-297ac14c61",
+      "title": "AlgoMaster: ACID Transactions",
+      "url": "https://algomaster.io/learn/system-design/acid-transactions",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/transactions-isolation.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "transactions-isolation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
         }
       ]
     },
@@ -2166,7 +5198,8 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "PRIMER.md"
+        "PRIMER.md",
+        "supplementary/topics/replication-in-depth.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2175,6 +5208,211 @@
         {
           "owner": "replication-tradeoffs",
           "section": "Source(s) and further reading: replication",
+          "role": "further-reading"
+        },
+        {
+          "owner": "replication-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-bf124cc090",
+      "title": "Log-shipping standby servers: streaming and synchronous replication (PostgreSQL documentation)",
+      "url": "https://www.postgresql.org/docs/current/warm-standby.html",
+      "type": "documentation",
+      "host": "postgresql.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/replication-in-depth.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "replication-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-a2b850a0df",
+      "title": "Logical replication (PostgreSQL documentation)",
+      "url": "https://www.postgresql.org/docs/current/logical-replication.html",
+      "type": "documentation",
+      "host": "postgresql.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/replication-in-depth.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "replication-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-7ebe5eb2eb",
+      "title": "Semisynchronous replication (MySQL documentation)",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/replication-semisync.html",
+      "type": "documentation",
+      "host": "dev.mysql.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/replication-in-depth.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "replication-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d8df60546c",
+      "title": "Replication formats",
+      "url": "https://dev.mysql.com/doc/refman/8.0/en/replication-formats.html",
+      "type": "documentation",
+      "host": "dev.mysql.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/replication-in-depth.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "replication-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c7403008a8",
+      "title": "Dynamo: Amazon's Highly Available Key-value Store (DeCandia et al., SOSP 2007)",
+      "url": "http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/decandia07dynamo.pdf",
+      "type": "paper",
+      "host": "read.seas.harvard.edu",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/replication-in-depth.md",
+        "supplementary/consistent-hashing.md",
+        "PRIMER.md",
+        "supplementary/consensus-and-quorums.md",
+        "supplementary/conflict-resolution.md",
+        "supplementary/papers/4-dynamo.md",
+        "supplementary/problems/distributed-key-value-store.md"
+      ],
+      "associatedTopics": [
+        "relational-databases",
+        "nosql",
+        "distributed-systems",
+        "real-world",
+        "paper-notes",
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "replication-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "consistent-hashing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "document-store",
+          "section": "Document store",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "consensus-quorums",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "conflict-resolution",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "real-world-architectures",
+          "section": "Real world architectures",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "paper-dynamo",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-distributed-key-value-store",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5b6f4faa39",
+      "title": "AlgoMaster: Database Replication",
+      "url": "https://algomaster.io/learn/system-design/database-replication",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/replication-in-depth.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "replication-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-70aaf781b9",
+      "title": "AlgoMaster: How to Scale a Database",
+      "url": "https://blog.algomaster.io/p/system-design-how-to-scale-a-database",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/replication-in-depth.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "replication-in-depth",
+          "section": "Source(s) and further reading",
           "role": "further-reading"
         }
       ]
@@ -2243,7 +5481,8 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "PRIMER.md"
+        "PRIMER.md",
+        "supplementary/topics/partitioning-in-depth.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2253,19 +5492,25 @@
           "owner": "sharding",
           "section": "Source(s) and further reading: sharding",
           "role": "further-reading"
+        },
+        {
+          "owner": "partitioning-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
         }
       ]
     },
     {
       "id": "res-3500d32214",
-      "title": "Shard database architecture",
+      "title": "Shard (database architecture)",
       "url": "https://en.wikipedia.org/wiki/Shard_(database_architecture)",
       "type": "reference",
       "host": "en.wikipedia.org",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "PRIMER.md"
+        "PRIMER.md",
+        "supplementary/topics/partitioning-in-depth.md"
       ],
       "associatedTopics": [
         "relational-databases"
@@ -2274,6 +5519,225 @@
         {
           "owner": "sharding",
           "section": "Source(s) and further reading: sharding",
+          "role": "further-reading"
+        },
+        {
+          "owner": "partitioning-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-9bdc702df4",
+      "title": "Table partitioning (PostgreSQL documentation)",
+      "url": "https://www.postgresql.org/docs/current/ddl-partitioning.html",
+      "type": "documentation",
+      "host": "postgresql.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/partitioning-in-depth.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "partitioning-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-1d7e6c8623",
+      "title": "Sharding (MongoDB documentation)",
+      "url": "https://www.mongodb.com/docs/manual/sharding/",
+      "type": "documentation",
+      "host": "mongodb.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/partitioning-in-depth.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "partitioning-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-f5dbbac868",
+      "title": "Redis Cluster specification",
+      "url": "https://redis.io/docs/latest/operate/oss_and_stack/reference/cluster-spec/",
+      "type": "documentation",
+      "host": "redis.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/partitioning-in-depth.md",
+        "supplementary/topics/distributed-caching.md"
+      ],
+      "associatedTopics": [
+        "relational-databases",
+        "caching"
+      ],
+      "occurrences": [
+        {
+          "owner": "partitioning-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "distributed-caching",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-03aa18e34f",
+      "title": "Using global secondary indexes (Amazon DynamoDB documentation)",
+      "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GSI.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/partitioning-in-depth.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "partitioning-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-90f9adc9c9",
+      "title": "Vitess documentation",
+      "url": "https://vitess.io/docs/",
+      "type": "documentation",
+      "host": "vitess.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/partitioning-in-depth.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "partitioning-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ab62051fb4",
+      "title": "Bigtable: A Distributed Storage System for Structured Data (Chang et al., OSDI 2006)",
+      "url": "http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/chang06bigtable.pdf",
+      "type": "paper",
+      "host": "read.seas.harvard.edu",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/partitioning-in-depth.md",
+        "PRIMER.md",
+        "supplementary/storage-engines-and-indexes.md",
+        "supplementary/papers/3-bigtable.md"
+      ],
+      "associatedTopics": [
+        "relational-databases",
+        "nosql",
+        "real-world",
+        "paper-notes"
+      ],
+      "occurrences": [
+        {
+          "owner": "partitioning-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "wide-column-store",
+          "section": "Wide column store",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "wide-column-store",
+          "section": "Source(s) and further reading: wide column store",
+          "role": "further-reading"
+        },
+        {
+          "owner": "storage-engines",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "real-world-architectures",
+          "section": "Real world architectures",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "paper-bigtable",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-27a0f4088f",
+      "title": "AlgoMaster: Database Partitioning",
+      "url": "https://algomaster.io/learn/system-design/database-partitioning",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/partitioning-in-depth.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "partitioning-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-efe53a1381",
+      "title": "AlgoMaster: Sharding",
+      "url": "https://algomaster.io/learn/system-design/sharding",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/partitioning-in-depth.md"
+      ],
+      "associatedTopics": [
+        "relational-databases"
+      ],
+      "occurrences": [
+        {
+          "owner": "partitioning-in-depth",
+          "section": "Source(s) and further reading",
           "role": "further-reading"
         }
       ]
@@ -2295,68 +5759,6 @@
       "occurrences": [
         {
           "owner": "consistent-hashing",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-c7403008a8",
-      "title": "Dynamo: Amazon's Highly Available Key-value Store (DeCandia et al., SOSP 2007)",
-      "url": "http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/decandia07dynamo.pdf",
-      "type": "paper",
-      "host": "read.seas.harvard.edu",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/consistent-hashing.md",
-        "PRIMER.md",
-        "supplementary/consensus-and-quorums.md",
-        "supplementary/conflict-resolution.md",
-        "supplementary/papers/4-dynamo.md",
-        "supplementary/problems/distributed-key-value-store.md"
-      ],
-      "associatedTopics": [
-        "relational-databases",
-        "nosql",
-        "distributed-systems",
-        "real-world",
-        "paper-notes",
-        "system-design-problems"
-      ],
-      "occurrences": [
-        {
-          "owner": "consistent-hashing",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "document-store",
-          "section": "Document store",
-          "role": "inline-reference"
-        },
-        {
-          "owner": "consensus-quorums",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "conflict-resolution",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "real-world-architectures",
-          "section": "Real world architectures",
-          "role": "inline-reference"
-        },
-        {
-          "owner": "paper-dynamo",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "sd-x-distributed-key-value-store",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -2511,28 +5913,6 @@
       "occurrences": [
         {
           "owner": "unique-id-generation",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-21e99c60d8",
-      "title": "The Tail at Scale (Dean & Barroso)",
-      "url": "https://research.google/pubs/the-tail-at-scale/",
-      "type": "paper",
-      "host": "research.google",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/scatter-gather.md"
-      ],
-      "associatedTopics": [
-        "relational-databases"
-      ],
-      "occurrences": [
-        {
-          "owner": "scatter-gather",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -3203,52 +6583,6 @@
         {
           "owner": "wide-column-store",
           "section": "Source(s) and further reading: wide column store",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-ab62051fb4",
-      "title": "Bigtable: A Distributed Storage System for Structured Data (Chang et al., OSDI 2006)",
-      "url": "http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/chang06bigtable.pdf",
-      "type": "paper",
-      "host": "read.seas.harvard.edu",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "PRIMER.md",
-        "supplementary/storage-engines-and-indexes.md",
-        "supplementary/papers/3-bigtable.md"
-      ],
-      "associatedTopics": [
-        "nosql",
-        "real-world",
-        "paper-notes"
-      ],
-      "occurrences": [
-        {
-          "owner": "wide-column-store",
-          "section": "Wide column store",
-          "role": "inline-reference"
-        },
-        {
-          "owner": "wide-column-store",
-          "section": "Source(s) and further reading: wide column store",
-          "role": "further-reading"
-        },
-        {
-          "owner": "storage-engines",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "real-world-architectures",
-          "section": "Real world architectures",
-          "role": "inline-reference"
-        },
-        {
-          "owner": "paper-bigtable",
-          "section": "Source(s) and further reading",
           "role": "further-reading"
         }
       ]
@@ -4152,14 +7486,15 @@
     },
     {
       "id": "res-dffab64eb4",
-      "title": "AWS ElastiCache strategies",
+      "title": "AWS ElastiCache caching strategies",
       "url": "http://docs.aws.amazon.com/AmazonElastiCache/latest/UserGuide/Strategies.html",
       "type": "documentation",
       "host": "docs.aws.amazon.com",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "PRIMER.md"
+        "PRIMER.md",
+        "supplementary/topics/distributed-caching.md"
       ],
       "associatedTopics": [
         "caching"
@@ -4167,6 +7502,11 @@
       "occurrences": [
         {
           "owner": "cache-fundamentals",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "distributed-caching",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -4239,33 +7579,238 @@
       ]
     },
     {
-      "id": "res-e8f6d727d3",
-      "title": "Optimal Probabilistic Cache Stampede Prevention (XFetch)",
-      "url": "https://www.vldb.org/pvldb/vol8/p886-vattani.pdf",
-      "type": "paper",
-      "host": "vldb.org",
+      "id": "res-f75e4fcd70",
+      "title": "Scale with Redis Cluster",
+      "url": "https://redis.io/docs/latest/operate/oss_and_stack/management/scaling/",
+      "type": "documentation",
+      "host": "redis.io",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/cache-eviction-and-failures.md"
+        "supplementary/topics/distributed-caching.md"
       ],
       "associatedTopics": [
         "caching"
       ],
       "occurrences": [
         {
-          "owner": "cache-eviction-failures",
+          "owner": "distributed-caching",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
       ]
     },
     {
-      "id": "res-40dec43c14",
-      "title": "RFC 5861: HTTP Cache-Control Extensions for Stale Content",
-      "url": "https://www.rfc-editor.org/rfc/rfc5861",
+      "id": "res-1e23fcc71c",
+      "title": "Redis replication",
+      "url": "https://redis.io/docs/latest/operate/oss_and_stack/management/replication/",
+      "type": "documentation",
+      "host": "redis.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/distributed-caching.md"
+      ],
+      "associatedTopics": [
+        "caching"
+      ],
+      "occurrences": [
+        {
+          "owner": "distributed-caching",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-410f7d86cc",
+      "title": "Memcached wiki",
+      "url": "https://github.com/memcached/memcached/wiki",
+      "type": "repository",
+      "host": "github.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/distributed-caching.md"
+      ],
+      "associatedTopics": [
+        "caching"
+      ],
+      "occurrences": [
+        {
+          "owner": "distributed-caching",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0b213e40b0",
+      "title": "twemproxy",
+      "url": "https://github.com/twitter/twemproxy",
+      "type": "repository",
+      "host": "github.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/distributed-caching.md"
+      ],
+      "associatedTopics": [
+        "caching"
+      ],
+      "occurrences": [
+        {
+          "owner": "distributed-caching",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-2486c2fec7",
+      "title": "mcrouter",
+      "url": "https://github.com/facebook/mcrouter",
+      "type": "repository",
+      "host": "github.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/distributed-caching.md"
+      ],
+      "associatedTopics": [
+        "caching"
+      ],
+      "occurrences": [
+        {
+          "owner": "distributed-caching",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5b0da927d7",
+      "title": "Debezium documentation",
+      "url": "https://debezium.io/documentation/",
+      "type": "documentation",
+      "host": "debezium.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/distributed-caching.md",
+        "supplementary/topics/messaging-in-depth.md"
+      ],
+      "associatedTopics": [
+        "caching",
+        "asynchronism"
+      ],
+      "occurrences": [
+        {
+          "owner": "distributed-caching",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "messaging-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-f791d0920d",
+      "title": "AlgoMaster: What is Caching?",
+      "url": "https://algomaster.io/learn/system-design/what-is-caching",
       "type": "article",
-      "host": "rfc-editor.org",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/distributed-caching.md"
+      ],
+      "associatedTopics": [
+        "caching"
+      ],
+      "occurrences": [
+        {
+          "owner": "distributed-caching",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ca6ac7f47f",
+      "title": "AlgoMaster: Caching Strategies",
+      "url": "https://algomaster.io/learn/system-design/caching-strategies",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/distributed-caching.md"
+      ],
+      "associatedTopics": [
+        "caching"
+      ],
+      "occurrences": [
+        {
+          "owner": "distributed-caching",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-425ac11a06",
+      "title": "AlgoMaster: Distributed Caching",
+      "url": "https://blog.algomaster.io/p/distributed-caching",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/distributed-caching.md"
+      ],
+      "associatedTopics": [
+        "caching"
+      ],
+      "occurrences": [
+        {
+          "owner": "distributed-caching",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ff716ed65b",
+      "title": "AlgoMaster: Read-Through vs Write-Through Cache",
+      "url": "https://blog.algomaster.io/p/59cae60d-9717-4e20-a59e-759e370db4e5",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/distributed-caching.md"
+      ],
+      "associatedTopics": [
+        "caching"
+      ],
+      "occurrences": [
+        {
+          "owner": "distributed-caching",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-e8f6d727d3",
+      "title": "Optimal Probabilistic Cache Stampede Prevention (XFetch)",
+      "url": "https://www.vldb.org/pvldb/vol8/p886-vattani.pdf",
+      "type": "paper",
+      "host": "vldb.org",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
@@ -4402,6 +7947,7 @@
       "status": "ok",
       "sourceFile": [
         "PRIMER.md",
+        "supplementary/topics/messaging-in-depth.md",
         "supplementary/resilience-patterns.md"
       ],
       "associatedTopics": [
@@ -4415,41 +7961,17 @@
           "role": "further-reading"
         },
         {
+          "owner": "messaging-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
           "owner": "back-pressure",
           "section": "Back pressure",
           "role": "inline-reference"
         },
         {
           "owner": "resilience-patterns",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-450f16ff96",
-      "title": "Little's law",
-      "url": "https://en.wikipedia.org/wiki/Little%27s_law",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "PRIMER.md",
-        "supplementary/problems/job-scheduler.md"
-      ],
-      "associatedTopics": [
-        "asynchronism",
-        "system-design-problems"
-      ],
-      "occurrences": [
-        {
-          "owner": "asynchronism-overview",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "sd-x-job-scheduler",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -4587,6 +8109,246 @@
       ]
     },
     {
+      "id": "res-98952a8a94",
+      "title": "Apache Kafka documentation (design section)",
+      "url": "https://kafka.apache.org/documentation/",
+      "type": "documentation",
+      "host": "kafka.apache.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/messaging-in-depth.md",
+        "supplementary/event-driven-architecture.md",
+        "supplementary/papers/6-kafka.md"
+      ],
+      "associatedTopics": [
+        "asynchronism",
+        "paper-notes"
+      ],
+      "occurrences": [
+        {
+          "owner": "messaging-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "event-driven-architecture",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "paper-kafka",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d708664a79",
+      "title": "Amazon SQS visibility timeout",
+      "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/messaging-in-depth.md",
+        "supplementary/problems/job-scheduler.md"
+      ],
+      "associatedTopics": [
+        "asynchronism",
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "messaging-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-job-scheduler",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-6f9caeda4a",
+      "title": "dead-letter queues",
+      "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/messaging-in-depth.md"
+      ],
+      "associatedTopics": [
+        "asynchronism"
+      ],
+      "occurrences": [
+        {
+          "owner": "messaging-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-fc05fd452d",
+      "title": "RabbitMQ: consumer acknowledgements and publisher confirms",
+      "url": "https://www.rabbitmq.com/docs/confirms",
+      "type": "documentation",
+      "host": "rabbitmq.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/messaging-in-depth.md"
+      ],
+      "associatedTopics": [
+        "asynchronism"
+      ],
+      "occurrences": [
+        {
+          "owner": "messaging-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-82e88539e3",
+      "title": "dead letter exchanges",
+      "url": "https://www.rabbitmq.com/docs/dlx",
+      "type": "documentation",
+      "host": "rabbitmq.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/messaging-in-depth.md"
+      ],
+      "associatedTopics": [
+        "asynchronism"
+      ],
+      "occurrences": [
+        {
+          "owner": "messaging-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-7e32ac5e8f",
+      "title": "Turning the database inside-out (Martin Kleppmann)",
+      "url": "https://martin.kleppmann.com/2015/03/04/turning-the-database-inside-out.html",
+      "type": "article",
+      "host": "martin.kleppmann.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/messaging-in-depth.md"
+      ],
+      "associatedTopics": [
+        "asynchronism"
+      ],
+      "occurrences": [
+        {
+          "owner": "messaging-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-13d0a24120",
+      "title": "AlgoMaster: Pub/Sub",
+      "url": "https://algomaster.io/learn/system-design/pub-sub",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/messaging-in-depth.md"
+      ],
+      "associatedTopics": [
+        "asynchronism"
+      ],
+      "occurrences": [
+        {
+          "owner": "messaging-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5d970688c2",
+      "title": "AlgoMaster: Message Queues",
+      "url": "https://algomaster.io/learn/system-design/message-queues",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/messaging-in-depth.md"
+      ],
+      "associatedTopics": [
+        "asynchronism"
+      ],
+      "occurrences": [
+        {
+          "owner": "messaging-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-bda54eca6e",
+      "title": "AlgoMaster: Message Brokers",
+      "url": "https://algomaster.io/learn/system-design/message-brokers",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/messaging-in-depth.md"
+      ],
+      "associatedTopics": [
+        "asynchronism"
+      ],
+      "occurrences": [
+        {
+          "owner": "messaging-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-06eba2ecfb",
+      "title": "AlgoMaster: Change Data Capture (CDC)",
+      "url": "https://algomaster.io/learn/system-design/change-data-capture-cdc",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/messaging-in-depth.md"
+      ],
+      "associatedTopics": [
+        "asynchronism"
+      ],
+      "occurrences": [
+        {
+          "owner": "messaging-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
       "id": "res-64441077f3",
       "title": "exponential backoff",
       "url": "https://en.wikipedia.org/wiki/Exponential_backoff",
@@ -4639,35 +8401,6 @@
         },
         {
           "owner": "sd-x-distributed-message-queue",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-98952a8a94",
-      "title": "Apache Kafka documentation (design section)",
-      "url": "https://kafka.apache.org/documentation/",
-      "type": "documentation",
-      "host": "kafka.apache.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/event-driven-architecture.md",
-        "supplementary/papers/6-kafka.md"
-      ],
-      "associatedTopics": [
-        "asynchronism",
-        "paper-notes"
-      ],
-      "occurrences": [
-        {
-          "owner": "event-driven-architecture",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "paper-kafka",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -5017,6 +8750,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/consensus-and-quorums.md",
+        "supplementary/topics/distributed-locking.md",
         "PRIMER.md",
         "supplementary/papers/3-bigtable.md"
       ],
@@ -5028,6 +8762,11 @@
       "occurrences": [
         {
           "owner": "consensus-quorums",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "distributed-locking",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         },
@@ -5045,7 +8784,7 @@
     },
     {
       "id": "res-4fc9ce1923",
-      "title": "How to do distributed locking (fencing tokens)",
+      "title": "How to do distributed locking (Martin Kleppmann, 2016)",
       "url": "https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html",
       "type": "article",
       "host": "martin.kleppmann.com",
@@ -5053,6 +8792,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/consensus-and-quorums.md",
+        "supplementary/topics/distributed-locking.md",
         "supplementary/problems/job-scheduler.md"
       ],
       "associatedTopics": [
@@ -5066,7 +8806,261 @@
           "role": "further-reading"
         },
         {
+          "owner": "distributed-locking",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
           "owner": "sd-x-job-scheduler",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-f67358c711",
+      "title": "AlgoMaster: Heartbeats in Distributed Systems",
+      "url": "https://blog.algomaster.io/p/heartbeats-in-distributed-systems",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/membership-and-discovery.md"
+      ],
+      "associatedTopics": [
+        "distributed-systems"
+      ],
+      "occurrences": [
+        {
+          "owner": "membership-and-discovery",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-a66eb9eda9",
+      "title": "AlgoMaster: Service Discovery in Distributed Systems",
+      "url": "https://blog.algomaster.io/p/service-discovery-in-distributed-systems",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/membership-and-discovery.md"
+      ],
+      "associatedTopics": [
+        "distributed-systems"
+      ],
+      "occurrences": [
+        {
+          "owner": "membership-and-discovery",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d310a4f4e6",
+      "title": "High Scalability: Gossip Protocol Explained",
+      "url": "http://highscalability.com/blog/2023/7/16/gossip-protocol-explained.html",
+      "type": "architecture",
+      "host": "highscalability.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/membership-and-discovery.md"
+      ],
+      "associatedTopics": [
+        "distributed-systems"
+      ],
+      "occurrences": [
+        {
+          "owner": "membership-and-discovery",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-32d8041004",
+      "title": "Das, Gupta and Motivala, \"SWIM: Scalable Weakly-consistent Infection-style Process Group Membership Protocol\", IEEE DSN 2002",
+      "url": "https://www.cs.cornell.edu/projects/Quicksilver/public_pdfs/SWIM.pdf",
+      "type": "paper",
+      "host": "cs.cornell.edu",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/membership-and-discovery.md"
+      ],
+      "associatedTopics": [
+        "distributed-systems"
+      ],
+      "occurrences": [
+        {
+          "owner": "membership-and-discovery",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-dfd1c61ac3",
+      "title": "Gossip protocol (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gossip_protocol",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/membership-and-discovery.md",
+        "supplementary/problems/distributed-key-value-store.md"
+      ],
+      "associatedTopics": [
+        "distributed-systems",
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "membership-and-discovery",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-distributed-key-value-store",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c8430ee7cc",
+      "title": "Kubernetes Services",
+      "url": "https://kubernetes.io/docs/concepts/services-networking/service/",
+      "type": "documentation",
+      "host": "kubernetes.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/membership-and-discovery.md"
+      ],
+      "associatedTopics": [
+        "distributed-systems"
+      ],
+      "occurrences": [
+        {
+          "owner": "membership-and-discovery",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-85bd7bbbdc",
+      "title": "DNS for Services and Pods",
+      "url": "https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/",
+      "type": "documentation",
+      "host": "kubernetes.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/membership-and-discovery.md"
+      ],
+      "associatedTopics": [
+        "distributed-systems"
+      ],
+      "occurrences": [
+        {
+          "owner": "membership-and-discovery",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-8ab2b81646",
+      "title": "ZooKeeper Programmer's Guide (sessions, ephemeral nodes, watches)",
+      "url": "https://zookeeper.apache.org/doc/r3.9.3/zookeeperProgrammers.html",
+      "type": "documentation",
+      "host": "zookeeper.apache.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/membership-and-discovery.md"
+      ],
+      "associatedTopics": [
+        "distributed-systems"
+      ],
+      "occurrences": [
+        {
+          "owner": "membership-and-discovery",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5b0a4865e9",
+      "title": "Understanding Eureka client/server communication (Netflix Eureka wiki)",
+      "url": "https://github.com/Netflix/eureka/wiki/Understanding-eureka-client-server-communication",
+      "type": "repository",
+      "host": "github.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/membership-and-discovery.md"
+      ],
+      "associatedTopics": [
+        "distributed-systems"
+      ],
+      "occurrences": [
+        {
+          "owner": "membership-and-discovery",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-465fa6ba59",
+      "title": "hashicorp/memberlist (SWIM implementation used by Serf and Consul)",
+      "url": "https://github.com/hashicorp/memberlist",
+      "type": "repository",
+      "host": "github.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/membership-and-discovery.md"
+      ],
+      "associatedTopics": [
+        "distributed-systems"
+      ],
+      "occurrences": [
+        {
+          "owner": "membership-and-discovery",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-08397ef536",
+      "title": "Service discovery patterns (microservices.io)",
+      "url": "https://microservices.io/patterns/client-side-discovery.html",
+      "type": "article",
+      "host": "microservices.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/membership-and-discovery.md"
+      ],
+      "associatedTopics": [
+        "distributed-systems"
+      ],
+      "occurrences": [
+        {
+          "owner": "membership-and-discovery",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -5206,46 +9200,6 @@
       "occurrences": [
         {
           "owner": "consistency-models",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-24a41baecd",
-      "title": "Transaction isolation (PostgreSQL documentation)",
-      "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
-      "type": "documentation",
-      "host": "postgresql.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/consistency-models-and-pacelc.md",
-        "supplementary/problems/hotel-reservation.md",
-        "supplementary/problems/ticket-booking.md"
-      ],
-      "associatedTopics": [
-        "distributed-systems",
-        "system-design-problems"
-      ],
-      "occurrences": [
-        {
-          "owner": "consistency-models",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "sd-x-hotel-reservation",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "sd-x-ticket-booking",
-          "section": "Use case: User holds seats",
-          "role": "inline-reference"
-        },
-        {
-          "owner": "sd-x-ticket-booking",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -5460,6 +9414,94 @@
         },
         {
           "owner": "paper-spanner",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-fd262a75e2",
+      "title": "Is Redlock safe? (antirez, 2016)",
+      "url": "http://antirez.com/news/101",
+      "type": "article",
+      "host": "antirez.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/distributed-locking.md"
+      ],
+      "associatedTopics": [
+        "distributed-systems"
+      ],
+      "occurrences": [
+        {
+          "owner": "distributed-locking",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-40f8eaf4c0",
+      "title": "Distributed locks with Redis (Redis documentation)",
+      "url": "https://redis.io/docs/latest/develop/clients/patterns/distributed-locks/",
+      "type": "documentation",
+      "host": "redis.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/distributed-locking.md"
+      ],
+      "associatedTopics": [
+        "distributed-systems"
+      ],
+      "occurrences": [
+        {
+          "owner": "distributed-locking",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-3998bfefef",
+      "title": "ZooKeeper recipes and solutions: locks",
+      "url": "https://zookeeper.apache.org/doc/r3.9.3/recipes.html",
+      "type": "documentation",
+      "host": "zookeeper.apache.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/distributed-locking.md"
+      ],
+      "associatedTopics": [
+        "distributed-systems"
+      ],
+      "occurrences": [
+        {
+          "owner": "distributed-locking",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-e6d6a103b2",
+      "title": "Apache Curator recipes",
+      "url": "https://curator.apache.org/",
+      "type": "documentation",
+      "host": "curator.apache.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/distributed-locking.md"
+      ],
+      "associatedTopics": [
+        "distributed-systems"
+      ],
+      "occurrences": [
+        {
+          "owner": "distributed-locking",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -5920,28 +9962,6 @@
       ]
     },
     {
-      "id": "res-c89900ee7e",
-      "title": "RFC 9110: HTTP Semantics",
-      "url": "https://www.rfc-editor.org/rfc/rfc9110",
-      "type": "article",
-      "host": "rfc-editor.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/api-design-practices.md"
-      ],
-      "associatedTopics": [
-        "apis-security"
-      ],
-      "occurrences": [
-        {
-          "owner": "api-design-practices",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
       "id": "res-17805524fe",
       "title": "Google API design guide",
       "url": "https://cloud.google.com/apis/design",
@@ -6038,7 +10058,8 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/api-design-practices.md"
+        "supplementary/api-design-practices.md",
+        "supplementary/topics/api-gateway-graphql-webhooks.md"
       ],
       "associatedTopics": [
         "apis-security"
@@ -6046,6 +10067,302 @@
       "occurrences": [
         {
           "owner": "api-design-practices",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "api-gateway-graphql-webhooks",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-35d24ec695",
+      "title": "Standard Webhooks specification",
+      "url": "https://www.standardwebhooks.com/",
+      "type": "article",
+      "host": "standardwebhooks.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/api-gateway-graphql-webhooks.md"
+      ],
+      "associatedTopics": [
+        "apis-security"
+      ],
+      "occurrences": [
+        {
+          "owner": "api-gateway-graphql-webhooks",
+          "section": "Replay protection with timestamps",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "api-gateway-graphql-webhooks",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d03f52a19d",
+      "title": "GraphQL specification",
+      "url": "https://spec.graphql.org/",
+      "type": "article",
+      "host": "spec.graphql.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/api-gateway-graphql-webhooks.md"
+      ],
+      "associatedTopics": [
+        "apis-security"
+      ],
+      "occurrences": [
+        {
+          "owner": "api-gateway-graphql-webhooks",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0b7ef980ac",
+      "title": "DataLoader",
+      "url": "https://github.com/graphql/dataloader",
+      "type": "repository",
+      "host": "github.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/api-gateway-graphql-webhooks.md"
+      ],
+      "associatedTopics": [
+        "apis-security"
+      ],
+      "occurrences": [
+        {
+          "owner": "api-gateway-graphql-webhooks",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-732d133634",
+      "title": "Backends For Frontends (Sam Newman)",
+      "url": "https://samnewman.io/patterns/architectural/bff/",
+      "type": "article",
+      "host": "samnewman.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/api-gateway-graphql-webhooks.md"
+      ],
+      "associatedTopics": [
+        "apis-security"
+      ],
+      "occurrences": [
+        {
+          "owner": "api-gateway-graphql-webhooks",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-2b85c56536",
+      "title": "Pattern: API Gateway / Backends for Frontends (microservices.io)",
+      "url": "https://microservices.io/patterns/apigateway.html",
+      "type": "article",
+      "host": "microservices.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/api-gateway-graphql-webhooks.md"
+      ],
+      "associatedTopics": [
+        "apis-security"
+      ],
+      "occurrences": [
+        {
+          "owner": "api-gateway-graphql-webhooks",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b3abb11b91",
+      "title": "Receive Stripe events in your webhook endpoint",
+      "url": "https://docs.stripe.com/webhooks",
+      "type": "documentation",
+      "host": "docs.stripe.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/api-gateway-graphql-webhooks.md"
+      ],
+      "associatedTopics": [
+        "apis-security"
+      ],
+      "occurrences": [
+        {
+          "owner": "api-gateway-graphql-webhooks",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-23860bd393",
+      "title": "Validating webhook deliveries (GitHub)",
+      "url": "https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries",
+      "type": "repository",
+      "host": "docs.github.com",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/api-gateway-graphql-webhooks.md"
+      ],
+      "associatedTopics": [
+        "apis-security"
+      ],
+      "occurrences": [
+        {
+          "owner": "api-gateway-graphql-webhooks",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d5441cd87d",
+      "title": "RFC 2104: HMAC",
+      "url": "https://www.rfc-editor.org/rfc/rfc2104",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/api-gateway-graphql-webhooks.md"
+      ],
+      "associatedTopics": [
+        "apis-security"
+      ],
+      "occurrences": [
+        {
+          "owner": "api-gateway-graphql-webhooks",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ede47cc85a",
+      "title": "Python hmac module",
+      "url": "https://docs.python.org/3/library/hmac.html",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/api-gateway-graphql-webhooks.md"
+      ],
+      "associatedTopics": [
+        "apis-security"
+      ],
+      "occurrences": [
+        {
+          "owner": "api-gateway-graphql-webhooks",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-3cc5f773a4",
+      "title": "AlgoMaster: What is an API?",
+      "url": "https://algomaster.io/learn/system-design/what-is-an-api",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/api-gateway-graphql-webhooks.md"
+      ],
+      "associatedTopics": [
+        "apis-security"
+      ],
+      "occurrences": [
+        {
+          "owner": "api-gateway-graphql-webhooks",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-e2ea297bcd",
+      "title": "AlgoMaster: What is an API Gateway?",
+      "url": "https://blog.algomaster.io/p/what-is-an-api-gateway",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/api-gateway-graphql-webhooks.md"
+      ],
+      "associatedTopics": [
+        "apis-security"
+      ],
+      "occurrences": [
+        {
+          "owner": "api-gateway-graphql-webhooks",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-31cde2f96e",
+      "title": "AlgoMaster: REST vs GraphQL",
+      "url": "https://blog.algomaster.io/p/rest-vs-graphql",
+      "type": "article",
+      "host": "blog.algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/api-gateway-graphql-webhooks.md"
+      ],
+      "associatedTopics": [
+        "apis-security"
+      ],
+      "occurrences": [
+        {
+          "owner": "api-gateway-graphql-webhooks",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-e461121fbd",
+      "title": "AlgoMaster: Webhooks",
+      "url": "https://algomaster.io/learn/system-design/webhooks",
+      "type": "article",
+      "host": "algomaster.io",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/topics/api-gateway-graphql-webhooks.md"
+      ],
+      "associatedTopics": [
+        "apis-security"
+      ],
+      "occurrences": [
+        {
+          "owner": "api-gateway-graphql-webhooks",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -6907,28 +11224,6 @@
       ]
     },
     {
-      "id": "res-0a99d406ec",
-      "title": "Service Level Objectives",
-      "url": "https://sre.google/sre-book/service-level-objectives/",
-      "type": "article",
-      "host": "sre.google",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/observability.md"
-      ],
-      "associatedTopics": [
-        "reliability-operations"
-      ],
-      "occurrences": [
-        {
-          "owner": "observability",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
       "id": "res-b7ac481189",
       "title": "OpenTelemetry documentation",
       "url": "https://opentelemetry.io/docs/",
@@ -7088,28 +11383,6 @@
       "url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/",
       "type": "documentation",
       "host": "kubernetes.io",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/containers-and-orchestration.md"
-      ],
-      "associatedTopics": [
-        "reliability-operations"
-      ],
-      "occurrences": [
-        {
-          "owner": "containers-orchestration",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-1bd7285a06",
-      "title": "AWS Lambda pricing",
-      "url": "https://aws.amazon.com/lambda/pricing/",
-      "type": "article",
-      "host": "aws.amazon.com",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
@@ -11855,34 +16128,6 @@
       ]
     },
     {
-      "id": "res-3b04436585",
-      "title": "PostgreSQL: explicit locking",
-      "url": "https://www.postgresql.org/docs/current/explicit-locking.html",
-      "type": "documentation",
-      "host": "postgresql.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/problems/hotel-reservation.md",
-        "supplementary/problems/ticket-booking.md"
-      ],
-      "associatedTopics": [
-        "system-design-problems"
-      ],
-      "occurrences": [
-        {
-          "owner": "sd-x-hotel-reservation",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "sd-x-ticket-booking",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
       "id": "res-e94cf8cea5",
       "title": "Optimistic concurrency control",
       "url": "https://en.wikipedia.org/wiki/Optimistic_concurrency_control",
@@ -12432,50 +16677,6 @@
       ]
     },
     {
-      "id": "res-d708664a79",
-      "title": "Amazon SQS visibility timeout",
-      "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html",
-      "type": "documentation",
-      "host": "docs.aws.amazon.com",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/problems/job-scheduler.md"
-      ],
-      "associatedTopics": [
-        "system-design-problems"
-      ],
-      "occurrences": [
-        {
-          "owner": "sd-x-job-scheduler",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-dfd1c61ac3",
-      "title": "Gossip protocol",
-      "url": "https://en.wikipedia.org/wiki/Gossip_protocol",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/problems/distributed-key-value-store.md"
-      ],
-      "associatedTopics": [
-        "system-design-problems"
-      ],
-      "occurrences": [
-        {
-          "owner": "sd-x-distributed-key-value-store",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
       "id": "res-cabb9074df",
       "title": "Apache Kafka documentation: design",
       "url": "https://kafka.apache.org/documentation/#design",
@@ -12596,28 +16797,6 @@
       "url": "https://www.vldb.org/pvldb/vol8/p1816-teller.pdf",
       "type": "paper",
       "host": "vldb.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/problems/metrics-monitoring.md"
-      ],
-      "associatedTopics": [
-        "system-design-problems"
-      ],
-      "occurrences": [
-        {
-          "owner": "sd-x-metrics-monitoring",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-1f2be9b812",
-      "title": "Prometheus documentation: overview",
-      "url": "https://prometheus.io/docs/introduction/overview/",
-      "type": "documentation",
-      "host": "prometheus.io",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
@@ -13703,6 +17882,39 @@
       ]
     },
     {
+      "id": "res-7eb2073444",
+      "title": "Iterator types — Python documentation",
+      "url": "https://docs.python.org/3/library/stdtypes.html#iterator-types",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/lld-patterns/iterator.md",
+        "supplementary/ood/circular-array.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-iterator",
+          "section": "How the example works",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "lld-pattern-iterator",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-circular-array",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
       "id": "res-0164a867af",
       "title": "Iterator — Refactoring.Guru",
       "url": "https://refactoring.guru/design-patterns/iterator",
@@ -13741,34 +17953,6 @@
       "occurrences": [
         {
           "owner": "lld-pattern-iterator",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-7eb2073444",
-      "title": "Iterator types — Python documentation",
-      "url": "https://docs.python.org/3/library/stdtypes.html#iterator-types",
-      "type": "documentation",
-      "host": "docs.python.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/lld-patterns/iterator.md",
-        "supplementary/ood/circular-array.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "lld-pattern-iterator",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "ood-x-circular-array",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }

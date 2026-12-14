@@ -1,0 +1,62 @@
+{
+  "id": "scaling-in-depth",
+  "title": "Scaling: Vertical, Horizontal and Stateless",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "performance-vs-scalability",
+    "latency-vs-throughput",
+    "load-balancer",
+    "horizontal-scaling"
+  ],
+  "related": [
+    "cache-fundamentals"
+  ],
+  "tags": [
+    "interview",
+    "scalability",
+    "web-tier",
+    "fundamentals"
+  ],
+  "takeaways": [
+    "Describe load with load parameters (requests per second by type, concurrency, data size, fan-out, skew) and measure performance as percentiles, because tail latency is what users and SLOs feel.",
+    "Vertical scaling is simple and keeps consistency easy but has a hard ceiling, a single failure domain and a steep price at the top; horizontal scaling removes the ceiling at the cost of distribution complexity.",
+    "Stateless servers keep sessions in a shared store or client token, so any instance can serve any request and the fleet can grow and shrink freely; the state moves into specialized stores that are harder to scale.",
+    "Autoscaling needs a good metric, cooldowns and headroom for scaling lag: with an 8-minute lag and 5% growth per minute, the fleet must run below about 68% utilization.",
+    "The scale cube splits by cloning (X), function (Y) and data (Z); Amdahl's law caps the speed-up at 1 / serial fraction, so remove serial bottlenecks such as single writers and global locks."
+  ],
+  "checks": [
+    {
+      "q": "A page calls 100 backends in parallel; each is slow 1% of the time, independently. Roughly what share of page loads is slow?",
+      "options": [
+        "1%",
+        "10%",
+        "37%",
+        "63%"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "Which way of handling sessions lets any app server handle any request while still allowing a session to be revoked immediately?",
+      "options": [
+        "Sticky sessions at the load balancer",
+        "Sessions kept in the app server's memory",
+        "A shared session store such as Redis, keyed by a session id cookie",
+        "A long-lived signed JWT with no server-side lookup"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "By Amdahl's law, if 10% of a job is serial, what is the maximum speed-up from adding workers?",
+      "options": [
+        "5x",
+        "10x",
+        "90x",
+        "Unlimited"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "after": "horizontal-scaling"
+  }
+}

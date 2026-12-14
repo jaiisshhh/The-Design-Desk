@@ -1,0 +1,63 @@
+{
+  "id": "load-balancing-algorithms",
+  "title": "Load Balancing Algorithms and Proxies",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "load-balancer",
+    "lb-layer-4-7",
+    "availability-patterns"
+  ],
+  "related": [
+    "reverse-proxy",
+    "horizontal-scaling",
+    "consistent-hashing"
+  ],
+  "tags": [
+    "interview",
+    "load-balancing",
+    "networking",
+    "web-tier"
+  ],
+  "takeaways": [
+    "A forward proxy acts for clients, a reverse proxy acts for servers, and a load balancer is a reverse proxy (or packet forwarder) that spreads requests over a pool of equivalent servers.",
+    "Static algorithms (round robin, weighted round robin, random, hashing) ignore live load; dynamic ones (least connections, least response time, power of two choices) adapt to it but can be fooled by fast-failing servers and stale state.",
+    "Power of two choices, picking the less loaded of two random servers, gives far better balance than one random choice and avoids the herding of always picking the global minimum.",
+    "Combine active and passive health checks, keep health endpoints shallow, drain connections before removal and slow-start new servers.",
+    "L4 balancing pins whole connections, so long-lived HTTP/2 or gRPC connections need L7 or client-side balancing; across regions, GeoDNS or anycast picks the site, and VRRP pairs or managed services keep the balancer itself available."
+  ],
+  "checks": [
+    {
+      "q": "A backend starts answering every request instantly with HTTP 500. Which algorithm, without passive health checks, will send it MORE traffic than its healthy peers?",
+      "options": [
+        "Round robin",
+        "Least connections",
+        "IP hash",
+        "Weighted round robin with equal weights"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why can an L4 load balancer leave newly autoscaled servers idle when clients use gRPC?",
+      "options": [
+        "L4 balancers cannot forward HTTP/2 frames",
+        "gRPC requires TLS passthrough, which disables health checks",
+        "The balancer picks a backend once per TCP connection, and gRPC clients send all requests over one long-lived connection",
+        "L4 balancers only support round robin"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What is the main advantage of power of two choices over always sending to the globally least-loaded server?",
+      "options": [
+        "It guarantees perfectly equal load",
+        "It needs load data for only two servers and stops many balancers with stale data from piling onto the same server",
+        "It makes requests sticky to one server",
+        "It removes the need for health checks"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "after": "lb-layer-4-7"
+  }
+}

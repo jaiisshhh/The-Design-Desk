@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:54:12.478Z",
+  "generatedAt": "2026-12-14T16:26:02.214Z",
   "description": "Mapping from every original source section/file to its website destination. Hashes allow change detection on re-ingest.",
   "sections": [
     {
@@ -8018,6 +8018,37 @@
       ]
     },
     {
+      "id": "design-tradeoffs",
+      "type": "lesson",
+      "route": "/learn/core-trade-offs/design-tradeoffs",
+      "sources": [
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/a-framework-for-discussing-any-trade-off",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/execution-and-communication",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/execution-and-communication/concurrency-vs-parallelism",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/execution-and-communication/synchronous-vs-asynchronous-communication",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/execution-and-communication/push-vs-pull",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/execution-and-communication/long-polling-vs-websockets",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/execution-and-communication/rest-vs-rpc",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/state-and-data",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/state-and-data/stateful-vs-stateless",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/state-and-data/strong-vs-eventual-consistency",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/state-and-data/consistency-vs-availability-during-partitions",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/state-and-data/normalization-vs-denormalization",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/state-and-data/sql-vs-nosql",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/state-and-data/read-through-vs-write-through-caching",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/performance-and-scale",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/performance-and-scale/latency-vs-throughput",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/performance-and-scale/vertical-vs-horizontal-scaling",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/performance-and-scale/batch-vs-stream-processing",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/strategy",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/strategy/build-vs-buy",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/in-an-interview",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/summary-table",
+        "supplementary/topics/design-tradeoffs.md#common-system-design-trade-offs/sources-and-further-reading"
+      ]
+    },
+    {
       "id": "cap-theorem",
       "type": "lesson",
       "route": "/learn/core-trade-offs/cap-theorem",
@@ -8069,11 +8100,65 @@
       ]
     },
     {
+      "id": "reliability-fault-tolerance",
+      "type": "lesson",
+      "route": "/learn/core-trade-offs/reliability-fault-tolerance",
+      "sources": [
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/reliability-availability-and-durability",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/reliability-availability-and-durability/faults-vs-failures",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/mtbf-mttr-and-the-availability-formula",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/series-and-parallel-availability-worked-further",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/finding-single-points-of-failure",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/redundancy",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/redundancy/sizing-n1-n2-2n",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/redundancy/active-active-vs-active-passive",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/redundancy/cold-warm-and-hot-standby",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/failover-step-by-step",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/failover-step-by-step/failover-risks",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/fault-tolerance-techniques",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/failure-domains-and-blast-radius",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/slis-slos-slas-and-error-budgets",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/chaos-testing",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/chaos-testing/disadvantages-redundancy-and-automatic-failover",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/in-an-interview",
+        "supplementary/topics/reliability-fault-tolerance.md#reliability-fault-tolerance-and-failover/sources-and-further-reading"
+      ]
+    },
+    {
       "id": "communication-osi",
       "type": "lesson",
       "route": "/learn/networking/communication-osi-model",
       "sources": [
         "PRIMER.md#the-system-design-primer/communication"
+      ]
+    },
+    {
+      "id": "networking-fundamentals",
+      "type": "lesson",
+      "route": "/learn/networking/networking-fundamentals",
+      "sources": [
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/layered-models",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/layered-models/the-osi-and-tcpip-models-side-by-side",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/layered-models/encapsulation",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/ip-addressing",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/ip-addressing/ipv4-ipv6-and-cidr",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/ip-addressing/private-ranges-and-nat",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/ip-addressing/ports-and-sockets",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/tcp-in-depth",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/tcp-in-depth/the-three-way-handshake",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/tcp-in-depth/sequence-numbers-acks-and-retransmission",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/tcp-in-depth/flow-control-vs-congestion-control",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/tcp-in-depth/teardown-and-time_wait",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/tcp-in-depth/head-of-line-blocking",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/udp-and-when-to-use-it",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/checksums-what-they-catch-and-what-they-miss",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/latency-throughput-and-bandwidth",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/latency-throughput-and-bandwidth/the-bandwidth-delay-product",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/latency-throughput-and-bandwidth/disadvantages-tcps-guarantees",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/in-an-interview",
+        "supplementary/topics/networking-fundamentals.md#networking-fundamentals-osi-ip-tcp-and-udp/sources-and-further-reading"
       ]
     },
     {
@@ -8083,6 +8168,36 @@
       "sources": [
         "PRIMER.md#the-system-design-primer/communication/hypertext-transfer-protocol-http",
         "PRIMER.md#the-system-design-primer/communication/hypertext-transfer-protocol-http/sources-and-further-reading-http"
+      ]
+    },
+    {
+      "id": "http-and-https",
+      "type": "lesson",
+      "route": "/learn/networking/http-and-https",
+      "sources": [
+        "supplementary/topics/http-and-https.md#http-versions-and-https",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/http-semantics-what-a-message-means",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/http-semantics-what-a-message-means/methods-safe-and-idempotent",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/http-semantics-what-a-message-means/status-code-classes",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/http-semantics-what-a-message-means/headers-and-caching",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/http-semantics-what-a-message-means/cookies-briefly",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/how-the-versions-evolved",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/how-the-versions-evolved/http10-and-http11",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/how-the-versions-evolved/http2",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/how-the-versions-evolved/http3-and-quic",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/how-the-versions-evolved/comparison",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/https-http-over-tls",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/https-http-over-tls/what-tls-provides",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/https-http-over-tls/the-tls-13-handshake-step-by-step",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/https-http-over-tls/certificates-and-chains-of-trust",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/https-http-over-tls/sni",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/https-http-over-tls/tls-termination-at-the-load-balancer",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/https-http-over-tls/mutual-tls-mtls",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/https-http-over-tls/hsts",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/performance-costs-and-mitigations",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/performance-costs-and-mitigations/disadvantages-http2-http3-and-tls",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/in-an-interview",
+        "supplementary/topics/http-and-https.md#http-versions-and-https/sources-and-further-reading"
       ]
     },
     {
@@ -8113,6 +8228,34 @@
       ]
     },
     {
+      "id": "dns-in-depth",
+      "type": "lesson",
+      "route": "/learn/networking/dns-in-depth",
+      "sources": [
+        "supplementary/topics/dns-in-depth.md#dns-in-depth",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/the-hierarchy",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/resolution-step-by-step",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/caching-and-ttls",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/caching-and-ttls/negative-caching",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/record-types",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/record-types/the-cname-at-apex-problem-and-alias",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/dns-based-load-balancing-and-failover",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/dns-based-load-balancing-and-failover/limits-caused-by-caching-and-clients",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/anycast",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/transport-and-security",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/transport-and-security/dns-over-udp-and-tcp",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/transport-and-security/dot-and-doh",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/transport-and-security/dnssec-basics",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/common-outages-and-failure-modes",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/common-outages-and-failure-modes/disadvantages-relying-on-dns",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/using-dns-in-designs",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/using-dns-in-designs/service-discovery-with-srv-and-internal-zones",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/using-dns-in-designs/bluegreen-cutover-with-a-low-ttl",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/in-an-interview",
+        "supplementary/topics/dns-in-depth.md#dns-in-depth/sources-and-further-reading"
+      ]
+    },
+    {
       "id": "cdn",
       "type": "lesson",
       "route": "/learn/networking/content-delivery-network",
@@ -8122,6 +8265,32 @@
         "PRIMER.md#the-system-design-primer/content-delivery-network/pull-cdns",
         "PRIMER.md#the-system-design-primer/content-delivery-network/disadvantages-cdn",
         "PRIMER.md#the-system-design-primer/content-delivery-network/sources-and-further-reading"
+      ]
+    },
+    {
+      "id": "cdn-in-depth",
+      "type": "lesson",
+      "route": "/learn/networking/cdn-in-depth",
+      "sources": [
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/pops-and-edge-servers",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/how-requests-reach-the-edge",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/what-gets-cached-cache-keys-and-headers",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/what-gets-cached-cache-keys-and-headers/the-cache-key",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/what-gets-cached-cache-keys-and-headers/cache-control-and-friends",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/what-gets-cached-cache-keys-and-headers/hit-ratio",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/origin-shield-and-tiered-caching",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/push-vs-pull-in-more-depth",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/invalidation-and-purging",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/dynamic-content-and-edge-compute",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/video-and-large-files",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/security-at-the-edge",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/cost-consistency-and-failure-modes",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/cost-consistency-and-failure-modes/a-worked-hit-ratio-and-egress-example",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/cost-consistency-and-failure-modes/failure-modes",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/cost-consistency-and-failure-modes/disadvantages-cdn-in-depth",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/in-an-interview",
+        "supplementary/topics/cdn-in-depth.md#cdns-in-depth/sources-and-further-reading"
       ]
     },
     {
@@ -8167,12 +8336,70 @@
       ]
     },
     {
+      "id": "load-balancing-algorithms",
+      "type": "lesson",
+      "route": "/learn/load-balancing-and-application-layer/load-balancing-algorithms",
+      "sources": [
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/forward-proxy-reverse-proxy-and-load-balancer",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/static-algorithms",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/static-algorithms/round-robin",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/static-algorithms/weighted-round-robin",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/static-algorithms/random",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/static-algorithms/ip-hash-and-other-hash-based-stickiness",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/dynamic-algorithms",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/dynamic-algorithms/least-connections-and-weighted-least-connections",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/dynamic-algorithms/least-response-time",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/dynamic-algorithms/power-of-two-choices",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/dynamic-algorithms/summary-of-the-algorithms",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/session-affinity-vs-stateless-servers",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/health-checks-draining-and-slow-start",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/health-checks-draining-and-slow-start/active-and-passive-health-checks",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/health-checks-draining-and-slow-start/connection-draining",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/health-checks-draining-and-slow-start/slow-start",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/layer-4-vs-layer-7-in-more-depth",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/layer-4-vs-layer-7-in-more-depth/tls-termination-options",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/layer-4-vs-layer-7-in-more-depth/connection-reuse-and-why-it-matters",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/global-load-balancing",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/keeping-the-load-balancer-available",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/keeping-the-load-balancer-available/disadvantages-load-balancing-algorithms",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/in-an-interview",
+        "supplementary/topics/load-balancing-algorithms.md#load-balancing-algorithms-and-proxies/sources-and-further-reading"
+      ]
+    },
+    {
       "id": "horizontal-scaling",
       "type": "lesson",
       "route": "/learn/load-balancing-and-application-layer/horizontal-scaling",
       "sources": [
         "PRIMER.md#the-system-design-primer/load-balancer/horizontal-scaling",
         "PRIMER.md#the-system-design-primer/load-balancer/horizontal-scaling/disadvantages-horizontal-scaling"
+      ]
+    },
+    {
+      "id": "scaling-in-depth",
+      "type": "lesson",
+      "route": "/learn/load-balancing-and-application-layer/scaling-in-depth",
+      "sources": [
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/what-scalability-means",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/what-scalability-means/describe-the-load-first",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/what-scalability-means/measure-performance-as-a-distribution",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/what-scalability-means/why-load-hurts-latency",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/vertical-vs-horizontal-scaling",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/stateless-vs-stateful-services",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/stateless-vs-stateful-services/where-the-state-goes",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/stateless-vs-stateful-services/why-statelessness-enables-autoscaling",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/scaling-each-tier",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/autoscaling",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/autoscaling/choosing-the-metric-and-policy",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/autoscaling/scaling-lag-a-worked-example",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/the-scale-cube",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/amdahls-law-and-the-limits-of-parallelism",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/amdahls-law-and-the-limits-of-parallelism/disadvantages-scaling-out",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/from-one-user-to-millions",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/in-an-interview",
+        "supplementary/topics/scaling-in-depth.md#scaling-vertical-horizontal-and-stateless/sources-and-further-reading"
       ]
     },
     {
@@ -8206,12 +8433,66 @@
       ]
     },
     {
+      "id": "architectural-styles",
+      "type": "lesson",
+      "route": "/learn/load-balancing-and-application-layer/architectural-styles",
+      "sources": [
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/client-server-and-n-tier",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/monolith-and-modular-monolith",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/microservices-in-depth",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/microservices-in-depth/service-boundaries-bounded-contexts",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/microservices-in-depth/database-per-service",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/microservices-in-depth/communication-synchronous-vs-asynchronous",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/microservices-in-depth/the-operational-costs",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/microservices-in-depth/when-not-to-use-microservices",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/microservices-in-depth/migrating-with-the-strangler-fig-pattern",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/serverless-and-functions-as-a-service",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/serverless-and-functions-as-a-service/disadvantages-serverless",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/event-driven-architecture-brief",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/peer-to-peer",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/peer-to-peer/how-peers-find-each-other",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/peer-to-peer/bittorrent-as-an-example",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/peer-to-peer/disadvantages-peer-to-peer",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/comparing-the-styles",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/in-an-interview",
+        "supplementary/topics/architectural-styles.md#architectural-styles-monolith-microservices-serverless-and-p2p/sources-and-further-reading"
+      ]
+    },
+    {
       "id": "rdbms-acid",
       "type": "lesson",
       "route": "/learn/relational-databases/relational-databases-and-acid",
       "sources": [
         "PRIMER.md#the-system-design-primer/database",
         "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms"
+      ]
+    },
+    {
+      "id": "transactions-isolation",
+      "type": "lesson",
+      "route": "/learn/relational-databases/transactions-isolation",
+      "sources": [
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/acid-property-by-property",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/acid-property-by-property/atomicity-all-or-nothing",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/acid-property-by-property/consistency-your-invariants-not-the-databases-magic",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/acid-property-by-property/isolation-concurrent-transactions-do-not-interfere",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/acid-property-by-property/durability-committed-means-it-survives",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/how-atomicity-and-durability-are-implemented-the-write-ahead-log",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/read-phenomena-what-can-go-wrong-concurrently",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/the-sql-isolation-levels",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/the-sql-isolation-levels/real-engines-differ-from-the-labels",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/how-isolation-is-implemented",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/how-isolation-is-implemented/two-phase-locking-2pl",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/how-isolation-is-implemented/mvcc-multi-version-concurrency-control",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/how-isolation-is-implemented/ssi-serializable-snapshot-isolation",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/optimistic-vs-pessimistic-concurrency-control",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/deadlocks",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/deadlocks/disadvantages-stronger-isolation",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/choosing-a-level-in-practice",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/in-an-interview",
+        "supplementary/topics/transactions-isolation.md#transactions-acid-and-isolation-levels/sources-and-further-reading"
       ]
     },
     {
@@ -8242,6 +8523,28 @@
       ]
     },
     {
+      "id": "replication-in-depth",
+      "type": "lesson",
+      "route": "/learn/relational-databases/replication-in-depth",
+      "sources": [
+        "supplementary/topics/replication-in-depth.md#database-replication-in-depth",
+        "supplementary/topics/replication-in-depth.md#database-replication-in-depth/why-replicate",
+        "supplementary/topics/replication-in-depth.md#database-replication-in-depth/synchronous-asynchronous-and-semi-synchronous",
+        "supplementary/topics/replication-in-depth.md#database-replication-in-depth/single-leader-replication",
+        "supplementary/topics/replication-in-depth.md#database-replication-in-depth/single-leader-replication/how-followers-apply-the-log",
+        "supplementary/topics/replication-in-depth.md#database-replication-in-depth/single-leader-replication/adding-a-new-follower-without-downtime",
+        "supplementary/topics/replication-in-depth.md#database-replication-in-depth/single-leader-replication/failover",
+        "supplementary/topics/replication-in-depth.md#database-replication-in-depth/single-leader-replication/failover/what-goes-wrong",
+        "supplementary/topics/replication-in-depth.md#database-replication-in-depth/replication-lag-and-its-anomalies",
+        "supplementary/topics/replication-in-depth.md#database-replication-in-depth/multi-leader-replication",
+        "supplementary/topics/replication-in-depth.md#database-replication-in-depth/leaderless-replication",
+        "supplementary/topics/replication-in-depth.md#database-replication-in-depth/read-replicas-for-scaling-reads",
+        "supplementary/topics/replication-in-depth.md#database-replication-in-depth/read-replicas-for-scaling-reads/disadvantages-replication",
+        "supplementary/topics/replication-in-depth.md#database-replication-in-depth/in-an-interview",
+        "supplementary/topics/replication-in-depth.md#database-replication-in-depth/sources-and-further-reading"
+      ]
+    },
+    {
       "id": "federation",
       "type": "lesson",
       "route": "/learn/relational-databases/federation",
@@ -8259,6 +8562,28 @@
         "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding",
         "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding/disadvantages-sharding",
         "PRIMER.md#the-system-design-primer/database/relational-database-management-system-rdbms/sharding/sources-and-further-reading-sharding"
+      ]
+    },
+    {
+      "id": "partitioning-in-depth",
+      "type": "lesson",
+      "route": "/learn/relational-databases/partitioning-in-depth",
+      "sources": [
+        "supplementary/topics/partitioning-in-depth.md#partitioning-and-sharding-in-depth",
+        "supplementary/topics/partitioning-in-depth.md#partitioning-and-sharding-in-depth/partitioning-vs-sharding-terminology",
+        "supplementary/topics/partitioning-in-depth.md#partitioning-and-sharding-in-depth/vertical-vs-horizontal-partitioning",
+        "supplementary/topics/partitioning-in-depth.md#partitioning-and-sharding-in-depth/partitioning-strategies",
+        "supplementary/topics/partitioning-in-depth.md#partitioning-and-sharding-in-depth/choosing-a-shard-key",
+        "supplementary/topics/partitioning-in-depth.md#partitioning-and-sharding-in-depth/choosing-a-shard-key/hot-spots-celebrity-keys-and-salting",
+        "supplementary/topics/partitioning-in-depth.md#partitioning-and-sharding-in-depth/secondary-indexes",
+        "supplementary/topics/partitioning-in-depth.md#partitioning-and-sharding-in-depth/rebalancing",
+        "supplementary/topics/partitioning-in-depth.md#partitioning-and-sharding-in-depth/request-routing",
+        "supplementary/topics/partitioning-in-depth.md#partitioning-and-sharding-in-depth/cross-shard-joins-and-transactions",
+        "supplementary/topics/partitioning-in-depth.md#partitioning-and-sharding-in-depth/resharding-a-live-system-step-by-step",
+        "supplementary/topics/partitioning-in-depth.md#partitioning-and-sharding-in-depth/worked-example-sharding-a-photo-sharing-apps-posts",
+        "supplementary/topics/partitioning-in-depth.md#partitioning-and-sharding-in-depth/worked-example-sharding-a-photo-sharing-apps-posts/disadvantages-partitioning",
+        "supplementary/topics/partitioning-in-depth.md#partitioning-and-sharding-in-depth/in-an-interview",
+        "supplementary/topics/partitioning-in-depth.md#partitioning-and-sharding-in-depth/sources-and-further-reading"
       ]
     },
     {
@@ -8520,6 +8845,34 @@
       ]
     },
     {
+      "id": "distributed-caching",
+      "type": "lesson",
+      "route": "/learn/caching/distributed-caching",
+      "sources": [
+        "supplementary/topics/distributed-caching.md#distributed-caching",
+        "supplementary/topics/distributed-caching.md#distributed-caching/why-one-cache-node-stops-being-enough",
+        "supplementary/topics/distributed-caching.md#distributed-caching/local-remote-and-distributed-caches",
+        "supplementary/topics/distributed-caching.md#distributed-caching/local-remote-and-distributed-caches/two-level-caching",
+        "supplementary/topics/distributed-caching.md#distributed-caching/partitioning-keys-across-nodes",
+        "supplementary/topics/distributed-caching.md#distributed-caching/partitioning-keys-across-nodes/client-side-hashing",
+        "supplementary/topics/distributed-caching.md#distributed-caching/partitioning-keys-across-nodes/a-proxy-in-the-middle",
+        "supplementary/topics/distributed-caching.md#distributed-caching/partitioning-keys-across-nodes/cluster-mode-redis-cluster",
+        "supplementary/topics/distributed-caching.md#distributed-caching/replication-and-failover",
+        "supplementary/topics/distributed-caching.md#distributed-caching/choosing-an-update-strategy",
+        "supplementary/topics/distributed-caching.md#distributed-caching/keeping-the-cache-consistent-with-the-database",
+        "supplementary/topics/distributed-caching.md#distributed-caching/keeping-the-cache-consistent-with-the-database/invalidate-dont-update",
+        "supplementary/topics/distributed-caching.md#distributed-caching/keeping-the-cache-consistent-with-the-database/delete-after-the-commit-not-before",
+        "supplementary/topics/distributed-caching.md#distributed-caching/keeping-the-cache-consistent-with-the-database/ttl-as-the-safety-net",
+        "supplementary/topics/distributed-caching.md#distributed-caching/keeping-the-cache-consistent-with-the-database/versioned-values",
+        "supplementary/topics/distributed-caching.md#distributed-caching/keeping-the-cache-consistent-with-the-database/cdc-driven-invalidation",
+        "supplementary/topics/distributed-caching.md#distributed-caching/redis-vs-memcached",
+        "supplementary/topics/distributed-caching.md#distributed-caching/sizing-a-cache-a-worked-example",
+        "supplementary/topics/distributed-caching.md#distributed-caching/sizing-a-cache-a-worked-example/disadvantages-distributed-caching",
+        "supplementary/topics/distributed-caching.md#distributed-caching/in-an-interview",
+        "supplementary/topics/distributed-caching.md#distributed-caching/sources-and-further-reading"
+      ]
+    },
+    {
       "id": "cache-eviction-failures",
       "type": "lesson",
       "route": "/learn/caching/cache-eviction-and-failures",
@@ -8552,6 +8905,28 @@
       "sources": [
         "PRIMER.md#the-system-design-primer/asynchronism/message-queues",
         "PRIMER.md#the-system-design-primer/asynchronism/task-queues"
+      ]
+    },
+    {
+      "id": "messaging-in-depth",
+      "type": "lesson",
+      "route": "/learn/asynchronism/messaging-in-depth",
+      "sources": [
+        "supplementary/topics/messaging-in-depth.md#message-queues-pubsub-and-change-data-capture",
+        "supplementary/topics/messaging-in-depth.md#message-queues-pubsub-and-change-data-capture/two-delivery-models-one-broker",
+        "supplementary/topics/messaging-in-depth.md#message-queues-pubsub-and-change-data-capture/log-based-vs-queue-brokers-in-more-depth",
+        "supplementary/topics/messaging-in-depth.md#message-queues-pubsub-and-change-data-capture/acknowledgements-and-redelivery",
+        "supplementary/topics/messaging-in-depth.md#message-queues-pubsub-and-change-data-capture/delivery-semantics-where-duplicates-and-losses-come-from",
+        "supplementary/topics/messaging-in-depth.md#message-queues-pubsub-and-change-data-capture/retries-backoff-dead-letter-queues-and-poison-messages",
+        "supplementary/topics/messaging-in-depth.md#message-queues-pubsub-and-change-data-capture/ordering-partitions-and-consumer-groups",
+        "supplementary/topics/messaging-in-depth.md#message-queues-pubsub-and-change-data-capture/ordering-partitions-and-consumer-groups/consumer-lag",
+        "supplementary/topics/messaging-in-depth.md#message-queues-pubsub-and-change-data-capture/fan-out-retention-and-replay",
+        "supplementary/topics/messaging-in-depth.md#message-queues-pubsub-and-change-data-capture/change-data-capture",
+        "supplementary/topics/messaging-in-depth.md#message-queues-pubsub-and-change-data-capture/change-data-capture/cdc-and-the-outbox",
+        "supplementary/topics/messaging-in-depth.md#message-queues-pubsub-and-change-data-capture/backpressure",
+        "supplementary/topics/messaging-in-depth.md#message-queues-pubsub-and-change-data-capture/backpressure/disadvantages-message-queues-and-pubsub",
+        "supplementary/topics/messaging-in-depth.md#message-queues-pubsub-and-change-data-capture/in-an-interview",
+        "supplementary/topics/messaging-in-depth.md#message-queues-pubsub-and-change-data-capture/sources-and-further-reading"
       ]
     },
     {
@@ -8612,6 +8987,37 @@
       ]
     },
     {
+      "id": "membership-and-discovery",
+      "type": "lesson",
+      "route": "/learn/distributed-systems/membership-and-discovery",
+      "sources": [
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/failure-detection-with-heartbeats",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/failure-detection-with-heartbeats/you-cannot-tell-slow-from-dead",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/failure-detection-with-heartbeats/push-vs-pull",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/failure-detection-with-heartbeats/timeouts-detection-speed-vs-false-positives",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/failure-detection-with-heartbeats/topology-matters-too",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/failure-detection-with-heartbeats/phi-accrual-failure-detectors",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/leases",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/service-discovery",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/service-discovery/client-side-vs-server-side-discovery",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/service-discovery/registration-self-vs-third-party",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/service-discovery/service-registries",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/service-discovery/health-checking",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/service-discovery/dns-based-discovery-and-its-ttl-limits",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/service-discovery/kubernetes-services-as-a-worked-example",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/gossip-protocols",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/gossip-protocols/how-a-rumor-spreads-step-by-step",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/gossip-protocols/why-it-converges-in-olog-n-rounds",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/gossip-protocols/anti-entropy-vs-rumor-mongering",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/gossip-protocols/swim",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/gossip-protocols/gossip-in-cassandra",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/gossip-protocols/disadvantages-gossip",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/in-an-interview",
+        "supplementary/topics/membership-and-discovery.md#heartbeats-service-discovery-and-gossip/sources-and-further-reading"
+      ]
+    },
+    {
       "id": "consistency-models",
       "type": "lesson",
       "route": "/learn/distributed-systems/consistency-models-and-pacelc",
@@ -8641,6 +9047,31 @@
         "supplementary/distributed-transactions-and-idempotency.md#distributed-transactions-sagas-and-idempotency/idempotency",
         "supplementary/distributed-transactions-and-idempotency.md#distributed-transactions-sagas-and-idempotency/choosing-an-approach",
         "supplementary/distributed-transactions-and-idempotency.md#distributed-transactions-sagas-and-idempotency/sources-and-further-reading"
+      ]
+    },
+    {
+      "id": "distributed-locking",
+      "type": "lesson",
+      "route": "/learn/distributed-systems/distributed-locking",
+      "sources": [
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/why-you-need-a-distributed-lock",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/why-you-need-a-distributed-lock/efficiency-locks-vs-correctness-locks",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/the-single-node-redis-lock",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/the-single-node-redis-lock/acquire",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/the-single-node-redis-lock/release-safely-with-a-check-and-delete-script",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/the-single-node-redis-lock/disadvantages-single-node-redis-lock",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/how-locks-fail-the-paused-client",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/how-locks-fail-the-paused-client/fencing-tokens",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/how-locks-fail-the-paused-client/the-redlock-debate",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/consensus-backed-locks",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/consensus-backed-locks/zookeeper-ephemeral-sequential-znodes",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/consensus-backed-locks/etcd-leases",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/consensus-backed-locks/chubby",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/alternatives-to-a-distributed-lock",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/comparison",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/in-an-interview",
+        "supplementary/topics/distributed-locking.md#distributed-locks-and-leases/sources-and-further-reading"
       ]
     },
     {
@@ -8703,6 +9134,35 @@
         "supplementary/api-design-practices.md#api-design-in-practice-pagination-versioning-grpc-and-graphql/grpc",
         "supplementary/api-design-practices.md#api-design-in-practice-pagination-versioning-grpc-and-graphql/graphql",
         "supplementary/api-design-practices.md#api-design-in-practice-pagination-versioning-grpc-and-graphql/sources-and-further-reading"
+      ]
+    },
+    {
+      "id": "api-gateway-graphql-webhooks",
+      "type": "lesson",
+      "route": "/learn/apis-and-security/api-gateway-graphql-webhooks",
+      "sources": [
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/api-gateways",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/api-gateways/responsibilities",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/api-gateways/api-gateway-vs-load-balancer-vs-service-mesh",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/api-gateways/backend-for-frontend-bff",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/api-gateways/disadvantages-api-gateways",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/graphql-on-the-server",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/graphql-on-the-server/schema-operations-and-resolvers",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/graphql-on-the-server/over-fetching-under-fetching-and-the-n1-problem",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/graphql-on-the-server/why-caching-is-harder",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/graphql-on-the-server/query-cost-limiting",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/graphql-on-the-server/rest-vs-graphql-vs-grpc",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/webhooks",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/webhooks/push-callbacks-vs-polling",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/webhooks/delivery-with-retries-and-backoff-provider-side",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/webhooks/signing-payloads-with-an-hmac",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/webhooks/replay-protection-with-timestamps",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/webhooks/idempotent-receivers",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/webhooks/ordering-issues",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/webhooks/disadvantages-webhooks",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/in-an-interview",
+        "supplementary/topics/api-gateway-graphql-webhooks.md#api-gateways-graphql-and-webhooks/sources-and-further-reading"
       ]
     },
     {
@@ -11251,6 +11711,12 @@
   ],
   "documents": [
     {
+      "id": "awesome-system-design-resources",
+      "file": "sources/awesome-system-design-resources/README.md",
+      "route": "/docs/awesome-system-design-resources",
+      "kind": "source-readme"
+    },
+    {
       "id": "awesome-low-level-design",
       "file": "sources/awesome-low-level-design/README.md",
       "route": "/docs/awesome-low-level-design",
@@ -11357,7 +11823,7 @@
     {
       "id": "supplementary",
       "file": null,
-      "cards": 150,
+      "cards": 218,
       "route": "/flashcards?deck=supplementary"
     }
   ]

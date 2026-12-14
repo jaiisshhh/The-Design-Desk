@@ -1,0 +1,64 @@
+{
+  "id": "architectural-styles",
+  "title": "Architectural Styles: Monolith, Microservices, Serverless and P2P",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "application-layer",
+    "microservices",
+    "horizontal-scaling"
+  ],
+  "related": [
+    "containers-orchestration",
+    "event-driven-architecture",
+    "distributed-transactions"
+  ],
+  "tags": [
+    "interview",
+    "architecture",
+    "microservices",
+    "serverless",
+    "peer-to-peer"
+  ],
+  "takeaways": [
+    "Tiers (presentation, application, data) are a physical split; monolith versus microservices is about how the application tier is organized and deployed.",
+    "A modular monolith keeps cheap in-process calls and ACID transactions while enforcing module boundaries, and is often the best starting point.",
+    "Microservices are defined by independent deployment: draw boundaries along bounded contexts, give each service its own database, and replace joins and transactions with API composition, read models, sagas and the outbox.",
+    "Serverless functions are event-triggered, stateless and billed per use; watch cold starts, concurrency limits, steady-load cost and vendor lock-in.",
+    "P2P systems grow capacity with every peer; peers are found through trackers or a DHT such as Kademlia, and must cope with churn, NAT and untrusted peers."
+  ],
+  "checks": [
+    {
+      "q": "Two \"microservices\" share database tables and must always be deployed together. What is the most accurate description?",
+      "options": [
+        "A healthy microservice design, because they are separate processes",
+        "A distributed monolith: they lose independent deployment but still pay the network costs",
+        "A serverless architecture",
+        "A modular monolith"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "You need to replace a large legacy monolith without a risky big-bang rewrite. Which approach fits?",
+      "options": [
+        "Freeze features for a year and rewrite everything as microservices",
+        "Put a routing facade in front, extract one capability at a time with its own data, switch its route, and delete the old code",
+        "Move the monolith into serverless functions unchanged",
+        "Add more replicas of the monolith behind a load balancer"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "How does a BitTorrent client find peers for a magnet link that lists no tracker?",
+      "options": [
+        "It floods the query to every peer on the internet",
+        "It asks a central DNS server for the swarm's IP addresses",
+        "It looks up the torrent's info hash in the Kademlia-based DHT",
+        "It cannot find peers without a tracker"
+      ],
+      "answer": 2
+    }
+  ],
+  "placement": {
+    "after": "microservices"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "distributed-caching",
+  "title": "Distributed Caching",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "cache-fundamentals",
+    "cache-aside",
+    "write-through",
+    "consistent-hashing",
+    "master-slave-replication"
+  ],
+  "related": [
+    "cache-eviction-failures"
+  ],
+  "tags": [
+    "interview",
+    "caching",
+    "redis",
+    "memcached"
+  ],
+  "takeaways": [
+    "Distribute a cache when one node runs out of memory, throughput or network bandwidth, or when its restart would overload the database; partition keys for capacity and replicate partitions for availability.",
+    "Keys are routed by client-side consistent hashing, by a proxy such as twemproxy or mcrouter, or by cluster mode: Redis Cluster maps each key to one of 16384 hash slots with CRC16(key) mod 16384, and hash tags keep related keys in one slot.",
+    "Cache replication is usually asynchronous, so failover can lose recent writes; that is acceptable for a cache, but not for data that lives only in the cache.",
+    "Default to cache-aside with delete-after-commit and a TTL as a safety net. Deletes are idempotent, but updates from concurrent writers can land out of order. CDC-driven invalidation covers every writer.",
+    "Size a cache from the hot working set plus overhead and headroom, and check throughput, network bandwidth and the miss load left on the database: large values often make the network the bottleneck."
+  ],
+  "checks": [
+    {
+      "q": "How does Redis Cluster decide which node stores a key?",
+      "options": [
+        "It places nodes on a consistent-hashing ring with virtual nodes",
+        "It computes CRC16(key) mod 16384 to get a hash slot, and each primary owns a range of slots",
+        "Each new key goes to the next node in round-robin order",
+        "The client picks a random node, which then forwards the key to the least-loaded node"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why do most designs delete the cached entry after a database write instead of updating it with the new value?",
+      "options": [
+        "Deleting is faster than writing a value",
+        "Updates from two concurrent writers can reach the cache in the opposite order from the database, leaving an old value; deletes are idempotent and order-insensitive",
+        "Memcached does not support overwriting existing keys",
+        "Deleting removes the need for any TTL"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "A cache serves 200,000 reads per second at a 95% hit rate. About how many reads per second reach the database?",
+      "options": [
+        "1,000",
+        "10,000",
+        "20,000",
+        "190,000"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "after": "refresh-ahead"
+  }
+}

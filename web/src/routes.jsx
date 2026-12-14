@@ -46,6 +46,7 @@ export const pageRoutes = [
   { path: 'learn', lazy: page(() => import('./pages/Learn.jsx')) },
   { path: 'learn/:moduleSlug', lazy: page(() => import('./pages/ModulePage.jsx')) },
   { path: 'learn/:moduleSlug/:lessonSlug', lazy: page(() => import('./pages/Lesson.jsx')) },
+  { path: 'topics', lazy: page(() => import('./pages/Topics.jsx')) },
   { path: 'interview', lazy: page(() => import('./pages/Interview.jsx')) },
   { path: 'interview/:slug', lazy: page(Problem) },
   { path: 'interview/:slug/practice', lazy: page(Problem, { practice: true }) },

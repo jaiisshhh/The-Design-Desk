@@ -1,0 +1,47 @@
+{
+  "id": "distributed-locking",
+  "title": "Distributed Locks and Leases",
+  "difficulty": "advanced",
+  "prerequisites": ["consensus-quorums", "distributed-transactions", "key-value-store", "rdbms-acid", "master-slave-replication"],
+  "tags": ["interview", "distributed-systems", "concurrency"],
+  "takeaways": [
+    "Decide first whether a lock is for efficiency (an overlap only wastes work) or correctness (an overlap corrupts data); the required safety, and the tool, follow from that.",
+    "A single Redis lock is SET key token NX PX ttl, released by an atomic check-and-delete script so a client never deletes a lock that now belongs to someone else.",
+    "Every auto-expiring lock can be lost silently: a GC pause, VM suspension or clock jump lets the lease expire while the holder still believes it holds the lock.",
+    "Fencing tokens fix this by making the storage reject writes carrying a token lower than the highest it has seen; ZooKeeper sequence numbers and etcd revisions provide such tokens, while Redlock does not.",
+    "Often the best lock is none: database row locks, compare-and-set, idempotency keys or single-writer partitioning avoid a separate lock service."
+  ],
+  "checks": [
+    {
+      "q": "Why must a Redis lock be released with a script that compares the stored value to the client's token before deleting?",
+      "options": [
+        "Because DEL is slower than a Lua script",
+        "Because the lock may have expired and been acquired by another client, whose lock a plain DEL would remove",
+        "Because Redis does not allow DEL on keys with a TTL",
+        "Because the script also renews the lease"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Client 1 holds a lock with fencing token 33, pauses, and the lease expires. Client 2 gets token 34 and writes. What happens when client 1 wakes up and writes with token 33?",
+      "options": [
+        "The write succeeds because client 1 acquired the lock first",
+        "The lock service revokes client 2's lock",
+        "The storage rejects the write because 33 is lower than the highest token it has accepted (34)",
+        "Both writes are merged"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "In the ZooKeeper lock recipe, why does each waiter watch only the znode immediately before its own?",
+      "options": [
+        "To avoid the herd effect, where every release wakes all waiters",
+        "Because ZooKeeper allows only one watch per session",
+        "So that the lock is granted to a random waiter",
+        "To make the lock node persistent"
+      ],
+      "answer": 0
+    }
+  ],
+  "placement": { "after": "distributed-transactions" }
+}

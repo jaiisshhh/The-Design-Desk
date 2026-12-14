@@ -1,0 +1,61 @@
+{
+  "id": "transactions-isolation",
+  "title": "Transactions: ACID and Isolation Levels",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "rdbms-acid",
+    "consistency-patterns"
+  ],
+  "related": [
+    "storage-engines",
+    "consistency-models"
+  ],
+  "tags": [
+    "interview",
+    "databases",
+    "transactions",
+    "concurrency"
+  ],
+  "takeaways": [
+    "ACID consistency means the application's invariants hold; the database enforces only the constraints you declare, while atomicity, isolation and durability help the application keep the rest.",
+    "A write-ahead log makes commits atomic and durable: log records are flushed before data pages, the commit record's fsync is the commit point, and recovery redoes committed work and undoes uncommitted work.",
+    "Isolation level names differ between engines: PostgreSQL's Repeatable Read is snapshot isolation, MySQL InnoDB defaults to Repeatable Read yet still allows lost updates in read-then-write code, and only Serializable prevents write skew.",
+    "Lost updates (same row) are fixed with atomic updates, SELECT ... FOR UPDATE or a version column; write skew (different rows decided from the same read) needs locks on the read set, a constraint or Serializable.",
+    "2PL makes readers and writers block each other, MVCC lets them proceed on snapshots, and SSI adds dependency tracking to MVCC so it can abort transactions that would break serializability; clients must retry on serialization failures and deadlocks."
+  ],
+  "checks": [
+    {
+      "q": "Two on-call doctors each check that two doctors are on call, then each sets only their own row to off call. Both commit under snapshot isolation. Which anomaly is this?",
+      "options": [
+        "Dirty read",
+        "Lost update",
+        "Write skew",
+        "Non-repeatable read"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Which statement about PostgreSQL's Repeatable Read level is correct?",
+      "options": [
+        "It is implemented with strict two-phase locking",
+        "It is snapshot isolation: no phantoms in reads, but write skew is still possible",
+        "It allows dirty reads",
+        "It is PostgreSQL's default isolation level"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "An optimistic update runs UPDATE items SET stock = 9, version = 42 WHERE id = 7 AND version = 41 and reports 0 rows affected. What should the application do?",
+      "options": [
+        "Assume the update succeeded",
+        "Retry the same UPDATE statement unchanged until it affects a row",
+        "Re-read the row and its new version, recompute, and try again (or report a conflict)",
+        "Switch the session to Read Uncommitted"
+      ],
+      "answer": 2
+    }
+  ],
+  "placement": {
+    "after": "rdbms-acid"
+  }
+}

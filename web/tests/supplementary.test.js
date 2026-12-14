@@ -7,12 +7,12 @@ describe('supplementary lessons', () => {
   // Pattern pages pair a supplementary note with awesome-low-level-design code; they are counted in tests/lld.test.js.
   const supp = catalog.items.filter((i) => i.supplementary && !i.origin);
   const count = (type) => supp.filter((i) => i.type === type).length;
-  it('adds 35 lessons, 17 problems and 9 OOD problems, flagged and sourced from web/supplementary', () => {
+  it('adds 52 lessons, 17 problems and 9 OOD problems, flagged and sourced from web/supplementary', () => {
     // 22 topic lessons + 4 OOD fundamentals + 2 extra lessons + 7 paper notes
-    expect(count('lesson')).toBe(35);
+    expect(count('lesson')).toBe(52);
     expect(count('problem')).toBe(17);
     expect(count('ood')).toBe(9);
-    expect(supp).toHaveLength(61);
+    expect(supp).toHaveLength(78);
     for (const i of supp) {
       expect(i.source.supplementary).toBe(true);
       expect(i.source.file).toMatch(/^web\/supplementary\/.+\.md$/);
@@ -23,7 +23,7 @@ describe('supplementary lessons', () => {
   it('keeps primer coverage metrics separate', () => {
     expect(catalog.stats.primerLessons).toBe(65);
     expect(coverage.sections.every((s) => !s.key.startsWith('supplementary/'))).toBe(true);
-    expect(coverage.supplementary.lessons).toHaveLength(61);
+    expect(coverage.supplementary.lessons).toHaveLength(78);
     expect(coverage.brokenLinks).toEqual([]);
   });
   it('places prerequisites before each lesson in curriculum order', () => {
@@ -39,7 +39,7 @@ describe('supplementary lessons', () => {
     for (const i of supp.filter((x) => x.type === 'ood')) expect(i.route).toMatch(/^\/ood\/x-/);
   });
   it('ships the supplementary flashcard deck, glossary and estimation bank', () => {
-    expect(catalog.stats.supplementaryFlashcards).toBe(150);
+    expect(catalog.stats.supplementaryFlashcards).toBe(218);
     expect(catalog.stats.supplementaryGlossaryTerms).toBeGreaterThanOrEqual(160);
     expect(catalog.stats.estimationExercises).toBe(25);
     const deck = catalog.decks.find((d) => d.id === 'supplementary');

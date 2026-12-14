@@ -1,7 +1,7 @@
 import { Link, useNavigate } from 'react-router';
 import {
   ArrowRight, Map as MapIcon, MessageSquare, Play, Clock, Layers, BookOpen, Image as ImageIcon, Library, Brain, Repeat, Video, FileText, BookMarked, Newspaper,
-  GraduationCap, Target, Sparkles, History,
+  GraduationCap, Target, Sparkles, History, Compass,
 } from 'lucide-react';
 import { modules, paths, stats, getItem, problemItems, catalog } from '../content/catalog.js';
 import { useProgress } from '../context/ProgressContext.jsx';
@@ -58,6 +58,9 @@ export default function Home() {
             )}
             <Link className="btn btn-lg" to="/roadmap">
               <MapIcon /> Explore roadmap
+            </Link>
+            <Link className="btn btn-lg" to="/topics">
+              <Compass /> Topic map
             </Link>
             <Link className="btn btn-lg" to="/interview">
               <MessageSquare /> Practice interview questions

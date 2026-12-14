@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:54:12.400Z",
+  "generatedAt": "2026-12-14T16:26:02.102Z",
   "repositoryRoot": ".",
   "files": [
     {
@@ -56,7 +56,7 @@
     {
       "id": "file:LICENSING.md",
       "path": "LICENSING.md",
-      "bytes": 1215,
+      "bytes": 1686,
       "type": "md",
       "role": "repository-tooling",
       "unique": true,
@@ -3051,7 +3051,7 @@
     {
       "id": "file:README.md",
       "path": "README.md",
-      "bytes": 7821,
+      "bytes": 8167,
       "type": "markdown",
       "role": "project-readme",
       "unique": true,
@@ -7815,7 +7815,7 @@
     {
       "id": "file:sources/README.md",
       "path": "sources/README.md",
-      "bytes": 1729,
+      "bytes": 4130,
       "type": "markdown",
       "role": "vendoring-note",
       "unique": true,
@@ -14595,6 +14595,171 @@
       "status": "fully-integrated",
       "destination": "/ood/lld-vending-machine",
       "download": "/downloads/sources/awesome-low-level-design/solutions/python/vendingmachine/vending_machine_demo.py"
+    },
+    {
+      "id": "file:sources/awesome-system-design-resources/LICENSE",
+      "path": "sources/awesome-system-design-resources/LICENSE",
+      "bytes": 35823,
+      "type": "text",
+      "role": "license",
+      "unique": true,
+      "status": "preserved-as-downloadable",
+      "download": "/downloads/sources/awesome-system-design-resources/LICENSE",
+      "note": "GPL-3.0 license of awesome-system-design-resources; linked from the About page"
+    },
+    {
+      "id": "file:sources/awesome-system-design-resources/README.md",
+      "path": "sources/awesome-system-design-resources/README.md",
+      "bytes": 13845,
+      "type": "markdown",
+      "role": "repository-document",
+      "unique": true,
+      "status": "fully-integrated",
+      "destination": "/docs/awesome-system-design-resources",
+      "note": "awesome-system-design-resources README; its 141 links are mapped on the Topic map (/topics)"
+    },
+    {
+      "id": "file:sources/awesome-system-design-resources/diagrams/interview-template.png",
+      "path": "sources/awesome-system-design-resources/diagrams/interview-template.png",
+      "bytes": 1548797,
+      "type": "image",
+      "role": "asdr-image",
+      "unique": true,
+      "status": "preserved-as-downloadable",
+      "download": "/downloads/sources/awesome-system-design-resources/diagrams/interview-template.png",
+      "note": "Not referenced by the upstream README; downloadable"
+    },
+    {
+      "id": "file:sources/awesome-system-design-resources/diagrams/system-design-github.png",
+      "path": "sources/awesome-system-design-resources/diagrams/system-design-github.png",
+      "bytes": 97368,
+      "type": "image",
+      "role": "asdr-image",
+      "unique": true,
+      "status": "fully-integrated",
+      "destination": "/content-assets/sources/awesome-system-design-resources/diagrams/system-design-github.png",
+      "note": "Shown in the upstream README (/docs/awesome-system-design-resources)"
+    },
+    {
+      "id": "file:sources/awesome-system-design-resources/implementations/python/consistent_hashing/consistent-hashing.py",
+      "path": "sources/awesome-system-design-resources/implementations/python/consistent_hashing/consistent-hashing.py",
+      "bytes": 3339,
+      "type": "python",
+      "role": "asdr-implementation",
+      "unique": true,
+      "status": "fully-integrated",
+      "destination": "/learn/relational-databases/consistent-hashing#implementations",
+      "download": "/downloads/sources/awesome-system-design-resources/implementations/python/consistent_hashing/consistent-hashing.py"
+    },
+    {
+      "id": "file:sources/awesome-system-design-resources/implementations/python/load_balancing_algorithms/ip_hash.py",
+      "path": "sources/awesome-system-design-resources/implementations/python/load_balancing_algorithms/ip_hash.py",
+      "bytes": 587,
+      "type": "python",
+      "role": "asdr-implementation",
+      "unique": true,
+      "status": "fully-integrated",
+      "destination": "/learn/load-balancing-and-application-layer/load-balancing-algorithms#implementations",
+      "download": "/downloads/sources/awesome-system-design-resources/implementations/python/load_balancing_algorithms/ip_hash.py"
+    },
+    {
+      "id": "file:sources/awesome-system-design-resources/implementations/python/load_balancing_algorithms/least_connections.py",
+      "path": "sources/awesome-system-design-resources/implementations/python/load_balancing_algorithms/least_connections.py",
+      "bytes": 1048,
+      "type": "python",
+      "role": "asdr-implementation",
+      "unique": true,
+      "status": "fully-integrated",
+      "destination": "/learn/load-balancing-and-application-layer/load-balancing-algorithms#implementations",
+      "download": "/downloads/sources/awesome-system-design-resources/implementations/python/load_balancing_algorithms/least_connections.py"
+    },
+    {
+      "id": "file:sources/awesome-system-design-resources/implementations/python/load_balancing_algorithms/least_response_time.py",
+      "path": "sources/awesome-system-design-resources/implementations/python/load_balancing_algorithms/least_response_time.py",
+      "bytes": 1106,
+      "type": "python",
+      "role": "asdr-implementation",
+      "unique": true,
+      "status": "fully-integrated",
+      "destination": "/learn/load-balancing-and-application-layer/load-balancing-algorithms#implementations",
+      "download": "/downloads/sources/awesome-system-design-resources/implementations/python/load_balancing_algorithms/least_response_time.py"
+    },
+    {
+      "id": "file:sources/awesome-system-design-resources/implementations/python/load_balancing_algorithms/round_robin.py.py",
+      "path": "sources/awesome-system-design-resources/implementations/python/load_balancing_algorithms/round_robin.py.py",
+      "bytes": 486,
+      "type": "python",
+      "role": "asdr-implementation",
+      "unique": true,
+      "status": "fully-integrated",
+      "destination": "/learn/load-balancing-and-application-layer/load-balancing-algorithms#implementations",
+      "download": "/downloads/sources/awesome-system-design-resources/implementations/python/load_balancing_algorithms/round_robin.py.py"
+    },
+    {
+      "id": "file:sources/awesome-system-design-resources/implementations/python/load_balancing_algorithms/weighted_round_robin.py",
+      "path": "sources/awesome-system-design-resources/implementations/python/load_balancing_algorithms/weighted_round_robin.py",
+      "bytes": 902,
+      "type": "python",
+      "role": "asdr-implementation",
+      "unique": true,
+      "status": "fully-integrated",
+      "destination": "/learn/load-balancing-and-application-layer/load-balancing-algorithms#implementations",
+      "download": "/downloads/sources/awesome-system-design-resources/implementations/python/load_balancing_algorithms/weighted_round_robin.py"
+    },
+    {
+      "id": "file:sources/awesome-system-design-resources/implementations/python/rate_limiting/fixed_window_counter.py",
+      "path": "sources/awesome-system-design-resources/implementations/python/rate_limiting/fixed_window_counter.py",
+      "bytes": 1207,
+      "type": "python",
+      "role": "asdr-implementation",
+      "unique": true,
+      "status": "fully-integrated",
+      "destination": "/learn/apis-and-security/rate-limiting#implementations",
+      "download": "/downloads/sources/awesome-system-design-resources/implementations/python/rate_limiting/fixed_window_counter.py"
+    },
+    {
+      "id": "file:sources/awesome-system-design-resources/implementations/python/rate_limiting/leaky_bucket.py",
+      "path": "sources/awesome-system-design-resources/implementations/python/rate_limiting/leaky_bucket.py",
+      "bytes": 1371,
+      "type": "python",
+      "role": "asdr-implementation",
+      "unique": true,
+      "status": "fully-integrated",
+      "destination": "/learn/apis-and-security/rate-limiting#implementations",
+      "download": "/downloads/sources/awesome-system-design-resources/implementations/python/rate_limiting/leaky_bucket.py"
+    },
+    {
+      "id": "file:sources/awesome-system-design-resources/implementations/python/rate_limiting/sliding_window_counter.py",
+      "path": "sources/awesome-system-design-resources/implementations/python/rate_limiting/sliding_window_counter.py",
+      "bytes": 1531,
+      "type": "python",
+      "role": "asdr-implementation",
+      "unique": true,
+      "status": "fully-integrated",
+      "destination": "/learn/apis-and-security/rate-limiting#implementations",
+      "download": "/downloads/sources/awesome-system-design-resources/implementations/python/rate_limiting/sliding_window_counter.py"
+    },
+    {
+      "id": "file:sources/awesome-system-design-resources/implementations/python/rate_limiting/sliding_window_log.py",
+      "path": "sources/awesome-system-design-resources/implementations/python/rate_limiting/sliding_window_log.py",
+      "bytes": 1177,
+      "type": "python",
+      "role": "asdr-implementation",
+      "unique": true,
+      "status": "fully-integrated",
+      "destination": "/learn/apis-and-security/rate-limiting#implementations",
+      "download": "/downloads/sources/awesome-system-design-resources/implementations/python/rate_limiting/sliding_window_log.py"
+    },
+    {
+      "id": "file:sources/awesome-system-design-resources/implementations/python/rate_limiting/token_bucket.py",
+      "path": "sources/awesome-system-design-resources/implementations/python/rate_limiting/token_bucket.py",
+      "bytes": 1249,
+      "type": "python",
+      "role": "asdr-implementation",
+      "unique": true,
+      "status": "fully-integrated",
+      "destination": "/learn/apis-and-security/rate-limiting#implementations",
+      "download": "/downloads/sources/awesome-system-design-resources/implementations/python/rate_limiting/token_bucket.py"
     }
   ]
 }

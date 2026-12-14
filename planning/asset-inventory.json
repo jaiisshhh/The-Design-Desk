@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14T13:54:12.470Z",
+  "generatedAt": "2026-12-14T16:26:02.203Z",
   "summary": {
-    "total": 96,
+    "total": 97,
     "byResolution": {
       "camo-mapped-to-local": 43,
-      "local-relative": 39,
+      "local-relative": 40,
       "remote-only": 2,
       "missing-upstream": 1,
       "unreferenced-local": 11
@@ -3084,6 +3084,29 @@
           "owner": "lld-food-delivery-service",
           "section": "sources/awesome-low-level-design/problems/food-delivery-service.md#designing-an-online-food-delivery-service-like-swiggy/uml-class-diagram",
           "line": 13
+        }
+      ],
+      "sharedAcrossOwners": false
+    },
+    {
+      "key": "sources/awesome-system-design-resources/diagrams/system-design-github.png",
+      "localPath": "sources/awesome-system-design-resources/diagrams/system-design-github.png",
+      "remoteUrl": null,
+      "publicUrl": "/content-assets/sources/awesome-system-design-resources/diagrams/system-design-github.png",
+      "bytes": 97368,
+      "width": 1758,
+      "height": 1028,
+      "animated": false,
+      "resolution": "local-relative",
+      "originalRefs": [
+        "diagrams/system-design-github.png"
+      ],
+      "referencedBy": [
+        {
+          "file": "sources/awesome-system-design-resources/README.md",
+          "owner": "doc:awesome-system-design-resources",
+          "section": "sources/awesome-system-design-resources/README.md#awesome-system-design-resources",
+          "line": 1
         }
       ],
       "sharedAcrossOwners": false

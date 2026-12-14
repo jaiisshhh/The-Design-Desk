@@ -1,0 +1,61 @@
+{
+  "id": "membership-and-discovery",
+  "title": "Heartbeats, Service Discovery and Gossip",
+  "difficulty": "advanced",
+  "prerequisites": [
+    "consensus-quorums",
+    "microservices",
+    "dns",
+    "load-balancer"
+  ],
+  "related": [
+    "containers-orchestration"
+  ],
+  "tags": [
+    "interview",
+    "distributed-systems",
+    "service-discovery"
+  ],
+  "takeaways": [
+    "A failure detector can only suspect: a slow, paused or partitioned node looks exactly like a dead one, so every timeout trades detection speed against false positives.",
+    "Phi accrual detectors replace a fixed timeout with a suspicion level computed from the observed heartbeat distribution, so they adapt to jittery networks.",
+    "A lease is a time-limited claim that must be renewed; it lets the coordinator reclaim resources from crashed holders and tells the holder when to stop acting.",
+    "Service discovery maps a name to healthy endpoints, either client-side (the caller picks an instance from the registry) or server-side (a router or Kubernetes Service does it); DNS-only discovery suffers from TTL and client caching.",
+    "Gossip spreads updates to all N nodes in about O(log N) rounds with constant per-node load; SWIM adds indirect probes, suspicion and piggybacked dissemination for scalable membership."
+  ],
+  "checks": [
+    {
+      "q": "In SWIM, why does a member that gets no ack from its ping target ask k other members to ping that target?",
+      "options": [
+        "To elect a new leader for the group",
+        "To avoid declaring the target dead because of a problem on the prober's own network path",
+        "To replicate the target's data before it fails",
+        "To increase the target's incarnation number"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Roughly how many rounds does simple push gossip need to reach all nodes when the cluster grows from 100 to 10,000 nodes?",
+      "options": [
+        "About 100 times as many rounds",
+        "About 10 times as many rounds",
+        "About twice as many rounds (from ~11 to ~23)",
+        "The same number of rounds"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Why does a Kubernetes ClusterIP Service avoid the DNS TTL staleness problem of DNS-based discovery?",
+      "options": [
+        "Its DNS records have a TTL of zero",
+        "The DNS name resolves to a stable virtual IP, and node-level rules forward that IP to whichever pods are currently ready",
+        "Pods never change IP addresses",
+        "Clients are required to re-resolve DNS before every request"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "after": "consensus-quorums"
+  }
+}

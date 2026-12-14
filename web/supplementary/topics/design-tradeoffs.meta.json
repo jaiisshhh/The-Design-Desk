@@ -1,0 +1,61 @@
+{
+  "id": "design-tradeoffs",
+  "title": "Common System Design Trade-offs",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "performance-vs-scalability",
+    "latency-vs-throughput"
+  ],
+  "related": [
+    "cap-theorem",
+    "horizontal-scaling",
+    "sql-or-nosql"
+  ],
+  "tags": [
+    "interview",
+    "trade-offs",
+    "fundamentals"
+  ],
+  "takeaways": [
+    "Discuss any trade-off in five steps: name both options, find the deciding requirement, choose and state the cost, mitigate it, and say when you would switch.",
+    "Concurrency structures work so tasks overlap (best for I/O-bound work); parallelism runs tasks at the same instant on several cores (needed for CPU-bound work).",
+    "Strong vs eventual consistency is an everyday latency choice (PACELC's \"else\"); consistency vs availability is the choice CAP forces only during a partition.",
+    "Read-through and write-through are not opposites: one fills cache misses, the other keeps the cache fresh on writes, and they are often combined.",
+    "Mixing choices per path, such as strong consistency for payments and eventual consistency for feeds, is a sign of a mature design."
+  ],
+  "checks": [
+    {
+      "q": "A service spends most of its time waiting on network calls to other services. What helps most?",
+      "options": [
+        "Parallelism across more CPU cores, because the work is CPU-bound",
+        "Concurrency, such as async I/O, so many requests can wait at the same time",
+        "Vertical scaling to a machine with a faster CPU",
+        "Switching from REST to batch processing"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Which feature is the best fit for an AP (available during partitions) design?",
+      "options": [
+        "Electing a single leader for a cluster",
+        "Decrementing the last unit of inventory",
+        "A shopping cart whose divergent copies can be merged later",
+        "Enforcing unique usernames"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "A Kafka producer is configured to wait a few milliseconds to fill larger batches. What is the trade-off?",
+      "options": [
+        "Higher throughput at the cost of slightly higher per-message latency",
+        "Lower latency at the cost of lower throughput",
+        "Stronger consistency at the cost of availability",
+        "Less storage at the cost of more CPU"
+      ],
+      "answer": 0
+    }
+  ],
+  "placement": {
+    "after": "latency-vs-throughput"
+  }
+}

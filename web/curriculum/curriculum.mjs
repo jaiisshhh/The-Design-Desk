@@ -23,6 +23,7 @@
 
 import { applySupplementary, applyDiscovered } from './supplementary.mjs';
 import { applyLld, lldReadme } from './lld.mjs';
+import { asdrReadme } from './asdr.mjs';
 
 export const modules = [
   {
@@ -1422,6 +1423,7 @@ export const pages = [
 
 // Repository documents rendered on /docs/:id (repository metadata & translations).
 export const documents = [
+  { id: 'awesome-system-design-resources', file: asdrReadme, title: 'awesome-system-design-resources — README (resource list)', kind: 'source-readme', origin: 'awesome-sdr' },
   { id: 'awesome-low-level-design', file: lldReadme, title: 'awesome-low-level-design — README (resource list)', kind: 'source-readme', origin: 'awesome-lld' },
   { id: 'contributing-guidelines', file: 'CONTRIBUTING.md', title: 'Contributing Guidelines', kind: 'repository-document' },
   { id: 'translations', file: 'TRANSLATIONS.md', title: 'Translations', kind: 'repository-document' },

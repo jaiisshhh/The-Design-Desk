@@ -1,0 +1,62 @@
+{
+  "id": "http-and-https",
+  "title": "HTTP Versions and HTTPS",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "http"
+  ],
+  "related": [
+    "tcp",
+    "udp",
+    "security",
+    "lb-layer-4-7"
+  ],
+  "tags": [
+    "interview",
+    "networking",
+    "http",
+    "tls"
+  ],
+  "takeaways": [
+    "HTTP semantics (RFC 9110) are shared by every version: safe and idempotent methods decide what may be retried, and Cache-Control, ETags and conditional requests decide what caches may reuse.",
+    "HTTP/1.1 added keep-alive but pipelining failed; HTTP/2 multiplexes streams over one TCP connection with HPACK, yet a lost packet still stalls every stream.",
+    "HTTP/3 runs over QUIC on UDP: per-stream ordering removes TCP head-of-line blocking, TLS 1.3 is built in (1-RTT setup, 0-RTT resumption), and connection IDs allow migration.",
+    "TLS 1.3 gives confidentiality, integrity and authentication in one round trip; 0-RTT early data is replayable, so accept it only for idempotent requests.",
+    "In designs, say where TLS terminates, how internal hops are secured (re-encryption or mTLS), how certificates are renewed automatically, and use HSTS to stop downgrade attacks."
+  ],
+  "checks": [
+    {
+      "q": "Why can HTTP/2 perform worse than several HTTP/1.1 connections on a lossy network?",
+      "options": [
+        "HTTP/2 sends headers as plain text",
+        "All HTTP/2 streams share one TCP connection, so one lost packet stalls every stream until it is retransmitted",
+        "HTTP/2 cannot use TLS",
+        "HTTP/2 opens a new connection for every request"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "A client has a cached response with ETag \"v17\" that is now stale. What does an efficient revalidation look like?",
+      "options": [
+        "Send the request with If-None-Match: \"v17\"; the server replies 304 Not Modified with no body if nothing changed",
+        "Send the request with If-Match: \"v17\"; the server replies 412 if nothing changed",
+        "Send a HEAD request and compare Content-Length",
+        "Delete the cache entry and send a normal GET"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why should servers accept TLS 1.3 0-RTT early data only for idempotent requests?",
+      "options": [
+        "Early data is sent unencrypted",
+        "Early data can be captured and replayed by an attacker",
+        "Early data can only carry GET requests by protocol rule",
+        "Early data skips certificate checks on later connections"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "after": "http"
+  }
+}

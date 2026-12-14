@@ -1,0 +1,62 @@
+{
+  "id": "replication-in-depth",
+  "title": "Database Replication in Depth",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "master-slave-replication",
+    "master-master-replication",
+    "replication-tradeoffs"
+  ],
+  "related": [
+    "consistency-models",
+    "consensus-quorums"
+  ],
+  "tags": [
+    "interview",
+    "databases",
+    "replication",
+    "availability"
+  ],
+  "takeaways": [
+    "The replication mode decides when a commit is acknowledged: asynchronous is fastest but can lose acknowledged writes on failover, synchronous loses nothing but adds the slowest replica's round trip, and semi-synchronous waits for just one follower.",
+    "Followers apply the leader's log as statements (fragile with non-deterministic SQL), physical WAL (exact but tied to the storage format and major version) or logical row changes (portable and usable for change data capture).",
+    "A new follower is seeded from a consistent snapshot tied to a log position and then streams every change after that position until it has caught up.",
+    "Failover means detect, elect, reconfigure; its dangers are lost writes with asynchronous replication, split brain (prevented by majority election and fencing) and timeouts that are too short or too long.",
+    "Replication lag breaks read-your-writes, monotonic reads and consistent prefix; fix them with leader reads after writes, log-position tokens, sticky replica routing and keeping causally related writes together. Read replicas scale reads, never writes."
+  ],
+  "checks": [
+    {
+      "q": "A leader replicates asynchronously, acknowledges a write, and crashes before any follower receives it. A follower is promoted. What happens to the write?",
+      "options": [
+        "It is replayed automatically from the client's buffer",
+        "It is lost, even though the client was told it committed",
+        "The new leader blocks until the old leader returns",
+        "It is recovered by read repair"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why can't PostgreSQL physical (WAL) streaming replication normally be used between two different major versions?",
+      "options": [
+        "The WAL describes low-level page changes tied to the storage format, which can change between major versions",
+        "Physical replication only works over UDP",
+        "Major versions use different SQL syntax for INSERT",
+        "Followers must have more indexes than the leader"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "A user's comment appears on one refresh and disappears on the next because the two reads hit replicas with different lag. Which guarantee is violated, and what is a simple fix?",
+      "options": [
+        "Consistent prefix; write to two leaders",
+        "Monotonic reads; route each user's reads to the same replica",
+        "Durability; enable synchronous commit on the leader only",
+        "Atomicity; wrap the reads in a transaction on the replica"
+      ],
+      "answer": 1
+    }
+  ],
+  "placement": {
+    "after": "replication-tradeoffs"
+  }
+}

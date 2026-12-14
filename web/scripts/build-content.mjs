@@ -14,6 +14,7 @@ import crypto from 'node:crypto';
 import { modules, pages, documents, paths, estimation } from '../curriculum/curriculum.mjs';
 import { discoveryWarnings } from '../curriculum/supplementary.mjs';
 import { LLD_ROOT, LLD_REPO, LLD_COMMIT, lldWarnings } from '../curriculum/lld.mjs';
+import { ASDR_ROOT, ASDR_REPO, ASDR_COMMIT, ASDR_ORIGIN, asdrReadme, TOPICS as ASDR_TOPICS, RESOURCE_SECTIONS as ASDR_RESOURCE_SECTIONS, README_NOTES as ASDR_NOTES, CODE as ASDR_CODE } from '../curriculum/asdr.mjs';
 import { parseMarkdown, splitSections, mdToString } from './lib/markdown.mjs';
 import { renderSection, highlightFile, measure, plainText, sectionKind } from './lib/render.mjs';
 import { AssetRegistry } from './lib/assets.mjs';
@@ -38,6 +39,14 @@ const lldUrl = (rel) => {
   return `${LLD_REPO}/${path.posix.extname(inner) ? 'blob' : 'tree'}/${LLD_COMMIT}/${inner.split('/').map(encodeURIComponent).join('/')}`;
 };
 const LLD_ORIGIN = 'awesome-lld';
+// System design topic map source: a vendored, unmodified copy of awesome-system-design-resources (GPL-3.0, D-029).
+const isAsdr = (rel) => typeof rel === 'string' && rel.startsWith(`${ASDR_ROOT}/`);
+const asdrUrl = (rel) => {
+  const inner = rel === ASDR_ROOT ? '' : rel.slice(ASDR_ROOT.length + 1);
+  if (!inner) return ASDR_REPO;
+  return `${ASDR_REPO}/${path.posix.extname(inner) ? 'blob' : 'tree'}/${ASDR_COMMIT}/${inner.split('/').map(encodeURIComponent).join('/')}`;
+};
+const isVendored = (rel) => isLld(rel) || isAsdr(rel);
 // The file a curriculum ref points to (primer refs point into PRIMER.md).
 const refFile = (r) => (r.startsWith('supp:') ? `supplementary/${r.slice(5)}.md` : r.startsWith('file:') ? r.slice(5) : 'PRIMER.md');
 
@@ -213,6 +222,12 @@ function resolveLldPath(rel, hash, original) {
   return { href: lldUrl(rel) + (hash ? `#${hash}` : ''), kind: 'external', upstream: true, original };
 }
 
+function resolveAsdrPath(rel, hash, original) {
+  if (rel === ASDR_ROOT || rel === asdrReadme) return { href: `/docs/awesome-system-design-resources${hash ? `#${hash}` : ''}`, kind: 'internal' };
+  if (fs.existsSync(path.join(REPO_ROOT, rel)) && fs.statSync(path.join(REPO_ROOT, rel)).isFile()) return { href: publishDownload(rel), kind: 'download' };
+  return { href: asdrUrl(rel) + (hash ? `#${hash}` : ''), kind: 'external', upstream: true, original };
+}
+
 function publishDownload(rel) {
   if (!downloads.has(rel)) {
     copyFile(repoPath(rel), path.join(PUBLIC_DIR, 'downloads', rel));
@@ -224,6 +239,7 @@ function publishDownload(rel) {
 function resolveRepoPath(rel, hash, original) {
   rel = rel.replace(/\/$/, '');
   if (rel === LLD_ROOT || isLld(rel)) return resolveLldPath(rel, hash, original);
+  if (rel === ASDR_ROOT || isAsdr(rel)) return resolveAsdrPath(rel, hash, original);
   if (PRIMER_ALIASES.has(rel)) {
     if (!hash) return { href: '/learn', kind: 'internal' };
     const hit = anchorMap.get(`${README}#${hash}`);
@@ -290,6 +306,7 @@ const resolveImage = (src, fromFile, usage) => {
     info.missingUpstream = true;
   }
   if (isLld(info.repoPath)) info.originalUrl = lldUrl(info.repoPath);
+  if (isAsdr(info.repoPath)) info.originalUrl = asdrUrl(info.repoPath);
   return info;
 };
 
@@ -421,6 +438,47 @@ for (const it of items.filter((i) => i.type === 'lesson')) {
     if (!text) return;
     searchDocs.push({ id: `${it.id}#${s.anchor}`, kind: 'lesson', itemId: it.id, title: it.title, section: s === first ? '' : s.title, route: `${it.route}${s === first ? '' : `#${s.anchor}`}`, text: text.slice(0, 2500), ...(it.supplementary ? { supplementary: true } : {}), ...(lldFile ? { origin: LLD_ORIGIN } : {}) });
   });
+}
+
+// awesome-system-design-resources: Python implementations shown, unmodified, under the lessons that
+// teach them (curriculum/asdr.mjs CODE), each with notes on its defects and any corrected version.
+const asdrShownFiles = new Set();
+for (const [lessonId, spec] of Object.entries(ASDR_CODE)) {
+  const it = itemById.get(lessonId);
+  const payload = itemPayloads.get(lessonId);
+  if (!it || !payload) {
+    errors.push(`asdr CODE: lesson ${lessonId} not found`);
+    continue;
+  }
+  const dir = `${ASDR_ROOT}/${spec.dir}`;
+  const files = [];
+  for (const s of spec.files) {
+    const f = `${dir}/${s.file}`;
+    if (!repoFiles.includes(f)) {
+      errors.push(`asdr CODE: ${f} is not in the vendored source`);
+      continue;
+    }
+    const text = readRepo(f);
+    publishDownload(f);
+    asdrShownFiles.add(f);
+    const fixed = s.fixed ? buildCorrectedFile(`supplementary/asdr-code/${s.fixed}.py`, lessonId) : null;
+    if (s.fixed && !fixed) errors.push(`asdr CODE: corrected version supplementary/asdr-code/${s.fixed}.py is missing`);
+    files.push({
+      name: s.file, title: s.title, path: f.slice(ASDR_ROOT.length + 1), url: asdrUrl(f), lines: text.split('\n').length,
+      code: highlightFile(text.replace(/\n$/, ''), 'python'), download: downloads.get(f), note: s.note || null, fixed,
+      classes: scanPythonClasses(text).map((c) => c.name),
+    });
+  }
+  for (const f of repoFiles.filter((x) => x.startsWith(`${dir}/`) && x.endsWith('.py'))) if (!asdrShownFiles.has(f)) errors.push(`asdr CODE: ${f} is not listed for lesson ${lessonId}`);
+  payload.implementations = { source: { title: 'awesome-system-design-resources', author: 'Ashish Pratap Singh', license: 'GPL-3.0', dir: spec.dir, url: asdrUrl(dir), repository: ASDR_REPO }, files };
+  payload.toc.push({ id: 'implementations', title: 'Reference implementations', level: 2 });
+  const codeLines = files.reduce((a, f) => a + f.lines + (f.fixed?.lines || 0), 0);
+  // Optional reference code under the lesson: counted at a skimming pace (3x the close-reading rate).
+  it.readingMinutes += Math.ceil(codeLines / (estimation.codeLinesPerMinute * 3));
+  it.studyMinutes = Math.max(it.studyMinutes, Math.ceil(it.readingMinutes * estimation.studyMultiplier));
+  it.asdrCodeFiles = files.length;
+  it.codeCount += files.length;
+  searchDocs.push({ id: `${it.id}#implementations`, kind: 'lesson', itemId: it.id, title: it.title, section: 'Reference implementations', route: `${it.route}#implementations`, text: files.map((f) => `${f.title} ${f.name} ${f.classes.join(' ')} ${f.fixed?.classes.join(' ') || ''}`).join(' '), origin: ASDR_ORIGIN });
 }
 
 // -----------------------------------------------------------------------------
@@ -577,8 +635,12 @@ function buildSupplementaryOod(it) {
 // note (web/supplementary/lld-patterns) with the upstream example code, shown unmodified.
 const lldShownFiles = new Set();
 function buildFixedVersion(name, ownerId) {
-  const rel = `supplementary/lld-patterns/${name}.py`;
+  return buildCorrectedFile(`supplementary/lld-patterns/${name}.py`, ownerId);
+}
+/** A corrected version written for this site; its module docstring lists the fixes under "What changed:". */
+function buildCorrectedFile(rel, ownerId) {
   if (!fs.existsSync(repoPath(rel))) return null;
+  const name = path.posix.basename(rel, '.py');
   const text = readRepo(rel);
   const doc = /^\s*("{3}|'{3})([\s\S]*?)\1/.exec(text)?.[2] || '';
   const changes = [];
@@ -765,8 +827,88 @@ for (const d of documents) {
   finishCtx(ctx, { document: d.id });
   const toc = tocOf(body);
   writeJson(path.join(GENERATED_DIR, 'docs', `${d.id}.json`), { ...d, body, toc });
-  docMeta.push({ ...d, sections: src.sections.length, words: words(src.text), hasTitle: src.sections.some((s) => s.depth === 1), url: isLld(d.file) ? lldUrl(d.file) : `${GITHUB_BLOB}/${d.file}`, ...(isLld(d.file) ? { license: 'GPL-3.0' } : {}) });
+  docMeta.push({ ...d, sections: src.sections.length, words: words(src.text), hasTitle: src.sections.some((s) => s.depth === 1), url: isLld(d.file) ? lldUrl(d.file) : isAsdr(d.file) ? asdrUrl(d.file) : `${GITHUB_BLOB}/${d.file}`, ...(isVendored(d.file) ? { license: 'GPL-3.0' } : {}) });
 }
+
+// Topic map (/topics): awesome-system-design-resources' README structure, with every link mapped to
+// the lessons that teach it here (curriculum/asdr.mjs TOPICS). The linked articles are third-party
+// pages: the map links to them and never copies them.
+const topicMap = (() => {
+  const text = readRepo(asdrReadme);
+  const groups = [];
+  let group = null;
+  let level = null;
+  const linkRe = /\[([^\]]+)\]\(([^)\s]+)\)/;
+  const usedTitles = new Set();
+  const plain = (t) => t.replace(/^[^\p{L}\p{N}[]+/u, '').trim();
+  for (const line of text.split(/\r?\n/)) {
+    const h2 =/^##\s+(.+?)\s*$/.exec(line);
+    if (h2) {
+      const heading = plain(h2[1]);
+      const link = linkRe.exec(heading);
+      level = null;
+      if (link) {
+        // "## ✅ [How to Answer a System Design Interview Problem](url)": a section that is itself one link.
+        group = { id: slugify(link[1]), title: link[1], kind: 'topics', topics: [] };
+        groups.push(group);
+        group.topics.push({ title: link[1], url: link[2] });
+        continue;
+      }
+      const kind = ASDR_RESOURCE_SECTIONS.includes(heading) ? 'resources' : /interview problems/i.test(heading) ? 'problems' : /papers/i.test(heading) ? 'papers' : /articles/i.test(heading) ? 'articles' : 'topics';
+      group = { id: slugify(heading), title: heading, kind, topics: [] };
+      groups.push(group);
+      continue;
+    }
+    const h3 = /^###\s+(.+?)\s*$/.exec(line);
+    if (h3 && group) {
+      level = h3[1].trim();
+      continue;
+    }
+    const li = /^\s*[-*]\s+(.*)$/.exec(line);
+    const link = li && linkRe.exec(li[1]);
+    if (!link || !group) continue;
+    group.topics.push({ title: link[1], url: link[2], ...(level ? { level } : {}) });
+  }
+  const deeper = new Map();
+  for (const g of groups) {
+    for (const t of g.topics) {
+      if (ASDR_NOTES[t.title]) t.note = ASDR_NOTES[t.title];
+      if (g.kind === 'resources') continue;
+      const ids = ASDR_TOPICS[t.title];
+      if (!ids) {
+        errors.push(`asdr topic map: README link "${t.title}" has no entry in curriculum/asdr.mjs TOPICS`);
+        continue;
+      }
+      usedTitles.add(t.title);
+      for (const id of ids) if (!itemById.has(id)) errors.push(`asdr topic map: "${t.title}" maps to unknown item ${id}`);
+      t.items = ids.filter((id) => itemById.has(id));
+      // "Go deeper": a primer lesson links to the in-depth supplementary lessons mapped to the same topic.
+      const primer = t.items.filter((id) => { const i = itemById.get(id); return i.type === 'lesson' && !i.supplementary && !i.origin; });
+      const deep = t.items.filter((id) => { const i = itemById.get(id); return i.type === 'lesson' && i.supplementary; });
+      for (const p of primer) for (const d of deep) (deeper.get(p) || deeper.set(p, new Set()).get(p)).add(d);
+    }
+  }
+  for (const k of Object.keys(ASDR_TOPICS)) if (!usedTitles.has(k)) warnings.push(`asdr topic map: TOPICS entry "${k}" matches no README link`);
+  for (const [p, set] of deeper) itemById.get(p).deeper = [...set];
+  // Dead links (from the last link check) are marked, with an archived copy when one exists.
+  const lcPath = path.join(PLANNING_DIR, 'link-check.json');
+  const lcResults = fs.existsSync(lcPath) ? JSON.parse(fs.readFileSync(lcPath, 'utf8')).results || {} : {};
+  for (const t of groups.flatMap((g) => g.topics)) {
+    const lc = lcResults[t.url];
+    if (lc && ['not-found', 'unreachable', 'server-error', 'error', 'moved'].includes(lc.status)) Object.assign(t, { linkStatus: lc.status, ...(lc.archived?.url ? { archive: lc.archived.url } : {}) });
+  }
+  const start = /start here:\s*\[([^\]]+)\]\(([^)\s]+)\)/i.exec(text);
+  const links = groups.reduce((a, g) => a + g.topics.length, 0);
+  const mapped = groups.reduce((a, g) => a + g.topics.filter((t) => t.items?.length).length, 0);
+  return {
+    source: { title: 'awesome-system-design-resources', author: 'Ashish Pratap Singh', license: 'GPL-3.0', repository: ASDR_REPO, commit: ASDR_COMMIT, readme: '/docs/awesome-system-design-resources' },
+    startHere: start ? { title: start[1], url: start[2] } : null,
+    groups,
+    counts: { links, mapped, external: links - mapped, groups: groups.length },
+  };
+})();
+writeJson(path.join(GENERATED_DIR, 'topic-map.json'), topicMap);
+log(`topic map: ${topicMap.counts.links} links in ${topicMap.counts.groups} groups, ${topicMap.counts.mapped} mapped to lessons here`);
 
 // -----------------------------------------------------------------------------
 // 11. Flashcards (original Anki decks)
@@ -840,7 +982,11 @@ for (const f of repoFiles.filter((x) => isLld(x))) {
   const shown = lldShownFiles.has(f) || (/\.png$/i.test(f) && assets.assets.get(f)?.usages.length);
   if (!shown && (/\.(py|png)$/i.test(f) || f === `${LLD_ROOT}/LICENSE`) && !f.endsWith('__init__.py')) publishDownload(f);
 }
-assets.registerUnreferenced(repoFiles.filter((x) => !isLld(x)));
+// awesome-system-design-resources: the license and the image the README does not show stay downloadable.
+for (const f of repoFiles.filter((x) => isAsdr(x))) {
+  if (f === `${ASDR_ROOT}/LICENSE` || (/\.png$/i.test(f) && !assets.assets.get(f)?.usages.length)) publishDownload(f);
+}
+assets.registerUnreferenced(repoFiles.filter((x) => !isVendored(x)));
 
 // -----------------------------------------------------------------------------
 // 13. External resource library
@@ -944,7 +1090,7 @@ const additionalQuestions = (() => {
   const t = s.nodes.find((n) => n.type === 'table');
   return t.children.slice(1).map((r) => ({ title: mdToString(r.children[0]).trim(), refs: r.children[1] ? r.children[1].children.filter((c) => c.type === 'link').map((c) => ({ url: c.url, text: mdToString(c) })) : [] })).filter((q) => !/^add a system design question/i.test(q.title));
 })();
-const diagramAssets = assets.list().filter((a) => !isLld(a.local) && (a.usages.length || a.resolution === 'unreferenced-local'));
+const diagramAssets = assets.list().filter((a) => !isVendored(a.local) && (a.usages.length || a.resolution === 'unreferenced-local'));
 const primerOod = oodItems.filter((i) => !i.lld);
 const lldItems = items.filter((i) => i.origin === LLD_ORIGIN);
 const stats = {
@@ -963,6 +1109,10 @@ const stats = {
   lldPatterns: lldItems.filter((i) => i.lld?.kind === 'pattern').length,
   lldOopLessons: lldItems.filter((i) => i.lld?.kind === 'oop').length,
   lldItems: lldItems.length,
+  topicLessons: items.filter((i) => i.refs?.[0]?.startsWith('supp:topics/')).length,
+  topicMapLinks: topicMap.counts.links,
+  topicMapMapped: topicMap.counts.mapped,
+  asdrCodeFiles: asdrShownFiles.size,
   lldCodeFiles: lldItems.reduce((a, i) => a + (itemPayloads.get(i.id).files?.length || 0), 0),
   lldClassDiagrams: assets.list().filter((a) => isLld(a.local) && a.usages.length).length,
   diagrams: diagramAssets.filter((a) => a.publicUrl || a.remoteUrl).length,
@@ -1024,6 +1174,7 @@ writeJson(path.join(GENERATED_DIR, 'catalog.json'), {
   sources: [
     { id: 'primer', title: 'System Design Primer', repository: GITHUB_BASE, license: 'CC BY 4.0', author: 'Donne Martin' },
     { id: LLD_ORIGIN, title: 'awesome-low-level-design', repository: LLD_REPO, commit: LLD_COMMIT, license: 'GPL-3.0', author: 'Ashish Pratap Singh and contributors', licenseUrl: downloads.get(`${LLD_ROOT}/LICENSE`) || null },
+    { id: ASDR_ORIGIN, title: 'awesome-system-design-resources', repository: ASDR_REPO, commit: ASDR_COMMIT, license: 'GPL-3.0', author: 'Ashish Pratap Singh', licenseUrl: downloads.get(`${ASDR_ROOT}/LICENSE`) || null },
   ],
   stats,
   modules: moduleOut,
@@ -1035,7 +1186,7 @@ writeJson(path.join(GENERATED_DIR, 'catalog.json'), {
   documents: docMeta,
   decks: decks.map((d) => ({ id: d.id, title: d.title, file: d.file, download: d.download, count: d.cards.length, supplementary: Boolean(d.supplementary) })),
   // The About page lists the primer's downloads; LLD files are downloadable from their own pages.
-  downloads: [...downloads.entries()].filter(([p]) => !isLld(p)).map(([p, url]) => ({ path: p, url, bytes: fs.statSync(repoPath(p)).size })),
+  downloads: [...downloads.entries()].filter(([p]) => !isVendored(p)).map(([p, url]) => ({ path: p, url, bytes: fs.statSync(repoPath(p)).size })),
   license: readRepo('LICENSE.txt'),
 });
 // Mark external links found dead by the last link check, and attach an archived copy when one exists.
@@ -1095,7 +1246,23 @@ function classifyLld(f) {
   }
   return { type: path.extname(f).slice(1) || 'file', role: 'lld-file', unique: true, status: 'UNMAPPED' };
 }
+function classifyAsdr(f) {
+  if (f === `${ASDR_ROOT}/LICENSE`) return { type: 'text', role: 'license', unique: true, status: 'preserved-as-downloadable', download: downloads.get(f), note: 'GPL-3.0 license of awesome-system-design-resources; linked from the About page' };
+  if (docByFile.has(f)) return { type: 'markdown', role: 'repository-document', unique: true, status: 'fully-integrated', destination: `/docs/${docByFile.get(f).id}`, note: `awesome-system-design-resources README; its ${topicMap.counts.links} links are mapped on the Topic map (/topics)` };
+  if (/\.py$/.test(f)) {
+    const owner = Object.entries(ASDR_CODE).find(([, spec]) => f.startsWith(`${ASDR_ROOT}/${spec.dir}/`));
+    if (asdrShownFiles.has(f)) return { type: 'python', role: 'asdr-implementation', unique: true, status: 'fully-integrated', destination: `${itemById.get(owner[0]).route}#implementations`, download: downloads.get(f) };
+    return { type: 'python', role: 'asdr-implementation', unique: true, status: 'UNMAPPED' };
+  }
+  if (/\.png$/i.test(f)) {
+    const a = assets.assets.get(f);
+    if (a?.usages.length) return { type: 'image', role: 'asdr-image', unique: true, status: 'fully-integrated', destination: a.publicUrl, note: 'Shown in the upstream README (/docs/awesome-system-design-resources)' };
+    return { type: 'image', role: 'asdr-image', unique: true, status: 'preserved-as-downloadable', download: downloads.get(f), note: 'Not referenced by the upstream README; downloadable' };
+  }
+  return { type: path.extname(f).slice(1) || 'file', role: 'asdr-file', unique: true, status: 'UNMAPPED' };
+}
 function classifyFile(f) {
+  if (isAsdr(f)) return classifyAsdr(f);
   if (isLld(f) || f === 'sources/README.md') return classifyLld(f);
   if (f === README) return { type: 'markdown', role: 'primary-educational-source', unique: true, status: 'fully-integrated', destination: 'Lessons across all modules (section-level mapping in CONTENT_MAP.json)', note: 'The primer’s original README.md, moved to PRIMER.md' };
   if (f === 'README.md') return { type: 'markdown', role: 'project-readme', unique: true, status: 'non-educational-metadata', note: 'README describing The Design Desk website (not primer content)' };
@@ -1268,6 +1435,7 @@ writeJson(path.join(GENERATED_DIR, 'coverage.json'), {
   externalLinkOccurrences: allExternal.filter((l) => !l.document && !l.supplementary && !l.origin).length,
   resources: resources.filter((r) => !r.supplementaryOnly && !r.lldOnly).length,
   lld: { items: stats.lldItems, problems: stats.lldProblems, patterns: stats.lldPatterns, oopLessons: stats.lldOopLessons, codeFiles: stats.lldCodeFiles, classDiagrams: stats.lldClassDiagrams, sections: [...sources.values()].filter((x) => isLld(x.file) && !docByFile.has(x.file)).reduce((a, x) => a + x.sections.length, 0), linkOccurrences: allExternal.filter((l) => l.origin === LLD_ORIGIN).length, commit: LLD_COMMIT },
+  asdr: { commit: ASDR_COMMIT, links: topicMap.counts.links, mappedLinks: topicMap.counts.mapped, externalOnlyLinks: topicMap.counts.external, groups: topicMap.counts.groups, codeFiles: asdrShownFiles.size, correctedFiles: Object.values(ASDR_CODE).flatMap((c) => c.files).filter((x) => x.fixed).length, primerLessonsWithDeeper: items.filter((i) => i.deeper?.length).length, topicLessons: items.filter((i) => i.refs?.[0]?.startsWith('supp:topics/')).length },
   supplementary: {
     lessons: items.filter((i) => i.supplementary && !i.origin).map((i) => ({ id: i.id, type: i.type, title: i.title, file: i.source.file, route: i.route, sections: i.sourceSections.length, readingMinutes: i.readingMinutes })),
     flashcards: decks.filter((d) => d.supplementary).reduce((a, d) => a + d.cards.length, 0),

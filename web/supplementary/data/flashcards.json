@@ -898,5 +898,413 @@
     "front": "Is Spanner CP or AP?",
     "back": "**CP**: a Paxos group without a majority cannot write. It reaches high practical availability by replicating across zones and regions.",
     "lessonId": "paper-spanner"
+  },
+  {
+    "id": "sx-api-gateway-graphql-webhooks-1",
+    "front": "API gateway vs load balancer vs service mesh?",
+    "back": "**Load balancer**: spreads traffic over identical servers (L4/L7).\n**API gateway**: north-south entry point for external API calls (auth, quotas, routing, aggregation).\n**Service mesh**: east-west traffic between services (mTLS, retries, telemetry) via per-instance proxies.",
+    "lessonId": "api-gateway-graphql-webhooks"
+  },
+  {
+    "id": "sx-api-gateway-graphql-webhooks-2",
+    "front": "What is the GraphQL N+1 problem and how does DataLoader fix it?",
+    "back": "A list of N items each resolves a related field separately: 1 + N queries. DataLoader collects the keys requested during one execution step and calls a batch function once (`WHERE id IN (...)`), with a per-request cache that also deduplicates keys.",
+    "lessonId": "api-gateway-graphql-webhooks"
+  },
+  {
+    "id": "sx-api-gateway-graphql-webhooks-3",
+    "front": "How does a receiver verify a signed webhook?",
+    "back": "Recompute HMAC-SHA256 over the **raw** body (plus timestamp/id, as the provider specifies) with the shared secret; compare with `hmac.compare_digest`; reject timestamps outside a tolerance window (e.g. 5 minutes); deduplicate by event id.",
+    "lessonId": "api-gateway-graphql-webhooks"
+  },
+  {
+    "id": "sx-api-gateway-graphql-webhooks-4",
+    "front": "How can a GraphQL server limit expensive queries?",
+    "back": "Depth limits; static cost analysis that multiplies list fields by their `first`/`limit`; required, capped pagination arguments; rate limiting by cost points rather than request count; timeouts; persisted-query allowlists.",
+    "lessonId": "api-gateway-graphql-webhooks"
+  },
+  {
+    "id": "sx-architectural-styles-1",
+    "front": "What is a modular monolith, and why is it often a good starting point?",
+    "back": "A single deployable application whose modules each own their tables and expose a public interface. It keeps cheap in-process calls, ACID transactions and simple operations, while creating the seams needed to extract services later.",
+    "lessonId": "architectural-styles"
+  },
+  {
+    "id": "sx-architectural-styles-2",
+    "front": "What replaces cross-service joins and transactions when each microservice owns its database?",
+    "back": "**Joins:** API composition (scatter-gather) or event-fed read models (CQRS). **Transactions:** sagas of local transactions with compensating actions, with events published through a transactional outbox.",
+    "lessonId": "architectural-styles"
+  },
+  {
+    "id": "sx-architectural-styles-3",
+    "front": "What are the steps of the strangler fig migration pattern?",
+    "back": "1. Put a routing facade in front of the legacy system. 2. Pick one capability. 3. Build it as a new service with its own data, behind an anti-corruption layer. 4. Migrate and sync the data. 5. Switch the route, gradually if possible. 6. Delete the old code and repeat.",
+    "lessonId": "architectural-styles"
+  },
+  {
+    "id": "sx-architectural-styles-4",
+    "front": "How do BitTorrent peers find each other without a tracker?",
+    "back": "They look up the torrent's info hash in the Mainline DHT, a Kademlia variant. Distance is the XOR of IDs, and lookups take O(log n) hops. Peer exchange with already-known peers adds more contacts.",
+    "lessonId": "architectural-styles"
+  },
+  {
+    "id": "sx-cdn-in-depth-1",
+    "front": "DNS-based CDN routing vs anycast: how do they differ?",
+    "back": "**DNS-based**: your hostname CNAMEs to the CDN, whose DNS returns a PoP chosen for the resolver; fine-grained steering, but failover waits for DNS TTLs. **Anycast**: every PoP announces the same IP and BGP routing picks the nearest; fast failover and spreads DDoS traffic, but coarser control.",
+    "lessonId": "cdn-in-depth"
+  },
+  {
+    "id": "sx-cdn-in-depth-2",
+    "front": "What do `s-maxage`, `stale-while-revalidate` and `immutable` do?",
+    "back": "`s-maxage=N` sets the lifetime for shared caches (CDNs) separately from browsers. `stale-while-revalidate=N` lets a cache serve an expired copy for N seconds while refreshing it in the background. `immutable` says the content at this URL never changes, so it need not be revalidated.",
+    "lessonId": "cdn-in-depth"
+  },
+  {
+    "id": "sx-cdn-in-depth-3",
+    "front": "What is an origin shield and why use one?",
+    "back": "A single designated cache tier between all edge PoPs and the origin. Edge misses go to the shield, which (with request collapsing) makes at most one origin fetch per object per expiry, protecting the origin from thundering herds and raising the overall hit ratio. Cost: an extra hop on misses.",
+    "lessonId": "cdn-in-depth"
+  },
+  {
+    "id": "sx-cdn-in-depth-4",
+    "front": "Name three CDN failure modes and a mitigation for each.",
+    "back": "**Stale content** → versioned URLs or purges. **Caching private data / cache poisoning** → `private`/`no-store` for personal responses, key on every input that changes the response. **Thundering herd after purge or expiry** → origin shield, request collapsing, jittered TTLs, soft purges. (Also: CDN outage → multi-CDN.)",
+    "lessonId": "cdn-in-depth"
+  },
+  {
+    "id": "sx-design-tradeoffs-1",
+    "front": "What five steps can you use to discuss any trade-off in an interview?",
+    "back": "1. Name both options. 2. Find the deciding requirement. 3. Choose and state the cost. 4. Mitigate the cost. 5. Say when you would switch.",
+    "lessonId": "design-tradeoffs"
+  },
+  {
+    "id": "sx-design-tradeoffs-2",
+    "front": "Concurrency vs parallelism: what is the difference, and when do you need each?",
+    "back": "**Concurrency** structures work so tasks make progress in overlapping time, which suits I/O-bound work (async I/O, event loops). **Parallelism** runs tasks at the same instant on several cores or machines, which CPU-bound work needs.",
+    "lessonId": "design-tradeoffs"
+  },
+  {
+    "id": "sx-design-tradeoffs-3",
+    "front": "Push vs pull for a social feed: how do they differ, and what is the common hybrid?",
+    "back": "**Push** (fan-out on write) precomputes followers' timelines, so reads are fast but writes are amplified. **Pull** (fan-out on read) merges posts at read time. The hybrid pushes posts from ordinary users and pulls posts from celebrities at read time.",
+    "lessonId": "design-tradeoffs"
+  },
+  {
+    "id": "sx-design-tradeoffs-4",
+    "front": "How does Little's law relate latency and throughput?",
+    "back": "Requests in flight = throughput × latency. Batching and queueing raise throughput but make each item wait longer, so latency rises.",
+    "lessonId": "design-tradeoffs"
+  },
+  {
+    "id": "sx-distributed-caching-1",
+    "front": "How many hash slots does Redis Cluster use, and how is a key mapped to one?",
+    "back": "**16384** slots. slot = `CRC16(key) mod 16384`; each primary owns a range of slots. Hash tags (`{user:42}:cart`) hash only the part in braces, keeping related keys in one slot for multi-key commands.",
+    "lessonId": "distributed-caching"
+  },
+  {
+    "id": "sx-distributed-caching-2",
+    "front": "Why invalidate (delete) a cache entry on write instead of updating it?",
+    "back": "Two concurrent writers can update the cache in the opposite order from the database, leaving an old value. Deletes are **idempotent**: any order leaves an empty key, and the next read loads the current value.",
+    "lessonId": "distributed-caching"
+  },
+  {
+    "id": "sx-distributed-caching-3",
+    "front": "What is CDC-driven cache invalidation?",
+    "back": "A connector (e.g. Debezium) reads committed changes from the database log (binlog / WAL) and an invalidator deletes the affected cache keys. It covers **every** writer, deletes only after commit and retries failed deletes; the cost is a short lag and mapping rows to keys.",
+    "lessonId": "distributed-caching"
+  },
+  {
+    "id": "sx-distributed-caching-4",
+    "front": "Name three ways a distributed cache routes a key to a node.",
+    "back": "1. **Client-side hashing** (consistent hashing in the client library, classic Memcached).\n2. **Proxy** (twemproxy, mcrouter): one extra hop, central membership, connection pooling.\n3. **Cluster mode** (Redis Cluster hash slots with `MOVED`/`ASK` redirects).",
+    "lessonId": "distributed-caching"
+  },
+  {
+    "id": "sx-distributed-locking-1",
+    "front": "Efficiency lock vs correctness lock: what is the difference, and why does it matter?",
+    "back": "If two holders of an **efficiency** lock overlap, work is wasted (a duplicate job or email). If two holders of a **correctness** lock overlap, data is corrupted. A single Redis node is fine for efficiency. Correctness needs fencing tokens or conditional writes, ideally with a consensus-backed service.",
+    "lessonId": "distributed-locking"
+  },
+  {
+    "id": "sx-distributed-locking-2",
+    "front": "How do you acquire and release a single-node Redis lock correctly?",
+    "back": "Acquire with `SET key <random-token> NX PX <ttl>`. Release with an atomic check-and-delete (a Lua script: `if GET == token then DEL`), so a client whose lease expired cannot delete a lock now held by someone else.",
+    "lessonId": "distributed-locking"
+  },
+  {
+    "id": "sx-distributed-locking-3",
+    "front": "What is a fencing token, and who checks it?",
+    "back": "A number that **strictly increases** with each lock grant. The client sends it with every write, and the **storage** rejects any write with a token lower than the highest it has seen. This stops a client that paused past its lease from overwriting a newer holder's work. ZooKeeper sequence numbers or zxids and etcd revisions can serve as tokens.",
+    "lessonId": "distributed-locking"
+  },
+  {
+    "id": "sx-distributed-locking-4",
+    "front": "In the ZooKeeper lock recipe, what is the herd effect and how is it avoided?",
+    "back": "If every waiter watches the lock node (or the parent), each release wakes **all** waiters, which all retry at once. To avoid it, each client creates an ephemeral *sequential* znode and watches only the node **immediately before its own**, so each release wakes exactly one waiter (FIFO).",
+    "lessonId": "distributed-locking"
+  },
+  {
+    "id": "sx-dns-in-depth-1",
+    "front": "What is the difference between recursive and iterative DNS resolution?",
+    "back": "The stub resolver sends a **recursive** query to a recursive resolver: \"give me the final answer.\" The recursive resolver then sends **iterative** queries to root, TLD and authoritative servers, each replying with what it knows (usually a referral), and caches every result for its TTL.",
+    "lessonId": "dns-in-depth"
+  },
+  {
+    "id": "sx-dns-in-depth-2",
+    "front": "What is negative caching in DNS and how can it bite you?",
+    "back": "NXDOMAIN and \"no record of this type\" answers are cached (RFC 2308) for the smaller of the SOA record's TTL and its MINIMUM field. If anyone looks a name up **before** you create it, resolvers keep answering \"does not exist\" until that negative TTL expires.",
+    "lessonId": "dns-in-depth"
+  },
+  {
+    "id": "sx-dns-in-depth-3",
+    "front": "Why is DNS-based failover slow and coarse?",
+    "back": "Resolvers and clients cache the old answer for up to its TTL (some longer), and pooled connections never re-resolve. One resolver serves many users from one cached answer, and geo/latency policies see the resolver's location, not the user's. Use DNS for global steering, load balancers for fine-grained balancing.",
+    "lessonId": "dns-in-depth"
+  },
+  {
+    "id": "sx-dns-in-depth-4",
+    "front": "How do you do a blue/green cutover with DNS?",
+    "back": "1. Lower the TTL (e.g. 3,600 s → 60 s) and wait at least the **old** TTL.\n2. Point the record (or shift weights) to green.\n3. Watch errors; roll back by pointing back.\n4. Drain blue, then raise the TTL again.\n\nClients with open connections or TTL-ignoring caches lag behind.",
+    "lessonId": "dns-in-depth"
+  },
+  {
+    "id": "sx-http-and-https-1",
+    "front": "Which HTTP methods are safe, which are idempotent, and why does it matter?",
+    "back": "**Safe:** GET, HEAD, OPTIONS, TRACE. **Idempotent:** the safe ones plus PUT and DELETE. POST and PATCH are neither. Clients and proxies retry idempotent requests automatically after a dropped connection; to make POST retryable, use an **idempotency key** that the server deduplicates.",
+    "lessonId": "http-and-https"
+  },
+  {
+    "id": "sx-http-and-https-2",
+    "front": "What did HTTP/2 fix, and what problem remains that HTTP/3 solves?",
+    "back": "HTTP/2 multiplexes many streams over **one TCP connection** with binary frames and HPACK header compression, removing HTTP-level head-of-line blocking. But TCP delivers bytes in order, so **one lost packet stalls every stream**. HTTP/3 runs over QUIC (UDP), which orders data per stream, so loss only delays the affected stream.",
+    "lessonId": "http-and-https"
+  },
+  {
+    "id": "sx-http-and-https-3",
+    "front": "Walk through the TLS 1.3 full handshake.",
+    "back": "1. **ClientHello**: key share, cipher suites, SNI, ALPN.\n2. **ServerHello** + key share → both derive handshake keys.\n3. Encrypted **EncryptedExtensions, Certificate, CertificateVerify, Finished**.\n4. Client verifies, sends **Finished** and the HTTP request.\n\nOne round trip; resumption tickets enable 0-RTT (replayable, so idempotent requests only).",
+    "lessonId": "http-and-https"
+  },
+  {
+    "id": "sx-http-and-https-4",
+    "front": "What is the difference between TLS termination, passthrough and mTLS?",
+    "back": "**Termination:** the load balancer or CDN decrypts, so it can route on HTTP and centralize certificates; it may re-encrypt to backends. **Passthrough:** a layer 4 balancer forwards encrypted bytes, so only the backend sees plaintext (no HTTP routing). **mTLS:** both sides present certificates, authenticating service-to-service calls; service meshes automate it.",
+    "lessonId": "http-and-https"
+  },
+  {
+    "id": "sx-load-balancing-algorithms-1",
+    "front": "Forward proxy vs reverse proxy vs load balancer: whom does each act for?",
+    "back": "A **forward proxy** acts for clients (egress filtering, caching, hiding the client). A **reverse proxy** acts for servers (TLS termination, caching, routing, shielding). A **load balancer** is a reverse proxy or packet forwarder that spreads traffic over a pool of equivalent servers and removes unhealthy ones.",
+    "lessonId": "load-balancing-algorithms"
+  },
+  {
+    "id": "sx-load-balancing-algorithms-2",
+    "front": "How does the power-of-two-choices algorithm work, and why is it good?",
+    "back": "Pick **two random servers** and send the request to the one with fewer active requests. It needs load data for only two servers, balances far better than one random choice (max load about log log n instead of log n / log log n), and avoids herding when many balancers have stale data.",
+    "lessonId": "load-balancing-algorithms"
+  },
+  {
+    "id": "sx-load-balancing-algorithms-3",
+    "front": "What goes wrong with IP-hash stickiness?",
+    "back": "Users behind one NAT all land on one server; clients that change address move; and with `hash mod N`, adding or removing a server remaps almost every client. Consistent hashing limits remapping to about 1/N, but stickiness should only ever be an optimization.",
+    "lessonId": "load-balancing-algorithms"
+  },
+  {
+    "id": "sx-load-balancing-algorithms-4",
+    "front": "Active vs passive health checks, connection draining and slow start: what does each do?",
+    "back": "**Active**: the balancer probes each server (e.g. `/healthz`). **Passive**: it ejects servers that fail real requests. **Draining**: stop new requests to a server being removed but let in-flight ones finish. **Slow start**: ramp a new server's share up gradually while its caches warm.",
+    "lessonId": "load-balancing-algorithms"
+  },
+  {
+    "id": "sx-membership-and-discovery-1",
+    "front": "Why can a failure detector in a distributed system only *suspect* a node, never know it is dead?",
+    "back": "In an asynchronous network, a crashed node, a paused node (GC, VM migration), an overloaded node and a network partition all look the same: **silence**. A timeout turns silence into suspicion, trading detection speed against false positives.",
+    "lessonId": "membership-and-discovery"
+  },
+  {
+    "id": "sx-membership-and-discovery-2",
+    "front": "What does a phi (φ) accrual failure detector output, and how do you read φ = 3?",
+    "back": "A continuous **suspicion level** `φ = −log10(P_later(t))`, computed from the observed distribution of heartbeat gaps and the time `t` since the last heartbeat. φ = 3 means about a **0.1%** chance (under the model) that the node is actually alive. Each application picks its own threshold.",
+    "lessonId": "membership-and-discovery"
+  },
+  {
+    "id": "sx-membership-and-discovery-3",
+    "front": "Client-side vs server-side service discovery: what is the difference?",
+    "back": "**Client-side**: the caller reads the registry (e.g. Eureka, etcd) and picks an instance itself. There is no extra hop, but every language needs a library. **Server-side**: the caller hits a stable address and a router or load balancer (a cloud LB, a Kubernetes Service, a mesh sidecar) picks the instance. Clients stay simple, but there is one more component to run.",
+    "lessonId": "membership-and-discovery"
+  },
+  {
+    "id": "sx-membership-and-discovery-4",
+    "front": "What are SWIM's three key mechanisms for scalable membership?",
+    "back": "1. **Random probing with indirect pings**: ping one random member; if there is no ack, ask `k` others to ping it (`ping-req`). 2. **Suspicion**: mark it *suspect* first; it can refute with a higher incarnation number. 3. **Piggybacked gossip**: membership updates ride on ping/ack messages. Per-member load stays constant as the group grows.",
+    "lessonId": "membership-and-discovery"
+  },
+  {
+    "id": "sx-messaging-in-depth-1",
+    "front": "What is an SQS visibility timeout?",
+    "back": "After a consumer receives a message it is hidden from other consumers for a period (30 s by default, up to 12 h). If the consumer does not delete it in time, it reappears and is redelivered, so long jobs must extend the timeout.",
+    "lessonId": "messaging-in-depth"
+  },
+  {
+    "id": "sx-messaging-in-depth-2",
+    "front": "List common sources of duplicate messages.",
+    "back": "Producer retries after a lost ack; consumer crash after processing but before ack/offset commit; visibility timeout expiring mid-processing; consumer-group rebalances; replays and DLQ redrives. Hence: at-least-once delivery + idempotent consumers.",
+    "lessonId": "messaging-in-depth"
+  },
+  {
+    "id": "sx-messaging-in-depth-3",
+    "front": "What is consumer lag, and why can it cause data loss in Kafka?",
+    "back": "Lag = latest offset minus the group's committed offset, per partition. Kafka deletes data by retention time or size regardless of reads, so if lag exceeds retention, unread messages are deleted.",
+    "lessonId": "messaging-in-depth"
+  },
+  {
+    "id": "sx-messaging-in-depth-4",
+    "front": "Compare log-based, trigger-based and polling CDC.",
+    "back": "**Log-based** (binlog, WAL): every committed change incl. deletes, in order, low overhead; depends on DB log format and retention.\n**Trigger-based**: triggers write a change table; extra write per transaction.\n**Polling** (`updated_at > x`): simple, but misses hard deletes and intermediate updates.",
+    "lessonId": "messaging-in-depth"
+  },
+  {
+    "id": "sx-networking-fundamentals-1",
+    "front": "What does encapsulation mean in networking, and what are the typical header sizes for an HTTP request over TCP/IPv4/Ethernet?",
+    "back": "Each layer wraps the data from the layer above in its own header: HTTP data → **TCP segment** (20+ B header) → **IP packet** (20+ B IPv4 header) → **Ethernet frame** (14 B header + 4 B FCS). With a 1,500-byte MTU, each segment carries at most **1,460 bytes** of data (the MSS).",
+    "lessonId": "networking-fundamentals"
+  },
+  {
+    "id": "sx-networking-fundamentals-2",
+    "front": "What is TIME_WAIT and why can it break a busy client?",
+    "back": "The side that closes a TCP connection first keeps its 5-tuple reserved for 2×MSL (60 s on Linux) so stray old packets are not mistaken for a new connection and the final ACK can be resent. A client opening and closing many short connections to one server piles up TIME_WAIT sockets and **exhausts its ephemeral ports**. Fix: connection reuse (keep-alive, pools).",
+    "lessonId": "networking-fundamentals"
+  },
+  {
+    "id": "sx-networking-fundamentals-3",
+    "front": "What is TCP slow start and why does it matter for short transfers?",
+    "back": "A new connection starts with a small congestion window (typically 10 segments ≈ 14 KB) and roughly **doubles it every RTT** until loss or a threshold. Filling a fast long path can take ~10 RTTs, so small responses are limited by **round trips, not bandwidth**. Reusing warm connections and serving from nearby edges helps.",
+    "lessonId": "networking-fundamentals"
+  },
+  {
+    "id": "sx-networking-fundamentals-4",
+    "front": "What does the TCP/UDP checksum fail to catch, and what do systems add instead?",
+    "back": "The 16-bit ones' complement sum misses swapped 16-bit words, errors that cancel out (~1 in 65,536 random corruptions), corruption inside routers, NICs, disks or your own code, and any deliberate tampering. Systems add **end-to-end checks**: CRC32C on stored/streamed data (HDFS, Kafka), upload checksums (S3), and cryptographic hashes or TLS MACs against tampering.",
+    "lessonId": "networking-fundamentals"
+  },
+  {
+    "id": "sx-partitioning-in-depth-1",
+    "front": "Range vs hash partitioning: what does each do well and badly?",
+    "back": "* **Range**: keys stay sorted, so range scans are cheap and hot ranges can be split; but sequential keys (timestamps, auto-increment ids) send every insert to the last partition.\n* **Hash**: keys spread evenly; but range queries must ask every partition, and `hash mod N` moves most keys when N changes.",
+    "lessonId": "partitioning-in-depth"
+  },
+  {
+    "id": "sx-partitioning-in-depth-2",
+    "front": "What makes a good shard key?",
+    "back": "High cardinality, even frequency of values and traffic, not monotonic (for range partitioning), present in the most frequent queries, co-locates rows used together (e.g. a tenant's data), and rarely changes.",
+    "lessonId": "partitioning-in-depth"
+  },
+  {
+    "id": "sx-partitioning-in-depth-3",
+    "front": "How do you handle a celebrity (hot) key in a sharded store?",
+    "back": "Hashing balances keys, not load. For **reads**, cache and replicate the hot data. For **writes**, salt known hot keys (`post123#0` … `post123#15`) so writes spread over several partitions; reads then fetch every sub-key and combine them. Salt only keys on a hot-key list.",
+    "lessonId": "partitioning-in-depth"
+  },
+  {
+    "id": "sx-partitioning-in-depth-4",
+    "front": "Outline resharding a live database without downtime.",
+    "back": "1. Route all access through a layer that knows each partition's location.\n2. Stream changes to the new shards (CDC, or dual writes).\n3. Backfill old rows with upserts that never overwrite a newer version.\n4. Verify with checksums and shadow reads.\n5. Cut reads over gradually, then writes (brief per-partition freeze).\n6. Stop the old stream and delete moved data later.",
+    "lessonId": "partitioning-in-depth"
+  },
+  {
+    "id": "sx-reliability-fault-tolerance-1",
+    "front": "Reliability vs availability vs durability: what does each measure?",
+    "back": "**Reliability**: how long a system runs correctly before failing (MTBF, failure rate). **Availability**: the fraction of time or requests it is usable. **Durability**: whether acknowledged data is still there later. A service that crashes hourly but restarts in 1 s is available (≈99.97%) but unreliable.",
+    "lessonId": "reliability-fault-tolerance"
+  },
+  {
+    "id": "sx-reliability-fault-tolerance-2",
+    "front": "Availability from MTBF and MTTR: which lever gives an extra nine more cheaply?",
+    "back": "`Availability = MTBF / (MTBF + MTTR)`. With MTBF 1,000 h: MTTR 1 h gives 99.90%; MTTR 6 min gives **99.99%**. Doubling MTBF to 2,000 h only reaches 99.95%. Faster detection and automated recovery (cutting MTTR) are usually the cheaper lever.",
+    "lessonId": "reliability-fault-tolerance"
+  },
+  {
+    "id": "sx-reliability-fault-tolerance-3",
+    "front": "You need at least 2 of 3 servers, each 99% available. What is the availability?",
+    "back": "`P(3 up) + P(exactly 2 up) = 0.99³ + 3 × 0.99² × 0.01 = 0.970299 + 0.029403 ≈ 99.97%`. That is better than one server, but far below the 99.9999% the naive \"any 1 of 3\" formula gives.",
+    "lessonId": "reliability-fault-tolerance"
+  },
+  {
+    "id": "sx-reliability-fault-tolerance-4",
+    "front": "What are the steps of a safe database failover?",
+    "back": "1. **Detect** (several observers, timeouts). 2. **Decide** by quorum (e.g. a leader key in etcd). 3. **Fence** the old primary (revoke its lease, STONITH, fencing token). 4. **Promote** the most up-to-date replica. 5. **Reconfigure** the other replicas. 6. **Redirect** clients (VIP, proxy, registry, DNS). 7. **Verify**, then fail back deliberately. Watch for split brain and flapping.",
+    "lessonId": "reliability-fault-tolerance"
+  },
+  {
+    "id": "sx-replication-in-depth-1",
+    "front": "Compare synchronous, semi-synchronous and asynchronous replication.",
+    "back": "* **Synchronous**: commit waits for followers; no loss on failover, but adds the slowest follower's round trip and stops writes if followers are down.\n* **Semi-synchronous**: waits for one follower (MySQL: written to its relay log), falling back to async after a timeout.\n* **Asynchronous**: commit is local only; lowest latency, but acknowledged writes can be lost on failover.",
+    "lessonId": "replication-in-depth"
+  },
+  {
+    "id": "sx-replication-in-depth-2",
+    "front": "What are the three ways a follower can apply the leader's log?",
+    "back": "* **Statement-based**: replay SQL; breaks with non-deterministic functions such as `NOW()` or `RAND()`.\n* **Physical / WAL shipping**: page-level byte changes; exact, but tied to the storage format and major version.\n* **Logical / row-based**: per-row changes; portable across versions and usable for change data capture.",
+    "lessonId": "replication-in-depth"
+  },
+  {
+    "id": "sx-replication-in-depth-3",
+    "front": "What are the steps of leader failover, and what can go wrong?",
+    "back": "**Detect** (heartbeat timeout), **elect** (most up-to-date follower, by majority or a consensus-backed controller), **reconfigure** (point writes and followers at the new leader; demote the old one).\n\nRisks: **lost writes** with async replication, **split brain** (two leaders; prevent with majority election and fencing), and timeouts that are too short (needless failovers) or too long (long outages).",
+    "lessonId": "replication-in-depth"
+  },
+  {
+    "id": "sx-replication-in-depth-4",
+    "front": "How do you provide read-your-writes on top of asynchronous read replicas?",
+    "back": "* Read the user's own data from the leader, or route all of their reads to the leader for a window after a write.\n* Or return the write's log position (e.g. PostgreSQL LSN, MySQL GTID) and read only from a replica that has applied it.\n* For cross-device consistency, keep that token on the server, keyed by user.",
+    "lessonId": "replication-in-depth"
+  },
+  {
+    "id": "sx-scaling-in-depth-1",
+    "front": "Why measure latency with percentiles instead of the average?",
+    "back": "Response times are a skewed distribution; the average hides the slow tail. p50 shows the typical request, p99/p99.9 show the tail that SLOs target. Tails amplify with fan-out: 100 parallel calls each slow 1% of the time make about 63% of pages slow.",
+    "lessonId": "scaling-in-depth"
+  },
+  {
+    "id": "sx-scaling-in-depth-2",
+    "front": "Vertical vs horizontal scaling: main trade-offs?",
+    "back": "**Vertical**: no code changes, easy consistency, but a hard ceiling, one failure domain and a steep cost at the top. **Horizontal**: near-unlimited capacity and losing one node loses only 1/N, but servers must be stateless or data partitioned, adding network hops, consistency problems and operational load.",
+    "lessonId": "scaling-in-depth"
+  },
+  {
+    "id": "sx-scaling-in-depth-3",
+    "front": "What are the three axes of the scale cube?",
+    "back": "**X**: clone identical instances behind a load balancer. **Y**: split by function (services, federation). **Z**: partition data by key (sharding, cells). Real systems combine all three.",
+    "lessonId": "scaling-in-depth"
+  },
+  {
+    "id": "sx-scaling-in-depth-4",
+    "front": "State Amdahl's law and its consequence for scaling.",
+    "back": "`speedup(N) = 1 / ((1 - p) + p / N)`, where p is the parallel fraction. The maximum is 1 / (1 - p): with 5% serial work, at most 20x. Serial bottlenecks (single writer, global lock, leader) cap scaling, so remove them from the hot path.",
+    "lessonId": "scaling-in-depth"
+  },
+  {
+    "id": "sx-transactions-isolation-1",
+    "front": "What is the difference between a lost update and write skew?",
+    "back": "**Lost update**: two transactions read-modify-write the **same row** and one overwrites the other. Fix with an atomic `UPDATE ... SET x = x - 1`, `SELECT ... FOR UPDATE` or a version column.\n\n**Write skew**: two transactions read the same data, then write **different rows** based on it (two doctors both go off call). Fix by locking the rows read, a constraint, materializing the conflict, or Serializable isolation.",
+    "lessonId": "transactions-isolation"
+  },
+  {
+    "id": "sx-transactions-isolation-2",
+    "front": "Which phenomena does each SQL isolation level prevent?",
+    "back": "* **Read uncommitted**: none (only dirty writes).\n* **Read committed**: dirty reads.\n* **Repeatable read**: also non-repeatable reads (phantoms still allowed by the standard).\n* **Serializable**: everything, including write skew.\n\nEngines differ: PostgreSQL's Repeatable Read is snapshot isolation (no phantoms, write skew possible); MySQL InnoDB defaults to Repeatable Read.",
+    "lessonId": "transactions-isolation"
+  },
+  {
+    "id": "sx-transactions-isolation-3",
+    "front": "How does a write-ahead log make a transaction atomic and durable?",
+    "back": "Changes are appended to the log before any data page is written. **Commit** = flushing the commit record to disk. After a crash, recovery **redoes** committed changes since the last checkpoint and **undoes** (or ignores) uncommitted ones. Group commit lets one fsync commit many transactions.",
+    "lessonId": "transactions-isolation"
+  },
+  {
+    "id": "sx-transactions-isolation-4",
+    "front": "Compare 2PL, MVCC and SSI.",
+    "back": "* **2PL**: shared/exclusive locks held to commit; readers and writers block each other; serializable with range locks; deadlocks.\n* **MVCC**: writes create versions, reads use a snapshot; readers and writers never block each other; snapshot isolation alone allows write skew.\n* **SSI**: MVCC plus tracking of read-write dependencies; aborts a transaction when a dangerous pattern appears; serializable, but clients must retry (SQLSTATE 40001).",
+    "lessonId": "transactions-isolation"
   }
 ]
