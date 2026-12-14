@@ -338,7 +338,7 @@
   {
     "id": "sx-057",
     "front": "What decides maximum parallelism of a Kafka consumer group?",
-    "back": "The **number of partitions**: within a group each partition is read by one consumer, so extra consumers beyond the partition count sit idle.",
+    "back": "The **number of partitions**: within a classic consumer group each partition is read by one consumer, so extra consumers beyond the partition count sit idle (Kafka 4.2's share groups relax this for queue-style work, without per-partition ordering).",
     "lessonId": "event-driven-architecture"
   },
   {
@@ -1172,7 +1172,7 @@
   {
     "id": "sx-networking-fundamentals-2",
     "front": "What is TIME_WAIT and why can it break a busy client?",
-    "back": "The side that closes a TCP connection first keeps its 5-tuple reserved for 2×MSL (60 s on Linux) so stray old packets are not mistaken for a new connection and the final ACK can be resent. A client opening and closing many short connections to one server piles up TIME_WAIT sockets and **exhausts its ephemeral ports**. Fix: connection reuse (keep-alive, pools).",
+    "back": "The side that closes a TCP connection first keeps its 5-tuple reserved for 2×MSL (Linux uses a fixed 60 s; the RFC suggests MSL = 2 min) so stray old packets are not mistaken for a new connection and the final ACK can be resent. A client opening and closing many short connections to one server piles up TIME_WAIT sockets and **exhausts its ephemeral ports**. Fix: connection reuse (keep-alive, pools).",
     "lessonId": "networking-fundamentals"
   },
   {
@@ -1244,7 +1244,7 @@
   {
     "id": "sx-replication-in-depth-2",
     "front": "What are the three ways a follower can apply the leader's log?",
-    "back": "* **Statement-based**: replay SQL; breaks with non-deterministic functions such as `NOW()` or `RAND()`.\n* **Physical / WAL shipping**: page-level byte changes; exact, but tied to the storage format and major version.\n* **Logical / row-based**: per-row changes; portable across versions and usable for change data capture.",
+    "back": "* **Statement-based**: replay SQL; breaks with non-deterministic functions such as `RAND()` or `UUID()` unless the engine pins their values.\n* **Physical / WAL shipping**: page-level byte changes; exact, but tied to the storage format and major version.\n* **Logical / row-based**: per-row changes; portable across versions and usable for change data capture.",
     "lessonId": "replication-in-depth"
   },
   {

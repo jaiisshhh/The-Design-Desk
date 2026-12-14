@@ -66,7 +66,7 @@ They are complementary: a cloud load balancer spreads traffic across gateway ins
 
 ### Backend-for-frontend (BFF)
 
-A single general-purpose gateway tends to collect special cases: the mobile app wants smaller payloads, the web app wants richer pages, and partners want a stable public API. The **backend-for-frontend** pattern (named by Sam Newman) gives each client experience its own thin backend, usually owned by the team that builds that frontend.
+A single general-purpose gateway tends to collect special cases: the mobile app wants smaller payloads, the web app wants richer pages, and partners want a stable public API. The **backend-for-frontend** pattern (named by Phil Calçado at SoundCloud and popularised by Sam Newman) gives each client experience its own thin backend, usually owned by the team that builds that frontend.
 
 * Each BFF aggregates and reshapes data exactly for its client, and can change at the client's release pace.
 * Shared concerns (TLS, authentication, global rate limits) stay in the edge gateway in front of the BFFs, as in the diagram.
@@ -121,15 +121,20 @@ Clients ask for exactly the fields they need, which removes **over-fetching** (f
 
 A naive server runs one query for the 50 posts, then the `author` resolver runs once per post: **1 + 50 queries**. Nested lists multiply this further.
 
-**DataLoader batching** fixes it. Instead of loading immediately, each resolver asks a per-request loader for a key. The loader collects all keys requested while the current level of the tree is executing, then calls a batch function **once**:
+**DataLoader batching** fixes it. Instead of loading immediately, each resolver asks a per-request loader for a key. The loader collects all keys requested in the same tick of the event loop (in practice, the sibling fields being resolved at one level of the tree), then calls a batch function **once**:
 
 ```javascript
-// Created once per request, so its cache never leaks data between users
-const userLoader = new DataLoader(async (ids) => {
-  const rows = await db.query('SELECT * FROM users WHERE id = ANY($1)', [ids]);
-  const byId = new Map(rows.map((u) => [u.id, u]));
-  return ids.map((id) => byId.get(id) ?? null);  // same length and order as ids
-});
+// A new loader per request, so its cache never leaks data between users
+function createLoaders(db) {
+  return {
+    user: new DataLoader(async (ids) => {
+      const { rows } = await db.query('SELECT * FROM users WHERE id = ANY($1)', [ids]);
+      const byId = new Map(rows.map((u) => [u.id, u]));
+      return ids.map((id) => byId.get(id) ?? null);  // same length and order as ids
+    }),
+  };
+}
+// per request: context = { loaders: createLoaders(db) }
 
 const resolvers = {
   Post: {
@@ -204,7 +209,7 @@ Robust integrations use both: webhooks for speed, plus a periodic "list events s
 3. On a timeout, connection error or 5xx, retry with **exponential backoff and jitter** over hours or days (Stripe, for example, retries for up to three days in live mode). After the last attempt, mark it failed, alert the owner, and possibly disable the endpoint.
 4. Keep a **delivery log** (request, response code, latency) and let customers redeliver by hand.
 
-At scale, isolate endpoints with per-endpoint concurrency limits or queues so one slow customer cannot delay everyone else (a [bulkhead](supp:resilience-patterns#bulkheads)). And because customers choose the URLs, guard against **server-side request forgery**: resolve the hostname and refuse private, loopback and cloud-metadata addresses, including after redirects.
+At scale, isolate endpoints with per-endpoint concurrency limits or queues so one slow customer cannot delay everyone else (a [bulkhead](supp:resilience-patterns#bulkheads)). And because customers choose the URLs, guard against **server-side request forgery**: resolve the hostname, refuse private, loopback and cloud-metadata addresses, and connect to the address you checked (or send through an egress proxy that enforces this) so DNS rebinding cannot swap it; preferably do not follow redirects (Stripe treats a 3xx as a failed delivery).
 
 ### Signing payloads with an HMAC
 
@@ -240,7 +245,7 @@ def verify_webhook(secret: bytes, body: bytes, timestamp: str, signature: str,
 
 ### Replay protection with timestamps
 
-An attacker who captures one valid request could send it again. Because the timestamp is part of the signed content, it cannot be changed without breaking the signature. The receiver rejects anything outside a tolerance window (five minutes is Stripe's default), and to block replays *within* the window it remembers recently seen event ids. The [Standard Webhooks](https://www.standardwebhooks.com/) specification makes this explicit by signing `<id>.<timestamp>.<body>`.
+An attacker who captures one valid request could send it again. Because the timestamp is part of the signed content, it cannot be changed without breaking the signature. The receiver rejects anything outside a tolerance window (five minutes is Stripe's default), and to block replays *within* the window it remembers recently seen event ids. The [Standard Webhooks](https://www.standardwebhooks.com/) specification makes this explicit by signing `<id>.<timestamp>.<body>`. Not every provider signs a timestamp: GitHub signs only the body, so a GitHub receiver relies on deduplicating the `X-GitHub-Delivery` id. Standard Webhooks signatures are base64 rather than hex, so adapt the comparison.
 
 ### Idempotent receivers
 

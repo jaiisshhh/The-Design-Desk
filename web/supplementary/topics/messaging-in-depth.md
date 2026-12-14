@@ -20,14 +20,14 @@ Real systems combine them: a topic fans out to subscriptions, and each subscript
 | Storage model | Messages are removed once acknowledged | Append-only partitions; messages are removed by retention time or size |
 | Consumer position | The broker tracks each message's state (ready, in flight, acked) | Each group stores an **offset** per partition; everything before it counts as done |
 | Acknowledgement granularity | Per message | Per partition position: committing offset 500 acknowledges everything before it |
-| Retrying one failed message | Native: negative-ack it, or let it time out | No native per-message retry; the consumer must republish it elsewhere or stop |
-| Scaling consumers | Add consumers freely | At most one consumer per partition within a group, so partitions cap parallelism |
-| Ordering | FIFO per queue, but parallel consumers and redelivery reorder | Strict per partition |
+| Retrying one failed message | Native: negative-ack it, or let it time out | No per-message retry in classic consumer groups (republish it elsewhere or stop); share groups (Kafka 4.2+) add per-record acks and redelivery |
+| Scaling consumers | Add consumers freely | Classic consumer groups: at most one consumer per partition, so partitions cap parallelism. Share groups (Kafka 4.2+) let many consumers share a partition but drop ordering |
+| Ordering | RabbitMQ: FIFO per queue, but parallel consumers and redelivery reorder. SQS standard: best-effort only; SQS FIFO: strict per message group | Strict per partition |
 | Delivery to consumer | RabbitMQ pushes (limited by prefetch); SQS consumers poll | Consumers pull |
 | Replay | No (once acked, gone) | Yes: reset the offset |
 | Extra features | Routing keys, priorities, per-message delays, TTLs | Log compaction, very high sequential throughput, stream processing |
 
-Rule of thumb: use a **queue broker for tasks** (send this email, resize this image) that are independent and retried individually; use a **log broker for event streams** that several systems read, that must stay ordered per key, or that you may replay.
+Rule of thumb: use a **queue broker for tasks** (send this email, resize this image) that are independent and retried individually; use a **log broker for event streams** that several systems read, that must stay ordered per key, or that you may replay. Since Kafka 4.2, *share groups* also give Kafka queue-style consumption (per-record acks, redelivery, more consumers than partitions) at the cost of per-partition ordering.
 
 ## Acknowledgements and redelivery
 
@@ -43,7 +43,7 @@ At-most-once, at-least-once and effectively-once are defined in the [delivery se
 
 **On the producer side**
 
-* The broker stores a message but the acknowledgement is lost; the producer retries and the broker has **two copies**. Kafka's idempotent producer (on by default since Kafka 3.0) drops these using a producer id and sequence number; SQS FIFO queues deduplicate by id within five minutes.
+* The broker stores a message but the acknowledgement is lost; the producer retries and the broker has **two copies**. Kafka's idempotent producer (the default since 3.0.1/3.2, unless conflicting settings such as `acks=1` turn it off) drops these using a producer id and per-partition sequence numbers. It only covers the client's own retries within one producer session, so an application-level resend or a producer restart can still duplicate; SQS FIFO queues deduplicate by id within five minutes.
 * The producer does not retry, or the broker acknowledges before the data is replicated, and the message is **lost**. In Kafka, `acks=all` with `min.insync.replicas` of 2 or more acknowledges a write only once several replicas have it.
 
 **On the consumer side**
@@ -69,7 +69,7 @@ A **dead-letter queue (DLQ)** separates the two: after N failed attempts the mes
 |---|---|
 | SQS | A redrive policy moves a message to a DLQ after `maxReceiveCount` receives. Delay is controlled with the visibility timeout. Messages can later be redriven back to the source queue. |
 | RabbitMQ | A rejected (or expired) message goes to a configured **dead-letter exchange**. Delayed retries are often built from a queue with a message TTL whose dead-letter target is the main queue. |
-| Kafka | Nothing built in. The consumer catches the failure, publishes the event to a **retry topic** (often several, with growing delays, e.g. 1 minute and then 10 minutes) and finally to a DLQ topic, then commits the original offset and moves on. |
+| Kafka | Nothing built into the plain consumer (Kafka Connect sinks and, since 4.2, Kafka Streams offer a DLQ topic). The consumer catches the failure, publishes the event to a **retry topic** (often several, with growing delays, e.g. 1 minute and then 10 minutes) and finally to a DLQ topic, then commits the original offset and moves on. |
 
 Two cautions:
 
@@ -90,7 +90,7 @@ One queue with one consumer is strictly ordered but does not scale. Brokers spli
 
 **Lag** is how far a group is behind: per partition, the latest offset minus the committed offset. It is a stream consumer's most important health metric ([observability](supp:observability)).
 
-Lag in messages converts to lag in time. By [Little's law](https://en.wikipedia.org/wiki/Little%27s_law) (items waiting = arrival rate × time waiting), a backlog of 600,000 messages with 10,000 messages per second arriving means a new message waits about 600,000 / 10,000 = 60 seconds before it is processed. Catching up needs spare capacity: if the group processes 2,000 messages per second more than arrive, clearing the backlog takes 600,000 / 2,000 = 300 seconds (5 minutes). If it processes fewer than arrive, lag grows without limit. And if lag ever exceeds the retention period, the oldest unread messages are deleted before they are read: silent data loss. Alert on both lag and how fast it is growing.
+Lag in messages converts to lag in time: a new message waits roughly backlog ÷ processing rate. If the group is just keeping up at 10,000 messages per second (steady state, where [Little's law](https://en.wikipedia.org/wiki/Little%27s_law) L = λW applies), a backlog of 600,000 means about 600,000 / 10,000 = 60 seconds of delay. Catching up needs spare capacity: if the group processes 2,000 messages per second more than arrive, clearing the backlog takes 600,000 / 2,000 = 300 seconds (5 minutes). If it processes fewer than arrive, lag grows without limit. And if lag ever exceeds the retention period, the oldest unread messages are deleted before they are read: silent data loss. Alert on both lag and how fast it is growing.
 
 ## Fan-out, retention and replay
 
@@ -143,7 +143,7 @@ Most important events start as **database writes**. CDC turns committed changes 
 
 | Approach | How it works | Pros | Cons |
 |---|---|---|---|
-| **Log-based** | Read the database's replication log: MySQL binlog, PostgreSQL logical decoding of the WAL, MongoDB change streams. Debezium is a common open-source connector. | Captures every committed change, including deletes, in commit order; little load on the database; no application changes | Depends on database-specific log formats and permissions; the log must be retained until read (an idle PostgreSQL replication slot keeps WAL on disk indefinitely); schema changes need care |
+| **Log-based** | Read the database's replication log: MySQL binlog, PostgreSQL logical decoding of the WAL, MongoDB change streams. Debezium is a common open-source connector. | Captures every committed change, including deletes, in commit order; little load on the database; no application changes | Depends on database-specific log formats and permissions; the log must be retained until read (an idle PostgreSQL replication slot keeps WAL on disk indefinitely by default; PostgreSQL 13+ can cap this with `max_slot_wal_keep_size`, at the price of invalidating the slot and re-snapshotting); schema changes need care |
 | **Trigger-based** | Database triggers write each change into a change table, which is then read and published | Works on databases without an accessible log; can record exactly the columns you want | Adds a write to every transaction; triggers are easy to forget during migrations; the change table must be drained and cleaned |
 | **Polling (query-based)** | Periodically run `SELECT … WHERE updated_at > :last_seen` | Simple, needs only read access | Misses hard deletes; misses intermediate updates between polls; needs an indexed `updated_at` on every table; rows committed late with an earlier timestamp can be skipped; adds query load and latency |
 
@@ -161,7 +161,7 @@ A queue absorbs bursts, not a sustained gap between arrival and processing rates
 
 * **Bound work in flight:** RabbitMQ prefetch, messages per SQS receive, Kafka `max.poll.records`.
 * **Pull-based consumers** (Kafka, SQS) slow down naturally; a slow consumer shows up as **lag**, not broker memory pressure. Push delivery needs explicit flow control.
-* **Bound the queue:** RabbitMQ length limits (drop or reject new messages), Kafka producer quotas. Rejecting at the edge beats accepting work you will process an hour late.
+* **Bound the queue:** RabbitMQ length limits (by default drop the oldest messages; `reject-publish` refuses new ones), Kafka producer quotas. Rejecting at the edge beats accepting work you will process an hour late.
 * **Scale consumers on lag or depth**, up to the partition count, and shed or defer low-priority work ([load shedding](supp:resilience-patterns#load-shedding-and-graceful-degradation)).
 
 ### Disadvantage(s): message queues and pub/sub

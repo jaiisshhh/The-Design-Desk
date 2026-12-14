@@ -6,7 +6,7 @@ The primer's [content delivery network](#content-delivery-network) section gives
 
 A CDN is a set of **points of presence (PoPs)** in many cities, usually at internet exchange points and inside large ISPs, a few network hops from users. Each PoP holds many **edge servers** that terminate client connections and cache content in memory and on SSD.
 
-Storing every object on every server in a PoP would waste space and multiply misses, so PoPs typically hash the cache key (often with [consistent hashing](supp:consistent-hashing)) to give each object one "owner" server, while very popular objects are copied to all servers to spread their load.
+Storing every object on every server in a PoP would waste space and multiply misses, so a common design is to hash the cache key within a PoP (often with [consistent hashing](supp:consistent-hashing)) to give each object one "owner" server, while very popular objects are copied to several servers to spread their load.
 
 ```diagram
 {
@@ -51,14 +51,14 @@ Large CDNs often combine them. [DNS in depth](supp:topics/dns-in-depth) covers r
 
 ### The cache key
 
-The **cache key** identifies "the same response". By default it is roughly scheme + host + path + query string. Two requests with different keys are cached separately, so the key decides both correctness and hit ratio:
+The **cache key** identifies "the same response". A common default is scheme + host + path + query string, but defaults vary (CloudFront's recommended cache policy, for example, leaves query strings out). Two requests with different keys are cached separately, so the key decides both correctness and hit ratio:
 
 * **Too broad** (omitting something that changes the response) serves one user's variant to another, such as a personalized page or a response with `Set-Cookie`.
 * **Too narrow** splits one object into many copies: tracking parameters (`?utm_source=…`) or reordered query strings make every request a miss. Sort parameters and drop ones the origin ignores.
 
 ### Cache-Control and friends
 
-HTTP caching is defined in RFC 9111. The origin controls the CDN mostly through response headers:
+HTTP caching is defined in RFC 9111, and the general rules (freshness, `ETag` revalidation, `Vary`) are explained in [HTTP versions and HTTPS](supp:topics/http-and-https#headers-and-caching). This section covers what they mean for a CDN. The origin controls the CDN mostly through response headers:
 
 | Directive | Meaning for a CDN |
 |---|---|
@@ -73,7 +73,7 @@ HTTP caching is defined in RFC 9111. The origin controls the CDN mostly through 
 
 Some CDNs also honour `CDN-Cache-Control` (RFC 9213) or a vendor `Surrogate-Control` header, which only the CDN reads. Without an explicit lifetime, caches may guess one from `Last-Modified` (RFC 9111 calls 10% of the time since modification typical), so set lifetimes explicitly.
 
-**Revalidation** makes expiry cheap: the edge sends a conditional request (`If-None-Match` with the stored `ETag`, or `If-Modified-Since`), and if nothing changed the origin answers `304 Not Modified` with no body.
+**Revalidation** makes expiry cheap for the edge too: a conditional request to the origin returns `304 Not Modified` with no body when nothing changed.
 
 **`Vary`** tells caches which request headers change the response, adding them to the key. `Vary: Accept-Encoding` is normal (gzip, Brotli and identity variants). `Vary: User-Agent` or `Vary: Cookie` effectively disables caching; normalize instead (for example, key on a "mobile"/"desktop" class).
 
@@ -86,7 +86,7 @@ Hit ratio falls with short TTLs, fragmented keys, a long tail of rare objects, a
 
 ## Origin shield and tiered caching
 
-Without tiers, with *P* PoPs, a new or expired object can cause up to *P* origin fetches. **Tiered caching** puts regional parent caches between edges and origin, and an **origin shield** is a single designated tier every request passes before the origin, turning many edge misses into one origin fetch per object per expiry.
+Without tiers, with *P* PoPs, a new or expired object can cause up to *P* origin fetches. **Tiered caching** puts regional parent caches between edges and origin, and an **origin shield** is a single designated tier that every edge miss passes through before reaching the origin, turning many edge misses into one origin fetch per object per expiry.
 
 **Request collapsing** (coalescing) adds to this: if 1,000 requests for the same missing object arrive at once, one goes upstream and the rest wait for it. Together they protect the origin from a **thundering herd** when a popular object expires or is purged, at the cost of an extra hop on misses. Cache stampedes in application caches are covered in [Cache eviction, stampedes and hot keys](supp:cache-eviction-and-failures).
 
@@ -113,7 +113,7 @@ A personalized response cannot be shared, but a CDN still speeds it up:
 
 * **TLS and TCP terminate at the edge**, so the expensive handshake round trips are short ([HTTP and HTTPS](supp:topics/http-and-https)).
 * The edge keeps **warm connections** to the origin over the CDN's backbone, avoiding a new long-haul handshake per request.
-* **Micro-caching**: caching a public but fast-changing response (a scoreboard, a trending list) for even 1–5 seconds turns thousands of requests per second into one origin request per second.
+* **Micro-caching**: caching a public but fast-changing response (a scoreboard, a trending list) for even 1–5 seconds turns thousands of requests per second into about one origin request per second per PoP, or one in total behind an origin shield with request collapsing.
 * **Edge compute** (for example Cloudflare Workers, AWS Lambda@Edge and CloudFront Functions, Fastly Compute) runs your code in the PoP: redirects, A/B bucket assignment, authentication checks, header rewrites, image resizing, or assembling a page from cached fragments. Edge code should be small and stateless; consistent writes still go to the origin.
 
 ## Video and large files
@@ -154,7 +154,7 @@ With the CDN:
 
 Sensitivity: raising the byte hit ratio from 95% to 99% cuts origin fill from 64,800 GB to 12,960 GB, a **5× reduction in origin traffic**, yet barely changes the total bill (the CDN delivery charge dominates). Hit ratio is mainly an origin-capacity and resilience lever; the egress price difference is the cost lever.
 
-Tiering, with the same caution: if the site has 1 million distinct images, each expiring once a day, and 200 PoPs, the worst case without a shield (every image requested in every PoP) is 200 million origin fetches a day; with a single shield it is at most 1 million (one per object per expiry), plus the shield's own misses.
+Tiering, with the same caution: if the site has 1 million distinct images, each expiring once a day, and 200 PoPs, the worst case without a shield (every image requested in every PoP) is 200 million origin fetches a day; with a single shield it is at most 1 million (one per object per expiry), plus refetches of objects the shield evicted early for lack of space.
 
 ### Failure modes
 

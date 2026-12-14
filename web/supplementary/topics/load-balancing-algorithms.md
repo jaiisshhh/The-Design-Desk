@@ -66,7 +66,7 @@ Prefer the server with the lowest recent latency (often combined with active req
 
 ### Power of two choices
 
-Pick **two servers at random** and send the request to the less loaded of the two (by active requests). It sounds like a half-measure, but when *n* requests are placed on *n* servers, a single random choice leaves the busiest server with about log *n* / log log *n* requests, while choosing the better of two random servers drops that to about log log *n* / log 2, an exponential improvement (Mitzenmacher's thesis analyses this "balls into bins" setting).
+Pick **two servers at random** and send the request to the less loaded of the two (by active requests). It sounds like a half-measure, but when *n* requests are placed on *n* servers, a single random choice leaves the busiest server with about log *n* / log log *n* requests, while choosing the better of two random servers drops that to about log log *n* / log 2, an exponential improvement. Azar, Broder, Karlin and Upfal proved this "balls into bins" result, and Mitzenmacher's thesis extends it to dynamic systems; both bounds hold up to small constant terms, which is why real numbers are a little higher.
 
 Compared with "always pick the least loaded", it needs load data for only two servers, and because the candidates are random, many balancers with stale data do not all pile onto one server (no herding).
 
@@ -122,7 +122,7 @@ The alternative the primer recommends for [horizontal scaling](#horizontal-scali
 ### Active and passive health checks
 
 * **Active checks:** the balancer probes each server (`GET /healthz`) on a schedule, marking it down after several consecutive failures and up after several successes (HAProxy defaults: every 2 seconds, down after 3, up after 2). They find dead servers even without traffic, but test only what the endpoint tests.
-* **Passive checks** (outlier detection): the balancer ejects servers whose real requests fail or time out (open-source NGINX by default: `max_fails=1`, `fail_timeout=10s`). They catch the fast-failing server that fools least connections.
+* **Passive checks** (outlier detection): the balancer ejects servers whose real requests fail or time out. Open-source NGINX does this with `max_fails` (default 1) and `fail_timeout` (default 10s), but by default it counts only connection errors and timeouts; to count HTTP 500s you must add `http_500` (and similar) to `proxy_next_upstream`. Envoy's outlier detection ejects a host after consecutive 5xx responses. Configured this way, passive checks catch the fast-failing server that fools least connections.
 
 Use both, and design the health endpoint carefully:
 
@@ -218,7 +218,8 @@ The primer warns that a single balancer is a single point of failure and suggest
 ## Source(s) and further reading
 
 * [NGINX `upstream` module: `ip_hash`, `random two least_conn`, `max_fails` and `fail_timeout`](http://nginx.org/en/docs/http/ngx_http_upstream_module.html)
-* [HAProxy configuration manual](https://docs.haproxy.org/) — balance algorithms, health-check parameters, `slowstart`
+* [HAProxy 3.0 configuration manual](https://docs.haproxy.org/3.0/configuration.html) — balance algorithms, health-check parameters (`inter`, `rise`, `fall`), `slowstart`
+* Yossi Azar, Andrei Broder, Anna Karlin and Eli Upfal, "Balanced Allocations", STOC 1994 (SIAM Journal on Computing, 1999)
 * [Envoy load balancers](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/load_balancing/load_balancers) and [panic threshold](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/load_balancing/panic_threshold)
 * [Michael Mitzenmacher, *The Power of Two Choices in Randomized Load Balancing*](https://www.eecs.harvard.edu/~michaelm/postscripts/mythesis.pdf)
 * [Maglev: A Fast and Reliable Software Network Load Balancer (NSDI 2016)](https://www.usenix.org/conference/nsdi16/technical-sessions/presentation/eisenbud)

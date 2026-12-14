@@ -13,7 +13,7 @@ Since 2022 the meaning of HTTP is defined once, independently of the wire format
 * **Safe** methods do not change server state as far as the client is concerned: `GET`, `HEAD`, `OPTIONS`, `TRACE`. Crawlers, prefetchers and caches may send them freely.
 * **Idempotent** methods have the same effect whether sent once or many times: all safe methods plus `PUT` and `DELETE`. `POST` and `PATCH` are not idempotent in general.
 
-Idempotency is what makes **retries** safe. When a connection drops after a request was sent but before the response arrived, the client cannot know whether the server acted. Browsers, proxies and HTTP client libraries automatically retry idempotent requests in this situation, but not `POST`. To make `POST` retryable (payments, order creation), APIs accept an **idempotency key** header and deduplicate on the server; see [distributed transactions and idempotency](supp:distributed-transactions-and-idempotency) and [API design practices](supp:api-design-practices).
+Idempotency is what makes **retries** safe. When a connection drops after a request was sent but before the response arrived, the client cannot know whether the server acted. HTTP lets clients and proxies retry idempotent requests automatically in this situation (many do, some only when configured), but they should not retry `POST` automatically (RFC 9110 §9.2.2). To make `POST` retryable (payments, order creation), APIs accept an **idempotency key** header and deduplicate on the server; see [distributed transactions and idempotency](supp:distributed-transactions-and-idempotency) and [API design practices](supp:api-design-practices).
 
 ### Status code classes
 
@@ -25,7 +25,7 @@ Idempotency is what makes **retries** safe. When a connection drops after a requ
 | 4xx | The client's request is wrong | `400`, `401` (not authenticated), `403` (not allowed), `404`, `409 Conflict`, `412 Precondition Failed`, `429 Too Many Requests` |
 | 5xx | The server failed | `500`, `502 Bad Gateway` and `504 Gateway Timeout` (a proxy's upstream failed), `503 Service Unavailable` (often with `Retry-After`) |
 
-The class drives system behaviour: clients and load balancers retry `502`/`503`/`504` with backoff but not `4xx`, and `5xx` usually count against the error budget while `4xx` do not. See [rate limiting](supp:rate-limiting) for `429` and [resilience patterns](supp:resilience-patterns) for retries.
+The class drives system behaviour: clients and load balancers retry `502`/`503`/`504` (and `429`, honouring `Retry-After`) with backoff, but only for idempotent requests or ones carrying an idempotency key; other `4xx` are not retried, and `5xx` usually count against the error budget while `4xx` do not. See [rate limiting](supp:rate-limiting) for `429` and [resilience patterns](supp:resilience-patterns) for retries.
 
 ### Headers and caching
 
@@ -60,7 +60,7 @@ A common production pattern: give static assets content-hashed file names and `C
 
 ### Cookies, briefly
 
-**Cookies** (RFC 6265) add state to stateless HTTP: the server sends `Set-Cookie` and the browser returns it in a `Cookie` header. Mark session cookies `HttpOnly` (hidden from JavaScript), `Secure` (HTTPS only) and `SameSite` (limits cross-site sending, against CSRF), and never let shared caches store cookie-dependent responses. Sessions versus tokens are covered in [authentication and authorization](supp:authentication-and-authorization).
+**Cookies** (RFC 6265) add state to stateless HTTP: the server sends `Set-Cookie` and the browser returns it in a `Cookie` header. Mark session cookies `HttpOnly` (hidden from JavaScript), `Secure` (HTTPS only) and `SameSite` (defined in the RFC 6265bis update; limits cross-site sending, against CSRF), and never let shared caches store cookie-dependent responses. Sessions versus tokens are covered in [authentication and authorization](supp:authentication-and-authorization).
 
 ## How the versions evolved
 
@@ -114,7 +114,7 @@ Clients discover HTTP/3 through an `Alt-Svc` response header or a DNS `HTTPS` re
 
 TLS gives three guarantees: **confidentiality** (eavesdroppers see only encrypted bytes), **integrity** (any modification is detected, because every record is protected by authenticated encryption such as AES-GCM or ChaCha20-Poly1305) and **authentication** (the client knows it is talking to the holder of a certificate for the requested name; optionally the server also authenticates the client). It does not hide which IP address you connect to, and traffic sizes and timing remain visible.
 
-TLS 1.3 (RFC 8446) simplified the protocol considerably: it removed RSA key exchange and static Diffie-Hellman (so every connection has **forward secrecy**), removed old ciphers, compression and renegotiation, and cut the full handshake from two round trips to one.
+TLS 1.3 (RFC 8446) simplified the protocol considerably: it removed RSA key exchange and static Diffie-Hellman (so every full handshake has **forward secrecy**; PSK-only resumption and 0-RTT data are the exceptions), removed old ciphers, compression and renegotiation, and cut the full handshake from two round trips to one.
 
 ### The TLS 1.3 handshake step by step
 
@@ -134,7 +134,7 @@ ClientHello
 { } = encrypted with handshake keys   [ ] = encrypted with application keys
 ```
 
-1. **ClientHello.** The client sends a random value, the cipher suites and groups it supports, and a **key share** for the group it guesses the server will pick (typically X25519). It names the site in **SNI** and lists application protocols in **ALPN** (`h2`, `http/1.1`).
+1. **ClientHello.** The client sends a random value, the cipher suites and groups it supports, and a **key share** for the group it guesses the server will pick (today usually the hybrid post-quantum X25519MLKEM768, with plain X25519 as a fallback). It names the site in **SNI** and lists application protocols in **ALPN** (`h2`, `http/1.1`).
 2. **ServerHello.** The server picks the parameters and returns its own key share. Both sides now compute the same Diffie-Hellman secret and derive **handshake keys** from it using HKDF. If the client guessed a group the server does not accept, the server sends a **HelloRetryRequest**, costing one extra round trip.
 3. **Encrypted server messages.** Everything after ServerHello is encrypted: **EncryptedExtensions** (such as the ALPN choice), the **Certificate** chain, **CertificateVerify** (a signature over the handshake transcript, proving the server holds the certificate's private key) and **Finished** (a MAC over the whole transcript, proving nothing was tampered with). A server that wants mutual TLS also sends a **CertificateRequest** here.
 4. **Client verification and Finished.** The client validates the certificate chain and host name, checks CertificateVerify and Finished, sends its own Finished (plus its certificate if requested), and both sides switch to **application keys**. The client can send its HTTP request in the same flight, so the request leaves after one round trip.
@@ -197,7 +197,7 @@ Even if a site redirects `http://` to `https://`, the first plaintext request ca
 | Asymmetric crypto during handshakes | ECDSA certificates and X25519 (cheaper than RSA), resumption, offloading to load balancers |
 | Bulk encryption | Usually small on modern CPUs with AES hardware instructions; ChaCha20 for devices without them |
 | Large certificate chains in the first flight | Send only the needed intermediates; avoid unnecessary chain length |
-| Revocation checks | OCSP stapling (server attaches the status) instead of the client querying the CA |
+| Revocation checks | Browsers mostly use revocation lists pushed to them (Chrome CRLSets, Firefox CRLite) instead of querying the CA during the handshake; OCSP stapling helps where OCSP is still used, but many CAs no longer offer OCSP |
 | Lossy mobile networks stall HTTP/2 | HTTP/3, which avoids TCP head-of-line blocking and survives network changes |
 
 ### Disadvantage(s): HTTP/2, HTTP/3 and TLS
@@ -209,7 +209,7 @@ Even if a site redirects `http://` to `https://`, the first plaintext request ca
 
 ## In an interview
 
-* Pick methods and status codes deliberately: idempotent `PUT`/`DELETE`, idempotency keys for `POST`, `409`/`412` for conflicts, `429` with `Retry-After` for throttling, and retries only for `5xx` and timeouts.
+* Pick methods and status codes deliberately: idempotent `PUT`/`DELETE`, idempotency keys for `POST`, `409`/`412` for conflicts, `429` with `Retry-After` for throttling, and retries (with backoff and jitter) only for timeouts, `429` and `502`/`503`/`504`, and only when the request is idempotent or carries an idempotency key.
 * Mention HTTP caching when designing read-heavy APIs: `Cache-Control` for CDN offload, ETags for cheap revalidation, `private` for personalized data.
 * Say where TLS terminates and how internal traffic is secured (re-encryption or mTLS), and how certificates are renewed.
 * For mobile or global users, propose HTTP/2 or HTTP/3 at the edge and explain the head-of-line trade-off rather than claiming "HTTP/3 is just faster".
@@ -223,6 +223,7 @@ Even if a site redirects `http://` to `https://`, the first plaintext request ca
 * [RFC 9114: HTTP/3](https://www.rfc-editor.org/rfc/rfc9114), [RFC 9000: QUIC](https://www.rfc-editor.org/rfc/rfc9000) and [RFC 9204: QPACK](https://www.rfc-editor.org/rfc/rfc9204)
 * [RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3](https://www.rfc-editor.org/rfc/rfc8446)
 * [RFC 8470: Using Early Data in HTTP](https://www.rfc-editor.org/rfc/rfc8470)
+* [RFC 9460: SVCB and HTTPS resource records](https://www.rfc-editor.org/rfc/rfc9460)
 * [RFC 6797: HTTP Strict Transport Security](https://www.rfc-editor.org/rfc/rfc6797) and [RFC 6265: HTTP State Management Mechanism (cookies)](https://www.rfc-editor.org/rfc/rfc6265)
 * [RFC 8555: Automatic Certificate Management Environment (ACME)](https://www.rfc-editor.org/rfc/rfc8555)
 * [HTTP caching (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching)

@@ -83,7 +83,7 @@ The primer explains [cache-aside](#cache-aside), [write-through](#write-through)
 |---|---|---|---|---|---|---|
 | Cache-aside | App checks cache, loads DB on miss, fills cache | App writes DB, then deletes the key | Until the delete (races possible, see below) | DB write only | Stale entries if a delete is lost | General default; Memcached-style deployments |
 | Read-through | Cache loads DB on miss | Usually paired with write-through or invalidation | Same as its write path | Not applicable | Cache layer must know how to load data | Libraries or caches with loaders; keeps app code simple |
-| Write-through | Reads hit the cache | Write goes to cache and DB synchronously | Very low | DB write plus cache write | Caches data nobody reads (add a TTL) | Read-after-write heavy data such as profiles or settings |
+| Write-through | Reads hit the cache | Write goes to cache and DB synchronously | Low, but concurrent writers can leave an older value in the cache (use versioned values, see below) | DB write plus cache write | Caches data nobody reads (add a TTL) | Read-after-write heavy data such as profiles or settings |
 | Write-behind | Reads hit the cache | Write to cache; DB updated later in batches | Cache is fresher than DB | Lowest | **Data loss** if the cache dies before flushing | Counters, metrics, very write-heavy data that tolerates loss |
 | Refresh-ahead | Reads hit the cache | Independent | Low for keys it predicts | Not applicable | Wasted refreshes on keys that are never read | Small set of known hot keys with expensive loads |
 
@@ -163,9 +163,9 @@ Facebook's memcache paper describes the same idea: daemons called mcsqueal read 
 | Max value size | 512 MB per string | 1 MB by default (configurable) |
 | Threading | Commands run on one main thread (extra I/O threads since Redis 6) | Multithreaded |
 | Persistence | Optional: RDB snapshots and/or append-only file | None |
-| Replication and failover | Built in (replicas, Sentinel, Cluster) | None in the server; done by clients or proxies |
+| Replication and failover | Built in (replicas, Sentinel, Cluster) | None between servers; done by clients, external proxies, or Memcached's optional built-in proxy (1.6.23+) |
 | Partitioning | Redis Cluster (16384 slots) or client/proxy | Client-side or proxy |
-| Extras | Lua scripts, transactions, pub/sub, TTL per key, atomic counters | Simple `get`/`set`/`cas`, TTL per key |
+| Extras | Lua scripts, transactions, pub/sub, TTL per key, atomic counters | Simple `get`/`set`/`cas`/`incr`/`decr`, TTL per key |
 | Pick it when | You need data structures (leaderboards, rate-limit counters, queues), persistence or built-in failover | You want a simple, very fast, memory-efficient cache for blobs and plan to scale by adding nodes |
 
 Valkey, a fork of Redis created in 2024 after Redis changed its licence, speaks the same protocol, and most managed cloud caches offer one or both.
@@ -181,7 +181,7 @@ Assumptions (state them out loud in an interview):
 
 **Memory:** 50 M × 20% = 10 M entries; 10 M × (2,000 + 100) bytes ≈ 21 GB. Using at most about 70% of RAM, to leave room for fragmentation, replication buffers and growth: 21 / 0.7 ≈ 30 GB.
 
-**Throughput:** 200,000 / 100,000 = 2 nodes, plus one so a node failure does not overload the rest: **3 primaries**.
+**Throughput:** 200,000 / 100,000 = 2 primaries; round up to **3 primaries** for headroom (growth and uneven slot load). With replicas, a failed primary is replaced by its replica, so the survivors are not overloaded.
 
 **Bandwidth:** 200,000 × 2 KB = 400 MB/s ≈ 3.2 Gbit/s, about 1.1 Gbit/s per primary. That exceeds a 1 Gbit/s network card, so the **network is the real limit**: use 10 Gbit/s networking, compress values or cache smaller objects.
 
@@ -213,7 +213,7 @@ Assumptions (state them out loud in an interview):
 * [Memcached wiki](https://github.com/memcached/memcached/wiki)
 * [twemproxy](https://github.com/twitter/twemproxy) and [mcrouter](https://github.com/facebook/mcrouter)
 * [Debezium documentation](https://debezium.io/documentation/)
-* [AWS ElastiCache caching strategies](http://docs.aws.amazon.com/AmazonElastiCache/latest/UserGuide/Strategies.html) (linked from the primer)
+* [AWS ElastiCache: caching strategies](https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/Strategies.html) (the primer links an older address of this page)
 * [AlgoMaster: What is Caching?](https://algomaster.io/learn/system-design/what-is-caching)
 * [AlgoMaster: Caching Strategies](https://algomaster.io/learn/system-design/caching-strategies)
 * [AlgoMaster: Distributed Caching](https://blog.algomaster.io/p/distributed-caching)

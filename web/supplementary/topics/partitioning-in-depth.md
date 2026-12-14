@@ -140,9 +140,9 @@ Suppose a single database (or a `mod N` scheme) must become a new layout with ze
 
 1. **Prepare.** Build the new shards. Put all data access behind a routing layer that can send each partition to the old or the new location. Make sure ids do not depend on the shard count ([Unique ID generation](supp:unique-id-generation)).
 2. **Start copying new writes.** Either dual-write from the application (old store remains the source of truth) or, more robustly, stream the old store's change log into the new shards with change data capture. Application dual writes can half-fail; a log-based stream does not.
-3. **Backfill** existing rows in key-range batches from a consistent snapshot, throttled to protect production. Apply every copy as an **upsert that never overwrites a newer version** (compare a version or `updated_at`), so the backfill and the live stream can interleave in any order.
+3. **Backfill** existing rows in key-range batches from a consistent snapshot, throttled to protect production. Apply every copy as an **upsert that never overwrites a newer version** (compare a version or `updated_at`), so the backfill and the live stream can interleave in any order. Propagate deletes as versioned tombstones (or soft deletes) and keep them until the backfill finishes; otherwise a late backfill copy resurrects a row the stream already deleted.
 4. **Verify.** Compare row counts and checksums per range; run **shadow reads** that query both stores and log mismatches until they reach zero.
-5. **Cut reads over gradually**: 1%, 10%, 100%, per partition or per tenant, with a switch to roll back.
+5. **Cut reads over gradually**: 1%, 10%, 100%, per partition or per tenant, with a switch to roll back. Reads served from the new store lag the old one by the stream delay, so keep reads that need read-your-writes on the old store until writes cut over.
 6. **Cut writes over.** For each partition, block writes briefly (or set the old copy read-only), wait for the stream to drain, flip the map so the new shard is the source of truth, and resume. Optionally replicate new → old for a rollback window.
 7. **Clean up**: stop the old stream or dual writes, and delete the moved data after a retention period.
 
@@ -171,7 +171,7 @@ partition_to_shard = {p: f"db-{p % 16:02d}" for p in range(NUM_PARTITIONS)}
 def shard_for_user(user_id: int) -> str:
     return partition_to_shard[partition_of(user_id)]
 
-# 64-bit post id: 41 bits of milliseconds | 12 bits of partition | 10 bits of sequence.
+# 64-bit post id: 41 bits of milliseconds since a custom epoch (about 69 years of range) | 12 bits of partition | 10 bits of sequence.
 def make_post_id(ms_since_epoch: int, partition: int, seq: int) -> int:
     return (ms_since_epoch << 22) | (partition << 10) | (seq & 0x3FF)
 

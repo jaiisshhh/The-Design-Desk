@@ -118,13 +118,13 @@ Both limit how much unacknowledged data the sender may have in flight, but they 
 
 The sender may have at most **min(rwnd, cwnd)** bytes unacknowledged.
 
-**Slow start.** A new connection does not know the network's capacity, so `cwnd` starts small, typically 10 segments (about 14 KB; RFC 6928), and roughly **doubles every RTT** as ACKs arrive. When it passes a threshold or a loss occurs, the sender switches to **congestion avoidance**, growing more slowly and cutting the window when loss signals congestion (RFC 5681 describes the classic additive-increase, multiplicative-decrease scheme; Linux uses CUBIC by default, and Google's BBR models bandwidth and RTT instead of reacting to loss). Slow start is why a fresh connection cannot use a fast link immediately, and why short transfers are dominated by round trips, not bandwidth.
+**Slow start.** A new connection does not know the network's capacity, so `cwnd` starts small, typically 10 segments (about 14 KB; RFC 6928), and roughly **doubles every RTT** as ACKs arrive. When it passes the slow-start threshold, the sender switches to **congestion avoidance** and grows more slowly. On a loss detected by duplicate ACKs it cuts the window and continues there; after a retransmission timeout it drops back to one segment and slow-starts again (RFC 5681 describes the classic additive-increase, multiplicative-decrease scheme; Linux uses CUBIC by default, and Google's BBR models bandwidth and RTT instead of reacting to loss). Slow start is why a fresh connection cannot use a fast link immediately, and why short transfers are dominated by round trips, not bandwidth.
 
 ### Teardown and TIME_WAIT
 
 Each direction is closed separately: one side sends `FIN`, the other ACKs it, then sends its own `FIN` when it is done, which is ACKed in turn. A `RST` aborts a connection immediately, for example when a process crashes or a port has no listener.
 
-The side that closes first enters **TIME_WAIT** and keeps the connection's 5-tuple reserved for twice the maximum segment lifetime (60 seconds on Linux). This ensures delayed packets from the old connection are not mistaken for a new one with the same 5-tuple, and lets it resend the final ACK if that is lost. The cost: a client that opens and closes many short connections to one server accumulates thousands of sockets in TIME_WAIT and can exhaust its ephemeral ports. The real fix is **connection reuse** (HTTP keep-alive, database and RPC connection pools); kernel options such as Linux's `tcp_tw_reuse` are a mitigation.
+The side that closes first enters **TIME_WAIT** and keeps the connection's 5-tuple reserved for twice the maximum segment lifetime (2×MSL; the RFC suggests an MSL of 2 minutes, but Linux uses a fixed 60 seconds). This ensures delayed packets from the old connection are not mistaken for a new one with the same 5-tuple, and lets it resend the final ACK if that is lost. The cost: a client that opens and closes many short connections to one server accumulates thousands of sockets in TIME_WAIT and can exhaust its ephemeral ports. The real fix is **connection reuse** (HTTP keep-alive, database and RPC connection pools); kernel options such as Linux's `tcp_tw_reuse` are a mitigation.
 
 ### Head-of-line blocking
 
@@ -153,11 +153,11 @@ What it catches: any single-bit error, and most short bursts of errors.
 What it misses:
 
 * **Reordered 16-bit words.** Addition is commutative, so swapping two aligned 16-bit chunks leaves the sum unchanged.
-* **Errors that cancel out.** A bit flipped from 0 to 1 in one word and from 1 to 0 in the same position of another word gives the same sum. With random corruption, roughly 1 in 65,536 bad packets passes a 16-bit check.
+* **Errors that cancel out.** A bit flipped from 0 to 1 in one word and from 1 to 0 in the same position of another word gives the same sum. For uniformly random corruption about 1 in 65,536 bad packets would pass a 16-bit check; on real traffic, measurements (Stone and Partridge, SIGCOMM 2000) found it does worse.
 * **Corruption outside the wire.** Ethernet adds a stronger CRC-32, but it is checked and recomputed at every hop, so a router or NIC with bad memory can corrupt a packet *between* checks and produce a valid new CRC. Bugs in your own code, disks and caches are not covered at all.
 * **Deliberate tampering.** Anyone can recompute a checksum. Only cryptographic integrity (the MAC in TLS's authenticated encryption) detects malicious changes.
 
-This is the **end-to-end argument** (Saltzer, Reed and Clark): only the endpoints can fully verify that data arrived correct, so lower layers can only improve performance, not guarantee correctness. Storage and streaming systems therefore add their own end-to-end checks: HDFS stores CRC checksums for data blocks and verifies them on read, Kafka record batches carry a CRC32C, and object stores such as Amazon S3 accept a checksum with an upload and reject the object if it does not match. Use a CRC (fast, good at random errors) to detect accidental corruption and a cryptographic hash such as SHA-256 when you also need to detect tampering or deduplicate content.
+This is the **end-to-end argument** (Saltzer, Reed and Clark): only the endpoints can fully verify that data arrived correct, so lower layers can only improve performance, not guarantee correctness. Storage and streaming systems therefore add their own end-to-end checks: HDFS stores CRC checksums for data blocks and verifies them on read, Kafka record batches carry a CRC32C, and object stores such as Amazon S3 accept a checksum with an upload and reject the object if it does not match. Use a CRC (fast, good at random errors) to detect accidental corruption, a cryptographic hash such as SHA-256 to deduplicate content or to check data against a digest from a trusted source, and an HMAC or digital signature when an attacker could also change the stored checksum.
 
 ## Latency, throughput and bandwidth
 
@@ -200,6 +200,7 @@ So moving servers closer to users and reusing warm connections often help more t
 
 ## Source(s) and further reading
 
+* Jonathan Stone and Craig Partridge, "When the CRC and TCP Checksum Disagree", ACM SIGCOMM 2000
 * [RFC 9293: Transmission Control Protocol (TCP)](https://www.rfc-editor.org/rfc/rfc9293)
 * [RFC 768: User Datagram Protocol](https://www.rfc-editor.org/rfc/rfc768)
 * [RFC 1122: Requirements for Internet Hosts](https://www.rfc-editor.org/rfc/rfc1122)

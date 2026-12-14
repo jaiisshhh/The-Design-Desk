@@ -127,7 +127,7 @@ With **FaaS** (AWS Lambda, Google Cloud Functions, Azure Functions) you deploy f
 * **Event triggers**: HTTP requests through a gateway, a file landing in object storage, a queue or stream message, a database change, or a schedule.
 * **Cold starts**: with no warm instance, the platform must create an environment, load the code and run its initialization first. The delay depends on runtime, package size and network setup. It hurts user-facing requests and is irrelevant for background jobs. Mitigations are smaller packages, lighter runtimes, and paid warm capacity (Lambda's **provisioned concurrency**).
 * **Statelessness**: instances may be reused, but they can be frozen or discarded at any time. State lives in external stores, and in-memory caches are best-effort only.
-* **Concurrency limits**: each in-flight request occupies an instance. Lambda has a default per-Region account limit of 1,000 concurrent executions (raisable) and a 15-minute maximum per invocation. A spike can throttle other functions in the account, and a freely scaling function can exhaust a database's connections. Reserve concurrency for critical functions and put a queue in front of fragile dependencies ([back pressure](#back-pressure)).
+* **Concurrency limits**: each in-flight request occupies an instance. Lambda has a default per-Region account limit of 1,000 concurrent executions (raisable; new accounts may start lower) and a maximum timeout of 30 minutes per invocation (it was 15 minutes for many years, so check the quotas page). A spike can throttle other functions in the account, and a freely scaling function can exhaust a database's connections. Reserve concurrency for critical functions and put a queue in front of fragile dependencies ([back pressure](#back-pressure)).
 * **Cost model**: you pay per request plus duration × memory. This is very cheap for spiky or low-volume work, because idle time is free. At steady high utilization, always-on containers are usually cheaper.
 * **Vendor lock-in**: triggers, permissions and the surrounding managed services are provider-specific. Keep business logic in plain modules behind thin handlers.
 
@@ -155,9 +155,9 @@ In **peer-to-peer** (P2P) systems, every node is both client and server, so capa
 ### BitTorrent as an example
 
 1. A file is split into fixed-size **pieces**. The torrent metadata lists a hash per piece, and the torrent is identified by its **info hash**.
-2. A peer finds others by **announcing** to a tracker, by querying the **Mainline DHT** (a Kademlia variant) with the info hash, or through **peer exchange**. Magnet links carry only the info hash, so the DHT can replace the tracker.
+2. A peer finds others by **announcing** to a tracker, by querying the **Mainline DHT** (a Kademlia variant) with the info hash, or through **peer exchange**. A magnet link must carry the info hash and may also list trackers. Without a tracker, the client finds peers through the DHT, then downloads the torrent metadata (including the piece hashes) from those peers and verifies it against the info hash (BEP 9).
 3. Peers swap bitfields and download different pieces from different peers in parallel. Each piece is verified against its hash, so a malicious peer cannot corrupt the file undetected.
-4. **Rarest-first** selection keeps every piece available. **Choking** favours peers that upload back (tit-for-tat), and a periodic **optimistic unchoke** lets newcomers start.
+4. **Rarest-first** selection spreads scarce pieces quickly, which makes it less likely that a piece disappears when peers leave. **Choking** favours peers that upload back (tit-for-tat), and a periodic **optimistic unchoke** lets newcomers start.
 5. **Seeders** hold the whole file. Popularity adds upload capacity to the swarm, whereas with client-server delivery more demand means more load on the provider.
 
 ### Disadvantage(s): peer-to-peer
@@ -201,6 +201,7 @@ For a general way to weigh options like these, see [common system design trade-o
 * [The BitTorrent Protocol Specification (BEP 3)](https://www.bittorrent.org/beps/bep_0003.html) and [DHT Protocol (BEP 5)](https://www.bittorrent.org/beps/bep_0005.html)
 * [Kademlia (Wikipedia)](https://en.wikipedia.org/wiki/Kademlia) and [Peer-to-peer (Wikipedia)](https://en.wikipedia.org/wiki/Peer-to-peer)
 * [AlgoMaster: Client-Server Architecture](https://algomaster.io/learn/system-design/client-server-architecture)
-* [Hashmap: The What, Why, and How of a Microservices Architecture](https://medium.com/hashmapinc/the-what-why-and-how-of-a-microservices-architecture-4179579423a9)
+* [Hashmap: The What, Why, and How of a Microservices Architecture](https://medium.com/hashmapinc/the-what-why-and-how-of-a-microservices-architecture-4179579423a9) (recommended by awesome-system-design-resources)
+* [BEP 9: Extension for Peers to Send Metadata Files (magnet links)](https://www.bittorrent.org/beps/bep_0009.html)
 * [AlgoMaster: Serverless Architecture](https://blog.algomaster.io/p/2edeb23b-cfa5-4b24-845e-3f6f7a39d162)
 * [Confluent: Event-Driven Architecture](https://www.confluent.io/learn/event-driven-architecture/)

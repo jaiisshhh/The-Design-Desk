@@ -8,8 +8,9 @@ What changed:
   whenever something leaked, throwing away the fractional remainder, so it drained more slowly
   than configured. Here `last_leak` advances only by the time the leaked requests account for.
 - The bucket holds a count instead of a deque of timestamps that were never read.
-- When the bucket is empty there is nothing to carry over, so `last_leak` restarts at the
-  current time (an idle bucket does not bank leak credit).
+- An empty bucket does not bank leak credit: whenever the bucket is empty after leaking,
+  `last_leak` restarts at the current time, so a request arriving after a quiet spell drains
+  a full 1/leak_rate later, not early.
 - Time comes from an injectable clock that defaults to time.monotonic() (upstream used
   time.time(), which jumps when the system clock is adjusted), and the demo runs only under
   `if __name__ == "__main__":`.
@@ -42,6 +43,8 @@ class LeakyBucket:
     def allow_request(self) -> bool:
         now = self.clock()
         self._leak(now)
+        if self.level == 0:
+            self.last_leak = now  # nothing to carry over: an idle bucket banks no credit
         if self.level < self.capacity:
             self.level += 1
             return True
@@ -64,7 +67,22 @@ if __name__ == "__main__":
     assert bucket.allow_request() is True  # 3.8 s in total -> 3 leaked overall
     assert bucket.level == 5 - 3 + 2
 
-    # An idle bucket empties completely and does not bank credit.
+    # An idle bucket empties completely and does not bank credit: after a long pause it takes
+    # exactly a full burst, and the first slot frees only 1 s (1/leak_rate) later.
     t[0] = 100.0
-    assert bucket.allow_request() is True and bucket.level == 1
+    assert [bucket.allow_request() for _ in range(6)] == [True] * 5 + [False]
+    t[0] = 100.5
+    assert bucket.allow_request() is False
+    t[0] = 101.0
+    assert bucket.allow_request() is True
+
+    # Credit is not banked even when the idle time is shorter than one leak interval.
+    t[0] = 200.0
+    small = LeakyBucket(capacity=1, leak_rate=1, clock=lambda: t[0])
+    t[0] = 200.9  # idle for 0.9 s, less than one leak interval
+    assert small.allow_request() is True
+    t[0] = 201.0  # only 0.1 s later: the request must not have leaked yet
+    assert small.allow_request() is False
+    t[0] = 201.9  # a full second after it arrived, it has leaked
+    assert small.allow_request() is True
     print("leaky bucket: all checks passed")

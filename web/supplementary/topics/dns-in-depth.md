@@ -103,7 +103,7 @@ With **anycast**, the same IP address is announced via BGP from many locations, 
 
 ```diagram
 {
-  "title": "Anycast DNS with managed authoritative servers",
+  "title": "DNS resolution with health-checked failover",
   "nodes": [
     { "id": "app", "type": "client", "label": "App / browser", "x": 0, "y": 3 },
     { "id": "res", "type": "dns", "label": "Recursive resolver", "x": 2, "y": 3 },
@@ -121,7 +121,7 @@ With **anycast**, the same IP address is announced via BGP from many locations, 
     { "from": "res", "to": "auth", "label": "answer + TTL" },
     { "from": "hc", "to": "use", "label": "probe" },
     { "from": "hc", "to": "euw", "label": "probe" },
-    { "from": "auth", "to": "hc", "label": "health status" }
+    { "from": "hc", "to": "auth", "label": "health status" }
   ]
 }
 ```
@@ -143,7 +143,7 @@ Encryption hides queries; **DNSSEC** proves answers are authentic. Each signed z
 ## Common outages and failure modes
 
 * **DNS provider DDoS.** The primer cites the October 2016 attack on Dyn, which made many large sites unreachable for users whose resolvers had no cached answers. Mitigation: a second, independent DNS provider (both serving the zone), and TTLs long enough to ride out short outages for stable records.
-* **Unreachable authoritative servers.** In Facebook's October 2021 outage, a configuration change disconnected its backbone; its DNS servers then withdrew their anycast routes, so resolvers worldwide could not find any Facebook service, and internal tools that depended on the same systems slowed recovery.
+* **Unreachable authoritative servers.** In Facebook's October 2021 outage, a maintenance command, which a buggy audit tool failed to block, disconnected its backbone; its DNS servers then withdrew their anycast routes, so resolvers worldwide could not find any Facebook service, and internal tools that depended on the same systems slowed recovery.
 * **Long TTL during a migration.** A record changed without lowering the TTL first keeps sending traffic to the old address for hours.
 * **Negative caching after a deleted or not-yet-created record** keeps a name "missing" after you fix it.
 * **DNSSEC mistakes:** expired signatures or a broken `DS` record take a domain offline for validating resolvers.
@@ -186,6 +186,7 @@ For instant, connection-level cutovers, switch at the load balancer instead and 
 * [RFC 2308: Negative Caching of DNS Queries](https://www.rfc-editor.org/rfc/rfc2308) and [RFC 8767: Serving Stale Data to Improve DNS Resiliency](https://www.rfc-editor.org/rfc/rfc8767)
 * [RFC 2782: DNS SRV records](https://www.rfc-editor.org/rfc/rfc2782) and [RFC 8659: DNS CAA records](https://www.rfc-editor.org/rfc/rfc8659)
 * [RFC 6891: EDNS(0)](https://www.rfc-editor.org/rfc/rfc6891), [RFC 7766: DNS over TCP](https://www.rfc-editor.org/rfc/rfc7766) and [RFC 7871: EDNS Client Subnet](https://www.rfc-editor.org/rfc/rfc7871)
+* [RFC 9460: SVCB and HTTPS resource records](https://www.rfc-editor.org/rfc/rfc9460)
 * [RFC 7858: DNS over TLS](https://www.rfc-editor.org/rfc/rfc7858) and [RFC 8484: DNS over HTTPS](https://www.rfc-editor.org/rfc/rfc8484)
 * [RFC 4033: DNS Security Introduction and Requirements](https://www.rfc-editor.org/rfc/rfc4033)
 * [What is DNS? (Cloudflare Learning Center)](https://www.cloudflare.com/learning/dns/what-is-dns/), [DNS records (Cloudflare Learning Center)](https://www.cloudflare.com/learning/dns/dns-records/) and [What is DNS cache poisoning? (Cloudflare Learning Center)](https://www.cloudflare.com/learning/dns/dns-cache-poisoning/)

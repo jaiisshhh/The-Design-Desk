@@ -110,7 +110,7 @@ In a fleet that autoscales, deploys continuously and replaces failed machines, i
 | ZooKeeper | CP (Zab consensus) | Ephemeral znodes vanish when the client's session expires | Clients set watches on a parent node; classic watches fire once and must be re-armed |
 | etcd | CP (Raft) | Keys attached to a lease with a TTL | `watch --prefix` streams changes; also the store behind Kubernetes |
 | Consul | CP catalog (Raft on the servers) plus gossip between all agents | Local agents run HTTP, TCP, script or TTL checks; gossip detects dead agents | Built-in DNS interface (`payments.service.consul`), multi-datacenter |
-| Eureka | AP (peer-to-peer replication) | Clients renew every 30 s by default; entries expire after 90 s without renewal | Clients cache the registry and keep working if Eureka is down; "self-preservation" stops mass expiry during network trouble |
+| Eureka | AP (peer-to-peer replication) | Clients renew every 30 s and refresh their cached registry every 30 s; an instance is evicted after 90 s without renewal (nominal), so changes can take up to about 2 minutes to reach all clients | Clients cache the registry and keep working if Eureka is down; "self-preservation" stops mass expiry during network trouble |
 
 The CP/AP split matters during a partition. The minority side of a CP registry stops accepting registrations, while an AP registry keeps answering, possibly with stale data. For discovery, a slightly stale list is usually fine, because clients retry another instance. Discovering nothing is not fine, so even CP-based setups cache the last known list on the client.
 
@@ -150,7 +150,7 @@ So DNS suits slowly changing endpoints, such as a load balancer's address, but n
 ### Kubernetes Services as a worked example
 
 1. A **Service** selects pods by label (`app=payments`).
-2. Controllers keep **EndpointSlices** listing the pods whose **readiness probe** passes. This is third-party registration plus active health checks.
+2. Controllers keep **EndpointSlices** listing the Service's pods, each with a `ready` condition that reflects its **readiness probe**; only ready endpoints receive traffic. This is third-party registration plus active health checks.
 3. The Service gets a stable virtual **ClusterIP** and a DNS name such as `payments.prod.svc.cluster.local`. The ClusterIP never changes, so DNS caching does no harm.
 4. On every node, **kube-proxy** (or an eBPF replacement) rewrites traffic for the ClusterIP to a ready pod's IP. This is server-side discovery, load-balanced on the caller's own node.
 5. A **headless Service** (`clusterIP: None`) returns pod IPs straight from DNS, for client-side discovery and StatefulSets. It brings the DNS caveats back.
@@ -194,7 +194,7 @@ Real systems combine the two: rumor mongering for speed, plus periodic anti-entr
 
 SWIM ("Scalable Weakly-consistent Infection-style process group Membership", Das, Gupta and Motivala, 2002) separates failure detection from dissemination, so neither costs `O(N²)`:
 
-1. **Probe**: every protocol period, each member pings one randomly chosen member and waits for an ack.
+1. **Probe**: every protocol period, each member pings one randomly chosen member and waits for an ack. (The paper's refined version walks a shuffled member list round-robin, which bounds the worst-case detection time.)
 2. **Indirect probe**: if no ack arrives within a short timeout, it asks `k` other random members to ping the target on its behalf (`ping-req`). This avoids blaming the target for a problem on the prober's own network path.
 3. **Suspect**: if nobody gets an ack, the target is marked *suspect* rather than dead, and the suspicion is spread to the group.
 4. **Refute or confirm**: a suspected member that hears the rumor refutes it by broadcasting "alive" with a higher **incarnation number**. If no refutation arrives before the suspicion timeout, it is confirmed dead.
@@ -223,6 +223,9 @@ Every second, each Cassandra node gossips with up to three others. They exchange
 
 ## Source(s) and further reading
 
+* [Internode communications (gossip), DataStax Cassandra documentation](https://docs.datastax.com/en/cassandra-oss/3.x/cassandra/architecture/archGossipAbout.html)
+* Boris Pittel, "On Spreading a Rumor", SIAM Journal on Applied Mathematics 47(1), 1987
+* Tushar Chandra and Sam Toueg, "Unreliable Failure Detectors for Reliable Distributed Systems", Journal of the ACM 43(2), 1996
 * [AlgoMaster: Heartbeats in Distributed Systems](https://blog.algomaster.io/p/heartbeats-in-distributed-systems)
 * [AlgoMaster: Service Discovery in Distributed Systems](https://blog.algomaster.io/p/service-discovery-in-distributed-systems)
 * [High Scalability: Gossip Protocol Explained](http://highscalability.com/blog/2023/7/16/gossip-protocol-explained.html)

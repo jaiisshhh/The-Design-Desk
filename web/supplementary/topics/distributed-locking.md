@@ -114,7 +114,7 @@ The storage check must itself be atomic. In SQL:
 ```sql
 UPDATE documents
 SET    body = :body, fence = :token
-WHERE  id = :id AND fence < :token;   -- 0 rows updated means a stale holder
+WHERE  id = :id AND fence <= :token;  -- 0 rows updated means a stale holder
 ```
 
 Where tokens come from:
@@ -147,11 +147,11 @@ Fencing requires that the resource **cooperates**. If the "storage" is a third-p
 * Redlock does not need synchronized clocks, only clocks that advance at roughly the same **rate**. Operators should configure time synchronization to adjust clocks gradually instead of stepping them, and restarted nodes should stay out of the cluster for at least the maximum TTL (or persist every write) to avoid the crash scenario.
 * Step 3 above detects long delays *during* acquisition. Pauses *after* acquisition affect every lock with automatic expiry, ZooKeeper's included.
 
-**Where this leaves you.** Both sides agree that an auto-expiring lock cannot by itself protect a resource from a paused holder; the resource has to check something. The practical rule: if correctness matters, make the protected write conditional (a fencing token or a compare-and-set) and prefer a coordination service built on consensus. If it does not, a single Redis node is fine and Redlock's extra machinery buys little.
+**Where this leaves you.** Both sides agree that an auto-expiring lock cannot by itself protect a resource from a paused holder; the resource has to check something. The practical rule: if correctness matters, make the protected write conditional (a fencing token or a compare-and-set) and prefer a coordination service built on consensus. If it does not, a single Redis node is fine and Redlock's extra machinery buys little. The Redis documentation itself now recommends fencing tokens and warns that Redis TTLs follow the wall clock, so a clock step can let two clients hold the lock.
 
 ## Consensus-backed locks
 
-These services replicate lock state with a consensus protocol (see [consensus and quorums](supp:consensus-and-quorums)). A minority failure loses no lock, and two holders cannot be granted the lock in the same term.
+These services replicate lock state with a consensus protocol (see [consensus and quorums](supp:consensus-and-quorums)). A minority failure loses no lock, and the service never grants the lock to two clients at once by its own reckoning. A paused holder can still wrongly believe it holds an expired lock, so fencing is still needed.
 
 ### ZooKeeper: ephemeral sequential znodes
 

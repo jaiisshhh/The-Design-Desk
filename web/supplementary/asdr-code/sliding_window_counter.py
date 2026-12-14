@@ -4,9 +4,9 @@ Based on implementations/python/rate_limiting/sliding_window_counter.py from
 awesome-system-design-resources by Ashish Pratap Singh (GPL-3.0). This file is also GPL-3.0.
 
 What changed:
-- After an idle gap of one whole window or more, the previous window's count is reset to 0.
-  Upstream copied the count of the last *active* window, so a client that was busy long ago
-  could be rejected after a quiet period.
+- When one or more whole fixed windows pass with no requests, the previous window's count is
+  reset to 0. Upstream copied the count of the last *active* window, so a client that was busy
+  long ago could be rejected after a quiet period.
 - Time comes from an injectable clock that defaults to time.monotonic(), which never jumps
   when the system clock is adjusted (upstream used time.time()). The clock also makes the
   behaviour testable without sleeping.

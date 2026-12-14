@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-14T16:26:02.205Z",
+  "generatedAt": "2026-12-14T16:44:29.543Z",
   "note": "Link status is \"not-checked\": no automated link checking has been performed.",
   "totalLinkOccurrences": 405,
-  "supplementaryLinkOccurrences": 642,
-  "uniqueResources": 795,
+  "supplementaryLinkOccurrences": 647,
+  "uniqueResources": 799,
   "byType": {
     "video": 12,
-    "article": 306,
+    "article": 308,
     "slides": 13,
-    "documentation": 149,
+    "documentation": 151,
     "reference": 137,
     "repository": 47,
     "paper": 38,
@@ -1688,6 +1688,35 @@
       ]
     },
     {
+      "id": "res-c767b09e72",
+      "title": "RFC 9460: SVCB and HTTPS resource records",
+      "url": "https://www.rfc-editor.org/rfc/rfc9460",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/topics/http-and-https.md",
+        "supplementary/topics/dns-in-depth.md"
+      ],
+      "associatedTopics": [
+        "networking"
+      ],
+      "occurrences": [
+        {
+          "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "dns-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
       "id": "res-f255c15273",
       "title": "RFC 6797: HTTP Strict Transport Security",
       "url": "https://www.rfc-editor.org/rfc/rfc6797",
@@ -1718,14 +1747,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/topics/http-and-https.md"
+        "supplementary/topics/http-and-https.md",
+        "supplementary/topics/scaling-in-depth.md"
       ],
       "associatedTopics": [
-        "networking"
+        "networking",
+        "web-tier"
       ],
       "occurrences": [
         {
           "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "scaling-in-depth",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -3637,13 +3673,14 @@
       ]
     },
     {
-      "id": "res-59197aefc3",
-      "title": "HAProxy configuration manual",
-      "url": "https://docs.haproxy.org/",
+      "id": "res-2be9786f33",
+      "title": "HAProxy 3.0 configuration manual",
+      "url": "https://docs.haproxy.org/3.0/configuration.html",
       "type": "documentation",
       "host": "docs.haproxy.org",
+      "archived": false,
       "priority": "further-reading",
-      "status": "ok",
+      "status": "not-checked",
       "sourceFile": [
         "supplementary/topics/load-balancing-algorithms.md"
       ],
@@ -4756,6 +4793,29 @@
       "host": "medium.com",
       "priority": "further-reading",
       "status": "blocked",
+      "sourceFile": [
+        "supplementary/topics/architectural-styles.md"
+      ],
+      "associatedTopics": [
+        "web-tier"
+      ],
+      "occurrences": [
+        {
+          "owner": "architectural-styles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-09d03d52a1",
+      "title": "BEP 9: Extension for Peers to Send Metadata Files (magnet links)",
+      "url": "https://www.bittorrent.org/beps/bep_0009.html",
+      "type": "article",
+      "host": "bittorrent.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
       "sourceFile": [
         "supplementary/topics/architectural-styles.md"
       ],
@@ -7486,15 +7546,14 @@
     },
     {
       "id": "res-dffab64eb4",
-      "title": "AWS ElastiCache caching strategies",
+      "title": "AWS ElastiCache strategies",
       "url": "http://docs.aws.amazon.com/AmazonElastiCache/latest/UserGuide/Strategies.html",
       "type": "documentation",
       "host": "docs.aws.amazon.com",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "PRIMER.md",
-        "supplementary/topics/distributed-caching.md"
+        "PRIMER.md"
       ],
       "associatedTopics": [
         "caching"
@@ -7502,11 +7561,6 @@
       "occurrences": [
         {
           "owner": "cache-fundamentals",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "distributed-caching",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -7712,6 +7766,29 @@
         },
         {
           "owner": "messaging-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b74560ea7d",
+      "title": "AWS ElastiCache: caching strategies",
+      "url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/Strategies.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/topics/distributed-caching.md"
+      ],
+      "associatedTopics": [
+        "caching"
+      ],
+      "occurrences": [
+        {
+          "owner": "distributed-caching",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -8812,6 +8889,29 @@
         },
         {
           "owner": "sd-x-job-scheduler",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-70e175c92f",
+      "title": "Internode communications (gossip), DataStax Cassandra documentation",
+      "url": "https://docs.datastax.com/en/cassandra-oss/3.x/cassandra/architecture/archGossipAbout.html",
+      "type": "documentation",
+      "host": "docs.datastax.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/topics/membership-and-discovery.md"
+      ],
+      "associatedTopics": [
+        "distributed-systems"
+      ],
+      "occurrences": [
+        {
+          "owner": "membership-and-discovery",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }

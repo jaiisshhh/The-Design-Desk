@@ -189,7 +189,7 @@ export const CODE = {
       { file: 'sliding_window_log.py', title: 'Sliding window log' },
       {
         file: 'sliding_window_counter.py', title: 'Sliding window counter', fixed: 'sliding_window_counter',
-        note: 'Bug: after an idle gap of a whole window or more, `previous_count` keeps the count of the last active window instead of dropping to 0, so the limiter can reject requests that should pass.',
+        note: 'Bug: when one or more whole windows pass with no requests, `previous_count` keeps the count of the last active window instead of 0, so the limiter can reject requests that should pass.',
       },
       { file: 'token_bucket.py', title: 'Token bucket' },
       {

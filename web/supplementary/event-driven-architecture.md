@@ -25,7 +25,7 @@ topic "orders", partition 0:  [0] [1] [2] [3] [4] [5] ...   ◄── producers 
 ```
 
 * A **topic** is split into **partitions**. Order is guaranteed **within** a partition, not across partitions, so events that must stay in order (all events of one order) share a **partition key**.
-* Each **consumer group** tracks its own position (**offset**) and gets every event; within a group, each partition is read by at most one consumer, so a group's maximum parallelism equals the number of partitions (extra consumers sit idle).
+* Each **consumer group** tracks its own position (**offset**) and gets every event; within a group, each partition is read by at most one consumer, so a group's maximum parallelism equals the number of partitions (extra consumers sit idle). Kafka 4.2's share groups relax this for queue-style work, at the cost of per-partition ordering.
 * Because events are retained, a new service can **replay** history, and a bug fix can be followed by reprocessing.
 * Partitions are replicated across brokers for durability.
 

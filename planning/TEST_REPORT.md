@@ -217,3 +217,52 @@ Site: https://the-design-desk-sd.vercel.app (Vercel; `/api` proxied to the Cloud
   - Rate Limiting shows its 5 implementations, with notes and corrected versions.
   - axe found 0 violations on `/topics`, DNS in Depth, Rate Limiting, the DNS primer lesson and the upstream README page.
   - The production build passes.
+
+## 14. Independent review of the 17 topic lessons (2026-12-14, owner request)
+
+**Method.**
+- Five reviewers, each given 3–4 lessons, worked independently. They did not see the writers' reports.
+- Each one checked every factual claim, redid all arithmetic, ran the code, and verified each knowledge-check answer. They checked the cited sources and fetched official docs where a claim depended on them. They did not open algomaster.io.
+- One reviewer also checked the 3 corrected implementations and all 11 notes on the upstream code.
+
+**Results.**
+- All worked examples were arithmetically correct.
+- All 51 knowledge checks have exactly one correct, marked answer.
+- All 11 upstream-code notes were confirmed.
+- The reviewers made 79 findings. All were applied, after spot-verifying the two that contradicted long-standing facts (Lambda's limit, Kafka share groups) against the live docs.
+
+**Factually wrong (5, all fixed).**
+- **AWS Lambda timeout:** the lesson said 15 minutes. It is now 30 minutes, confirmed on the AWS quotas page.
+- **NGINX passive health checks:** by default they do not count HTTP 500s, only errors and timeouts.
+- **Fencing-token SQL:** the check `fence < token` rejected a valid holder's second write. It is now `<=`.
+- **Isolation-level table:** lock-based Repeatable Read prevents write skew on existing rows (Berenson et al.).
+- **Backend-for-frontend:** the pattern was named by Phil Calçado, not Sam Newman.
+
+**Code (fixed).**
+- *least_response_time:* the EWMA was blended with the decayed value, which dragged a slow server's average to about a third of its real latency. The in-flight weighting also did nothing at cold start.
+- *leaky_bucket:* it could still bank credit when idle time was shorter than one leak interval.
+- *DataLoader example:* it built a module-level loader (a cross-user cache) and used the wrong node-postgres result shape.
+- *Asyncio example:* it blocked the event loop. It now uses `run_in_executor`.
+- New asserts prove each fix. The leaky-bucket test was confirmed to fail without the fix.
+
+**Misleading or dated (fixed).**
+- **TLS and HTTP:** OCSP stapling as the main revocation method; retry rules for 429 and non-idempotent requests; the post-quantum key share now used by default.
+- **TCP:** the slow-start exit and the TIME_WAIT/MSL wording.
+- **CDN:** origin-shield and micro-caching arithmetic.
+- **Discovery and locks:** Kubernetes EndpointSlices; Eureka propagation; consensus-lock guarantees.
+- **Replication:** sloppy quorums, which Riak uses by default and Cassandra only at `ANY`; `NOW()` under statement-based replication.
+- **Partitioning:** resharding deletes need tombstones.
+- **Messaging:**
+  - Kafka 4.2 share groups, also noted in the event-driven lesson and a flashcard.
+  - SQS ordering and the idempotent-producer default.
+  - Little's-law lag arithmetic and RabbitMQ overflow.
+- **Caching and webhooks:** write-through staleness, which contradicted the lesson's own race section; webhook SSRF/DNS rebinding; GitHub's unsigned timestamps.
+
+**Weak (fixed).** Missing citations were added: RFC 9460, Azar et al., Pittel, Chandra–Toueg, the DataStax gossip docs, BEP 9, RFC 6265 and Stone–Partridge. The CDN lesson now links to the HTTP lesson instead of repeating its caching table.
+
+**After the fixes.**
+- `check-supplementary`: 190 files, no issues.
+- validate: 0 problems.
+- Unit tests: 90 pass.
+- The production build passes.
+- The 5 newly cited URLs all return OK.

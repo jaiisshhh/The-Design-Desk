@@ -66,7 +66,7 @@ All writes go to the leader. The leader records each change in a log and streams
 
 | Method | What is shipped | Strengths | Weaknesses |
 |---|---|---|---|
-| **Statement-based** | The SQL statements themselves | Compact | Non-deterministic statements (`NOW()`, `RAND()`, `UUID()`, `LIMIT` without `ORDER BY`, triggers) can produce different data on each replica |
+| **Statement-based** | The SQL statements themselves | Compact | Non-deterministic statements (`RAND()`, `UUID()`, `SYSDATE()`, `LIMIT` without `ORDER BY`, triggers with side effects) can produce different data on each replica unless the engine pins their values (MySQL logs the timestamp, so `NOW()` replicates safely) |
 | **Physical / WAL shipping** | The storage engine's own log: byte changes to pages (PostgreSQL streaming replication) | Exact copy, low overhead, replicas identical down to the page | Tied to the storage format: PostgreSQL does not support log shipping between different major versions, which complicates upgrades; replicas cannot have different indexes or tables |
 | **Logical / row-based** | One record per changed row: inserted values, new values for updates, the key for deletes (MySQL `binlog_format=ROW`, PostgreSQL logical replication) | Independent of storage layout; works across versions; consumable by other systems (change data capture into search indexes, caches, warehouses) | Larger log for bulk updates; schema changes need care |
 
@@ -110,7 +110,7 @@ With asynchronous followers, lag is usually small on a healthy network but **unb
 | **Monotonic reads** violated | A new comment appears, then disappears on refresh (second read hit a more-lagged replica) | Route each user to the same replica, for example by hashing the user id; fail over to another replica only when that one is unhealthy |
 | **Consistent prefix** violated | Sees an answer before the question it replies to | Matters when data is partitioned and partitions replicate independently: keep causally related writes in the same partition, or track causal dependencies |
 
-Log-position tokens are concrete: after a write, PostgreSQL can return `pg_current_wal_lsn()`; a replica can report `pg_last_wal_replay_lsn()` and the router waits or picks another replica until it has caught up. MySQL offers `WAIT_FOR_EXECUTED_GTID_SET()` for the same purpose. Cross-device read-your-writes (written on a phone, read on a laptop) needs the token to live on the server side, keyed by user.
+Log-position tokens are concrete: after a write, PostgreSQL can return `pg_current_wal_insert_lsn()` (safer than `pg_current_wal_lsn()` when `synchronous_commit` is off); a replica can report `pg_last_wal_replay_lsn()` and the router waits or picks another replica until it has caught up. MySQL offers `WAIT_FOR_EXECUTED_GTID_SET()` for the same purpose. Cross-device read-your-writes (written on a phone, read on a laptop) needs the token to live on the server side, keyed by user.
 
 Monitor lag (PostgreSQL's `pg_stat_replication` view, MySQL's replica status) and alert on it; remove replicas from the read pool when their lag exceeds what the product tolerates.
 
@@ -120,7 +120,7 @@ Several nodes accept writes and replicate to each other (the primer's master-mas
 
 ## Leaderless replication
 
-Dynamo-style systems (Cassandra, Riak) have no leader. The client, or a coordinator node acting for it, sends each write to all `N` replicas of a key and treats it as successful after `W` acknowledgements; reads query `R` replicas and use the newest version, with `W + R > N` making the read and write sets overlap. During failures, **sloppy quorums** let substitute nodes accept writes and pass them on later (**hinted handoff**), and replicas that missed writes are fixed by **read repair** and background anti-entropy. The arithmetic and caveats are in [Quorums, leader election and consensus](supp:consensus-and-quorums#read-and-write-quorums); concurrent writes are resolved with version vectors as in [Conflict resolution](supp:conflict-resolution).
+Dynamo-style systems (Cassandra, Riak) have no leader. The client, or a coordinator node acting for it, sends each write to all `N` replicas of a key and treats it as successful after `W` acknowledgements; reads query `R` replicas and use the newest version, with `W + R > N` making the read and write sets overlap. During failures, some of these systems (Riak by default; Cassandra only at consistency level `ANY`) use **sloppy quorums**: substitute nodes accept writes and pass them on later (**hinted handoff**), which keeps writes available but breaks the `W + R > N` overlap until the hints are delivered. Cassandra also stores hints, but they do not count toward the consistency level. In all of them, replicas that missed writes are fixed by **read repair** and background anti-entropy. The arithmetic and caveats are in [Quorums, leader election and consensus](supp:consensus-and-quorums#read-and-write-quorums); concurrent writes are resolved with version vectors as in [Conflict resolution](supp:conflict-resolution).
 
 | | Single-leader | Multi-leader | Leaderless |
 |---|---|---|---|

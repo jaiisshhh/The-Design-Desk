@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-14T16:25:51.034Z",
-  "total": 888,
+  "checkedAt": "2026-12-14T16:44:52.059Z",
+  "total": 893,
   "summary": {
-    "ok": 774,
+    "ok": 779,
     "blocked": 51,
     "redirected": 45,
     "not-found": 10,
@@ -3897,6 +3897,27 @@
     "https://zookeeper.apache.org/doc/r3.9.3/recipes.html": {
       "status": "ok",
       "httpStatus": 200
+    },
+    "https://docs.haproxy.org/3.0/configuration.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/Strategies.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.bittorrent.org/beps/bep_0009.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.datastax.com/en/cassandra-oss/3.x/cassandra/architecture/archGossipAbout.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc9460": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc9460/"
     }
   }
 }

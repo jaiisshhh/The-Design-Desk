@@ -73,14 +73,14 @@ The SQL standard defines four levels by which of three phenomena they forbid. Be
 |---|---|---|---|---|---|
 | Read uncommitted | Possible | Possible | Possible | Possible | Possible |
 | Read committed | Prevented | Possible | Possible | Possible | Possible |
-| Repeatable read (standard, lock-based) | Prevented | Prevented | Possible | Prevented | Possible |
+| Repeatable read (standard, lock-based) | Prevented | Prevented | Possible | Prevented | Prevented on existing rows (read locks are held); possible through phantoms (check, then insert) |
 | Snapshot isolation | Prevented | Prevented | Prevented for reads from the snapshot | Prevented (first committer wins) | **Possible** |
 | Serializable | Prevented | Prevented | Prevented | Prevented | Prevented |
 
 ### Real engines differ from the labels
 
 * **PostgreSQL**: the default is **Read Committed**; Read Uncommitted behaves like Read Committed. Its **Repeatable Read is snapshot isolation**: it does not allow phantoms (stronger than the standard requires), and a transaction that tries to update a row changed by a concurrent committed transaction fails with `could not serialize access due to concurrent update` (SQLSTATE `40001`). Write skew is still possible. **Serializable** uses SSI (below).
-* **MySQL InnoDB**: the default is **Repeatable Read**. Plain `SELECT`s read a snapshot taken at the first read, while locking reads (`SELECT … FOR UPDATE`/`FOR SHARE`), `UPDATE` and `DELETE` read the latest committed data and take *next-key locks* (a row lock plus a lock on the gap before it) to block phantom inserts into scanned ranges. Mixing the two means a transaction can read one value from its snapshot and then update a newer one: Kleppmann's Hermitage tests show InnoDB's Repeatable Read does **not** prevent lost updates or write skew for read-then-write code. InnoDB's Serializable turns plain `SELECT`s into `SELECT … FOR SHARE` when autocommit is off.
+* **MySQL InnoDB**: the default is **Repeatable Read**. Plain `SELECT`s read a snapshot taken at the first read, while locking reads (`SELECT … FOR UPDATE`/`FOR SHARE`), `UPDATE` and `DELETE` read the latest committed data and take *next-key locks* (a row lock plus a lock on the gap before it, except for an equality match on a unique index, which locks just that row) to block phantom inserts into scanned ranges. Mixing the two means a transaction can read one value from its snapshot and then update a newer one: Kleppmann's Hermitage tests show InnoDB's Repeatable Read does **not** prevent lost updates or write skew for read-then-write code. InnoDB's Serializable turns plain `SELECT`s into `SELECT … FOR SHARE` when autocommit is off.
 * Other engines vary too (Hermitage documents Oracle's "serializable" as snapshot isolation), so check the documentation and test critical paths rather than trusting the name.
 
 ## How isolation is implemented
@@ -143,7 +143,7 @@ UPDATE items SET stock = 9, version = 42
 -- 0 rows affected => someone else changed it: re-read and retry (or report a conflict).
 ```
 
-Prefer the atomic update whenever the change can be expressed in one statement. For write skew there is no single row to protect, so the options are: lock the rows the decision depends on (`SELECT … FROM doctors WHERE on_call FOR UPDATE`), **materialize the conflict** (pre-create one row per room and time slot and lock it), enforce the invariant with a constraint (PostgreSQL's `EXCLUDE USING gist` can forbid overlapping bookings for the same room), or run the transaction at Serializable.
+Prefer the atomic update whenever the change can be expressed in one statement. For write skew there is no single row to protect, so the options are: lock the rows the decision depends on (`SELECT … FROM doctors WHERE on_call FOR UPDATE`), **materialize the conflict** (pre-create one row per room and time slot and lock it), enforce the invariant with a constraint (PostgreSQL's `EXCLUDE USING gist`, with the `btree_gist` extension, can forbid overlapping bookings for the same room), or run the transaction at Serializable.
 
 ## Deadlocks
 
@@ -154,7 +154,7 @@ T1: UPDATE accounts ... WHERE id = 2;   -- waits for T2
 T2: UPDATE accounts ... WHERE id = 1;   -- waits for T1: cycle
 ```
 
-Databases detect deadlocks by finding cycles in the **wait-for graph** and abort one victim, which receives an error and should retry. PostgreSQL runs the check after a lock wait exceeds `deadlock_timeout` (1 second by default); InnoDB detects deadlocks immediately by default and tries to roll back the smaller transaction (fewest rows inserted, updated or deleted), with `innodb_lock_wait_timeout` (50 seconds by default) as a backstop.
+Databases detect deadlocks by finding cycles in the **wait-for graph** and abort one victim, which receives an error and should retry. PostgreSQL runs the check after a lock wait exceeds `deadlock_timeout` (1 second by default); InnoDB detects deadlocks immediately by default and tries to roll back the smaller transaction (fewest rows inserted, updated or deleted), while `innodb_lock_wait_timeout` (50 seconds by default) limits any lock wait; by default a timeout rolls back only the waiting statement, not the whole transaction.
 
 How to make them rare:
 
@@ -174,7 +174,7 @@ How to make them rare:
 1. **Start with the default (Read Committed in PostgreSQL)** and list the invariants that concurrent requests could break.
 2. For counters, balances and stock, use **atomic updates** or conditional updates.
 3. For read-then-write logic on known rows, use `SELECT … FOR UPDATE` or a **version column**.
-4. For reports and exports that must see one consistent state, use **Repeatable Read / snapshot** (read-only, so no write skew risk).
+4. For reports and exports that must see one consistent state, use **Repeatable Read / snapshot**: a read-only transaction cannot cause write skew itself (if the report must be strictly serializable against concurrent writers, PostgreSQL offers `SERIALIZABLE READ ONLY DEFERRABLE`).
 5. For invariants spanning many rows or check-then-insert logic (bookings, "at least one", unique-across-conditions), use a **constraint** if one fits, otherwise **Serializable** with retries.
 6. Never assume the label: know your engine's semantics, and write a concurrency test for the critical path.
 

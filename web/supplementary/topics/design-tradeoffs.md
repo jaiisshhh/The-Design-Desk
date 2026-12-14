@@ -21,7 +21,7 @@ For example: "Feeds will be precomputed with fan-out on write, because reads out
 * **Concurrency** is *structuring* a program so that many tasks make progress in overlapping time periods, for example by interleaving them on one core while each waits for I/O.
 * **Parallelism** is *executing* several tasks at the same instant on multiple cores or machines.
 
-Choose concurrency (async I/O, event loops, threads) for **I/O-bound** work such as web servers and API fan-out. Choose parallelism (multiple processes, cores or machines) for **CPU-bound** work such as encoding, compression and model training. Most servers need both: an event loop per core, and one process per core.
+Choose concurrency (async I/O, event loops, threads) for **I/O-bound** work such as web servers and API fan-out. Choose parallelism (multiple processes, cores or machines) for **CPU-bound** work such as encoding, compression and model training. Most servers need both: one process (or thread) per core for parallelism, each running an event loop for concurrency.
 
 ```python
 import asyncio
@@ -41,9 +41,13 @@ async def main():
     # Concurrency: 100 waits overlap on one thread, so this takes ~0.1 s, not 10 s.
     results = await asyncio.gather(*(fetch(i) for i in range(100)))
     assert results == list(range(100))
-    # Parallelism: CPU-bound work needs several cores (separate processes in CPython).
+    # Parallelism: CPU-bound work runs in worker processes (separate processes in CPython),
+    # and run_in_executor keeps the event loop free while they work.
+    loop = asyncio.get_running_loop()
     with ProcessPoolExecutor() as pool:
-        totals = list(pool.map(crunch, [2_000_000] * 4))
+        totals = await asyncio.gather(
+            *(loop.run_in_executor(pool, crunch, 2_000_000) for _ in range(4))
+        )
     assert len(totals) == 4
 
 
@@ -51,7 +55,7 @@ if __name__ == "__main__":
     asyncio.run(main())
 ```
 
-In standard CPython builds, the global interpreter lock prevents threads from running Python code in parallel, which is why the example uses processes for CPU work. **Deeper:** [scaling in depth](supp:topics/scaling-in-depth).
+In standard CPython builds, the global interpreter lock prevents threads from running Python code in parallel, which is why the example uses processes for CPU work. **Deeper:** Rob Pike's talk (in the sources) and the primer's [asynchronism](#asynchronism) section.
 
 ### Synchronous vs asynchronous communication
 
@@ -131,7 +135,7 @@ Read-through simplifies application code for read-heavy data, but the first read
 
 ### Latency vs throughput
 
-**Latency** is the time for one operation. **Throughput** is operations per unit of time. Little's law links them: requests in flight = throughput × latency. Techniques that raise throughput, such as **batching**, pipelining and deep queues, often raise latency, because each item waits for its batch. **Choose** low latency for interactive paths and high throughput for background pipelines. **Example:** a Kafka producer that waits a few milliseconds (`linger.ms`) to fill larger batches sends far more messages per second, and each message arrives slightly later. **Deeper:** the primer's [latency vs throughput](#latency-vs-throughput).
+**Latency** is the time for one operation. **Throughput** is operations per unit of time. Little's law links them: requests in flight = throughput × latency. Techniques that raise throughput, such as **batching**, buffering and deep queues, often raise latency, because each item waits for its batch. **Choose** low latency for interactive paths and high throughput for background pipelines. **Example:** a Kafka producer that waits a few milliseconds (`linger.ms`) to fill larger batches sends far more messages per second, and each message arrives slightly later. **Deeper:** the primer's [latency vs throughput](#latency-vs-throughput).
 
 ### Vertical vs horizontal scaling
 
@@ -165,7 +169,7 @@ Scale up first when it is cheap, especially for databases, where sharding is cos
 
 | Trade-off | Choose the first when… | Choose the second when… | Deeper |
 |---|---|---|---|
-| Concurrency vs parallelism | Work is I/O-bound | Work is CPU-bound | [Scaling](supp:topics/scaling-in-depth) |
+| Concurrency vs parallelism | Work is I/O-bound | Work is CPU-bound | [Asynchronism](#asynchronism) |
 | Sync vs async | The caller needs the answer now | Work is slow, spiky or a side effect | [Messaging](supp:topics/messaging-in-depth) |
 | Push vs pull | Freshness and fast reads matter | Consumers vary in rate or interest | [CDN](supp:topics/cdn-in-depth) |
 | Long polling vs WebSockets | Updates are rare or networks restrictive | Two-way, low-latency messaging is needed | [Real-time](supp:real-time-communication) |
@@ -179,7 +183,7 @@ Scale up first when it is cheap, especially for databases, where sharding is cos
 | Latency vs throughput | Interactive paths | Background pipelines | [Primer](#latency-vs-throughput) |
 | Vertical vs horizontal | Cheap headroom, hard-to-shard databases | Stateless tiers, beyond one machine | [Horizontal scaling](#horizontal-scaling) |
 | Batch vs stream | Hours-old results are fine | Seconds matter | [Batch and stream](supp:batch-and-stream-processing) |
-| Build vs buy | It differentiates the product | It is a commodity | [Architectural styles](supp:topics/architectural-styles) |
+| Build vs buy | It differentiates the product | It is a commodity | [Interview approach](#how-to-approach-a-system-design-interview-question) |
 
 ## Source(s) and further reading
 

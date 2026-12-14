@@ -145,11 +145,11 @@ Adding machines speeds up only the part of the work that can run in parallel. **
 speedup(N) = 1 / ((1 - p) + p / N)
 ```
 
-With *p* = 0.95 (only 5% serial), 16 workers give 1 / (0.05 + 0.95/16) ≈ **9.1×**, not 16×, and no number of workers can exceed 1 / 0.05 = **20×**. The serial part is whatever every request must pass through one at a time: a single primary database, a global lock, a sequence generator, a leader.
+With *p* = 0.95 (only 5% serial), 16 workers give 1 / (0.05 + 0.95/16) ≈ **9.1×**, not 16×, and no number of workers can exceed 1 / 0.05 = **20×**. In a request-serving system the analogue of the serial part is any resource every request must pass through one at a time (a single primary database, a global lock, a sequence generator, a leader): throughput can never exceed what that one resource can handle (the Universal Scalability Law's contention term models this).
 
 Two refinements are worth knowing:
 
-* **Gustafson's law** is more hopeful: we usually add machines to handle *bigger* problems (more users, more data), so the parallel part grows while the serial part stays small. That is why stateless web tiers scale nearly linearly.
+* **Gustafson's law** is more hopeful: we usually add machines to handle *bigger* problems (more users, more data), so the parallel part grows while the serial part stays small. Stateless web tiers fit this picture: more traffic is more independent requests, so the tier scales nearly linearly until it reaches a shared dependency.
 * The **Universal Scalability Law** (Neil Gunther) adds a coherence cost: when workers must coordinate (lock contention, cache invalidation, consensus), throughput can *fall* as nodes are added, so keep cross-node coordination off the hot path.
 
 ### Disadvantage(s): scaling out
@@ -184,6 +184,7 @@ Do not jump to the last row: each step adds operational cost, and an interviewer
 
 ## Source(s) and further reading
 
+* [RFC 6265: HTTP State Management Mechanism](https://www.rfc-editor.org/rfc/rfc6265) — cookie size limits (§6.1)
 * [A word on scalability (Werner Vogels)](http://www.allthingsdistributed.com/2006/03/a_word_on_scalability.html) — linked from the primer
 * [Martin Kleppmann, *Designing Data-Intensive Applications*](https://dataintensive.net/), chapter 1 — load parameters and percentiles
 * [Jeffrey Dean and Luiz André Barroso, *The Tail at Scale*](https://research.google/pubs/the-tail-at-scale/)
