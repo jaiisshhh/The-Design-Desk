@@ -21,7 +21,7 @@ Reduce how much clients need to know about a subsystem's internals. The facade e
 
 ## How the example works
 
-* Four subsystem classes each simulate slow work with `time.sleep()`: `VersionControlSystem.pull_latest_changes(branch)`, `BuildSystem.compile_project()` and `get_artifact_path()`, `TestingFramework.run_unit_tests()` and `run_integration_tests()`, and `DeploymentTarget.transfer_artifact()` and `activate_new_version()`.
+* Four subsystem classes simulate slow work with `time.sleep()`: `VersionControlSystem.pull_latest_changes(branch)`, `BuildSystem.compile_project()` (its `get_artifact_path()` returns at once), `TestingFramework.run_unit_tests()` and `run_integration_tests()`, and `DeploymentTarget.transfer_artifact()` and `activate_new_version()`.
 * `deployment_app_direct.py` shows life without a facade: the client creates all four objects and runs every step itself, checking each result.
 * `DeploymentFacade` (`deployment_facade.py`) creates the four objects in its constructor. Its `deploy()` runs the same sequence — pull, compile, unit tests, integration tests, transfer, activate — and stops early if a step fails.
 * `deployment_app_facade.py` deploys `main` to production and `develop` to staging in two calls.

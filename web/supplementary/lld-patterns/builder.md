@@ -33,7 +33,7 @@ class HttpRequest:
 
 The page shows upstream's example (`design-patterns/python/builder/`) followed by a corrected version written for this site, `builder.py`; this section walks through the corrected one.
 
-* `HttpRequest` is the frozen dataclass above, so `HttpRequest(url, method="POST", body=...)` works with plain keyword arguments. Its `__post_init__` enforces every rule — an absolute http(s) URL, a known method, a body for POST and PUT, a positive timeout, no empty header or query values — and stores `headers` and `query_params` as read-only `MappingProxyType` copies.
+* `HttpRequest` is the frozen dataclass above, so `HttpRequest(url, method="POST", body=...)` works with plain keyword arguments. Its `__post_init__` enforces every rule — an absolute http(s) URL, a known method, a body for POST and PUT (a rule this example's API chooses: HTTP itself allows an empty POST or PUT), a positive timeout, no empty header or query values — and stores `headers` and `query_params` as read-only `MappingProxyType` copies.
 * `full_url` appends the query parameters, and `__str__` shows sensitive headers such as `X-Auth-Token` as `***`.
 * `HttpRequest.Builder(url)` starts from the same defaults. `method()`, `header()`, `query_param()`, `body()` and `timeout()` each return the builder; `build()` creates the `HttpRequest`, so an invalid combination raises `ValueError` there. Later builder calls do not change a request already built.
 * `with_auth(builder, token)` adds a header from separate code, only when there is a token — the step-by-step assembly a builder is for.

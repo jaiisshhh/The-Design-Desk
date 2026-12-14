@@ -82,7 +82,11 @@ class AuthorizationHandler(BaseHandler):
 
 
 class RateLimitHandler(BaseHandler):
-    """Counts the requests it sees per user; rejects once a user exceeds the limit."""
+    """Counts the requests it sees per user; rejects once a user exceeds the limit.
+
+    There is no time window, so this is a lifetime quota rather than a true rate limit (a real
+    limiter would use a token bucket or sliding window); it keeps the example's chain simple.
+    """
 
     def __init__(self, limit: int = 100) -> None:
         super().__init__()

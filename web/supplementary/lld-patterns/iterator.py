@@ -13,6 +13,8 @@ What changed:
   has_next() is dropped because the protocol signals the end with StopIteration instead.
 - IterableCollection keeps create_iterator() (the factory method) and adds __iter__(), which
   calls it, so `for song in playlist` works and every loop gets a fresh, independent iterator.
+- Once PlaylistIterator has raised StopIteration it keeps raising it, even if songs are added
+  to the playlist afterwards, as the iterator protocol requires.
 - MusicPlayer.play_all() is now a plain for loop over the playlist.
 """
 
@@ -67,9 +69,12 @@ class PlaylistIterator(Iterator[str]):
     def __init__(self, playlist: Playlist) -> None:
         self.playlist = playlist
         self.index = 0
+        self._exhausted = False
 
     def __next__(self) -> str:
-        if self.index >= self.playlist.get_size():
+        # Once exhausted, stay exhausted even if songs are added later (the iterator protocol requires it).
+        if self._exhausted or self.index >= self.playlist.get_size():
+            self._exhausted = True
             raise StopIteration
         song = self.playlist.get_song_at(self.index)
         self.index += 1
@@ -125,6 +130,9 @@ def main() -> None:
     else:
         raise AssertionError("exhausted iterator should raise StopIteration")
     assert next(it, None) is None  # stays exhausted
+    playlist.add_song("Added later")
+    assert next(it, None) is None  # still exhausted after the playlist grows
+    assert list(playlist)[-1] == "Added later"  # a fresh iterator sees the new song
 
     # Two traversals at once do not interfere: each has its own position.
     a, b = iter(playlist), iter(playlist)

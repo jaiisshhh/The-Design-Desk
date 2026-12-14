@@ -12,14 +12,14 @@ What changed:
   Upstream's immutability was a convention (anyone could assign request._url), and its
   "private" constructor HttpRequest(builder) could be called by anyone.
 - All rules live in HttpRequest.__post_init__ and run when build() creates the product, so
-  neither keyword arguments nor the builder can produce an invalid request: a POST/PUT without
-  a body now raises ValueError (upstream only printed a warning), and so do unknown methods
-  and non-http(s) URLs.
+  neither keyword arguments nor the builder can produce an invalid request: unknown methods and
+  non-http(s) URLs raise ValueError, and so does a POST/PUT without a body. That last rule is
+  this example's own API choice (HTTP allows an empty body); upstream only printed a warning.
 - Bad inputs are no longer silently ignored: upstream's method("") became GET, timeout(-5)
   and header("X", "") were dropped without a word; these now fail at build().
 - __str__ printed every header, leaking the X-Auth-Token secret into logs; sensitive headers
   are redacted in the string form.
-- full_url adds the query parameters to the URL (upstream stored them but never used them).
+- full_url adds the query parameters to the URL (upstream stored and printed them but never applied them to the URL).
 """
 
 from __future__ import annotations
@@ -35,6 +35,8 @@ BODY_REQUIRED = frozenset({"POST", "PUT"})
 SENSITIVE_HEADERS = frozenset({"authorization", "cookie", "x-auth-token", "x-api-key"})
 
 
+# frozen=True makes instances read-only, but not hashable here: hash() fails because the
+# headers/query_params mappings are unhashable. Requests are values to send, not dict keys.
 @dataclass(frozen=True, repr=False)
 class HttpRequest:
     """Immutable product. Keyword arguments are enough when every value is known up front."""

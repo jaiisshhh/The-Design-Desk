@@ -28,6 +28,8 @@ Declare one interface with a creation method per product type (`create_sole()`, 
 
 A simplification: `_get_factory()` is itself an `if`/`elif` on a string, so adding a family still means editing the client. Real code would inject the factory or look it up in a registry dict.
 
+Upstream's design-patterns index page lists Abstract Factory under "Structural Patterns" (and Adapter under "Creational"); Abstract Factory is a creational pattern, as this site's pattern list shows.
+
 ## In interviews
 
 * Platform-specific UI kits (light/dark theme, iOS/Android widgets).

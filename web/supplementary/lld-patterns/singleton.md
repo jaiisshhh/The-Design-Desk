@@ -38,7 +38,7 @@ The page shows upstream's example (`design-patterns/python/singleton/`) followed
 
 ### The upstream example
 
-Upstream's `enum_singleton.py` assigns `self.value`, which raises `AttributeError` when the class is defined (checked on CPython 3.12), so `singleton_demo.py` fails before printing anything. Its thread-safe and double-checked files are effectively identical, and its "Bill Pugh" version is unlocked and returns a `_SingletonHelper`. See "What changed" under the corrected version for every fix.
+Upstream's `enum_singleton.py` assigns `self.value`, which raises `AttributeError` when the class is defined (checked on CPython 3.12), so `singleton_demo.py` fails at import, before `singleton_demo()` runs: only the two constructors' messages ("EagerSingleton instance created" and "EnumSingleton instance created") are printed. Its thread-safe and double-checked files are effectively identical, and its "Bill Pugh" version is unlocked and returns a `_SingletonHelper`. See "What changed" under the corrected version for every fix.
 
 ## In interviews
 

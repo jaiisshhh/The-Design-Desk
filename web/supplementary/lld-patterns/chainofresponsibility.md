@@ -33,7 +33,7 @@ The page shows upstream's example (`design-patterns/python/chainofresponsibility
 
 * `Request` is a frozen dataclass (`user`, `user_role`, `payload`). `handle()` returns a `HandlerResult`: `accepted`, the name of the deciding `handler` (or `None`), and a `message`.
 * `RequestHandler` is the abstract interface. `BaseHandler` stores the successor; `_forward()` passes the request on, or returns a "not handled" result when there is no successor, and `_reject()` builds a rejection. `handle()` stays abstract, so `BaseHandler` cannot be instantiated.
-* `AuthHandler` (a user is present), `AuthorizationHandler` (role is `"admin"`), `RateLimitHandler` (counts requests per user in a `Counter`, rejecting once a user exceeds `limit`) and `ValidationHandler` (payload not empty) each reject or forward. `BusinessLogicHandler` ends the chain and accepts.
+* `AuthHandler` (a user is present), `AuthorizationHandler` (role is `"admin"`), `RateLimitHandler` (counts requests per user in a `Counter`, rejecting once a user exceeds `limit`; with no time window this is really a lifetime quota, not a rate, so see the [rate limiting lesson](supp:rate-limiting) for token buckets and sliding windows) and `ValidationHandler` (payload not empty) each reject or forward. `BusinessLogicHandler` ends the chain and accepts.
 * `set_next()` returns its argument, so the chain is wired in one expression:
 
 ```python

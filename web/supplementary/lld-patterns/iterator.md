@@ -35,9 +35,9 @@ The page shows upstream's example (`design-patterns/python/iterator/`) followed 
 * `Iterator` is a generic abstract class that follows the iterator protocol: subclasses implement `__next__()`, and the base class supplies an `__iter__()` that returns the iterator itself.
 * `IterableCollection` declares the factory method `create_iterator()` and implements `__iter__()` by calling it, so every `for` loop gets a fresh iterator.
 * `Playlist` stores song titles in a list and offers `add_song()`, `get_song_at()`, `get_size()` and `create_iterator()`, which returns a `PlaylistIterator`.
-* `PlaylistIterator` keeps its own index and reads songs through `get_song_at()` and `get_size()`, and raises `StopIteration` at the end.
+* `PlaylistIterator` keeps its own index and reads songs through `get_song_at()` and `get_size()`, and raises `StopIteration` at the end. A `_exhausted` flag keeps it raising `StopIteration` afterwards, even if songs are added later, because the [iterator protocol](https://docs.python.org/3/library/stdtypes.html#iterator-types) treats an iterator that starts producing again as broken.
 * `MusicPlayer` wraps a playlist; `play_all()` is a plain `for song in self.playlist` loop.
-* `main()` plays five songs, then asserts that the playlist works with `list()`, `zip()` and `iter()`/`next()`, stays exhausted after `StopIteration`, supports two independent iterators, and yields nothing when empty.
+* `main()` plays five songs, then asserts that the playlist works with `list()`, `zip()` and `iter()`/`next()`, stays exhausted after `StopIteration` (even when a song is added later), supports two independent iterators, and yields nothing when empty.
 
 ### The upstream example
 

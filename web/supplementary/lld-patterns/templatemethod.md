@@ -38,7 +38,7 @@ The page shows upstream's example (`design-patterns/python/templatemethod/`) fol
 
 ### The upstream example
 
-Upstream's exporters only print messages describing the work, so no report is ever produced. The Excel header cells run A1, A2, A3 down one column while data rows use columns A, B, C. See the "What changed" list under the corrected version for every fix.
+Upstream's exporters print the report's header and rows to the console but never write the file they claim to save. The Excel header cells run A1, A2, A3 down one column while data rows use columns A, B, C. See the "What changed" list under the corrected version for every fix.
 
 ## In interviews
 

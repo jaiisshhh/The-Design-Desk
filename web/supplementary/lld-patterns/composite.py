@@ -13,7 +13,7 @@ What changed:
 - Both trees build their output as lines (lines() / details()) and only print at the edge,
   so the demo can assert on the rendered tree.
 - Folder.add_item() and Manager.add_employee() reject adding a node to itself or to one of its
-  own descendants; upstream allowed it, and the next get_size()/get_salary() recursed forever.
+  own descendants; upstream allowed it, and the next get_size()/get_salary() recursed until Python raised RecursionError.
 - The name/salary/show_details code that Developer, Designer and Manager each repeated now
   lives once in Employee (and File/Folder share their name through FileSystemItem).
 - Salaries are printed as $85,000 instead of upstream's float formatting ($85000.0).

@@ -29,6 +29,8 @@ Wrap the existing class (the *adaptee*) in a new class that implements the inter
 
 Two simplifications: the adapter prints "processed successfully" before it checks the status, and `LegacyGateway.check_status()` ignores the reference it is given. Real adapters spend most of their code translating errors (exceptions versus status codes), units (cents versus dollars) and retries.
 
+The upstream `README.md` shown above the code describes a different version of the example: its adaptee has `make_payment(currency, amount)` and its target only `process_payment`. Follow the code; the names in this section are the ones it uses.
+
 ## In interviews
 
 * Payment gateways behind one interface in parking lot, movie booking or food delivery designs.
