@@ -76,6 +76,6 @@ Status: `[x]` done · `[~]` in progress · `[ ]` pending. Verification commands 
 - [x] **T-602 Topic map** — `web/curriculum/asdr.mjs` (141 README links mapped), `/topics` page, README document page, "Go deeper" links on primer lessons.
 - [x] **T-603 In-depth lessons** — 17 lessons in `web/supplementary/topics/` + 68 flashcards.
 - [x] **T-604 Reference implementations** — shown under 3 lessons with notes; 3 corrected versions in `web/supplementary/asdr-code/`.
-- [x] **T-606 Independent review** — five reviewers, 79 findings fixed (TEST_REPORT §14).
+- [x] **T-606 Independent review** — five reviewers, 69 findings fixed (TEST_REPORT §14).
 - [x] **T-605 Tests and checks** — `tests/topics.test.js`, search per-item cap, axe, mobile, link check (TEST_REPORT §13).
 

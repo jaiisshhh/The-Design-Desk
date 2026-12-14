@@ -229,7 +229,7 @@ Site: https://the-design-desk-sd.vercel.app (Vercel; `/api` proxied to the Cloud
 - All worked examples were arithmetically correct.
 - All 51 knowledge checks have exactly one correct, marked answer.
 - All 11 upstream-code notes were confirmed.
-- The reviewers made 79 findings. All were applied, after spot-verifying the two that contradicted long-standing facts (Lambda's limit, Kafka share groups) against the live docs.
+- The reviewers made 69 findings. All were applied, after spot-verifying the two that contradicted long-standing facts (Lambda's limit, Kafka share groups) against the live docs.
 
 **Factually wrong (5, all fixed).**
 - **AWS Lambda timeout:** the lesson said 15 minutes. It is now 30 minutes, confirmed on the AWS quotas page.
