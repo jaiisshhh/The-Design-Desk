@@ -135,9 +135,14 @@ export default function Ood() {
                       <li key={p.id} style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
                         <StatusIcon status={statusOf(progress, p.id)} />
                         <Link to={p.route}>{p.title.replace(/ Pattern$/, '')}</Link>
-                        {p.lld.knownIssues && (
+                        {p.lld.knownIssues && !p.fixedVersion && (
                           <span className="badge badge-warning" style={{ height: 20 }} title="See the known issues on the pattern's page">
                             {ISSUE_LABEL[p.lld.knownIssues]}
+                          </span>
+                        )}
+                        {p.fixedVersion && (
+                          <span className="badge badge-success" style={{ height: 20 }} title={`${ISSUE_LABEL[p.lld.knownIssues] || 'Upstream example has issues'} upstream; the page adds a version written for this site`}>
+                            {p.lld.knownIssues === 'missing' ? 'Example written for this site' : 'Corrected version'}
                           </span>
                         )}
                       </li>

@@ -21,7 +21,7 @@ Keep a stable family of element classes closed for modification while making it 
 
 ## How the example works
 
-**There is no example code for this pattern.** In the upstream repository, `design-patterns/python/visitor/` contains only an empty `__init__.py`, so nothing appears below this note.
+**There is no upstream example code for this pattern.** In the upstream repository, `design-patterns/python/visitor/` contains only an empty `__init__.py`. The example below this note (`visitor.py`) was written for this site: `Circle` and `Rect` accept an `AreaVisitor`, a `PerimeterVisitor` and a `JsonExportVisitor`.
 
 A typical implementation has three parts:
 

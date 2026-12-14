@@ -62,6 +62,20 @@ describe('low-level design source', () => {
     expect(payload('lld-pattern-visitor').files).toEqual([]);
     expect(patterns.find((i) => i.id === 'lld-pattern-flyweight').emptyFiles.length).toBeGreaterThan(0);
   });
+  it('adds a corrected version (supplementary) for every pattern example with known issues', () => {
+    const flagged = patterns.filter((i) => i.lld.knownIssues);
+    expect(flagged).toHaveLength(13);
+    for (const i of flagged) {
+      expect(i.fixedVersion, i.id).toBe(true);
+      const { fixed } = payload(i.id);
+      expect(fixed.path).toMatch(/^web\/supplementary\/lld-patterns\/[a-z]+\.py$/);
+      expect(fixed.changes.length, i.id).toBeGreaterThan(0);
+      expect(fixed.download).toMatch(/^\/downloads\/supplementary\/lld-patterns\//);
+      // The upstream files stay as published; the corrected file is separate.
+      expect(payload(i.id).files.every((f) => !f.path.startsWith('web/'))).toBe(true);
+    }
+    expect(patterns.filter((i) => !i.lld.knownIssues).every((i) => !i.fixedVersion)).toBe(true);
+  });
   it('maps every LLD section and classifies every vendored file', () => {
     expect(coverage.lld.sections).toBeGreaterThan(0);
     const lldSections = coverage.sections.filter((s) => s.key.startsWith('sources/'));

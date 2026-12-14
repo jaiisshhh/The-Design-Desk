@@ -139,7 +139,7 @@ Documents are versioned and validated on load; malformed fields are repaired, co
 - External links are checked only when `npm run check-links` is run; many sites block automated requests, which shows as "could not verify" rather than broken.
 - Two images exist only remotely (latency visualization; an old reverse-proxy diagram used by one flashcard) and load from their original URLs with a fallback.
 - Five OOD implementations contain stub methods in the original repository; they are shown as-is and flagged.
-- 13 of the 22 design-pattern examples in awesome-low-level-design have upstream defects (Visitor has no code; five do not run as published). They are shown unmodified, flagged on each page and explained in the notes.
+- 13 of the 22 design-pattern examples in awesome-low-level-design have upstream defects (Visitor has no code; five do not run as published). They are shown unmodified, flagged on each page and explained in the notes, and each page adds a corrected, runnable version written for this site.
 - Reading-time and solving-time estimates are heuristics tuned to overestimate (see `planning/DECISIONS.md` D-007).
 - Supplementary lessons, problems, paper notes, glossary, flashcards and estimation exercises are original writing, reviewed against their cited sources but not externally reviewed.
 - Offline mode and the service worker work only in production builds (`npm run build` + `npm run preview` or a deployment).
@@ -152,7 +152,7 @@ Content © 2017 Donne Martin and contributors, licensed CC BY 4.0. Low-level des
 
 ### Low-level design source (D-027)
 - `curriculum/lld.mjs` discovers the items from the vendored files: problems from the upstream README's easy/medium/hard lists, OOP lessons, the patterns index and 22 patterns. It also lists which pattern examples have known upstream issues.
-- Pattern pages combine a supplementary note (`supplementary/lld-patterns/<pattern>.md`, same format and lint as other supplementary content) with the upstream code.
+- Pattern pages combine a supplementary note (`supplementary/lld-patterns/<pattern>.md`, same format and lint as other supplementary content) with the upstream code. Where the upstream example is flawed, `supplementary/lld-patterns/<pattern>.py` holds a corrected version (one runnable file; its docstring's "What changed:" list is shown on the page; `npm run check-supplementary` runs it).
 - To update the source, follow `../sources/README.md`, then run `npm run content && npm run validate`; the pipeline warns about new or missing problems and folders.
 
 ## Cross-device sync (D-018)

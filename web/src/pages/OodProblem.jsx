@@ -155,6 +155,7 @@ function OodView({ item }) {
                 )}
                 {data.files.length > 0 && <ObjectModel files={data.files} />}
                 {data.files.length > 0 && <Implementation files={data.files} lld={lld} />}
+                {data.fixed && <CorrectedVersion fixed={data.fixed} upstreamCode={data.files.length > 0} />}
                 {!lld && data.other?.length > 0 && <HastRenderer nodes={data.other} />}
               </>
             )}
@@ -163,8 +164,10 @@ function OodView({ item }) {
               <span>
                 {lld
                   ? item.codeCount > 0
-                    ? 'The upstream repository does not include tests for this code. It is shown exactly as published and is never run on this site.'
-                    : 'There is no upstream code for this page.'
+                    ? `The upstream repository does not include tests for this code. It is shown exactly as published and is never run on this site.${item.fixedVersion ? ' The corrected version ends with assertions that check each fix; they pass with Python 3.10+.' : ''}`
+                    : item.fixedVersion
+                      ? 'There is no upstream code for this pattern. The example above was written for this site and ends with assertions that pass with Python 3.10+.'
+                      : 'There is no upstream code for this page.'
                   : item.supplementary
                   ? 'The solution file includes a runnable __main__ block with assertions that exercise the main flows (verified with Python when the content was built).'
                   : 'The repository does not include tests for this problem.'}
@@ -188,6 +191,7 @@ function tocEntries(item, lld, pattern) {
     return [
       ['note', 'The pattern'],
       ...(item.codeCount > 0 ? [['object-model', 'Object model'], ['implementation', 'Example code']] : []),
+      ...(item.fixedVersion ? [['corrected', item.codeCount > 0 ? 'Corrected version' : 'Example code']] : []),
       ['notes', 'Your notes'],
     ];
   if (lld)
@@ -208,7 +212,7 @@ function tocEntries(item, lld, pattern) {
 
 // Known problems in an upstream LLD example (the pattern note explains each one). The code is never modified.
 const ISSUE_TEXT = {
-  missing: 'The upstream repository has no example code for this pattern, so this page has only the note.',
+  missing: 'The upstream repository has no example code for this pattern.',
   broken: 'This upstream example does not run as published (the note above says what fails and how to fix it). It is shown unmodified.',
   flawed: 'This upstream example runs but has flaws that the note above points out. It is shown unmodified.',
 };
@@ -221,6 +225,7 @@ function KnownIssues({ item }) {
       <TriangleAlert aria-hidden="true" />
       <span>
         <strong>Known issues in this example.</strong> {kind ? ISSUE_TEXT[kind] : 'The code is shown exactly as published upstream.'}
+        {item.fixedVersion && (kind === 'missing' ? ' An example written for this site is shown instead.' : ' A corrected version written for this site follows the upstream code.')}
         {empty.length > 0 && (
           <>
             {' '}
@@ -234,6 +239,34 @@ function KnownIssues({ item }) {
         )}
       </span>
     </div>
+  );
+}
+
+// Our own corrected version of a flawed upstream pattern example (web/supplementary/lld-patterns/<pattern>.py).
+function CorrectedVersion({ fixed, upstreamCode }) {
+  return (
+    <section id="corrected" style={{ marginTop: 28 }}>
+      <h2 style={{ fontSize: 20, marginBottom: 6, display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+        <CircleCheck className="inline-icon" /> {upstreamCode ? 'Corrected version' : 'Example code'}{' '}
+        <SupplementaryBadge title="Written for The Design Desk. Not part of awesome-low-level-design." />
+      </h2>
+      <p className="muted" style={{ fontSize: 14, marginBottom: 8 }}>
+        {upstreamCode
+          ? 'Written for The Design Desk from the upstream example above (so it is also GPL-3.0). It keeps the same scenario and class names where they were not the problem, in one file you can run.'
+          : 'Written for The Design Desk, because the upstream repository has no code for this pattern. One file you can run.'}
+      </p>
+      {fixed.changes.length > 0 && (
+        <>
+          <h3 style={{ fontSize: 15.5, margin: '12px 0 6px' }}>{upstreamCode ? 'What changed' : 'About this example'}</h3>
+          <ul className="prose" style={{ fontSize: 14.5, margin: '0 0 8px' }}>
+            {fixed.changes.map((c) => (
+              <li key={c}>{c}</li>
+            ))}
+          </ul>
+        </>
+      )}
+      <CodeBlock node={fixed.code} fileName={fixed.path} download={fixed.download} defaultExpanded />
+    </section>
   );
 }
 

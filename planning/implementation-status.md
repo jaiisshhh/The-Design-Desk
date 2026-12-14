@@ -8,7 +8,8 @@ _Last updated: 2026-12-14 — **Phases 1–2, supplementary lessons (2b), cross-
 - Phase 2b: 22 supplementary lessons in `web/supplementary/` (two new modules: Distributed Systems Deep Dive, Reliability & Operations; placements in existing modules; "Beyond the Primer" path), rate limiter simulator, Bloom filter calculator. See DECISIONS D-017.
 - Phase 2c (owner request "add all the features"): 17 supplementary worked SD problems, 4 OOD fundamentals lessons, 9 OOD problems (incl. the primer's unsolved circular array) with runnable Python, "What happens when you type a URL" and interview-strategy lessons, 7 paper notes (new Paper Notes module), 237-term supplementary glossary (A–Z with the primer's), 150 supplementary flashcards, 25 estimation exercises. Features: drawing board (toolkit, practice mode, mock interviews; JSON diagrams in content), mock interview mode with rubric, daily review, weak areas, weekly goals, highlights + inline notes, notebook export, cheat-sheet pins, read-aloud, print/PDF + module print view, "where this is used", offline (PWA), link checker. See DECISIONS D-019 … D-022.
 - Low-level design (D-027, 2026-12-14): awesome-low-level-design vendored unmodified in `sources/` (GPL-3.0; the site is now GPL-3.0, see `LICENSING.md`); 65 new items — 33 LLD problems with class diagrams and Python solutions, 22 design patterns (supplementary note + upstream code, known issues flagged), 9 OOP lessons, the patterns index — plus a "Low-Level Design" path and a regrouped `/ood` page (nav label "LLD").
-- Tests: 84 unit tests passing (8 new for LLD) (previously 48); live-site robustness check 2026-12-12 (TEST_REPORT §8): 255 pages, phone layouts, accessibility (0 axe violations, both themes), layout shift 0, sync end to end; route smoke test (38 routes, 0 console errors); functional and responsive checks — see `TEST_REPORT.md`.
+- Corrected versions (D-028): the 13 flawed upstream pattern examples each have a runnable, self-checking corrected file written for this site, shown after the unmodified upstream code.
+- Tests: 85 unit tests passing (9 for LLD) (previously 48); live-site robustness check 2026-12-12 (TEST_REPORT §8): 255 pages, phone layouts, accessibility (0 axe violations, both themes), layout shift 0, sync end to end; route smoke test (38 routes, 0 console errors); functional and responsive checks — see `TEST_REPORT.md`.
 
 ## Current task
 - None. Waiting for owner review of the website.
@@ -18,7 +19,7 @@ _Last updated: 2026-12-14 — **Phases 1–2, supplementary lessons (2b), cross-
 - Phase 4: deployed on Vercel at https://the-design-desk-sd.vercel.app (auto-deploys from `main`); sync API on Cloudflare via proxy (`planning/sync.md`).
 
 ## Important decisions
-- See `DECISIONS.md` (D-001 … D-027). Reading times were revised to deliberately overestimate (D-007).
+- See `DECISIONS.md` (D-001 … D-028). Reading times were revised to deliberately overestimate (D-007).
 
 ## Known issues / limitations
 - Two images are remote-only (latency visualization; an older reverse-proxy diagram used by one flashcard).
@@ -26,7 +27,7 @@ _Last updated: 2026-12-14 — **Phases 1–2, supplementary lessons (2b), cross-
 - Supplementary content was reviewed on 2026-12-11 by six independent technical reviews (facts, arithmetic, code, knowledge checks, links); dozens of corrections were applied (see TEST_REPORT §7). It has not been reviewed by a human expert; a few cited URLs were not fetched by the writers (all pass the link checker or are labelled by it).
 - Offline mode needs a production build; the dev server never registers the service worker.
 - Five OOD implementations in the original repo contain stub methods (flagged in the UI).
-- awesome-low-level-design: 13 of 22 design-pattern examples have upstream defects (flagged on each page, explained in the notes; code unmodified); 4 LLD solutions have a stub method; the traffic-signal problem's class diagram is missing upstream. LLD Python code is shown, never run or tested.
+- awesome-low-level-design: 13 of 22 design-pattern examples have upstream defects (flagged on each page, explained in the notes; upstream code unmodified, a corrected version written for this site follows it, D-028); 4 LLD solutions have a stub method; the traffic-signal problem's class diagram is missing upstream. LLD Python code is shown, never run or tested.
 - Not tested: 430/1024/1920 px individually, real multi-tab timer, browser-level import dialog, cross-browser, automated a11y audit.
 
 ## Resume

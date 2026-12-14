@@ -163,3 +163,9 @@ Site: https://the-design-desk-sd.vercel.app (Vercel; `/api` proxied to the Cloud
 - Navigation: opening a problem from the scrolled list starts at the top; Back returns to the previous position.
 
 **Not tested:** the LLD Python code is not executed (upstream ships no tests; known defects are documented from reading the code); no human review of the 22 pattern notes beyond the source checks done while writing them.
+
+## 11. Corrected design-pattern examples (2026-12-14)
+
+- 13 corrected files (`web/supplementary/lld-patterns/*.py`, 128–291 lines each): every file exits 0 under `python -I`; each ends with assertions that prove its fixes (for example: memento undo reaches the empty document; command undo twice reverses two different commands; state charges each purchase exactly once and every cent inserted is sold or returned; singleton's thread-safe variants create one instance under 32 threads released by a barrier; iterator works with `for`, `iter()`/`next()`, `list()` and `zip()`; flyweight glyphs are shared objects). `npm run check-supplementary`: 147 files, no issues. No upstream file was run or changed (`git status sources/` empty).
+- Pipeline: validate 0 problems; 85 unit tests pass (new: every flagged pattern has a corrected version with a "What changed" list and a download, kept apart from the upstream files).
+- Browser (development build): the corrected section renders after the upstream code with its "What changed" list and download; the Visitor page shows the new example as "Example code"; `/ood` labels the 13 patterns "Corrected version" / "Example written for this site"; axe: 0 violations on `/ood`, Memento and Visitor.

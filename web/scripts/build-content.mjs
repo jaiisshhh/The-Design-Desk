@@ -576,6 +576,24 @@ function buildSupplementaryOod(it) {
 // LLD problems and design patterns (awesome-low-level-design). A pattern page pairs a supplementary
 // note (web/supplementary/lld-patterns) with the upstream example code, shown unmodified.
 const lldShownFiles = new Set();
+function buildFixedVersion(name, ownerId) {
+  const rel = `supplementary/lld-patterns/${name}.py`;
+  if (!fs.existsSync(repoPath(rel))) return null;
+  const text = readRepo(rel);
+  const doc = /^\s*("{3}|'{3})([\s\S]*?)\1/.exec(text)?.[2] || '';
+  const changes = [];
+  const after = doc.split(/^What changed:\s*$/m)[1] || '';
+  for (const line of after.split('\n')) {
+    if (/^\s*-\s+/.test(line)) changes.push(line.replace(/^\s*-\s+/, '').trim());
+    else if (line.trim() && changes.length) changes[changes.length - 1] += ` ${line.trim()}`;
+  }
+  if (!changes.length) errors.push(`${rel}: module docstring has no "What changed:" list`);
+  publishDownload(rel);
+  return {
+    name: `${name}.py`, path: `web/${rel}`, lines: text.split('\n').length, code: highlightFile(text.replace(/\n$/, ''), 'python'),
+    download: downloads.get(rel), changes, classes: scanPythonClasses(text).map((c) => c.name), ownerId,
+  };
+}
 const isDemoFile = (name) => /(^|_)(demo|main|app|client)\.py$|^demo_/i.test(name);
 function buildLldOod(it) {
   const files = [...new Set(it.refs.map(refFile))];
@@ -643,11 +661,15 @@ function buildLldOod(it) {
   it.stubMethods = [...new Set(classes.flatMap((c) => c.methods.filter((mm) => mm.stub).map((mm) => `${c.name}.${mm.name}`)))];
   it.implementation = !out.length ? 'none' : it.stubMethods.length ? 'partial' : 'complete';
   it.emptyFiles = out.filter((f) => f.empty).map((f) => f.name);
+  // A corrected version written for this site (web/supplementary/lld-patterns/<pattern>.py), shown after the
+  // unmodified upstream code. Its module docstring lists the fixes under "What changed:".
+  const fixed = it.lld.kind === 'pattern' ? buildFixedVersion(path.posix.basename(it.lld.codeDir), it.id) : null;
+  it.fixedVersion = Boolean(fixed);
   it.codeCount = out.length;
   it.solutionAvailable = out.length > 0;
   it.notebook = null;
   it.diagrams = [...suppCtx.images, ...srcCtx.images].map((i) => ({ src: i.src, sectionTitle: i.sectionTitle, resolution: i.resolution }));
-  itemPayloads.set(it.id, { id: it.id, attribution: [], intro, constraints, other, files: out, toc: tocOf(other) });
+  itemPayloads.set(it.id, { id: it.id, attribution: [], intro, constraints, other, files: out, fixed, toc: tocOf(other) });
   searchDocs.push({ id: it.id, kind: 'ood', itemId: it.id, title: it.title, section: '', route: it.route, origin: LLD_ORIGIN, ...(it.supplementary ? { supplementary: true } : {}), text: [...intro, ...constraints, ...other].map(plainText).join(' ').slice(0, 4000) + ' ' + classes.map((c) => c.name).join(' ') });
 }
 

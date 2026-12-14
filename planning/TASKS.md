@@ -68,4 +68,5 @@ Status: `[x]` done · `[~]` in progress · `[ ]` pending. Verification commands 
 - [x] **T-505 Pipeline** — `file:` lesson sources, LLD problem/pattern builder, link mapping (pinned-commit fallback), file classification, separate LLD metrics, missing-upstream image handling.
 - [x] **T-506 UI** — `/ood` regrouped (primer, LLD by difficulty, patterns, OOP), LLD-aware problem page (file picker, known issues, no-code pages), nav label "LLD".
 - [x] **T-507 Tests** — `tests/lld.test.js`; axe, mobile and route sweeps (TEST_REPORT §10).
+- [x] **T-508 Corrected pattern examples** — 13 files in `web/supplementary/lld-patterns/*.py`, shown after the upstream code (D-028, TEST_REPORT §11).
 
