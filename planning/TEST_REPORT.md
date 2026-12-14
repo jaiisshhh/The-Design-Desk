@@ -147,3 +147,5 @@ Site: https://the-design-desk-sd.vercel.app (Vercel; `/api` proxied to the Cloud
 
 **Sweeps:** 256 routes in the development build with React warnings captured: **0 warnings, 0 errors**. Unit tests: 76 passed. Validate: 0 problems.
 
+**Live site after deploy (https://the-design-desk-sd.vercel.app):** URL and page change together on every tested nav link (0 samples of a new URL over the old page on 4 of 5, one 5 ms sample on the fifth), progress bar shown while code loads; with code prefetched, navigations take 22–48 ms on all 8 main sections; a fresh lesson load paints at 0.55 s (0.26 s of it network) with layout shift 0. Test data removed afterwards.
+
