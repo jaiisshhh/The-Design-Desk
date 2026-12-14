@@ -1,5 +1,5 @@
-import { Suspense, lazy, useEffect, useRef, useState } from 'react';
-import { Link, NavLink, Outlet, useLocation } from 'react-router';
+import { Suspense, useEffect, useRef, useState } from 'react';
+import { Link, NavLink, Outlet, ScrollRestoration, useLocation, useNavigation } from 'react-router';
 import {
   Network, Map as MapIcon, BookOpen, MessageSquare, Boxes, Repeat, Library, Wrench, LayoutDashboard, Bookmark, Search, Sun, Moon, Monitor,
   Menu, X, ChevronDown, Settings, Info, CalendarDays, Route as RouteIcon, Layers, Brain, Swords, NotebookText, Pin, PencilRuler,
@@ -9,8 +9,19 @@ import { useUi } from '../../context/UiContext.jsx';
 import { Toasts, Loading } from '../common/ui.jsx';
 import { storageRecoveredKey } from '../../context/ProgressContext.jsx';
 import { SyncIndicator } from '../sync/SyncIndicator.jsx';
+import { lazyComponent } from '../common/lazyComponent.jsx';
+import { prefetchRouteCode, prefetchAllRouteCode } from '../../routes.jsx';
+import { getItemByRoute, loadItem, loadDoc } from '../../content/catalog.js';
 
-const SearchDialog = lazy(() => import('../search/SearchDialog.jsx'));
+// Preloadable (no Suspense): opening search never waits on React's minimum spinner time.
+const SearchDialog = lazyComponent(
+  () =>
+    import('../search/SearchDialog.jsx').then((m) => {
+      m.warmSearch(); // start indexing as soon as the search code arrives (hover, focus or open)
+      return m;
+    }),
+  { fallback: null },
+);
 
 export const NAV = [
   { to: '/roadmap', label: 'Roadmap', icon: MapIcon },
@@ -145,10 +156,86 @@ function Brand() {
   );
 }
 
+/** Prefetch a page's code and content when the user shows intent (hover, focus, touch). */
+function prefetchUrl(href) {
+  let url;
+  try {
+    url = new URL(href, window.location.href);
+  } catch {
+    return;
+  }
+  if (url.origin !== window.location.origin) return;
+  const path = url.pathname.replace(/\/practice$/, '');
+  prefetchRouteCode(url.pathname);
+  const item = getItemByRoute(path);
+  if (item) loadItem(item.id).catch(() => {});
+  const doc = /^\/docs\/([^/]+)$/.exec(url.pathname);
+  if (doc) loadDoc(doc[1]).catch(() => {});
+}
+
+function usePrefetchOnIntent() {
+  useEffect(() => {
+    let timer = null;
+    const linkOf = (e) => e.target?.closest?.('a[href^="/"]');
+    const onOver = (e) => {
+      const a = linkOf(e);
+      if (!a) return;
+      clearTimeout(timer);
+      timer = setTimeout(() => prefetchUrl(a.getAttribute('href')), 65); // ignore links the pointer only passes over
+    };
+    const onOut = () => clearTimeout(timer);
+    const onNow = (e) => {
+      const a = linkOf(e);
+      if (a) prefetchUrl(a.getAttribute('href'));
+    };
+    document.addEventListener('pointerover', onOver, { passive: true });
+    document.addEventListener('pointerout', onOut, { passive: true });
+    document.addEventListener('touchstart', onNow, { passive: true });
+    document.addEventListener('focusin', onNow);
+    // After the first page has settled, fetch the remaining page code in idle time.
+    const idleStart = setTimeout(prefetchAllRouteCode, 2500);
+    return () => {
+      clearTimeout(timer);
+      clearTimeout(idleStart);
+      document.removeEventListener('pointerover', onOver);
+      document.removeEventListener('pointerout', onOut);
+      document.removeEventListener('touchstart', onNow);
+      document.removeEventListener('focusin', onNow);
+    };
+  }, []);
+}
+
+/** Thin bar at the top while the next page's code or data is loading. */
+function NavigationProgress() {
+  const navigation = useNavigation();
+  const busy = navigation.state !== 'idle';
+  return <div className={`nav-progress${busy ? ' active' : ''}`} aria-hidden="true" />;
+}
+
+/** First-load placeholder: the header frame and a loading line, without any page code. */
+export function ShellFallback() {
+  return (
+    <>
+      <header className="topnav">
+        <span className="brand">
+          <span className="brand-mark" aria-hidden="true">
+            <Network />
+          </span>
+          <span>The Design Desk</span>
+        </span>
+      </header>
+      <main id="main" tabIndex={-1}>
+        <Loading />
+      </main>
+    </>
+  );
+}
+
 export function AppShell() {
   const { openSearch, searchOpen, setSearchOpen, toast } = useUi();
   const [drawer, setDrawer] = useState(false);
-  const loc = useLocation();
+  const navigation = useNavigation();
+  usePrefetchOnIntent();
   const isMac = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigator.platform);
 
   useEffect(() => {
@@ -156,13 +243,11 @@ export function AppShell() {
     if (key) toast(`Saved progress was unreadable and has been backed up as "${key}". Starting fresh.`, { duration: 9000 });
   }, [toast]);
 
-  // Scroll to top on route change unless navigating to a hash.
-  useEffect(() => {
-    if (!loc.hash) window.scrollTo({ top: 0 });
-  }, [loc.pathname]); // eslint-disable-line react-hooks/exhaustive-deps
-
   return (
     <>
+      {/* New pages start at the top (or at #anchor); Back/Forward return to where you were. */}
+      <ScrollRestoration />
+      <NavigationProgress />
       <a className="skip-link" href="#main">
         Skip to content
       </a>
@@ -179,7 +264,7 @@ export function AppShell() {
           ))}
         </nav>
         <span className="nav-spacer" />
-        <button className="search-trigger" onClick={() => openSearch()} aria-label={`Search topics… ${isMac ? '⌘' : 'Ctrl'} K`}>
+        <button className="search-trigger" onClick={() => openSearch()} onPointerEnter={() => SearchDialog.preload().catch(() => {})} onFocus={() => SearchDialog.preload().catch(() => {})} aria-label={`Search topics… ${isMac ? '⌘' : 'Ctrl'} K`}>
           <Search aria-hidden="true" />
           <span className="label">Search topics…</span>{' '}
           <span className="kbd">{isMac ? '⌘' : 'Ctrl'} K</span>
@@ -197,7 +282,7 @@ export function AppShell() {
       </header>
       <MobileDrawer open={drawer} onClose={() => setDrawer(false)} />
       {/* The single "main" landmark for every page; tabIndex lets the skip link move focus here. */}
-      <main id="main" tabIndex={-1}>
+      <main id="main" tabIndex={-1} aria-busy={navigation.state !== 'idle' || undefined}>
         <Suspense fallback={<Loading />}>
           <Outlet />
         </Suspense>
@@ -216,11 +301,7 @@ export function AppShell() {
           </span>
         </div>
       </footer>
-      {searchOpen && (
-        <Suspense fallback={null}>
-          <SearchDialog onClose={() => setSearchOpen(false)} />
-        </Suspense>
-      )}
+      {searchOpen && <SearchDialog onClose={() => setSearchOpen(false)} />}
       <Toasts />
     </>
   );

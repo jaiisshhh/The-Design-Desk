@@ -10,7 +10,7 @@ import { LearnLayout } from '../components/learning/LearnLayout.jsx';
 import { useStudyTimer, StudyTimerWidget } from '../components/learning/StudyTimer.jsx';
 import { Breadcrumbs, BookmarkButton, CompleteButton, SourceNote, SupplementaryBanner, PrevNext, ItemLink, NotesPanel } from '../components/learning/LessonParts.jsx';
 import { PrintButton } from '../components/learning/StudyTools.jsx';
-import { DifficultyBadge, Loading, Tabs, SupplementaryBadge, useDocumentTitle } from '../components/common/ui.jsx';
+import { DifficultyBadge, Loading, Tabs, SupplementaryBadge, useDocumentTitle, LoadError } from '../components/common/ui.jsx';
 import NotFound from './NotFound.jsx';
 
 export default function OodProblem() {
@@ -24,7 +24,7 @@ function OodView({ item }) {
   const { progress, repo } = useProgress();
   const [params, setParams] = useSearchParams();
   const practice = params.get('practice') === '1';
-  const { data, loading } = useAsync(() => loadItem(item.id), [item.id]);
+  const { data, loading, error } = useAsync(() => loadItem(item.id), [item.id]);
   const timer = useStudyTimer(item.id);
   const { prev, next } = neighbours(item.id, progress.activePath);
   useDocumentTitle(item.title);
@@ -92,6 +92,7 @@ function OodView({ item }) {
         </header>
         <SupplementaryBanner item={item} />
         {loading && <Loading />}
+        {error && <LoadError what="this problem" />}
         {data && (
           <>
             {data.attribution?.length > 0 && <HastRenderer nodes={data.attribution} className="prose attribution" />}

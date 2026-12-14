@@ -1,6 +1,7 @@
 // Catalog access + lazy content loaders. catalog.json is small metadata and is
 // bundled eagerly; everything else is split into per-item chunks.
 import catalog from './generated/catalog.json';
+import { reloadForStaleChunk } from '../services/chunkRecovery.js';
 
 export { catalog };
 export const items = catalog.items;
@@ -40,7 +41,16 @@ const itemLoaders = import.meta.glob('./generated/items/*.json', { import: 'defa
 const docLoaders = import.meta.glob('./generated/docs/*.json', { import: 'default' });
 const cache = new Map();
 function memo(key, fn) {
-  if (!cache.has(key)) cache.set(key, fn().catch((e) => { cache.delete(key); throw e; }));
+  if (!cache.has(key))
+    cache.set(
+      key,
+      fn().catch((e) => {
+        cache.delete(key);
+        // Content chunks are content-hashed too: after a deploy, an old tab reloads to get the new names.
+        reloadForStaleChunk(e);
+        throw e;
+      }),
+    );
   return cache.get(key);
 }
 
@@ -53,12 +63,16 @@ export const loadDoc = (id) => memo(`doc:${id}`, () => {
   return loader ? loader() : Promise.reject(new Error(`No document ${id}`));
 });
 export const loadFlashcards = () => memo('flashcards', () => import('./generated/flashcards.json').then((m) => m.default));
+/** Card ids and lesson links only (a few KB), for counts and weak areas. */
+export const loadFlashcardIndex = () => memo('flashcard-index', () => import('./generated/flashcard-index.json').then((m) => m.default));
 export const loadResources = () => memo('resources', () => import('./generated/resources.json').then((m) => m.default));
 export const loadRevision = () => memo('revision', () => import('./generated/revision.json').then((m) => m.default));
 export const loadSearchDocs = () => memo('search', () => import('./generated/search-docs.json').then((m) => m.default));
 export const loadPages = () => memo('pages', () => import('./generated/pages.json').then((m) => m.default));
 export const loadToolkitData = () => memo('toolkit', () => import('./generated/toolkit-data.json').then((m) => m.default));
 export const loadEstimation = () => memo('estimation', () => import('./generated/estimation.json').then((m) => m.default));
+/** Several loads combined under one cached key (one stable promise per page). */
+export const loadAll = (key, loaders) => memo(`all:${key}`, () => Promise.all(loaders.map((load) => load())));
 export const loadCoverage = () => memo('coverage', () => import('./generated/coverage.json').then((m) => m.default));
 
 export const GITHUB_URL = 'https://github.com/donnemartin/system-design-primer';

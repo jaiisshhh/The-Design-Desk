@@ -1,12 +1,12 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { Brain, Bookmark, Hash, Image as ImageIcon, NotebookPen, Repeat, Search, Table, Gauge, Flag } from 'lucide-react';
-import { loadRevision, loadToolkitData, loadFlashcards, getItem } from '../content/catalog.js';
+import { loadRevision, loadToolkitData, loadFlashcardIndex, getItem, loadAll } from '../content/catalog.js';
 import { useAsync, useHashScroll } from '../hooks/useContent.js';
 import { useProgress } from '../context/ProgressContext.jsx';
 import { HastRenderer } from '../components/markdown/HastRenderer.jsx';
 import { Diagram } from '../components/markdown/Diagram.jsx';
-import { Loading, SupplementaryBadge, useDocumentTitle } from '../components/common/ui.jsx';
+import { Loading, SupplementaryBadge, useDocumentTitle, LoadError } from '../components/common/ui.jsx';
 import { PinButton } from '../components/learning/StudyTools.jsx';
 import { useSearchParams } from 'react-router';
 import { isDue } from '../services/srs.js';
@@ -14,7 +14,7 @@ import { isDue } from '../services/srs.js';
 export default function Revision() {
   useDocumentTitle('Revision center');
   const { progress } = useProgress();
-  const { data } = useAsync(() => Promise.all([loadRevision(), loadToolkitData(), loadFlashcards()]), []);
+  const { data, error } = useAsync(() => loadAll('revision', [loadRevision, loadToolkitData, loadFlashcardIndex]), []);
   const [params] = useSearchParams();
   const termParam = params.get('term');
   const [q, setQ] = useState(termParam || '');
@@ -54,7 +54,7 @@ export default function Revision() {
         <a href="#numbers">Numbers to know</a>
         <a href="#diagrams">Diagrams</a>
       </nav>
-      {!data && <Loading />}
+      {!data && (error ? <LoadError what="the revision center" /> : <Loading />)}
       {data && (
         <>
           <section className="section" id="definitions">

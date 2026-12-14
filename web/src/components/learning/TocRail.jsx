@@ -7,7 +7,9 @@ export function useActiveHeading(ids) {
     if (!ids.length) return undefined;
     const els = ids.map((id) => document.getElementById(id)).filter(Boolean);
     if (!els.length) return undefined;
-    const onScroll = () => {
+    let frame = 0;
+    const measure = () => {
+      frame = 0;
       const offset = 90;
       let current = els[0].id;
       for (const el of els) {
@@ -16,9 +18,15 @@ export function useActiveHeading(ids) {
       }
       setActive(current);
     };
-    onScroll();
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(measure); // at most once per frame
+    };
+    measure();
     window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener('scroll', onScroll);
+    };
   }, [ids.join('|')]); // eslint-disable-line react-hooks/exhaustive-deps
   return active;
 }

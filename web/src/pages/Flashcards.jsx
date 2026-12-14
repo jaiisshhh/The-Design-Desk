@@ -5,7 +5,7 @@ import { loadFlashcards, getItem, getModule, modules, catalog } from '../content
 import { useAsync } from '../hooks/useContent.js';
 import { useProgress } from '../context/ProgressContext.jsx';
 import { HastRenderer } from '../components/markdown/HastRenderer.jsx';
-import { EmptyState, Loading, Segmented, useDocumentTitle } from '../components/common/ui.jsx';
+import { EmptyState, Loading, Segmented, useDocumentTitle, LoadError } from '../components/common/ui.jsx';
 import { GRADES, schedule, previewIntervals, isDue } from '../services/srs.js';
 
 const MODES = [
@@ -27,7 +27,7 @@ function shuffled(arr, seed) {
 
 export default function Flashcards() {
   useDocumentTitle('Flashcards');
-  const { data, loading } = useAsync(() => loadFlashcards(), []);
+  const { data, loading, error } = useAsync(() => loadFlashcards(), []);
   const { progress, repo } = useProgress();
   const [params, setParams] = useSearchParams();
   const deck = params.get('deck') || 'all';
@@ -109,7 +109,7 @@ export default function Flashcards() {
         <div className="eyebrow">Revision</div>
         <h1>Flashcards</h1>
         <p>
-          The primer's three original Anki decks ({catalog.stats.flashcards} cards), with spaced repetition. Grade each card after revealing it; reviews are scheduled with a
+          The primer's three original Anki decks ({catalog.stats.flashcards} cards) plus a supplementary deck ({catalog.stats.supplementaryFlashcards || 0} cards, labelled), with spaced repetition. Grade each card after revealing it; reviews are scheduled with a
           simplified SM-2 algorithm and stored in this browser.
         </p>
       </header>
@@ -165,6 +165,7 @@ export default function Flashcards() {
         ))}
       </div>
       {loading && <Loading />}
+      {error && <LoadError what="the flashcards" />}
       {data && !card && (
         <EmptyState
           icon={Brain}

@@ -36,6 +36,16 @@ export function createIndex(docs, contextOf = () => '') {
   return ms;
 }
 
+/**
+ * Same index, built in small chunks that yield to the browser between them, so building it
+ * (~2,000 documents) never freezes typing or scrolling.
+ */
+export async function createIndexAsync(docs, contextOf = () => '') {
+  const ms = createIndex([], contextOf);
+  await ms.addAllAsync(docs, { chunkSize: 120 });
+  return ms;
+}
+
 export function expandQuery(q) {
   const lower = q.toLowerCase().trim();
   const extra = Object.entries(SYNONYMS)

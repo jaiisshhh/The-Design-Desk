@@ -1,4 +1,4 @@
-import { memo, useMemo } from 'react';
+import { memo, useEffect, useMemo, useState } from 'react';
 import { Fragment, jsx, jsxs } from 'react/jsx-runtime';
 import { toJsxRuntime } from 'hast-util-to-jsx-runtime';
 import { Link } from 'react-router';
@@ -126,12 +126,58 @@ const components = {
 };
 
 /** Render build-time HAST. `nodes` is an array of HAST nodes (usually <section>s). */
+// Very long documents (the translated READMEs: ~170 top-level blocks, ~450 KB) are rendered in
+// slices so the page appears at once and the browser never freezes for a second. Everything
+// else renders in one go. With a #hash in the URL we render everything so the target exists.
+const PROGRESSIVE_MIN = 100;
+const FIRST_SLICE = 24;
+const NEXT_SLICE = 24;
+
+function renderNodes(list) {
+  return toJsxRuntime({ type: 'root', children: list }, { Fragment, jsx, jsxs, components, passNode: true });
+}
+
 export const HastRenderer = memo(function HastRenderer({ nodes, className = 'prose', filter }) {
-  const content = useMemo(() => {
-    const list = filter ? nodes.filter(filter) : nodes;
-    return toJsxRuntime({ type: 'root', children: list }, { Fragment, jsx, jsxs, components, passNode: true });
-  }, [nodes, filter]);
-  return <div className={className}>{content}</div>;
+  const list = useMemo(() => (filter ? nodes.filter(filter) : nodes), [nodes, filter]);
+  const progressive = list.length > PROGRESSIVE_MIN && !window.location.hash;
+  const [count, setCount] = useState(() => (progressive ? FIRST_SLICE : list.length));
+  useEffect(() => {
+    setCount(progressive ? FIRST_SLICE : list.length);
+    if (!progressive) return undefined;
+    let cancelled = false;
+    let handle = 0;
+    const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 16));
+    const cancel = window.cancelIdleCallback || clearTimeout;
+    const step = () => {
+      if (cancelled) return;
+      setCount((c) => {
+        const n = Math.min(list.length, c + NEXT_SLICE);
+        if (n < list.length) handle = idle(step, { timeout: 300 });
+        return n;
+      });
+    };
+    handle = idle(step, { timeout: 300 });
+    return () => {
+      cancelled = true;
+      cancel(handle);
+    };
+  }, [list, progressive]);
+  // Slices are rendered (and memoised) independently, so adding a slice doesn't redo earlier ones.
+  const slices = useMemo(() => {
+    const out = [];
+    for (let i = 0; i < list.length; i += NEXT_SLICE) out.push(list.slice(i, i + NEXT_SLICE));
+    return out;
+  }, [list]);
+  const shown = progressive ? Math.ceil(count / NEXT_SLICE) : slices.length;
+  return (
+    <div className={className}>
+      {progressive ? slices.slice(0, shown).map((slice, i) => <Slice key={i} nodes={slice} />) : <Slice nodes={list} />}
+    </div>
+  );
+});
+
+const Slice = memo(function Slice({ nodes }) {
+  return renderNodes(nodes);
 });
 
 export { SmartLink };

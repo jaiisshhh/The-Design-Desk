@@ -1,19 +1,19 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { Brain, Check, X, CalendarCheck, Sparkles, ListChecks } from 'lucide-react';
-import { catalog, loadFlashcards, loadEstimation, getItem } from '../content/catalog.js';
+import { catalog, loadFlashcards, loadEstimation, getItem, loadAll } from '../content/catalog.js';
 import { useAsync } from '../hooks/useContent.js';
 import { useProgress } from '../context/ProgressContext.jsx';
 import { HastRenderer } from '../components/markdown/HastRenderer.jsx';
 import { EstimationCard } from '../components/practice/EstimationCard.jsx';
-import { EmptyState, Loading, ProgressBar, SupplementaryBadge, useDocumentTitle } from '../components/common/ui.jsx';
+import { EmptyState, Loading, ProgressBar, SupplementaryBadge, useDocumentTitle, LoadError } from '../components/common/ui.jsx';
 import { GRADES, schedule, previewIntervals } from '../services/srs.js';
 import { buildReviewQueue, gradeQuestion, weakAreas } from '../services/practice.js';
 import { dayKey } from '../services/progress/schema.js';
 
 export default function Review() {
   useDocumentTitle('Daily review');
-  const { data } = useAsync(() => Promise.all([loadFlashcards(), loadEstimation()]), []);
+  const { data, error } = useAsync(() => loadAll('review', [loadFlashcards, loadEstimation]), []);
   const { progress, repo } = useProgress();
   const [queue, setQueue] = useState(null);
   const [idx, setIdx] = useState(0);
@@ -36,7 +36,7 @@ export default function Review() {
     setAnswer(null);
   };
 
-  if (!data) return <Loading />;
+  if (!data) return error ? <div className="page page-narrow"><LoadError what="today’s review" /></div> : <Loading />;
   const item = queue?.[idx];
   return (
     <div className="page page-narrow">

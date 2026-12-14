@@ -83,3 +83,14 @@ Owner's choice (2026-12-11). `vercel.json` proxies `/api/*` to the existing Clou
 
 ### D-025 — Primer README moved to PRIMER.md
 Owner approved (2026-12-11): the repository root README now describes The Design Desk website; the primer's original README.md was moved with `git mv` to `PRIMER.md` (content unchanged, history kept). The pipeline reads `PRIMER.md` and treats links to `README.md` (translations, GitHub URLs) as pointing to it. Coverage unchanged: 376/376 sections.
+
+### D-026 — Navigation: route-level lazy loading, prefetching, self-healing chunks
+Reported problem: clicking a link changed the URL but the old page stayed until a refresh. Cause: pages were `React.lazy` components rendered inside a transition, so React kept the old page (no feedback) while the code loaded, and after a deploy an open tab requested chunk files that no longer existed. Changes:
+- Pages use React Router's route `lazy`: the router loads a page's code *before* committing, so URL and page change together; `useNavigation()` drives a slim progress bar (shown after 120 ms).
+- Code (and lesson/problem/document content) is prefetched on hover/focus/touch; all page code is prefetched in idle time after the first page settles.
+- Chunk-load failures (code or content) trigger one automatic reload (guarded to once per minute); otherwise a friendly "couldn't load — Try again" message. Vite's `vite:preloadError` is handled the same way.
+- No build timestamp in files that ship to the browser, so chunk names only change when their content changes (a no-op rebuild renamed 87 of 253 chunks before, 0 after).
+- Code-split widgets (tools, search dialog) are preloaded and rendered without Suspense: React keeps a Suspense fallback visible for ≥300 ms, which made 10 ms loads feel slow.
+- `useAsync` returns already-loaded data synchronously (no loading flash on revisits) and never shows the previous page's data; combined loads use one cached promise (`loadAll`).
+- `ScrollRestoration`: new pages start at the top, Back/Forward restore the previous position.
+

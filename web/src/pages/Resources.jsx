@@ -3,7 +3,7 @@ import { Link, useSearchParams } from 'react-router';
 import { ExternalLink, Search, Archive, Download, Library } from 'lucide-react';
 import { loadResources, getItem, getModule, modules, catalog } from '../content/catalog.js';
 import { useAsync } from '../hooks/useContent.js';
-import { EmptyState, Loading, useDocumentTitle } from '../components/common/ui.jsx';
+import { EmptyState, Loading, useDocumentTitle, LoadError } from '../components/common/ui.jsx';
 
 const TYPE_LABEL = {
   article: 'Technical article',
@@ -28,7 +28,7 @@ const PAGE = 60;
 
 export default function Resources() {
   useDocumentTitle('Resource library');
-  const { data, loading } = useAsync(() => loadResources(), []);
+  const { data, loading, error } = useAsync(() => loadResources(), []);
   const [params, setParams] = useSearchParams();
   const [q, setQ] = useState(params.get('q') || '');
   const [limit, setLimit] = useState(PAGE);
@@ -126,6 +126,7 @@ export default function Resources() {
       </div>
       <DownloadsStrip />
       {loading && <Loading />}
+      {error && <LoadError what="the resource library" />}
       {data && (
         <>
           <p className="muted" style={{ fontSize: 13, margin: '4px 0 10px' }}>

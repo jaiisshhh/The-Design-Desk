@@ -4,7 +4,7 @@ import { Info } from 'lucide-react';
 import { capacity, availabilityDowntime, seriesParallel, convertUnits, formatBytes, formatSeconds, formatRate, UNITS, perSecondFromMonthly } from '../../services/calculators.js';
 import { loadToolkitData, getItem } from '../../content/catalog.js';
 import { bloomSize, bloomFalsePositiveRate } from '../../services/rateLimiters.js';
-import { Loading, Segmented } from '../common/ui.jsx';
+import { Loading, Segmented, LoadError } from '../common/ui.jsx';
 
 function Num({ label, value, onChange, step = 1, min = 0, suffix, hint }) {
   return (
@@ -164,10 +164,11 @@ export function LatencyExplorer() {
   const [q, setQ] = useState('');
   const [scale, setScale] = useState('log');
   useEffect(() => {
-    loadToolkitData().then(setData);
+    loadToolkitData().then(setData).catch(() => setData({ failed: true }));
   }, []);
   const rows = useMemo(() => (data ? data.latency.filter((l) => l.label.toLowerCase().includes(q.toLowerCase())) : []), [data, q]);
   if (!data) return <Loading />;
+  if (data.failed) return <LoadError what="this tool's data" />;
   const max = Math.max(...data.latency.map((l) => l.ns));
   const fmt = (ns) => (ns >= 1e6 ? `${(ns / 1e6).toLocaleString()} ms` : ns >= 1e3 ? `${(ns / 1e3).toLocaleString()} µs` : `${ns} ns`);
   const width = (ns) => (scale === 'log' ? (Math.log10(ns + 1) / Math.log10(max + 1)) * 100 : (ns / max) * 100);
@@ -223,7 +224,7 @@ export function UnitConverter() {
   const [from, setFrom] = useState('GB');
   const [data, setData] = useState(null);
   useEffect(() => {
-    loadToolkitData().then(setData);
+    loadToolkitData().then(setData).catch(() => setData({ failed: true }));
   }, []);
   return (
     <div className="tool">
@@ -267,7 +268,7 @@ export function UnitConverter() {
           (1,024 bytes), while 1 KB (SI) is 1,000 bytes. The difference grows to ~10% at TB/TiB scale.
         </p>
       </div>
-      {data && (
+      {data && !data.failed && (
         <div className="card" style={{ marginTop: 14 }}>
           <strong>Powers of two (original table)</strong>
           <table className="data-table" style={{ marginTop: 8 }}>

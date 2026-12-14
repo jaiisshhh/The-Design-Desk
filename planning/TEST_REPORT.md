@@ -121,3 +121,29 @@ Site: https://the-design-desk-sd.vercel.app (Vercel; `/api` proxied to the Cloud
 
 **Not covered.** Real iOS/Android devices and Safari/Firefox (Chromium only); screen-reader walkthrough (automated audit only); load testing of the sync backend.
 
+## 9. Smoothness and navigation pass (2026-12-14)
+
+**Reported bug reproduced on the live site:** after clicking a nav link the URL changed immediately but the previous page stayed visible for 17–409 ms (seconds on slow networks; indefinitely after a deploy). Fixed (D-026): URL and page now change together, with a progress bar during loading. Verified: after a click the old page is visible only for the few milliseconds React takes to render.
+
+**Measured on a production build (local preview):**
+| | Before | After |
+|---|---|---|
+| Tool pages (e.g. drawing board, simulators) | 326 ms (React's 300 ms minimum spinner) | 15–25 ms |
+| Translated README pages | one 911 ms freeze | progressive rendering, longest task 105 ms |
+| First lesson visit (cache-aside) | 190 ms, 153 ms freeze | 77 ms, no freeze |
+| Home | 120 ms | 20 ms |
+| First search (Ctrl+K) | 195 ms freeze while indexing | no freeze (indexed in chunks, warmed on hover) |
+| Dashboard / Revision card data | full 1.24 MB deck | 13 KB index |
+| Chunk names changed by a no-op rebuild | 87 / 253 | 0 / 253 |
+
+**Bugs found and fixed along the way:**
+- Estimation page stuck on "Loading…" forever when its data had been loaded by another component first (race in the new data hook) — fixed and re-tested across six page sequences.
+- Pages that spun forever or went blank when content failed to load (Revision, Review, OOD problems, documents, estimation, flashcards, resources, module print, calculators) now show "We couldn't load … — Try again"; lessons/problems no longer show raw error text.
+- Scrolling re-rendered the whole lesson page (including the 140-item sidebar) on every scroll event; the reading-progress bar and "Read N%" are now isolated components, scroll handlers run at most once per frame, and the bar uses a GPU transform.
+- Back/Forward always jumped to the top; positions are now restored.
+- Flashcards subtitle omitted the supplementary deck.
+
+**Self-healing after deploys (simulated):** a missing lesson content chunk triggered exactly one automatic reload, the loop guard held, and the page ended on the friendly error (the file was still missing); with the file restored it loads. A missing page-code chunk was never even requested — idle prefetching had already loaded it.
+
+**Sweeps:** 256 routes in the development build with React warnings captured: **0 warnings, 0 errors**. Unit tests: 76 passed. Validate: 0 problems.
+

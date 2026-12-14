@@ -63,6 +63,21 @@ export function EmptyState({ icon: Icon, title, children, action, level = 2 }) {
   );
 }
 
+/** Friendly replacement for a failed content load, with a retry. */
+export function LoadError({ what = 'this page' }) {
+  const offline = typeof navigator !== 'undefined' && navigator.onLine === false;
+  return (
+    <div className="callout callout-warning" role="alert" style={{ alignItems: 'center' }}>
+      <span style={{ flex: 1 }}>
+        We couldn’t load {what}. {offline ? 'You appear to be offline — reconnect and try again.' : 'Please check your connection and try again.'}
+      </span>
+      <button className="btn btn-sm" onClick={() => window.location.reload()}>
+        Try again
+      </button>
+    </div>
+  );
+}
+
 export function Loading({ label = 'Loading…' }) {
   return (
     <div className="loading" role="status">

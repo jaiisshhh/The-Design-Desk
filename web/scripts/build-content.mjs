@@ -827,8 +827,9 @@ const pathOut = paths.map((p) => {
 const aliases = {};
 for (const i of items) for (const a of i.aliases || []) aliases[a] = i.id;
 
+// No build timestamp here: catalog.json ships in the main bundle, and a timestamp would rename
+// every code chunk on every deploy (breaking navigation in tabs opened before the deploy).
 writeJson(path.join(GENERATED_DIR, 'catalog.json'), {
-  generatedAt: new Date().toISOString(),
   source: { repository: GITHUB_BASE, license: 'CC BY 4.0', author: 'Donne Martin' },
   stats,
   modules: moduleOut,
@@ -867,6 +868,8 @@ if (linkCheck) {
 for (const [id, payload] of itemPayloads) writeJson(path.join(GENERATED_DIR, 'items', `${id}.json`), payload);
 writeJson(path.join(GENERATED_DIR, 'pages.json'), pagePayloads);
 writeJson(path.join(GENERATED_DIR, 'flashcards.json'), { decks });
+// Small index (ids and lesson links only) for pages that count or rank cards without showing them.
+writeJson(path.join(GENERATED_DIR, 'flashcard-index.json'), { decks: decks.map((d) => ({ id: d.id, cards: d.cards.map((c) => ({ id: c.id, relatedId: c.relatedId || null })) })) });
 writeJson(path.join(GENERATED_DIR, 'resources.json'), { resources });
 writeJson(path.join(GENERATED_DIR, 'search-docs.json'), searchDocs);
 writeJson(path.join(GENERATED_DIR, 'revision.json'), {
@@ -1039,7 +1042,6 @@ writeText(path.join(PLANNING_DIR, 'curriculum.md'), md);
 
 // Coverage facts consumed by validate-content.mjs and the /dev/coverage page
 writeJson(path.join(GENERATED_DIR, 'coverage.json'), {
-  generatedAt: new Date().toISOString(),
   errors,
   warnings,
   unmapped: unmapped.map((s) => ({ key: s.key, title: s.title, line: s.startLine })),

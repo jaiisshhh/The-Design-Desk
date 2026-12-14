@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { Target, TrendingDown, Swords, Brain, Calculator } from 'lucide-react';
-import { catalog, getItem, loadFlashcards, loadEstimation } from '../../content/catalog.js';
+import { catalog, getItem, loadFlashcardIndex, loadEstimation } from '../../content/catalog.js';
 import { useProgress } from '../../context/ProgressContext.jsx';
 import { ProgressBar } from '../common/ui.jsx';
 import { weekProgress, weakAreas, weakRubric, mockScore } from '../../services/practice.js';
@@ -70,7 +70,7 @@ export function WeakAreasCard() {
   const { progress } = useProgress();
   const [cards, setCards] = useState([]);
   useEffect(() => {
-    loadFlashcards().then((f) => setCards(f.decks.flatMap((d) => d.cards)));
+    loadFlashcardIndex().then((f) => setCards(f.decks.flatMap((d) => d.cards)));
   }, []);
   const weak = useMemo(() => weakAreas({ progress, items: catalog.items, cards }).slice(0, 6), [progress, cards]);
   const rubric = weakRubric(progress.mocks);

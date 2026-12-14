@@ -5,11 +5,11 @@ import { loadEstimation } from '../content/catalog.js';
 import { useAsync, useHashScroll } from '../hooks/useContent.js';
 import { useProgress } from '../context/ProgressContext.jsx';
 import { EstimationCard } from '../components/practice/EstimationCard.jsx';
-import { EmptyState, Loading, Segmented, SupplementaryBadge, useDocumentTitle } from '../components/common/ui.jsx';
+import { EmptyState, Loading, Segmented, SupplementaryBadge, useDocumentTitle, LoadError } from '../components/common/ui.jsx';
 
 export default function Estimation() {
   useDocumentTitle('Estimation practice');
-  const { data, loading } = useAsync(() => loadEstimation(), []);
+  const { data, loading, error } = useAsync(() => loadEstimation(), []);
   const { progress } = useProgress();
   const [params] = useSearchParams();
   const only = params.get('exercise');
@@ -34,6 +34,7 @@ export default function Estimation() {
         </p>
       </header>
       {loading && <Loading />}
+      {error && <LoadError what="the exercises" />}
       {data && !data.exercises.length && (
         <EmptyState icon={Calculator} title="No exercises yet">
           The exercise bank is generated from web/supplementary/data/estimation.json.

@@ -14,7 +14,7 @@ import { Breadcrumbs, BookmarkButton, SourceNote, SupplementaryBanner, Prerequis
 import { useHighlights, HighlightsPanel, ReadAloud, PrintButton } from '../components/learning/StudyTools.jsx';
 import { BoardEditor } from '../components/board/Board.jsx';
 import { useRef } from 'react';
-import { DifficultyBadge, Loading, Segmented, SupplementaryBadge, Tabs, useDocumentTitle } from '../components/common/ui.jsx';
+import { DifficultyBadge, Loading, Segmented, SupplementaryBadge, Tabs, useDocumentTitle, LoadError } from '../components/common/ui.jsx';
 import { interviewStatus } from './Interview.jsx';
 import NotFound from './NotFound.jsx';
 
@@ -155,7 +155,7 @@ function ProblemView({ item, practice }) {
 
         <SupplementaryBanner item={item} />
         {loading && <Loading label="Loading problem…" />}
-        {error && <p className="callout callout-warning">Could not load this problem.</p>}
+        {error && <LoadError what="this problem" />}
         {data && (
           <div ref={articleRef}>
             {practice && (

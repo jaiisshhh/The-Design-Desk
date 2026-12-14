@@ -5,7 +5,8 @@ import { getItemByRoute, getModule, loadItem, neighbours } from '../content/cata
 import { useProgress } from '../context/ProgressContext.jsx';
 import { usePreferences } from '../context/PreferencesContext.jsx';
 import { useUi } from '../context/UiContext.jsx';
-import { useAsync, useHashScroll, useScrollRatio } from '../hooks/useContent.js';
+import { useAsync, useHashScroll, readScrollRatio } from '../hooks/useContent.js';
+import { ReadingProgressBar, ReadPercent } from '../components/learning/ReadingProgress.jsx';
 import { HastRenderer } from '../components/markdown/HastRenderer.jsx';
 import { LearnLayout } from '../components/learning/LearnLayout.jsx';
 import { TocList, useActiveHeading } from '../components/learning/TocRail.jsx';
@@ -14,7 +15,7 @@ import {
   Breadcrumbs, BookmarkButton, CompleteButton, RevisionToggle, SourceNote, SupplementaryBanner, Prerequisites, Takeaways, KnowledgeCheck, NotesPanel,
   RelatedTopics, ToolLinks, PrevNext, ItemMetaLine,
 } from '../components/learning/LessonParts.jsx';
-import { Loading, StatusIcon, useDocumentTitle } from '../components/common/ui.jsx';
+import { Loading, StatusIcon, useDocumentTitle, LoadError } from '../components/common/ui.jsx';
 import { useHighlights, HighlightsPanel, ReadAloud, PrintButton, WhereUsed } from '../components/learning/StudyTools.jsx';
 import { statusOf } from '../services/stats.js';
 import NotFound from './NotFound.jsx';
@@ -35,7 +36,6 @@ function LessonView({ item }) {
   const { prev, next, index, total, inPath } = neighbours(item.id, progress.activePath);
   const lp = progress.lessons[item.id];
   const timer = useStudyTimer(item.id);
-  const ratio = useScrollRatio();
   const toc = data?.toc || [];
   const ids = useMemo(() => toc.map((t) => t.id), [toc]);
   const active = useActiveHeading(ids);
@@ -64,12 +64,30 @@ function LessonView({ item }) {
     }
   }, [data]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // Persist reading position (throttled) — separate from completion.
+  // Persist reading position once scrolling pauses — read from the layout, so scrolling itself
+  // never re-renders the page.
+  const activeRef = useRef(active);
+  activeRef.current = active;
   useEffect(() => {
     if (!data) return undefined;
-    const t = setTimeout(() => repo.saveReadingPosition(item.id, { anchor: active, ratio }), 800);
-    return () => clearTimeout(t);
-  }, [ratio, active, data, item.id, repo]);
+    let t = null;
+    let last = null;
+    const save = () => {
+      const pos = { anchor: activeRef.current, ratio: Math.round(readScrollRatio() * 1000) / 1000 };
+      if (last && last.anchor === pos.anchor && Math.abs(last.ratio - pos.ratio) < 0.01) return;
+      last = pos;
+      repo.saveReadingPosition(item.id, pos);
+    };
+    const onScroll = () => {
+      clearTimeout(t);
+      t = setTimeout(save, 1200);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => {
+      clearTimeout(t);
+      window.removeEventListener('scroll', onScroll);
+    };
+  }, [data, item.id, repo]);
 
   useEffect(() => () => setFocusMode(false), [setFocusMode]);
 
@@ -88,7 +106,9 @@ function LessonView({ item }) {
         <div className="rail-status">
           <StatusIcon status={status} /> {status === 'completed' ? 'Completed' : status === 'in-progress' ? 'In progress' : 'Not started'}
         </div>
-        <div className="rail-status muted">Read {Math.round(ratio * 100)}% of page</div>
+        <div className="rail-status muted">
+          <ReadPercent />
+        </div>
         {inPath && (
           <div className="rail-status muted">
             Item {index + 1} of {total} in path
@@ -108,7 +128,7 @@ function LessonView({ item }) {
 
   return (
     <>
-      <div className="reading-progress" style={{ width: `${ratio * 100}%` }} aria-hidden="true" />
+      <ReadingProgressBar />
       {focusMode && (
         <div className="focus-bar">
           <span className="title">
@@ -149,7 +169,7 @@ function LessonView({ item }) {
           <SupplementaryBanner item={item} />
 
           {loading && <Loading label="Loading lesson…" />}
-          {error && <p className="callout callout-warning">Could not load this lesson: {String(error.message)}</p>}
+          {error && <LoadError what="this lesson" />}
           {data && (
             <div ref={articleRef} className={item.supplementary ? 'supplementary-content' : 'original-content'} aria-label={item.supplementary ? 'Supplementary content written for this platform' : 'Original content from the System Design Primer'}>
               <HastRenderer nodes={data.body} />

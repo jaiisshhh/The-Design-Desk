@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router';
-import { createIndex, runSearch, catalogContext } from '../../services/search.js';
+import { createIndexAsync, runSearch, catalogContext } from '../../services/search.js';
 import { Search, CornerDownLeft, BookOpen, MessageSquare, Boxes, Brain, Library, Hash, X } from 'lucide-react';
 import { loadSearchDocs, getItem, getModule, catalog } from '../../content/catalog.js';
 import { useUi } from '../../context/UiContext.jsx';
@@ -18,8 +18,19 @@ const KIND = {
 
 let indexPromise;
 function getIndex() {
-  if (!indexPromise) indexPromise = loadSearchDocs().then((docs) => createIndex(docs, catalogContext(catalog)));
+  if (!indexPromise)
+    indexPromise = loadSearchDocs()
+      .then((docs) => createIndexAsync(docs, catalogContext(catalog)))
+      .catch((e) => {
+        indexPromise = null; // allow a retry
+        throw e;
+      });
   return indexPromise;
+}
+
+/** Start loading and indexing in the background (called when the user shows intent to search). */
+export function warmSearch() {
+  getIndex().catch(() => {});
 }
 
 function snippet(text, terms) {
@@ -41,6 +52,7 @@ export default function SearchDialog({ onClose }) {
   const { searchQuery } = useUi();
   const [q, setQ] = useState(searchQuery || '');
   const [ms, setMs] = useState(null);
+  const [indexError, setIndexError] = useState(false);
   const [active, setActive] = useState(0);
   const [kind, setKind] = useState('all');
   const navigate = useNavigate();
@@ -48,11 +60,13 @@ export default function SearchDialog({ onClose }) {
   const inputRef = useRef(null);
 
   useEffect(() => {
-    getIndex().then(setMs);
+    let alive = true;
+    getIndex().then((index) => alive && setMs(index), () => alive && setIndexError(true));
     inputRef.current?.focus();
     const prev = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     return () => {
+      alive = false;
       document.body.style.overflow = prev;
     };
   }, []);
@@ -114,7 +128,8 @@ export default function SearchDialog({ onClose }) {
           ))}
         </div>
         <ul className="search-results" id="search-results" role="listbox" ref={listRef}>
-          {!ms && <li className="search-empty">Building the search index…</li>}
+          {!ms && !indexError && <li className="search-empty">Building the search index…</li>}
+          {indexError && <li className="search-empty">Search couldn’t load. Check your connection, then close and reopen search.</li>}
           {ms && q.trim().length < 2 && <li className="search-empty">Type at least two characters. Try "database replication", "cache-aside", "CAP" or "url shortener".</li>}
           {ms && q.trim().length >= 2 && !results.length && <li className="search-empty">No results for "{q}".</li>}
           {results.map((r, i) => {

@@ -5,7 +5,7 @@ import { catalog, loadDoc, getItem } from '../content/catalog.js';
 import { useAsync, useHashScroll } from '../hooks/useContent.js';
 import { HastRenderer } from '../components/markdown/HastRenderer.jsx';
 import { TocList, useActiveHeading } from '../components/learning/TocRail.jsx';
-import { Loading, useDocumentTitle } from '../components/common/ui.jsx';
+import { Loading, useDocumentTitle, LoadError } from '../components/common/ui.jsx';
 import { Breadcrumbs } from '../components/learning/LessonParts.jsx';
 import NotFound from './NotFound.jsx';
 
@@ -13,7 +13,7 @@ export default function Doc() {
   const { docId } = useParams();
   const meta = catalog.documents.find((d) => d.id === docId);
   useDocumentTitle(meta?.title);
-  const { data, loading } = useAsync(() => (meta ? loadDoc(docId) : Promise.reject(new Error('missing'))), [docId]);
+  const { data, loading, error } = useAsync(() => (meta ? loadDoc(docId) : Promise.reject(new Error('missing'))), [docId]);
   const toc = useMemo(() => (data?.toc || []).filter((t) => t.level <= 3), [data]);
   const active = useActiveHeading(useMemo(() => toc.map((t) => t.id), [toc]));
   useHashScroll(Boolean(data));
@@ -53,6 +53,7 @@ export default function Doc() {
             </span>
           </div>
           {loading && <Loading />}
+          {error && meta && <LoadError what="this document" />}
           {data && <HastRenderer nodes={data.body} />}
         </article>
       </div>

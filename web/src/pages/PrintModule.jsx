@@ -1,8 +1,8 @@
 import { useParams, Link } from 'react-router';
-import { getModuleBySlug, getItem, loadItem } from '../content/catalog.js';
+import { getModuleBySlug, getItem, loadItem, loadAll } from '../content/catalog.js';
 import { useAsync } from '../hooks/useContent.js';
 import { HastRenderer } from '../components/markdown/HastRenderer.jsx';
-import { Loading, useDocumentTitle } from '../components/common/ui.jsx';
+import { Loading, useDocumentTitle, LoadError } from '../components/common/ui.jsx';
 import { PrintButton } from '../components/learning/StudyTools.jsx';
 import NotFound from './NotFound.jsx';
 
@@ -11,7 +11,7 @@ export default function PrintModule() {
   const { moduleSlug } = useParams();
   const m = getModuleBySlug(moduleSlug);
   useDocumentTitle(m ? `${m.title} (print)` : 'Print');
-  const { data, loading } = useAsync(() => (m ? Promise.all(m.itemIds.map((id) => loadItem(id).then((p) => ({ it: getItem(id), p })))) : Promise.resolve([])), [moduleSlug]);
+  const { data, loading, error } = useAsync(() => (m ? loadAll(`print:${m.id}`, m.itemIds.map((id) => () => loadItem(id).then((p) => ({ it: getItem(id), p })))) : Promise.resolve([])), [moduleSlug]);
   if (!m) return <NotFound what="module" />;
   return (
     <div className="page page-narrow">
@@ -35,6 +35,7 @@ export default function PrintModule() {
         </p>
       </header>
       {loading && <Loading label="Preparing the module…" />}
+      {error && <LoadError what="this module" />}
       {data?.map(({ it, p }, i) => (
         <section key={it.id} className={i ? 'print-break' : ''} style={{ marginTop: 28 }}>
           <h2 style={{ fontSize: 22, marginBottom: 4 }}>{it.title}</h2>
