@@ -84,14 +84,14 @@ export function prefetchRouteCode(pathname) {
   }
 }
 
-/** Load every page's code in idle time, so later navigations never wait for code. */
+/** Load every page's code in idle time (small parallel batches), so later navigations never wait. */
 export function prefetchAllRouteCode() {
   const importers = [...new Set(pageRoutes.map((r) => r.lazy?.importer).filter(Boolean))];
   const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 200));
-  const next = () => {
-    const imp = importers.shift();
-    if (!imp) return;
-    imp().catch(() => {}).finally(() => idle(next, { timeout: 2000 }));
+  const batch = () => {
+    const group = importers.splice(0, 6);
+    if (!group.length) return;
+    Promise.allSettled(group.map((imp) => imp())).then(() => idle(batch, { timeout: 1000 }));
   };
-  idle(next, { timeout: 2000 });
+  idle(batch, { timeout: 1000 });
 }
