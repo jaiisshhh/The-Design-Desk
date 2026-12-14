@@ -1,9 +1,9 @@
 import { Link, useNavigate } from 'react-router';
 import {
   ArrowRight, Map as MapIcon, MessageSquare, Play, Clock, Layers, BookOpen, Image as ImageIcon, Library, Brain, Repeat, Video, FileText, BookMarked, Newspaper,
-  GraduationCap, Target, Sparkles, History, Compass,
+  GraduationCap, Target, Sparkles, History, Compass, Boxes, Network,
 } from 'lucide-react';
-import { modules, paths, stats, getItem, problemItems, catalog } from '../content/catalog.js';
+import { modules, paths, stats, getItem, getModule, problemItems, catalog, TRACKS, itemsOf, modulesOf, activePathFor } from '../content/catalog.js';
 import { useProgress } from '../context/ProgressContext.jsx';
 import { scopeProgress, recommendNext, formatMinutes, humanSeconds } from '../services/stats.js';
 import { DifficultyBadge, ProgressBar, Ring, useDocumentTitle } from '../components/common/ui.jsx';
@@ -12,7 +12,8 @@ export default function Home() {
   useDocumentTitle(null);
   const { progress, repo } = useProgress();
   const navigate = useNavigate();
-  const path = paths.find((p) => p.id === progress.activePath) || paths[0];
+  const path = activePathFor(progress, 'system-design');
+  const sdModules = modulesOf('system-design');
   const all = catalog.items.map((i) => i.id);
   const overall = scopeProgress(progress, all, getItem);
   const pathProg = scopeProgress(progress, path.lessons, getItem);
@@ -177,9 +178,9 @@ export default function Home() {
       <section className="section">
         <div className="section-head">
           <div>
-            <h2>The learning roadmap</h2>
+            <h2>The System Design roadmap</h2>
             <p>
-              {modules.length} modules in a deliberate order. Each one tells you why it matters, what it builds on and what comes next. Modules marked “Supplementary” were written
+              {sdModules.length} modules in a deliberate order (low-level design has its own <Link to="/roadmap/lld">LLD roadmap</Link>). Each one tells you why it matters, what it builds on and what comes next. Modules marked “Supplementary” were written
               for this platform to cover topics the primer does not.
             </p>
           </div>
@@ -188,9 +189,9 @@ export default function Home() {
           </Link>
         </div>
         <ol className="module-timeline">
-          {modules.map((m, i) => {
+          {sdModules.map((m, i) => {
             const pr = scopeProgress(progress, m.itemIds, getItem);
-            const nextMod = modules[i + 1];
+            const nextMod = sdModules[i + 1];
             const firstOpen = m.itemIds.map(getItem).find((it) => progress.lessons[it.id]?.status !== 'completed') || getItem(m.itemIds[0]);
             return (
               <li key={m.id} className="module-row">
@@ -229,7 +230,7 @@ export default function Home() {
                       <div>
                         <span className="fact-label">Builds on</span>{' '}
                         {m.prerequisiteModules.map((id, k) => {
-                          const pm = modules.find((x) => x.id === id);
+                          const pm = getModule(id);
                           return (
                             <span key={id}>
                               {k > 0 && ', '}
@@ -270,51 +271,52 @@ export default function Home() {
       <section className="section">
         <div className="section-head">
           <div>
-            <h2>Choose your learning path</h2>
-            <p>Paths share the same lessons — completing a lesson in one path completes it in every path.</p>
+            <h2>Two separate tracks</h2>
+            <p>System Design and Low-Level Design are learned separately: each has its own modules, roadmap, learning paths and progress.</p>
           </div>
           <Link to="/paths" className="btn btn-sm">
-            Compare paths <ArrowRight />
+            All learning paths <ArrowRight />
           </Link>
         </div>
-        <div className="grid grid-4">
-          {paths.map((p) => {
-            const pr = scopeProgress(progress, p.lessons, getItem);
-            const active = progress.activePath === p.id;
+        <div className="grid grid-2">
+          {['system-design', 'lld'].map((track) => {
+            const t = TRACKS[track];
+            const ids = itemsOf(track).map((i) => i.id);
+            const pr = scopeProgress(progress, ids, getItem);
+            const tp = activePathFor(progress, track);
+            const tnext = recommendNext(progress, tp.lessons, getItem);
             return (
-              <div key={p.id} className={`card path-card${active ? ' active' : ''}`}>
+              <div key={track} className="card track-card">
                 <div className="path-card-head">
-                  <Target aria-hidden="true" />
-                  {active && <span className="badge badge-accent">Active</span>}
+                  {track === 'lld' ? <Boxes aria-hidden="true" /> : <Network aria-hidden="true" />}
+                  <span className="badge badge-outline">{modulesOf(track).length} modules</span>
                 </div>
-                <h3 className="card-title">{p.title}</h3>
-                <p className="card-sub">{p.audience}</p>
-                <ul className="mini-list">
-                  {p.objectives.slice(0, 3).map((o) => (
-                    <li key={o}>{o}</li>
-                  ))}
-                </ul>
+                <h3 className="card-title">{t.title}</h3>
+                <p className="card-sub">
+                  {track === 'lld'
+                    ? 'OOP and SOLID, the 22 design patterns with code, and over 50 LLD interview problems with class diagrams and Python solutions.'
+                    : 'The System Design Primer, in-depth lessons on every core topic, and worked interview problems from beginner to advanced.'}
+                </p>
                 <div className="card-meta">
-                  <span>{p.lessons.length} items</span>
-                  <span>{formatMinutes(p.studyMinutes)}</span>
-                  <span>{p.moduleIds.length} modules</span>
-                  <span>{p.difficulty}</span>
+                  <span>{ids.length} items</span>
+                  <span>
+                    Active path: <Link to={`/paths/${tp.id}`}>{tp.title}</Link>
+                  </span>
                 </div>
                 <div style={{ marginTop: 10 }}>
-                  <ProgressBar value={pr.pct} showLabel={false} />
+                  <ProgressBar value={pr.pct} label={`${pr.completed}/${pr.total} complete`} />
                 </div>
                 <div className="btn-row" style={{ marginTop: 12 }}>
-                  <button
-                    className={`btn btn-sm ${active ? '' : 'btn-primary'}`}
-                    onClick={() => {
-                      repo.setActivePath(p.id);
-                      navigate(recommendNext(progress, p.lessons, getItem)?.route || `/paths/${p.id}`);
-                    }}
-                  >
-                    {active ? 'Continue path' : 'Follow this path'}
-                  </button>
-                  <Link className="btn btn-sm btn-ghost" to={`/paths/${p.id}`}>
-                    Details
+                  {tnext && (
+                    <Link className="btn btn-sm btn-primary" to={tnext.route}>
+                      {pr.completed || pr.inProgress ? 'Continue' : 'Start'} <ArrowRight />
+                    </Link>
+                  )}
+                  <Link className="btn btn-sm" to={t.roadmap}>
+                    <MapIcon /> Roadmap
+                  </Link>
+                  <Link className="btn btn-sm btn-ghost" to={t.home}>
+                    Open track
                   </Link>
                 </div>
               </div>
@@ -328,7 +330,7 @@ export default function Home() {
           <div>
             <h2>Interview practice</h2>
             <p>
-              All {problemItems.length} worked problems from the primer, with practice mode that hides the solution until you are ready.
+              {problemItems.length} worked system design problems ({problemItems.filter((p) => !p.supplementary).length} from the primer, the rest written for this site), with practice mode that hides the solution until you are ready.
             </p>
           </div>
           <Link to="/interview" className="btn btn-sm">

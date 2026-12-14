@@ -1016,3 +1016,16 @@ input[type='range'] {
     padding-top: 0;
   }
 }
+
+/* Two tracks (D-030) */
+.dash-subh {
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--text-2);
+  margin: 4px 0 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.track-card .card-title {
+  font-size: 19px;
+}

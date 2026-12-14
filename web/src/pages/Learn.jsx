@@ -1,30 +1,48 @@
 import { Link } from 'react-router';
-import { ArrowRight, Clock, Layers } from 'lucide-react';
+import { ArrowRight, Clock, Layers, Boxes, Map as MapIcon, Compass } from 'lucide-react';
 import { SupplementaryBadge } from '../components/common/ui.jsx';
-import { modules, getItem, catalog, paths } from '../content/catalog.js';
+import { getItem, modulesOf, itemsOf, activePathFor } from '../content/catalog.js';
 import { useProgress } from '../context/ProgressContext.jsx';
 import { scopeProgress, recommendNext, formatMinutes } from '../services/stats.js';
 import { DifficultyBadge, ProgressBar, useDocumentTitle } from '../components/common/ui.jsx';
 
 export default function Learn() {
-  useDocumentTitle('Learn');
+  useDocumentTitle('System Design');
   const { progress } = useProgress();
-  const path = paths.find((p) => p.id === progress.activePath) || paths[0];
+  const modules = modulesOf('system-design');
+  const sdItems = itemsOf('system-design');
+  const path = activePathFor(progress, 'system-design');
   const next = recommendNext(progress, path.lessons, getItem);
-  const overall = scopeProgress(progress, catalog.items.map((i) => i.id), getItem);
+  const overall = scopeProgress(progress, sdItems.map((i) => i.id), getItem);
+  const supp = sdItems.filter((i) => i.type === 'lesson' && i.supplementary).length;
   return (
     <div className="page">
       <header className="page-header">
-        <div className="eyebrow">Curriculum</div>
-        <h1>Learn</h1>
+        <div className="eyebrow">Track · System Design</div>
+        <h1>System Design</h1>
         <p>
-          {catalog.stats.modules} modules, {catalog.stats.chapters} chapters and {catalog.items.length} learning items covering every section of the System Design Primer, in a
-          prerequisite-respecting order — plus {catalog.stats.supplementaryLessons} clearly labelled supplementary lessons on topics the primer does not cover.
+          {modules.length} modules and {sdItems.length} items: every section of the System Design Primer in a prerequisite-respecting order, the in-depth lessons that go
+          beyond it ({supp} supplementary lessons, clearly labelled), and worked interview problems.
         </p>
+        <div className="btn-row" style={{ marginTop: 12 }}>
+          <Link className="btn btn-sm" to="/roadmap">
+            <MapIcon /> System Design roadmap
+          </Link>
+          <Link className="btn btn-sm" to="/topics">
+            <Compass /> Topic map
+          </Link>
+        </div>
       </header>
+      <div className="callout" style={{ marginBottom: 16 }}>
+        <Boxes aria-hidden="true" />
+        <span>
+          Low-level (object-oriented) design is a separate track with its own modules, paths and <Link to="/roadmap/lld">roadmap</Link>: see{' '}
+          <Link to="/ood">Low-Level Design</Link>.
+        </span>
+      </div>
       <div className="learn-summary card">
         <div style={{ flex: 1, minWidth: 220 }}>
-          <ProgressBar value={overall.pct} label={`Overall — ${overall.completed} of ${overall.total} items complete`} />
+          <ProgressBar value={overall.pct} label={`System Design — ${overall.completed} of ${overall.total} items complete`} />
         </div>
         {next && (
           <Link className="btn btn-primary" to={next.route}>

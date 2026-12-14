@@ -20,7 +20,8 @@ describe('low-level design source', () => {
     expect(patterns).toHaveLength(22);
     expect(oop).toHaveLength(9);
     expect(lld).toHaveLength(65);
-    expect(lld.every((i) => i.license === 'GPL-3.0' && i.moduleId === 'object-oriented-design')).toBe(true);
+    expect(lld.every((i) => i.license === 'GPL-3.0' && i.track === 'lld')).toBe(true);
+    expect(new Set(lld.map((i) => i.moduleId))).toEqual(new Set(['object-oriented-design', 'lld-design-patterns', 'lld-problems']));
     expect(catalog.stats).toMatchObject({ lldProblems: 33, lldPatterns: 22, lldOopLessons: 9 });
   });
   it('records the vendored commit in sources/README.md and links source notes to it', () => {
@@ -94,13 +95,17 @@ describe('low-level design source', () => {
     expect(revision.glossary.every((g) => !(g.ownerId || '').startsWith('lld-'))).toBe(true);
     expect(catalog.downloads.every((d) => !d.path.startsWith('sources/'))).toBe(true);
   });
-  it('adds a Low-Level Design path in curriculum order and the problems to the interview paths', () => {
+  it('keeps LLD in its own track: its own modules and paths, and none of it in System Design paths', () => {
     const p = catalog.paths.find((x) => x.id === 'low-level-design');
-    const mod = catalog.modules.find((m) => m.id === 'object-oriented-design');
-    expect(p.lessons).toEqual(mod.itemIds);
-    for (const id of ['interview', 'problem-practice']) {
+    const lldModules = catalog.modules.filter((m) => m.track === 'lld');
+    expect(lldModules.map((m) => m.id)).toEqual(['object-oriented-design', 'lld-design-patterns', 'lld-problems']);
+    expect(p.track).toBe('lld');
+    expect(p.lessons).toEqual(lldModules.flatMap((m) => m.itemIds));
+    for (const sd of catalog.paths.filter((x) => x.track === 'system-design')) expect(sd.lessons.some((id) => catalog.items.find((i) => i.id === id)?.track === 'lld'), sd.id).toBe(false);
+    for (const id of ['lld-interview']) {
       const lessons = catalog.paths.find((x) => x.id === id).lessons;
-      expect(problems.every((i) => lessons.includes(i.id))).toBe(true);
+      expect(lessons.length).toBeGreaterThan(20);
+      expect(lessons.every((x) => catalog.items.find((i) => i.id === x)?.track === 'lld')).toBe(true);
     }
     const order = new Map(catalog.items.map((i, idx) => [i.id, idx]));
     for (const i of lld) for (const pre of i.prerequisites) expect(order.get(pre), `${i.id} -> ${pre}`).toBeLessThan(order.get(i.id));

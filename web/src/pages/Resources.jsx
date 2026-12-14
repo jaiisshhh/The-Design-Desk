@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { ExternalLink, Search, Archive, Download, Library } from 'lucide-react';
-import { loadResources, getItem, getModule, modules, catalog } from '../content/catalog.js';
+import { loadResources, getItem, getModule, modules, catalog, TRACKS, modulesOf } from '../content/catalog.js';
 import { useAsync } from '../hooks/useContent.js';
 import { EmptyState, Loading, useDocumentTitle, LoadError } from '../components/common/ui.jsx';
 
@@ -97,10 +97,14 @@ export default function Resources() {
         </select>
         <select className="select" style={{ width: 'auto', maxWidth: 240 }} value={topic} onChange={(e) => set('topic', e.target.value)} aria-label="Topic">
           <option value="all">All topics</option>
-          {modules.map((m) => (
-            <option key={m.id} value={m.id}>
-              {m.number}. {m.title}
-            </option>
+          {['system-design', 'lld'].map((track) => (
+            <optgroup key={track} label={TRACKS[track].title}>
+              {modulesOf(track).map((m) => (
+                <option key={m.id} value={m.id}>
+                  {m.number}. {m.title}
+                </option>
+              ))}
+            </optgroup>
           ))}
         </select>
         <select className="select" style={{ width: 'auto' }} value={origin} onChange={(e) => set('origin', e.target.value)} aria-label="Cited by">

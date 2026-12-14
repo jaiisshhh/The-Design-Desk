@@ -67,15 +67,19 @@ log(`repository files: ${repoFiles.length}`);
 const items = [];
 const itemById = new Map();
 let order = 0;
-modules.forEach((mod, mi) => {
-  mod.number = mi;
+// Modules are numbered within their track (System Design 0…n, LLD 1…n), D-030.
+const trackCounters = {};
+modules.forEach((mod) => {
+  mod.track = mod.track || 'system-design';
+  trackCounters[mod.track] = (trackCounters[mod.track] ?? (mod.track === 'system-design' ? -1 : 0)) + 1;
+  mod.number = trackCounters[mod.track];
   mod.chapters.forEach((ch, ci) => {
     ch.number = ci + 1;
     ch.lessons.forEach((l) => {
       const type = l.type || 'lesson';
       const route =
         type === 'problem' ? `/interview/${l.slug}` : type === 'ood' ? `/ood/${l.slug}` : `/learn/${mod.slug}/${l.slug}`;
-      const item = { ...l, type, moduleId: mod.id, chapterId: ch.id, order: order++, route, prerequisites: l.prerequisites || [], related: l.related || [], tags: l.tags || [] };
+      const item = { ...l, type, moduleId: mod.id, track: mod.track, chapterId: ch.id, order: order++, route, prerequisites: l.prerequisites || [], related: l.related || [], tags: l.tags || [] };
       if (itemById.has(item.id)) errors.push(`Duplicate item id: ${item.id}`);
       items.push(item);
       itemById.set(item.id, item);
@@ -881,6 +885,8 @@ const topicMap = (() => {
       }
       usedTitles.add(t.title);
       for (const id of ids) if (!itemById.has(id)) errors.push(`asdr topic map: "${t.title}" maps to unknown item ${id}`);
+      // The topic map is System Design only; low-level design is a separate track (D-030).
+      for (const id of ids) if (itemById.get(id)?.track === 'lld') errors.push(`asdr topic map: "${t.title}" maps to LLD item ${id}; the topic map is System Design only`);
       t.items = ids.filter((id) => itemById.has(id));
       // "Go deeper": a primer lesson links to the in-depth supplementary lessons mapped to the same topic.
       const primer = t.items.filter((id) => { const i = itemById.get(id); return i.type === 'lesson' && !i.supplementary && !i.origin; });
@@ -1149,7 +1155,7 @@ const publicItem = (i) => {
   return rest;
 };
 const moduleOut = modules.map((m) => ({
-  id: m.id, number: m.number, slug: m.slug, title: m.title, summary: m.summary, why: m.why, outcomes: m.outcomes, supplementary: Boolean(m.supplementary),
+  id: m.id, track: m.track, number: m.number, slug: m.slug, title: m.title, summary: m.summary, why: m.why, outcomes: m.outcomes, supplementary: Boolean(m.supplementary),
   chapters: m.chapters.map((c) => ({ id: c.id, number: c.number, title: c.title, items: c.lessons.map((l) => l.id) })),
   itemIds: m.chapters.flatMap((c) => c.lessons.map((l) => l.id)),
   readingMinutes: m.chapters.flatMap((c) => c.lessons).reduce((a, l) => a + itemById.get(l.id).readingMinutes, 0),

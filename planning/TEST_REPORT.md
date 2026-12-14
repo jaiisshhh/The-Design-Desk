@@ -266,3 +266,50 @@ Site: https://the-design-desk-sd.vercel.app (Vercel; `/api` proxied to the Cloud
 - Unit tests: 90 pass.
 - The production build passes.
 - The 5 newly cited URLs all return OK.
+
+## 15. Two tracks and nine new worked problems (2026-12-14, D-030, D-031)
+
+**Tracks**
+- `tests/tracks.test.js` (6 tests) checks four things:
+  - every module and item is in exactly one track, with System Design modules first;
+  - modules are numbered within their own track;
+  - every path stays inside one track, and LLD has 2 paths;
+  - the topic map and all prerequisites stay inside their track.
+
+  It also tests the progress migration: an old LLD active path moves to `activeLldPath`.
+- `tests/lld.test.js` now checks the three LLD modules. It also confirms that no System Design path contains an LLD item.
+- Browser (dev build):
+  - `/roadmap` shows 146 System Design topics; `/roadmap/lld` shows 85 LLD topics in 3 stages.
+  - An LLD lesson's sidebar lists only the 3 LLD modules and the 2 LLD paths, and its breadcrumb says "Low-Level Design".
+  - The nav highlights "LLD" on LLD lessons under `/learn/` and "System Design" on SD modules.
+  - Module prev/next links stay within the track.
+  - Home, Learn, the LLD hub, Paths, Dashboard, Flashcards, Resources and Planner all render without errors.
+  - axe found 0 violations on Home, `/roadmap/lld`, `/ood`, `/paths`, the Design Patterns module and the Dashboard.
+  - At 375 px there is no horizontal overflow. The top nav fits at 1024, 1150, 1280 and 1460 px: the longer "System Design" label first clipped "Dashboard", and the search button now shows only its icon up to 1440 px.
+- One bug was found and fixed while testing: module pages crashed because a leftover reference to `modules` remained after the per-track change.
+
+**Nine new worked problems** (Spotify, Tinder, Reddit, Shopify, online code editor, Zoom, code deployment, parking garage reservations, vending fleet)
+- Writers checked their diagrams and code.
+- Three independent reviewers then redid every calculation and ran every code block, and checked claims against the cited sources (Shopify engineering posts, Firecracker docs, RFCs, Reddit's `_sorts.pyx`, the MQTT 5 spec and others). All usage arithmetic was correct, apart from one parking figure.
+- The reviewers made 57 findings (15 + 15 + 27), all applied. The factual or design errors among them:
+  - **Tinder:** a like after a pass silently lost the match. It is fixed, and an assert now covers it. The S2 token was the wrong level; it was recomputed independently.
+  - **Shopify:** stock was double-counted when reloading the stock gate. The idempotency key now stays the same across timeout retries. The shop-move cutover now uses the writer lock described in Shopify's post.
+  - **Code deployment:**
+    - The canary test could never say INCONCLUSIVE; it is now a three-way decision on a confidence interval.
+    - The compare-and-set could log an audit event even after losing the race.
+    - The state machine blocked rolling and blue/green deployments.
+  - **Parking:** reservation arithmetic; transaction-abort handling in PostgreSQL; a late-payment path that hit a primary-key collision; and a pass check that a crafted QR code could crash.
+  - **Vending:**
+    - A broker acknowledgement was treated as end-to-end durability.
+    - Sequence numbers could repeat after a board reset.
+    - Per-machine config documents defeated the CDN, and each document contained its own hash.
+    - Delayed captures were voided too early.
+  - **Code editor and Zoom:** host sizing ignored hyperthreading, and the output limit was smaller than the expected outputs. A dead SFU is now handled with a new peer connection rather than an ICE restart, and the latency budget states its high end honestly.
+- Parking and vending were re-rated to intermediate.
+
+**Final checks**
+- `check-supplementary`: 208 files, no issues.
+- validate: 0 problems.
+- 96 unit tests pass.
+- The production build passes.
+- 73 new URLs checked: 69 OK; 4 are on Medium or the Netflix blog, which block automated checks.

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { Network, List, ZoomIn, ZoomOut, ChevronRight, Clock } from 'lucide-react';
-import { modules, getItem, items } from '../content/catalog.js';
+import { getItem, modulesOf, itemsOf, TRACKS } from '../content/catalog.js';
 import { useProgress } from '../context/ProgressContext.jsx';
 import { scopeProgress, statusOf, formatMinutes } from '../services/stats.js';
 import { DifficultyBadge, Segmented, StatusIcon, ProgressBar, useDocumentTitle } from '../components/common/ui.jsx';
@@ -42,8 +42,17 @@ function matches(filter, item, status) {
   }
 }
 
-export default function Roadmap() {
-  useDocumentTitle('Learning roadmap');
+/** One roadmap per track (D-030): System Design at /roadmap, Low-Level Design at /roadmap/lld. */
+export default function Roadmap({ track = 'system-design' }) {
+  return <RoadmapView key={track} track={track} />;
+}
+
+function RoadmapView({ track }) {
+  const t = TRACKS[track] || TRACKS['system-design'];
+  const other = TRACKS[track === 'lld' ? 'system-design' : 'lld'];
+  const modules = modulesOf(track);
+  const items = itemsOf(track);
+  useDocumentTitle(`${t.title} roadmap`);
   const { progress } = useProgress();
   const [filter, setFilter] = useState('all');
   const [view, setView] = useState(() => (window.innerWidth < 768 ? 'list' : 'graph'));
@@ -68,8 +77,8 @@ export default function Roadmap() {
     });
     const edges = [];
     for (const it of items) {
-      for (const p of it.prerequisites) edges.push({ from: p, to: it.id, kind: 'prereq' });
-      for (const r of it.related || []) edges.push({ from: r, to: it.id, kind: 'related' });
+      for (const p of it.prerequisites) if (pos.has(p)) edges.push({ from: p, to: it.id, kind: 'prereq' });
+      for (const r of it.related || []) if (pos.has(r)) edges.push({ from: r, to: it.id, kind: 'related' });
     }
     return { pos, edges, width: modules.length * (COL_W + COL_GAP) - COL_GAP, height: HEAD_H + maxRows * (NODE_H + NODE_GAP) + 20 };
   }, []);
@@ -107,10 +116,13 @@ export default function Roadmap() {
   return (
     <div className="page roadmap-page" style={{ maxWidth: 'none' }}>
       <header className="page-header" style={{ maxWidth: 1200, margin: '0 auto 18px' }}>
-        <div className="eyebrow">Interactive roadmap</div>
-        <h1>The learning roadmap</h1>
+        <div className="eyebrow">Interactive roadmap · {t.title}</div>
+        <h1>{t.title} roadmap</h1>
         <p>
-          Modules are stages, left to right. Solid lines are <strong>mandatory prerequisites</strong>; dashed lines (optional) are <strong>recommended related topics</strong>.
+          {track === 'lld'
+            ? 'Low-level design is its own track: foundations first, then the design patterns, then interview problems from easy to hard. '
+            : 'System design is its own track: fundamentals, building blocks, distributed systems, then the interview method and worked problems. '}
+          The <Link to={other.roadmap}>{other.title} roadmap</Link> is separate. Modules are stages, left to right. Solid lines are <strong>mandatory prerequisites</strong>; dashed lines (optional) are <strong>recommended related topics</strong>.
           Hover a topic to trace what it depends on and what it unlocks. Click to open it.
         </p>
       </header>

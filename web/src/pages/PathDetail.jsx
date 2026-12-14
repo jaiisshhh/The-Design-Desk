@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router';
 import { ArrowRight } from 'lucide-react';
-import { paths, getItem, getModule } from '../content/catalog.js';
+import { paths, getItem, getModule, activePathFor, TRACKS } from '../content/catalog.js';
 import { useProgress } from '../context/ProgressContext.jsx';
 import { scopeProgress, recommendNext, formatMinutes } from '../services/stats.js';
 import { ProgressBar, Ring, useDocumentTitle } from '../components/common/ui.jsx';
@@ -16,7 +16,8 @@ export default function PathDetail() {
   if (!p) return <NotFound what="learning path" />;
   const pr = scopeProgress(progress, p.lessons, getItem);
   const next = recommendNext(progress, p.lessons, getItem);
-  const active = progress.activePath === p.id;
+  const track = p.track || 'system-design';
+  const active = activePathFor(progress, track).id === p.id;
   // Group consecutive items by module for readability
   const groups = [];
   p.lessons.forEach((id, i) => {
@@ -27,7 +28,7 @@ export default function PathDetail() {
   });
   return (
     <div className="page page-narrow">
-      <Breadcrumbs trail={[{ label: 'Paths', to: '/paths' }, { label: p.title }]} />
+      <Breadcrumbs trail={[{ label: 'Paths', to: '/paths' }, { label: TRACKS[track].title, to: `/paths#${track}` }, { label: p.title }]} />
       <header className="module-hero">
         <div style={{ flex: 1 }}>
           <div className="eyebrow">Learning path</div>
@@ -43,12 +44,12 @@ export default function PathDetail() {
           </div>
           <div className="btn-row" style={{ marginTop: 14 }}>
             {!active && (
-              <button className="btn btn-primary" onClick={() => repo.setActivePath(p.id)}>
+              <button className="btn btn-primary" onClick={() => repo.setActivePath(p.id, track)}>
                 Make this my active path
               </button>
             )}
             {next && (
-              <Link className={`btn ${active ? 'btn-primary' : ''}`} to={next.route} onClick={() => repo.setActivePath(p.id)}>
+              <Link className={`btn ${active ? 'btn-primary' : ''}`} to={next.route} onClick={() => repo.setActivePath(p.id, track)}>
                 Next: {next.title} <ArrowRight />
               </Link>
             )}

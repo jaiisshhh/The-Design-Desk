@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { Brain, ChevronLeft, ChevronRight, Shuffle, Eye, Check, Repeat, Download, RotateCcw, History } from 'lucide-react';
-import { loadFlashcards, getItem, getModule, modules, catalog } from '../content/catalog.js';
+import { loadFlashcards, getItem, getModule, modules, catalog, TRACKS, modulesOf } from '../content/catalog.js';
 import { useAsync } from '../hooks/useContent.js';
 import { useProgress } from '../context/ProgressContext.jsx';
 import { HastRenderer } from '../components/markdown/HastRenderer.jsx';
@@ -133,10 +133,14 @@ export default function Flashcards() {
         </select>
         <select className="select" style={{ width: 'auto', maxWidth: 220 }} value={topic} onChange={(e) => (setTopic(e.target.value), setIdx(0))} aria-label="Topic">
           <option value="all">All topics</option>
-          {modules.map((m) => (
-            <option key={m.id} value={m.id}>
-              {m.title}
-            </option>
+          {['system-design', 'lld'].map((track) => (
+            <optgroup key={track} label={TRACKS[track].title}>
+              {modulesOf(track).map((m) => (
+                <option key={m.id} value={m.id}>
+                  {m.title}
+                </option>
+              ))}
+            </optgroup>
           ))}
         </select>
         <Segmented label="Mode" value={mode} onChange={(m) => (setMode(m), setIdx(0), setRevealed(false), setNow(Date.now()))} options={MODES} />

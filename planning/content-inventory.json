@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:44:29.473Z",
+  "generatedAt": "2026-12-14T17:45:11.406Z",
   "repositoryRoot": ".",
   "files": [
     {
@@ -550,7 +550,7 @@
           "anchor": "object-oriented-design-interview-questions-with-solutions",
           "depth": 2,
           "line": 353,
-          "primaryTopic": "Low-Level Design (OOD)",
+          "primaryTopic": "LLD Foundations",
           "owner": "ood-overview",
           "destination": "/learn/object-oriented-design/object-oriented-design-overview#object-oriented-design-interview-questions-with-solutions",
           "images": [],

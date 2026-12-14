@@ -168,6 +168,16 @@
     padding: 6px 8px;
   }
 }
+/* Up to wide screens the search button shows its icon only, so every main link fits (Ctrl/⌘ K still opens it). */
+@media (min-width: 921px) and (max-width: 1440px) {
+  .search-trigger {
+    min-width: 0;
+  }
+  .search-trigger .label,
+  .search-trigger .kbd {
+    display: none;
+  }
+}
 @media (max-width: 920px) {
   .nav-links {
     display: none;

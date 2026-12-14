@@ -119,3 +119,26 @@ Owner request (2026-12-14): integrate https://github.com/ashishps1/awesome-syste
 - **Reference implementations:** the 11 Python files are shown, unmodified, under Rate Limiting, Load Balancing Algorithms and Consistent Hashing, each with a note. Three have real bugs: the sliding window counter keeps a stale count after idle gaps; the leaky bucket drains slower than its rate; least response time can starve a server. They get corrected, self-testing versions in `web/supplementary/asdr-code/` (same format as D-028). Upstream code is never run.
 - **Metrics and licensing:** primer and LLD metrics are unchanged; coverage reports the topic map separately (`coverage.asdr`). The source is GPL-3.0 like the site; footer, About, LICENSING.md and every page that shows its files credit it and state it does not endorse the site.
 - **Search:** results now show at most two sections of one item before other items get a turn. Without this, the long new lessons filled the whole result list (e.g. "database replication" returned ten sections of one lesson).
+
+### D-030 — Two separate tracks: System Design and Low-Level Design
+Owner request (2026-12-14): "make the course more structured with the addition of the new additions. keep LLD and SD separate don't mix them. keep them two separate roadmap!"
+- **Tracks:** every module and item has a `track`, `system-design` or `lld` (`web/curriculum/tracks.mjs`, run after all content is merged). The two tracks share nothing structural: separate modules (numbered within each track), separate roadmaps (`/roadmap` and `/roadmap/lld`), separate learning paths, separate sidebars, and an active path remembered per track (`activePath`, new `activeLldPath`; an old LLD choice moves to the LLD slot on load). Progress itself stays keyed by item id, so nothing is lost.
+- **LLD structure:** the single 85-item "Low-Level Design (OOD)" module became three modules:
+  - **LLD Foundations:** how LLD interviews work, OOD fundamentals, OOP building blocks and the patterns overview. It keeps id and slug `object-oriented-design`, so lesson URLs are unchanged.
+  - **Design Patterns:** grouped into creational, structural and behavioral.
+  - **LLD Interview Problems:** primer OOD problems, classic problems written for this site, then easy/medium/hard.
+  Pattern and problem URLs (`/ood/…`) are unchanged.
+- **LLD paths:** "Complete Low-Level Design", plus a new "LLD Interview Essentials" (foundations, the ten most-used patterns, a ladder of problems).
+- **System Design structure:** System Design paths no longer contain any LLD or OOD item. The "Complete" path is now "every System Design item" rather than every item. Worked problems are grouped as primer problems, then supplementary problems by difficulty (beginner, intermediate, advanced).
+- **UI:**
+  - Nav says "System Design" (was "Learn") and "LLD", and highlights by track: LLD lessons under `/learn/` light up LLD.
+  - Home shows two track cards. Learn is System Design only. The LLD hub (`/ood`) shows the LLD modules, its roadmap and continue button.
+  - Paths, Dashboard, Planner, Flashcards and Resources list each track separately.
+  - Module pages link prev/next only within their track.
+- **Topic map:** it is System Design only. The build fails if a topic maps to an LLD item. "Design Parking Garage" and "Design Vending Machine" now map to new system design problems instead of the LLD class-design problems, and the LLD items under Digital Wallet and Food Delivery were dropped.
+
+### D-031 — Worked solutions for the uncovered interview problems
+Owner request (2026-12-14): "add worked solutions for the uncovered interview problems". Nine new worked problems (`web/supplementary/problems/`, section A format, 2,800–3,000 words of prose each, original writing; no YouTube or algomaster.io material was used):
+- the 7 topic-map problems that had no lesson: Spotify (music streaming), Tinder (dating app), Reddit (social news site), Shopify (multi-tenant e-commerce), online code editor/runner, Zoom (video conferencing) and code deployment;
+- system design versions of the two prompts that had been mapped to LLD class-design problems: a parking garage reservation system and a vending machine fleet management system.
+The topic map now teaches 129 of its 141 links. Each problem was independently reviewed (TEST_REPORT §15).

@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-14T16:44:52.059Z",
-  "total": 893,
+  "checkedAt": "2026-12-14T17:48:45.464Z",
+  "total": 966,
   "summary": {
-    "ok": 779,
-    "blocked": 51,
+    "ok": 848,
+    "blocked": 54,
     "redirected": 45,
     "not-found": 10,
-    "unreachable": 7,
+    "unreachable": 8,
     "error": 1
   },
   "results": {
@@ -3918,6 +3918,319 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://www.rfc-editor.org/info/rfc9460/"
+    },
+    "https://medium.com/tinder/geosharded-recommendations-part-1-sharding-approach-d5d54e0ec77a": {
+      "status": "unreachable",
+      "error": "ECONNRESET",
+      "archived": {
+        "url": "https://web.archive.org/web/20260723124358/https://medium.com/tinder/geosharded-recommendations-part-1-sharding-approach-d5d54e0ec77a",
+        "timestamp": "20260723124358"
+      }
+    },
+    "https://en.wikipedia.org/wiki/Elo_rating_system": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.aws.amazon.com/iot/latest/developerguide/iot-device-shadows.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.w3.org/TR/encrypted-media/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/reddit-archive/reddit/blob/master/r2/r2/lib/db/_sorts.pyx": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.postgresql.org/docs/current/rangetypes.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Vorbis": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.w3.org/TR/webrtc-svc/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc6716": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc6716/"
+    },
+    "https://www.postgresql.org/docs/current/btree-gist.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.aws.amazon.com/iot/latest/developerguide/x509-client-certs.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://shopify.engineering/a-pods-architecture-to-allow-shopify-to-scale": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/uber/kraken": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://loudandclear.byspotify.com/process": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://loudandclear.byspotify.com/process/"
+    },
+    "https://en.wikipedia.org/wiki/Collaborative_filtering": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://medium.com/tinder/geosharded-recommendations-part-2-architecture-3396a8a7efb": {
+      "status": "blocked",
+      "httpStatus": 403
+    },
+    "https://www.postgresql.org/docs/current/ltree.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://shopify.engineering/mysql-database-shard-balancing-terabyte-scale": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://support.spotify.com/us/article/audio-quality/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Automatic_number-plate_recognition": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/lg/murder": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://ddex.net/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.elastic.co/docs/reference/query-languages/query-dsl/geo-queries": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://loudandclear.byspotify.com/faqs/how-is-streamshare-calculated/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.figma.com/blog/realtime-editing-of-ordered-sequences/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://redis.io/docs/latest/develop/data-types/sorted-sets/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.stripe.com/api/idempotent_requests": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Interval_scheduling": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-device-twins": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.evanmiller.org/how-not-to-sort-by-average-rating.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/opencontainers/image-spec": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://developers.google.com/optimization/routing": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://sre.google/workbook/canarying-releases/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://netflixtechblog.com/automated-canary-analysis-at-netflix-with-kayenta-3260bc7acc69": {
+      "status": "blocked",
+      "httpStatus": 403
+    },
+    "https://medium.com/tinder/geosharded-recommendations-part-3-consistency-2d2cb2f0594b": {
+      "status": "blocked",
+      "httpStatus": 403
+    },
+    "https://bazel.build/remote/caching": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://slsa.dev/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc8445": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc8445/"
+    },
+    "https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://firecracker-microvm.github.io/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Binomial_proportion_confidence_interval": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.itu.int/rec/T-REC-G.114": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.kernel.org/admin-guide/cgroup-v2.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://gvisor.dev/docs/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.kernel.org/doc/html/latest/userspace-api/seccomp_filter.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.docker.com/engine/security/seccomp/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.usenix.org/conference/nsdi20/presentation/agache": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/Shopify/ghostferry": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://shopify.dev/docs/api/usage/rate-limits": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://shopify.dev/docs/api/usage/limits"
+    },
+    "https://en.wikipedia.org/wiki/MQTT": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/jitsi/jitsi-videobridge": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Vehicle_routing_problem": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Planogram": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/ioi/isolate": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Exponential_smoothing": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Content-addressable_storage": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Mann%E2%80%93Whitney_U_test": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc8489": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc8489/"
+    },
+    "https://www.rfc-editor.org/rfc/rfc8656": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc8656/"
+    },
+    "https://www.rfc-editor.org/rfc/rfc8838": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc8838/"
+    },
+    "https://www.rfc-editor.org/rfc/rfc4787": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc4787/"
+    },
+    "https://www.rfc-editor.org/rfc/rfc3550": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc3550/"
+    },
+    "https://www.rfc-editor.org/rfc/rfc3711": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc3711/"
+    },
+    "https://www.rfc-editor.org/rfc/rfc5764": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc5764/"
+    },
+    "https://www.rfc-editor.org/rfc/rfc3264": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc3264/"
+    },
+    "https://www.rfc-editor.org/rfc/rfc8866": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc8866/"
+    },
+    "https://www.rfc-editor.org/rfc/rfc4585": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc4585/"
+    },
+    "https://www.rfc-editor.org/rfc/rfc6464": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc6464/"
+    },
+    "https://www.rfc-editor.org/rfc/rfc8853": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc8853/"
+    },
+    "https://www.rfc-editor.org/rfc/rfc9605": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc9605/"
     }
   }
 }

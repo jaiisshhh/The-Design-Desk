@@ -24,6 +24,7 @@
 import { applySupplementary, applyDiscovered } from './supplementary.mjs';
 import { applyLld, lldReadme } from './lld.mjs';
 import { asdrReadme } from './asdr.mjs';
+import { applyTracks } from './tracks.mjs';
 
 export const modules = [
   {
@@ -1518,6 +1519,8 @@ applySupplementary(modules, paths);
 applyDiscovered(modules, paths);
 // Low-Level Design track from the vendored awesome-low-level-design (GPL-3.0) — see curriculum/lld.mjs.
 applyLld(modules, paths);
+// Two separate tracks, System Design and Low-Level Design, each with its own modules and paths (D-030).
+applyTracks(modules, paths);
 
 // Reading-time heuristics (configurable). See planning/DECISIONS.md D-007.
 export const estimation = {

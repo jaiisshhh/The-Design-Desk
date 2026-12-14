@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { CalendarDays, CircleCheck, Repeat, PenLine, TriangleAlert, RefreshCw, Trash2 } from 'lucide-react';
-import { paths, getItem } from '../content/catalog.js';
+import { paths, getItem, TRACKS, pathsOf } from '../content/catalog.js';
 import { useProgress } from '../context/ProgressContext.jsx';
 import { buildPlan, PRESETS } from '../services/planner.js';
 import { dayKey } from '../services/progress/schema.js';
@@ -81,10 +81,14 @@ export default function Planner() {
           <div className="field">
             <label htmlFor="pl-path">Learning objective (path)</label>
             <select id="pl-path" className="select" value={cfg.pathId} onChange={(e) => set('pathId')(e.target.value)}>
-              {paths.map((p) => (
-                <option key={p.id} value={p.id}>
-                  {p.title} — {formatMinutes(p.studyMinutes)}
-                </option>
+              {['system-design', 'lld'].map((track) => (
+                <optgroup key={track} label={TRACKS[track].title}>
+                  {pathsOf(track).map((p) => (
+                    <option key={p.id} value={p.id}>
+                      {p.title} — {formatMinutes(p.studyMinutes)}
+                    </option>
+                  ))}
+                </optgroup>
               ))}
             </select>
           </div>

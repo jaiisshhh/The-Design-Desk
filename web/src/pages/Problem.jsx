@@ -36,7 +36,7 @@ function ProblemView({ item, practice }) {
   const [hints, setHints] = useState(practice ? 0 : 0);
   const timer = useStudyTimer(item.id, { onFlush: practice ? (id, s) => repo.addPracticeTime(id, s) : undefined });
   useDocumentTitle(practice ? `Practice: ${item.title}` : item.title);
-  const { prev, next } = neighbours(item.id, progress.activePath);
+  const { prev, next } = neighbours(item.id, progress);
   const st = interviewStatus(progress, item.id);
   const articleRef = useRef(null);
   const { toolbar } = useHighlights(articleRef, item.id, Boolean(data) && !practice);

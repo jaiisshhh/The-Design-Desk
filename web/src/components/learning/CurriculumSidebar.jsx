@@ -1,21 +1,23 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router';
 import { ChevronRight, PanelLeftClose, Search, Sparkles } from 'lucide-react';
-import { modules, paths, getItem } from '../../content/catalog.js';
+import { getItem, trackOf, modulesOf, pathsOf, activePathFor } from '../../content/catalog.js';
 import { useProgress } from '../../context/ProgressContext.jsx';
 import { usePreferences } from '../../context/PreferencesContext.jsx';
 import { StatusIcon } from '../common/ui.jsx';
 import { scopeProgress, statusOf } from '../../services/stats.js';
 
 /** Curriculum navigation: path selector, filter, expandable modules with per-item status. */
-export function CurriculumSidebar({ currentId, onNavigate, showCollapse = true }) {
+export function CurriculumSidebar({ currentId, onNavigate, showCollapse = true, track: trackProp }) {
   const { progress, repo } = useProgress();
   const { prefs, update, toggleModule } = usePreferences();
   const [filter, setFilter] = useState('');
   const activeRef = useRef(null);
-  const path = paths.find((p) => p.id === progress.activePath) || paths[0];
-  const inPath = useMemo(() => new Set(path.lessons), [path]);
   const current = currentId ? getItem(currentId) : null;
+  // Only the current track's modules and paths: System Design and LLD never mix (D-030).
+  const track = trackProp || (current ? trackOf(current) : 'system-design');
+  const path = activePathFor(progress, track);
+  const inPath = useMemo(() => new Set(path.lessons), [path]);
 
   // Always expand the module that contains the current lesson.
   useEffect(() => {
@@ -26,7 +28,7 @@ export function CurriculumSidebar({ currentId, onNavigate, showCollapse = true }
   }, [currentId]);
 
   const q = filter.trim().toLowerCase();
-  const visibleModules = modules
+  const visibleModules = modulesOf(track)
     .map((m) => ({ ...m, items: m.itemIds.map(getItem).filter((it) => inPath.has(it.id) && (!q || it.title.toLowerCase().includes(q))) }))
     .filter((m) => m.items.length);
 
@@ -37,8 +39,8 @@ export function CurriculumSidebar({ currentId, onNavigate, showCollapse = true }
           <label className="sr-only" htmlFor="path-select">
             Learning path
           </label>
-          <select id="path-select" className="select select-sm" value={path.id} onChange={(e) => repo.setActivePath(e.target.value)}>
-            {paths.map((p) => (
+          <select id="path-select" className="select select-sm" value={path.id} onChange={(e) => repo.setActivePath(e.target.value, track)}>
+            {pathsOf(track).map((p) => (
               <option key={p.id} value={p.id}>
                 {p.title} ({p.lessons.length})
               </option>

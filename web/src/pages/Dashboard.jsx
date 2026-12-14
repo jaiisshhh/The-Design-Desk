@@ -1,6 +1,6 @@
 import { Link } from 'react-router';
 import { Activity, Bookmark, CalendarDays, CircleCheck, Clock, Flame, MessageSquare, Repeat, Target, History, LayoutDashboard } from 'lucide-react';
-import { modules, paths, catalog, getItem, problemItems } from '../content/catalog.js';
+import { modules, catalog, getItem, problemItems, activePathFor, modulesOf, TRACKS } from '../content/catalog.js';
 import { useProgress } from '../context/ProgressContext.jsx';
 import { scopeProgress, recommendNext, lastNDays, completionsOverTime, formatMinutes, humanSeconds, statusOf } from '../services/stats.js';
 import { EmptyState, ProgressBar, Ring, StatusIcon, useDocumentTitle } from '../components/common/ui.jsx';
@@ -12,7 +12,7 @@ export default function Dashboard() {
   const { progress, repo } = useProgress();
   const all = catalog.items.map((i) => i.id);
   const overall = scopeProgress(progress, all, getItem);
-  const path = paths.find((p) => p.id === progress.activePath) || paths[0];
+  const path = activePathFor(progress, 'system-design');
   const pathProg = scopeProgress(progress, path.lessons, getItem);
   const studyStats = repo.getStudyStatistics();
   const next = recommendNext(progress, path.lessons, getItem);
@@ -112,8 +112,10 @@ export default function Dashboard() {
 
         <section className="card dash-wide">
           <h2 className="dash-h">Module completion</h2>
-          <div className="module-bars">
-            {modules.map((m) => {
+          {['system-design', 'lld'].map((track) => (
+          <div key={track} className="module-bars" style={{ marginBottom: 14 }}>
+            <h3 className="dash-subh">{TRACKS[track].title}</h3>
+            {modulesOf(track).map((m) => {
               const pr = scopeProgress(progress, m.itemIds, getItem);
               return (
                 <Link key={m.id} to={`/learn/${m.slug}`} className="module-bar">
@@ -130,6 +132,7 @@ export default function Dashboard() {
               );
             })}
           </div>
+          ))}
         </section>
 
         <section className="card dash-wide">

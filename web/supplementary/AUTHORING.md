@@ -11,6 +11,13 @@ Supplementary content is **original writing for The Design Desk**. It is never c
 5. Python code must be correct and idiomatic (Python 3.10+). OOD solutions must run: include a `if __name__ == "__main__":` block with asserts and run it with `python -I <file>` before finishing.
 6. Never edit files outside the folder you were assigned. Never edit the original repository (the folder above `web/`).
 
+## Two separate tracks
+
+The site has two tracks that never mix (DECISIONS D-030): **System Design** (primer lessons, topic lessons, worked SD problems, paper notes) and **Low-Level Design** (OOD fundamentals, OOP lessons, design patterns, OOD and LLD problems). A new item belongs to exactly one track:
+* Its `prerequisites` must come from the same track. Cross-track pointers go in prose links only.
+* The Topic map (`web/curriculum/asdr.mjs`) may only map to System Design items. The build fails otherwise.
+* A system design problem stays at the architecture level; class design belongs to the LLD track.
+
 ## Link schemes (inside Markdown)
 
 | Write | Links to |

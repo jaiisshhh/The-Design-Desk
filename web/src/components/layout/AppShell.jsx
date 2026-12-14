@@ -11,7 +11,7 @@ import { storageRecoveredKey } from '../../context/ProgressContext.jsx';
 import { SyncIndicator } from '../sync/SyncIndicator.jsx';
 import { lazyComponent } from '../common/lazyComponent.jsx';
 import { prefetchRouteCode, prefetchAllRouteCode } from '../../routes.jsx';
-import { getItemByRoute, loadItem, loadDoc } from '../../content/catalog.js';
+import { getItemByRoute, getModuleBySlug, loadItem, loadDoc } from '../../content/catalog.js';
 
 // Preloadable (no Suspense): opening search never waits on React's minimum spinner time.
 const SearchDialog = lazyComponent(
@@ -23,12 +23,25 @@ const SearchDialog = lazyComponent(
   { fallback: null },
 );
 
+/**
+ * Which top-level item is current. LLD module and lesson pages live under /learn/ but belong to
+ * the LLD track, so they light up "LLD", never "System Design" (the tracks are separate, D-030).
+ */
+export function navActive(to, pathname) {
+  const under = (p) => pathname === p || pathname.startsWith(`${p}/`);
+  const learnModule = /^\/learn\/([^/]+)/.exec(pathname)?.[1];
+  const lldPage = under('/ood') || (learnModule && getModuleBySlug(learnModule)?.track === 'lld');
+  if (to === '/learn') return under('/learn') && !lldPage;
+  if (to === '/ood') return Boolean(lldPage);
+  return under(to);
+}
+
 export const NAV = [
-  { to: '/roadmap', label: 'Roadmap', icon: MapIcon },
-  { to: '/learn', label: 'Learn', icon: BookOpen },
+  { to: '/learn', label: 'System Design', icon: BookOpen, title: 'System Design track: modules, lessons and worked problems' },
+  { to: '/roadmap', label: 'Roadmap', icon: MapIcon, title: 'Roadmaps: System Design and Low-Level Design (separate)' },
   { to: '/topics', label: 'Topics', icon: Compass, title: 'Topic map: every system design topic, linked to its lessons' },
   { to: '/interview', label: 'Interview', icon: MessageSquare },
-  { to: '/ood', label: 'LLD', icon: Boxes, title: 'Low-level design (object-oriented design)' },
+  { to: '/ood', label: 'LLD', icon: Boxes, title: 'Low-Level Design track (object-oriented design): foundations, patterns, problems' },
   { to: '/practice', label: 'Practice', icon: Swords, title: 'Daily review, mock interviews, estimation and drawing board' },
   { to: '/revision', label: 'Revision', icon: Repeat, secondary: true },
   { to: '/resources', label: 'Resources', icon: Library, secondary: true },
@@ -129,11 +142,14 @@ function MobileDrawer({ open, onClose }) {
           <NavLink to="/" end>
             <Layers /> Home
           </NavLink>
-          {NAV.map((n) => (
-            <NavLink key={n.to} to={n.to}>
-              <n.icon /> {n.label}
-            </NavLink>
-          ))}
+          {NAV.map((n) => {
+            const active = navActive(n.to, loc.pathname);
+            return (
+              <Link key={n.to} to={n.to} className={active ? 'active' : undefined} aria-current={active ? 'page' : undefined}>
+                <n.icon /> {n.label}
+              </Link>
+            );
+          })}
           <div className="menu-sep" />
           {MORE.map((n) => (
             <NavLink key={n.to} to={n.to}>
@@ -235,6 +251,7 @@ export function ShellFallback() {
 export function AppShell() {
   const { openSearch, searchOpen, setSearchOpen, toast } = useUi();
   const [drawer, setDrawer] = useState(false);
+  const loc = useLocation();
   const navigation = useNavigation();
   usePrefetchOnIntent();
   const isMac = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigator.platform);
@@ -258,11 +275,14 @@ export function AppShell() {
         </button>
         <Brand />
         <nav className="nav-links" aria-label="Main">
-          {NAV.map((n) => (
-            <NavLink key={n.to} to={n.to} className={({ isActive }) => `nav-link${isActive ? ' active' : ''}${n.secondary ? ' secondary' : ''}`} title={n.title}>
-              {n.label}
-            </NavLink>
-          ))}
+          {NAV.map((n) => {
+            const active = navActive(n.to, loc.pathname);
+            return (
+              <Link key={n.to} to={n.to} className={`nav-link${active ? ' active' : ''}${n.secondary ? ' secondary' : ''}`} title={n.title} aria-current={active ? 'page' : undefined}>
+                {n.label}
+              </Link>
+            );
+          })}
         </nav>
         <span className="nav-spacer" />
         <button className="search-trigger" onClick={() => openSearch()} onPointerEnter={() => SearchDialog.preload().catch(() => {})} onFocus={() => SearchDialog.preload().catch(() => {})} aria-label={`Search topics… ${isMac ? '⌘' : 'Ctrl'} K`}>

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:44:29.557Z",
+  "generatedAt": "2026-12-14T17:45:11.489Z",
   "note": "Generated from web/curriculum/curriculum.mjs. \"prerequisites\" are mandatory; \"related\" and \"recommendedNext\" are recommended.",
   "topics": [
     {
@@ -230,7 +230,7 @@
         "resilience-patterns"
       ],
       "recommendedNext": [
-        "communication-osi"
+        "sd-x-code-deployment-system"
       ]
     },
     {
@@ -272,7 +272,7 @@
         "powers-of-two"
       ],
       "recommendedNext": [
-        "http"
+        "sd-x-video-conferencing"
       ]
     },
     {
@@ -362,7 +362,8 @@
       ],
       "related": [],
       "recommendedNext": [
-        "dns-in-depth"
+        "dns-in-depth",
+        "sd-x-video-conferencing"
       ]
     },
     {
@@ -457,7 +458,10 @@
         "object-storage"
       ],
       "recommendedNext": [
-        "url-to-page"
+        "sd-x-music-streaming",
+        "sd-x-code-deployment-system",
+        "sd-x-multi-tenant-ecommerce",
+        "sd-x-video-conferencing"
       ]
     },
     {
@@ -556,7 +560,7 @@
         "consistent-hashing"
       ],
       "recommendedNext": [
-        "horizontal-scaling"
+        "sd-x-video-conferencing"
       ]
     },
     {
@@ -604,7 +608,7 @@
         "cache-fundamentals"
       ],
       "recommendedNext": [
-        "reverse-proxy"
+        "sd-x-online-code-editor"
       ]
     },
     {
@@ -721,6 +725,7 @@
         "sd-mint",
         "sd-sales-rank",
         "sd-x-hotel-reservation",
+        "sd-x-parking-garage-system",
         "sd-x-file-sync",
         "sd-x-ticket-booking",
         "sd-x-payment-system"
@@ -746,7 +751,7 @@
         "consistency-models"
       ],
       "recommendedNext": [
-        "master-slave-replication"
+        "sd-x-parking-garage-system"
       ]
     },
     {
@@ -924,7 +929,9 @@
         "scatter-gather"
       ],
       "recommendedNext": [
-        "consistent-hashing"
+        "sd-x-dating-app",
+        "sd-x-social-news-site",
+        "sd-x-multi-tenant-ecommerce"
       ]
     },
     {
@@ -1111,6 +1118,7 @@
       "related": [],
       "recommendedNext": [
         "storage-engines",
+        "sd-x-dating-app",
         "sd-x-chat-system",
         "sd-x-collaborative-editor",
         "paper-bigtable",
@@ -1203,6 +1211,8 @@
       ],
       "related": [],
       "recommendedNext": [
+        "sd-x-music-streaming",
+        "sd-x-code-deployment-system",
         "sd-x-collaborative-editor",
         "sd-x-file-sync",
         "sd-x-metrics-monitoring",
@@ -1230,7 +1240,9 @@
       ],
       "related": [],
       "recommendedNext": [
+        "sd-x-dating-app",
         "sd-x-nearby-places",
+        "sd-x-parking-garage-system",
         "sd-x-ride-hailing"
       ]
     },
@@ -1252,6 +1264,7 @@
       ],
       "related": [],
       "recommendedNext": [
+        "sd-x-dating-app",
         "sd-x-leaderboard-top-k",
         "sd-x-typeahead-autocomplete",
         "sd-x-file-sync"
@@ -1351,6 +1364,7 @@
         "sd-x-hotel-reservation",
         "sd-x-nearby-places",
         "sd-x-notification-system",
+        "sd-x-parking-garage-system",
         "sd-x-ticket-booking",
         "sd-x-video-streaming"
       ]
@@ -1436,7 +1450,10 @@
         "cache-eviction-failures"
       ],
       "recommendedNext": [
-        "cache-eviction-failures"
+        "sd-x-dating-app",
+        "sd-x-music-streaming",
+        "sd-x-social-news-site",
+        "sd-x-multi-tenant-ecommerce"
       ]
     },
     {
@@ -1455,7 +1472,7 @@
       ],
       "related": [],
       "recommendedNext": [
-        "asynchronism-overview"
+        "sd-x-social-news-site"
       ]
     },
     {
@@ -1504,6 +1521,7 @@
         "sd-mint",
         "sd-x-notification-system",
         "sd-x-chat-system",
+        "sd-x-code-deployment-system",
         "sd-x-job-scheduler",
         "sd-x-distributed-message-queue",
         "sd-x-metrics-monitoring",
@@ -1532,7 +1550,11 @@
         "distributed-transactions"
       ],
       "recommendedNext": [
-        "back-pressure"
+        "sd-x-dating-app",
+        "sd-x-music-streaming",
+        "sd-x-social-news-site",
+        "sd-x-vending-machine-fleet",
+        "sd-x-online-code-editor"
       ]
     },
     {
@@ -1552,6 +1574,7 @@
       "recommendedNext": [
         "rate-limiting",
         "resilience-patterns",
+        "sd-x-vending-machine-fleet",
         "sd-x-api-rate-limiter",
         "sd-x-job-scheduler",
         "sd-x-distributed-message-queue",
@@ -1596,6 +1619,8 @@
       ],
       "related": [],
       "recommendedNext": [
+        "sd-x-music-streaming",
+        "sd-x-parking-garage-system",
         "sd-x-leaderboard-top-k",
         "sd-x-typeahead-autocomplete",
         "sd-x-video-streaming",
@@ -1624,6 +1649,7 @@
         "membership-and-discovery",
         "consistency-models",
         "distributed-locking",
+        "sd-x-code-deployment-system",
         "sd-x-collaborative-editor",
         "sd-x-job-scheduler",
         "sd-x-distributed-key-value-store",
@@ -1657,7 +1683,7 @@
         "containers-orchestration"
       ],
       "recommendedNext": [
-        "consistency-models"
+        "sd-x-vending-machine-fleet"
       ]
     },
     {
@@ -1703,9 +1729,12 @@
         "distributed-locking",
         "sd-x-hotel-reservation",
         "sd-x-notification-system",
+        "sd-x-parking-garage-system",
+        "sd-x-vending-machine-fleet",
         "sd-x-job-scheduler",
         "sd-x-distributed-message-queue",
         "sd-x-ticket-booking",
+        "sd-x-multi-tenant-ecommerce",
         "sd-x-payment-system",
         "sd-x-ride-hailing",
         "paper-spanner"
@@ -1756,6 +1785,7 @@
       ],
       "related": [],
       "recommendedNext": [
+        "sd-x-music-streaming",
         "sd-x-collaborative-editor",
         "sd-x-distributed-key-value-store",
         "sd-x-file-sync",
@@ -1867,7 +1897,7 @@
         "rate-limiting"
       ],
       "recommendedNext": [
-        "real-time-communication"
+        "sd-x-multi-tenant-ecommerce"
       ]
     },
     {
@@ -1893,7 +1923,9 @@
         "sd-x-chat-system",
         "sd-x-collaborative-editor",
         "sd-x-file-sync",
-        "sd-x-ride-hailing"
+        "sd-x-ride-hailing",
+        "sd-x-video-conferencing",
+        "sd-x-online-code-editor"
       ]
     },
     {
@@ -1912,7 +1944,8 @@
       "related": [],
       "recommendedNext": [
         "authentication-authorization",
-        "sd-x-payment-system"
+        "sd-x-payment-system",
+        "sd-x-online-code-editor"
       ]
     },
     {
@@ -1931,7 +1964,7 @@
       ],
       "related": [],
       "recommendedNext": [
-        "rate-limiting"
+        "sd-x-vending-machine-fleet"
       ]
     },
     {
@@ -1955,8 +1988,11 @@
       "related": [],
       "recommendedNext": [
         "sd-x-notification-system",
+        "sd-x-social-news-site",
         "sd-x-api-rate-limiter",
-        "sd-x-ticket-booking"
+        "sd-x-ticket-booking",
+        "sd-x-multi-tenant-ecommerce",
+        "sd-x-online-code-editor"
       ]
     },
     {
@@ -1977,8 +2013,10 @@
       "related": [],
       "recommendedNext": [
         "sd-x-notification-system",
+        "sd-x-vending-machine-fleet",
         "sd-x-api-rate-limiter",
         "sd-x-job-scheduler",
+        "sd-x-multi-tenant-ecommerce",
         "sd-x-payment-system"
       ]
     },
@@ -1997,6 +2035,7 @@
       ],
       "related": [],
       "recommendedNext": [
+        "sd-x-code-deployment-system",
         "sd-x-metrics-monitoring"
       ]
     },
@@ -2017,7 +2056,8 @@
       ],
       "related": [],
       "recommendedNext": [
-        "multi-region-dr"
+        "sd-x-code-deployment-system",
+        "sd-x-online-code-editor"
       ]
     },
     {
@@ -2040,6 +2080,7 @@
       "related": [],
       "recommendedNext": [
         "sd-x-api-rate-limiter",
+        "sd-x-video-conferencing",
         "paper-spanner"
       ]
     },
@@ -2379,7 +2420,7 @@
         "rest"
       ],
       "recommendedNext": [
-        "sd-mint"
+        "sd-x-social-news-site"
       ]
     },
     {
@@ -2445,6 +2486,46 @@
         "rest"
       ],
       "recommendedNext": [
+        "sd-x-dating-app"
+      ]
+    },
+    {
+      "id": "sd-x-dating-app",
+      "title": "Design a Dating App (Tinder)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-intermediate",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "geospatial-indexing",
+        "probabilistic-data-structures",
+        "partitioning-in-depth",
+        "messaging-in-depth",
+        "wide-column-store",
+        "distributed-caching"
+      ],
+      "recommendedPriorKnowledge": [
+        "sharding",
+        "storage-engines",
+        "key-value-store",
+        "federation",
+        "master-slave-replication",
+        "message-task-queues",
+        "consistency-patterns",
+        "cache-fundamentals",
+        "cache-aside",
+        "write-through",
+        "consistent-hashing"
+      ],
+      "related": [
+        "geospatial-indexing",
+        "rate-limiting",
+        "partitioning-in-depth",
+        "probabilistic-data-structures",
+        "object-storage",
+        "scatter-gather"
+      ],
+      "recommendedNext": [
         "sd-x-hotel-reservation"
       ]
     },
@@ -2453,7 +2534,7 @@
       "title": "Design a Hotel Reservation System",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-intermediate",
       "difficulty": "intermediate",
       "prerequisites": [
         "rdbms-acid",
@@ -2481,6 +2562,49 @@
         "master-slave-replication"
       ],
       "recommendedNext": [
+        "sd-x-music-streaming"
+      ]
+    },
+    {
+      "id": "sd-x-music-streaming",
+      "title": "Design a Music Streaming Service (Spotify)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-intermediate",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "cdn-in-depth",
+        "object-storage",
+        "batch-stream-processing",
+        "messaging-in-depth",
+        "distributed-caching",
+        "conflict-resolution"
+      ],
+      "recommendedPriorKnowledge": [
+        "cdn",
+        "http",
+        "dns",
+        "rdbms-acid",
+        "message-task-queues",
+        "event-driven-architecture",
+        "consistency-patterns",
+        "cache-fundamentals",
+        "cache-aside",
+        "write-through",
+        "consistent-hashing",
+        "master-slave-replication",
+        "master-master-replication",
+        "consistency-models"
+      ],
+      "related": [
+        "messaging-in-depth",
+        "cdn-in-depth",
+        "batch-stream-processing",
+        "storage-engines",
+        "conflict-resolution",
+        "observability"
+      ],
+      "recommendedNext": [
         "sd-x-nearby-places"
       ]
     },
@@ -2489,7 +2613,7 @@
       "title": "Design a Nearby Places Service (Yelp)",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-intermediate",
       "difficulty": "intermediate",
       "prerequisites": [
         "geospatial-indexing",
@@ -2525,7 +2649,7 @@
       "title": "Design a Notification System",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-intermediate",
       "difficulty": "intermediate",
       "prerequisites": [
         "message-task-queues",
@@ -2554,6 +2678,42 @@
         "nosql-basics"
       ],
       "recommendedNext": [
+        "sd-x-parking-garage-system"
+      ]
+    },
+    {
+      "id": "sd-x-parking-garage-system",
+      "title": "Design a Parking Garage Reservation System",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-intermediate",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "geospatial-indexing",
+        "transactions-isolation",
+        "rdbms-acid",
+        "distributed-transactions",
+        "cache-aside",
+        "batch-stream-processing"
+      ],
+      "recommendedPriorKnowledge": [
+        "sharding",
+        "storage-engines",
+        "consistency-patterns",
+        "start-here",
+        "message-task-queues",
+        "cache-what-to-cache",
+        "event-driven-architecture"
+      ],
+      "related": [
+        "distributed-transactions",
+        "geospatial-indexing",
+        "transactions-isolation",
+        "cache-aside",
+        "batch-stream-processing",
+        "master-slave-replication"
+      ],
+      "recommendedNext": [
         "sd-x-leaderboard-top-k"
       ]
     },
@@ -2562,7 +2722,7 @@
       "title": "Design a Real-Time Leaderboard and Top-K Service",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-intermediate",
       "difficulty": "intermediate",
       "prerequisites": [
         "key-value-store",
@@ -2590,6 +2750,90 @@
         "sharding"
       ],
       "recommendedNext": [
+        "sd-x-social-news-site"
+      ]
+    },
+    {
+      "id": "sd-x-social-news-site",
+      "title": "Design a Social News Site (Reddit)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-intermediate",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "distributed-caching",
+        "messaging-in-depth",
+        "partitioning-in-depth",
+        "cache-eviction-failures",
+        "rate-limiting",
+        "sd-twitter"
+      ],
+      "recommendedPriorKnowledge": [
+        "cache-fundamentals",
+        "cache-aside",
+        "write-through",
+        "consistent-hashing",
+        "master-slave-replication",
+        "message-task-queues",
+        "consistency-patterns",
+        "sharding",
+        "federation",
+        "refresh-ahead",
+        "load-balancer",
+        "back-pressure",
+        "http",
+        "interview-design-steps",
+        "asynchronism-overview",
+        "sql-or-nosql"
+      ],
+      "related": [
+        "distributed-caching",
+        "cache-eviction-failures",
+        "partitioning-in-depth",
+        "rate-limiting",
+        "wide-column-store",
+        "messaging-in-depth"
+      ],
+      "recommendedNext": [
+        "sd-x-vending-machine-fleet"
+      ]
+    },
+    {
+      "id": "sd-x-vending-machine-fleet",
+      "title": "Design a Vending Machine Fleet Management System",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-intermediate",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "membership-and-discovery",
+        "messaging-in-depth",
+        "authentication-authorization",
+        "distributed-transactions",
+        "resilience-patterns",
+        "back-pressure"
+      ],
+      "recommendedPriorKnowledge": [
+        "consensus-quorums",
+        "microservices",
+        "dns",
+        "load-balancer",
+        "message-task-queues",
+        "consistency-patterns",
+        "security",
+        "http",
+        "rdbms-acid",
+        "availability-patterns"
+      ],
+      "related": [
+        "messaging-in-depth",
+        "membership-and-discovery",
+        "resilience-patterns",
+        "distributed-transactions",
+        "authentication-authorization",
+        "storage-engines"
+      ],
+      "recommendedNext": [
         "sd-x-api-rate-limiter"
       ]
     },
@@ -2598,7 +2842,7 @@
       "title": "Design an API Rate Limiter",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-intermediate",
       "difficulty": "intermediate",
       "prerequisites": [
         "rate-limiting",
@@ -2636,7 +2880,7 @@
       "title": "Design Search Autocomplete (Typeahead)",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-intermediate",
       "difficulty": "intermediate",
       "prerequisites": [
         "cache-locations",
@@ -2676,7 +2920,7 @@
       "title": "Design a Chat System (WhatsApp / Messenger)",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-advanced",
       "difficulty": "advanced",
       "prerequisites": [
         "real-time-communication",
@@ -2703,6 +2947,48 @@
         "horizontal-scaling"
       ],
       "recommendedNext": [
+        "sd-x-code-deployment-system"
+      ]
+    },
+    {
+      "id": "sd-x-code-deployment-system",
+      "title": "Design a Code Deployment System",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-advanced",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "containers-orchestration",
+        "reliability-fault-tolerance",
+        "consensus-quorums",
+        "cdn-in-depth",
+        "message-task-queues",
+        "object-storage",
+        "observability"
+      ],
+      "recommendedPriorKnowledge": [
+        "horizontal-scaling",
+        "microservices",
+        "availability-patterns",
+        "availability-in-numbers",
+        "master-slave-replication",
+        "cap-theorem",
+        "consistency-patterns",
+        "cdn",
+        "http",
+        "dns",
+        "asynchronism-overview",
+        "rdbms-acid"
+      ],
+      "related": [
+        "reliability-fault-tolerance",
+        "containers-orchestration",
+        "object-storage",
+        "cdn-in-depth",
+        "resilience-patterns",
+        "consensus-quorums"
+      ],
+      "recommendedNext": [
         "sd-x-collaborative-editor"
       ]
     },
@@ -2711,7 +2997,7 @@
       "title": "Design a Collaborative Document Editor (Google Docs)",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-advanced",
       "difficulty": "advanced",
       "prerequisites": [
         "real-time-communication",
@@ -2752,7 +3038,7 @@
       "title": "Design a Distributed Job Scheduler",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-advanced",
       "difficulty": "advanced",
       "prerequisites": [
         "message-task-queues",
@@ -2788,7 +3074,7 @@
       "title": "Design a Distributed Key-Value Store (Dynamo-style)",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-advanced",
       "difficulty": "advanced",
       "prerequisites": [
         "key-value-store",
@@ -2826,7 +3112,7 @@
       "title": "Design a Distributed Message Queue (Kafka-style)",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-advanced",
       "difficulty": "advanced",
       "prerequisites": [
         "message-task-queues",
@@ -2861,7 +3147,7 @@
       "title": "Design a File Sync Service (Dropbox / Google Drive)",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-advanced",
       "difficulty": "advanced",
       "prerequisites": [
         "object-storage",
@@ -2900,7 +3186,7 @@
       "title": "Design a Metrics Monitoring and Alerting System",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-advanced",
       "difficulty": "advanced",
       "prerequisites": [
         "observability",
@@ -2937,7 +3223,7 @@
       "title": "Design a Movie Ticket Booking System (BookMyShow)",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-advanced",
       "difficulty": "advanced",
       "prerequisites": [
         "rdbms-acid",
@@ -2967,6 +3253,54 @@
         "real-time-communication"
       ],
       "recommendedNext": [
+        "sd-x-multi-tenant-ecommerce"
+      ]
+    },
+    {
+      "id": "sd-x-multi-tenant-ecommerce",
+      "title": "Design a Multi-Tenant E-commerce Platform (Shopify)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-advanced",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "partitioning-in-depth",
+        "cdn-in-depth",
+        "distributed-caching",
+        "rate-limiting",
+        "distributed-transactions",
+        "api-gateway-graphql-webhooks",
+        "resilience-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "sharding",
+        "federation",
+        "master-slave-replication",
+        "cdn",
+        "http",
+        "dns",
+        "cache-fundamentals",
+        "cache-aside",
+        "write-through",
+        "consistent-hashing",
+        "load-balancer",
+        "back-pressure",
+        "rdbms-acid",
+        "message-task-queues",
+        "api-design-practices",
+        "rpc-vs-rest",
+        "reverse-proxy",
+        "availability-patterns"
+      ],
+      "related": [
+        "api-gateway-graphql-webhooks",
+        "rate-limiting",
+        "resilience-patterns",
+        "partitioning-in-depth",
+        "messaging-in-depth",
+        "cdn-in-depth"
+      ],
+      "recommendedNext": [
         "sd-x-payment-system"
       ]
     },
@@ -2975,7 +3309,7 @@
       "title": "Design a Payment System",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-advanced",
       "difficulty": "advanced",
       "prerequisites": [
         "rdbms-acid",
@@ -3009,7 +3343,7 @@
       "title": "Design a Ride-Hailing Service (Uber / Lyft)",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-advanced",
       "difficulty": "advanced",
       "prerequisites": [
         "geospatial-indexing",
@@ -3038,6 +3372,45 @@
         "wide-column-store"
       ],
       "recommendedNext": [
+        "sd-x-video-conferencing"
+      ]
+    },
+    {
+      "id": "sd-x-video-conferencing",
+      "title": "Design a Video Conferencing Service (Zoom)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-advanced",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "networking-fundamentals",
+        "udp",
+        "real-time-communication",
+        "load-balancing-algorithms",
+        "multi-region-dr",
+        "cdn-in-depth"
+      ],
+      "recommendedPriorKnowledge": [
+        "communication-osi",
+        "latency-vs-throughput",
+        "tcp",
+        "http",
+        "load-balancer",
+        "lb-layer-4-7",
+        "availability-patterns",
+        "replication-tradeoffs",
+        "dns",
+        "cdn"
+      ],
+      "related": [
+        "networking-fundamentals",
+        "real-time-communication",
+        "authentication-authorization",
+        "consistent-hashing",
+        "object-storage",
+        "load-balancing-algorithms"
+      ],
+      "recommendedNext": [
         "sd-x-video-streaming"
       ]
     },
@@ -3046,7 +3419,7 @@
       "title": "Design a Video Streaming Platform (YouTube / Netflix)",
       "type": "problem",
       "module": "system-design-problems",
-      "chapter": "sd-supp-problems",
+      "chapter": "sd-supp-advanced",
       "difficulty": "advanced",
       "prerequisites": [
         "cdn",
@@ -3073,6 +3446,45 @@
         "master-slave-replication"
       ],
       "recommendedNext": [
+        "sd-x-online-code-editor"
+      ]
+    },
+    {
+      "id": "sd-x-online-code-editor",
+      "title": "Design an Online Code Editor and Runner",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-advanced",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "containers-orchestration",
+        "security",
+        "messaging-in-depth",
+        "rate-limiting",
+        "real-time-communication",
+        "scaling-in-depth"
+      ],
+      "recommendedPriorKnowledge": [
+        "horizontal-scaling",
+        "microservices",
+        "http",
+        "message-task-queues",
+        "consistency-patterns",
+        "load-balancer",
+        "back-pressure",
+        "tcp",
+        "performance-vs-scalability",
+        "latency-vs-throughput"
+      ],
+      "related": [
+        "message-task-queues",
+        "containers-orchestration",
+        "rate-limiting",
+        "messaging-in-depth",
+        "back-pressure",
+        "real-time-communication"
+      ],
+      "recommendedNext": [
         "additional-questions"
       ]
     },
@@ -3089,6 +3501,279 @@
       "recommendedPriorKnowledge": [
         "interview-design-steps"
       ],
+      "related": [],
+      "recommendedNext": [
+        "real-world-architectures"
+      ]
+    },
+    {
+      "id": "real-world-architectures",
+      "title": "Real World Architectures",
+      "type": "lesson",
+      "module": "real-world",
+      "chapter": "architectures",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "sql-or-nosql",
+        "asynchronism-overview"
+      ],
+      "recommendedPriorKnowledge": [
+        "nosql-basics",
+        "sharding",
+        "application-layer"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "company-architectures"
+      ]
+    },
+    {
+      "id": "company-architectures",
+      "title": "Company Architectures",
+      "type": "lesson",
+      "module": "real-world",
+      "chapter": "architectures",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "real-world-architectures"
+      ],
+      "recommendedPriorKnowledge": [
+        "sql-or-nosql",
+        "asynchronism-overview"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "company-engineering-blogs"
+      ]
+    },
+    {
+      "id": "company-engineering-blogs",
+      "title": "Company Engineering Blogs",
+      "type": "lesson",
+      "module": "real-world",
+      "chapter": "architectures",
+      "difficulty": "intermediate",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "paper-gfs"
+      ]
+    },
+    {
+      "id": "paper-gfs",
+      "title": "Paper Notes: The Google File System",
+      "type": "lesson",
+      "module": "paper-notes",
+      "chapter": "papers",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "object-storage",
+        "master-slave-replication",
+        "availability-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid",
+        "cdn",
+        "cap-theorem"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "paper-mapreduce"
+      ]
+    },
+    {
+      "id": "paper-mapreduce",
+      "title": "Paper Notes: MapReduce",
+      "type": "lesson",
+      "module": "paper-notes",
+      "chapter": "papers",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "batch-stream-processing",
+        "object-storage",
+        "horizontal-scaling"
+      ],
+      "recommendedPriorKnowledge": [
+        "message-task-queues",
+        "event-driven-architecture",
+        "rdbms-acid",
+        "cdn",
+        "load-balancer"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "paper-bigtable"
+      ]
+    },
+    {
+      "id": "paper-bigtable",
+      "title": "Paper Notes: Bigtable",
+      "type": "lesson",
+      "module": "paper-notes",
+      "chapter": "papers",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "wide-column-store",
+        "storage-engines",
+        "sharding"
+      ],
+      "recommendedPriorKnowledge": [
+        "key-value-store",
+        "rdbms-acid",
+        "federation"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "paper-dynamo"
+      ]
+    },
+    {
+      "id": "paper-dynamo",
+      "title": "Paper Notes: Dynamo",
+      "type": "lesson",
+      "module": "paper-notes",
+      "chapter": "papers",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "consistent-hashing",
+        "consensus-quorums",
+        "conflict-resolution"
+      ],
+      "recommendedPriorKnowledge": [
+        "sharding",
+        "master-slave-replication",
+        "cap-theorem",
+        "consistency-patterns",
+        "master-master-replication",
+        "consistency-models"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "paper-cassandra"
+      ]
+    },
+    {
+      "id": "paper-cassandra",
+      "title": "Paper Notes: Cassandra",
+      "type": "lesson",
+      "module": "paper-notes",
+      "chapter": "papers",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "wide-column-store",
+        "consistent-hashing",
+        "storage-engines"
+      ],
+      "recommendedPriorKnowledge": [
+        "key-value-store",
+        "sharding",
+        "rdbms-acid"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "paper-kafka"
+      ]
+    },
+    {
+      "id": "paper-kafka",
+      "title": "Paper Notes: Kafka",
+      "type": "lesson",
+      "module": "paper-notes",
+      "chapter": "papers",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "event-driven-architecture",
+        "message-task-queues",
+        "back-pressure"
+      ],
+      "recommendedPriorKnowledge": [
+        "asynchronism-overview"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "paper-spanner"
+      ]
+    },
+    {
+      "id": "paper-spanner",
+      "title": "Paper Notes: Spanner",
+      "type": "lesson",
+      "module": "paper-notes",
+      "chapter": "papers",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "consensus-quorums",
+        "distributed-transactions",
+        "consistency-models",
+        "multi-region-dr"
+      ],
+      "recommendedPriorKnowledge": [
+        "master-slave-replication",
+        "cap-theorem",
+        "consistency-patterns",
+        "rdbms-acid",
+        "message-task-queues",
+        "availability-patterns",
+        "replication-tradeoffs",
+        "dns"
+      ],
+      "related": [],
+      "recommendedNext": [
+        "anki-flashcards"
+      ]
+    },
+    {
+      "id": "anki-flashcards",
+      "title": "Anki Flashcards",
+      "type": "lesson",
+      "module": "reference",
+      "chapter": "reference-chapter",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "under-development"
+      ]
+    },
+    {
+      "id": "under-development",
+      "title": "Topics Under Development",
+      "type": "lesson",
+      "module": "reference",
+      "chapter": "reference-chapter",
+      "difficulty": "advanced",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "contributing"
+      ]
+    },
+    {
+      "id": "contributing",
+      "title": "Contributing to the Primer",
+      "type": "lesson",
+      "module": "reference",
+      "chapter": "reference-chapter",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
+      "related": [],
+      "recommendedNext": [
+        "credits-license"
+      ]
+    },
+    {
+      "id": "credits-license",
+      "title": "Credits, Contact and License",
+      "type": "lesson",
+      "module": "reference",
+      "chapter": "reference-chapter",
+      "difficulty": "beginner",
+      "prerequisites": [],
+      "recommendedPriorKnowledge": [],
       "related": [],
       "recommendedNext": [
         "ood-overview"
@@ -3399,7 +4084,7 @@
       "title": "Design Patterns in Python: Index",
       "type": "lesson",
       "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "chapter": "lld-patterns-overview",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3416,8 +4101,8 @@
       "id": "lld-pattern-factory",
       "title": "Factory Method Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-creational",
       "difficulty": "beginner",
       "prerequisites": [
         "design-patterns"
@@ -3434,8 +4119,8 @@
       "id": "lld-pattern-abstractfactory",
       "title": "Abstract Factory Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-creational",
       "difficulty": "beginner",
       "prerequisites": [
         "design-patterns"
@@ -3452,8 +4137,8 @@
       "id": "lld-pattern-builder",
       "title": "Builder Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-creational",
       "difficulty": "beginner",
       "prerequisites": [
         "design-patterns"
@@ -3470,8 +4155,8 @@
       "id": "lld-pattern-prototype",
       "title": "Prototype Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-creational",
       "difficulty": "beginner",
       "prerequisites": [
         "design-patterns"
@@ -3488,8 +4173,8 @@
       "id": "lld-pattern-singleton",
       "title": "Singleton Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-creational",
       "difficulty": "beginner",
       "prerequisites": [
         "design-patterns"
@@ -3506,8 +4191,8 @@
       "id": "lld-pattern-adapter",
       "title": "Adapter Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-structural",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3524,8 +4209,8 @@
       "id": "lld-pattern-bridge",
       "title": "Bridge Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-structural",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3542,8 +4227,8 @@
       "id": "lld-pattern-composite",
       "title": "Composite Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-structural",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3560,8 +4245,8 @@
       "id": "lld-pattern-decorator",
       "title": "Decorator Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-structural",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3578,8 +4263,8 @@
       "id": "lld-pattern-facade",
       "title": "Facade Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-structural",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3596,8 +4281,8 @@
       "id": "lld-pattern-flyweight",
       "title": "Flyweight Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-structural",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3614,8 +4299,8 @@
       "id": "lld-pattern-proxy",
       "title": "Proxy Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-structural",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3632,8 +4317,8 @@
       "id": "lld-pattern-chainofresponsibility",
       "title": "Chain of Responsibility Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-behavioral",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3650,8 +4335,8 @@
       "id": "lld-pattern-command",
       "title": "Command Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-behavioral",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3668,8 +4353,8 @@
       "id": "lld-pattern-iterator",
       "title": "Iterator Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-behavioral",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3686,8 +4371,8 @@
       "id": "lld-pattern-mediator",
       "title": "Mediator Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-behavioral",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3704,8 +4389,8 @@
       "id": "lld-pattern-memento",
       "title": "Memento Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-behavioral",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3722,8 +4407,8 @@
       "id": "lld-pattern-observer",
       "title": "Observer Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-behavioral",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3740,8 +4425,8 @@
       "id": "lld-pattern-state",
       "title": "State Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-behavioral",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3758,8 +4443,8 @@
       "id": "lld-pattern-strategy",
       "title": "Strategy Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-behavioral",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3776,8 +4461,8 @@
       "id": "lld-pattern-templatemethod",
       "title": "Template Method Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-behavioral",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3794,8 +4479,8 @@
       "id": "lld-pattern-visitor",
       "title": "Visitor Pattern",
       "type": "ood",
-      "module": "object-oriented-design",
-      "chapter": "lld-patterns",
+      "module": "lld-design-patterns",
+      "chapter": "lld-patterns-behavioral",
       "difficulty": "intermediate",
       "prerequisites": [
         "design-patterns"
@@ -3812,7 +4497,7 @@
       "id": "ood-hash-map",
       "title": "Design a Hash Map",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "ood-problems",
       "difficulty": "beginner",
       "prerequisites": [],
@@ -3828,7 +4513,7 @@
       "id": "ood-lru-cache",
       "title": "Design an LRU Cache",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "ood-problems",
       "difficulty": "intermediate",
       "prerequisites": [],
@@ -3845,7 +4530,7 @@
       "id": "ood-deck-of-cards",
       "title": "Design a Deck of Cards",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "ood-problems",
       "difficulty": "beginner",
       "prerequisites": [],
@@ -3859,7 +4544,7 @@
       "id": "ood-call-center",
       "title": "Design a Call Center",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "ood-problems",
       "difficulty": "intermediate",
       "prerequisites": [],
@@ -3875,7 +4560,7 @@
       "id": "ood-parking-lot",
       "title": "Design a Parking Lot",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "ood-problems",
       "difficulty": "intermediate",
       "prerequisites": [],
@@ -3889,7 +4574,7 @@
       "id": "ood-online-chat",
       "title": "Design an Online Chat Server",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "ood-problems",
       "difficulty": "advanced",
       "prerequisites": [],
@@ -3905,7 +4590,7 @@
       "id": "ood-x-circular-array",
       "title": "Design a Circular Array",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "ood-supp-problems",
       "difficulty": "beginner",
       "prerequisites": [],
@@ -3924,7 +4609,7 @@
       "id": "ood-x-tic-tac-toe",
       "title": "Design Tic-Tac-Toe",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "ood-supp-problems",
       "difficulty": "beginner",
       "prerequisites": [],
@@ -3942,7 +4627,7 @@
       "id": "ood-x-library-management",
       "title": "Design a Library Management System",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "ood-supp-problems",
       "difficulty": "intermediate",
       "prerequisites": [],
@@ -3961,7 +4646,7 @@
       "id": "ood-x-logger",
       "title": "Design a Logging Framework",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "ood-supp-problems",
       "difficulty": "intermediate",
       "prerequisites": [],
@@ -3980,7 +4665,7 @@
       "id": "ood-x-rate-limiter-lld",
       "title": "Design a Rate Limiter (Object-Oriented)",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "ood-supp-problems",
       "difficulty": "intermediate",
       "prerequisites": [],
@@ -3999,7 +4684,7 @@
       "id": "ood-x-vending-machine",
       "title": "Design a Vending Machine",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "ood-supp-problems",
       "difficulty": "intermediate",
       "prerequisites": [],
@@ -4017,7 +4702,7 @@
       "id": "ood-x-atm",
       "title": "Design an ATM",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "ood-supp-problems",
       "difficulty": "intermediate",
       "prerequisites": [],
@@ -4036,7 +4721,7 @@
       "id": "ood-x-elevator-system",
       "title": "Design an Elevator System",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "ood-supp-problems",
       "difficulty": "intermediate",
       "prerequisites": [],
@@ -4055,7 +4740,7 @@
       "id": "ood-x-splitwise",
       "title": "Design an Expense Sharing App (Splitwise)",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "ood-supp-problems",
       "difficulty": "intermediate",
       "prerequisites": [],
@@ -4074,7 +4759,7 @@
       "id": "lld-parking-lot",
       "title": "Design Parking Lot",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-easy",
       "difficulty": "beginner",
       "prerequisites": [
@@ -4094,7 +4779,7 @@
       "id": "lld-stack-overflow",
       "title": "Design Stack Overflow",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-easy",
       "difficulty": "beginner",
       "prerequisites": [
@@ -4112,7 +4797,7 @@
       "id": "lld-vending-machine",
       "title": "Design a Vending Machine",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-easy",
       "difficulty": "beginner",
       "prerequisites": [
@@ -4132,7 +4817,7 @@
       "id": "lld-logging-framework",
       "title": "Design Logging Framework",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-easy",
       "difficulty": "beginner",
       "prerequisites": [
@@ -4152,7 +4837,7 @@
       "id": "lld-traffic-signal",
       "title": "Design Traffic Signal Control System",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-easy",
       "difficulty": "beginner",
       "prerequisites": [
@@ -4170,7 +4855,7 @@
       "id": "lld-coffee-vending-machine",
       "title": "Design Coffee Vending Machine",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-easy",
       "difficulty": "beginner",
       "prerequisites": [
@@ -4190,7 +4875,7 @@
       "id": "lld-task-management-system",
       "title": "Design a Task Management System",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-easy",
       "difficulty": "beginner",
       "prerequisites": [
@@ -4208,7 +4893,7 @@
       "id": "lld-atm",
       "title": "Design ATM",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-medium",
       "difficulty": "intermediate",
       "prerequisites": [
@@ -4229,7 +4914,7 @@
       "id": "lld-linkedin",
       "title": "Design LinkedIn",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-medium",
       "difficulty": "intermediate",
       "prerequisites": [
@@ -4248,7 +4933,7 @@
       "id": "lld-lru-cache",
       "title": "Design LRU Cache",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-medium",
       "difficulty": "intermediate",
       "prerequisites": [
@@ -4270,7 +4955,7 @@
       "id": "lld-tic-tac-toe",
       "title": "Design Tic Tac Toe Game",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-medium",
       "difficulty": "intermediate",
       "prerequisites": [
@@ -4291,7 +4976,7 @@
       "id": "lld-pub-sub-system",
       "title": "Design Pub Sub System",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-medium",
       "difficulty": "intermediate",
       "prerequisites": [
@@ -4311,7 +4996,7 @@
       "id": "lld-elevator-system",
       "title": "Design an Elevator System",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-medium",
       "difficulty": "intermediate",
       "prerequisites": [
@@ -4333,7 +5018,7 @@
       "id": "lld-car-rental-system",
       "title": "Design Car Rental System",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-medium",
       "difficulty": "intermediate",
       "prerequisites": [
@@ -4352,7 +5037,7 @@
       "id": "lld-online-auction-system",
       "title": "Design an Online Auction System",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-medium",
       "difficulty": "intermediate",
       "prerequisites": [
@@ -4372,7 +5057,7 @@
       "id": "lld-hotel-management-system",
       "title": "Design Hotel Management System",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-medium",
       "difficulty": "intermediate",
       "prerequisites": [
@@ -4391,7 +5076,7 @@
       "id": "lld-digital-wallet-service",
       "title": "Design a Digital Wallet Service",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-medium",
       "difficulty": "intermediate",
       "prerequisites": [
@@ -4411,7 +5096,7 @@
       "id": "lld-airline-management-system",
       "title": "Design Airline Management System",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-medium",
       "difficulty": "intermediate",
       "prerequisites": [
@@ -4430,7 +5115,7 @@
       "id": "lld-library-management-system",
       "title": "Design a Library Management System",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-medium",
       "difficulty": "intermediate",
       "prerequisites": [
@@ -4451,7 +5136,7 @@
       "id": "lld-social-networking-service",
       "title": "Design a Social Network like Facebook",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-medium",
       "difficulty": "intermediate",
       "prerequisites": [
@@ -4470,7 +5155,7 @@
       "id": "lld-restaurant-management-system",
       "title": "Design Restaurant Management System",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-medium",
       "difficulty": "intermediate",
       "prerequisites": [
@@ -4489,7 +5174,7 @@
       "id": "lld-concert-ticket-booking-system",
       "title": "Design a Concert Ticket Booking System",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-medium",
       "difficulty": "intermediate",
       "prerequisites": [
@@ -4509,7 +5194,7 @@
       "id": "lld-cricinfo",
       "title": "Design CricInfo",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-hard",
       "difficulty": "advanced",
       "prerequisites": [
@@ -4528,7 +5213,7 @@
       "id": "lld-splitwise",
       "title": "Design Splitwise",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-hard",
       "difficulty": "advanced",
       "prerequisites": [
@@ -4549,7 +5234,7 @@
       "id": "lld-chess-game",
       "title": "Design Chess Game",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-hard",
       "difficulty": "advanced",
       "prerequisites": [
@@ -4568,7 +5253,7 @@
       "id": "lld-snake-and-ladder",
       "title": "Design a Snake and Ladder game",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-hard",
       "difficulty": "advanced",
       "prerequisites": [
@@ -4587,7 +5272,7 @@
       "id": "lld-ride-sharing-service",
       "title": "Design Ride-Sharing Service like Uber",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-hard",
       "difficulty": "advanced",
       "prerequisites": [
@@ -4607,7 +5292,7 @@
       "id": "lld-course-registration-system",
       "title": "Design Course Registration System",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-hard",
       "difficulty": "advanced",
       "prerequisites": [
@@ -4626,7 +5311,7 @@
       "id": "lld-movie-ticket-booking-system",
       "title": "Design Movie Ticket Booking System",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-hard",
       "difficulty": "advanced",
       "prerequisites": [
@@ -4646,7 +5331,7 @@
       "id": "lld-online-shopping-service",
       "title": "Design Online Shopping System like Amazon",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-hard",
       "difficulty": "advanced",
       "prerequisites": [
@@ -4665,7 +5350,7 @@
       "id": "lld-online-stock-brokerage-system",
       "title": "Design Online Stock Brokerage System",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-hard",
       "difficulty": "advanced",
       "prerequisites": [
@@ -4685,7 +5370,7 @@
       "id": "lld-music-streaming-service",
       "title": "Design Music Streaming Service like Spotify",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-hard",
       "difficulty": "advanced",
       "prerequisites": [
@@ -4704,7 +5389,7 @@
       "id": "lld-food-delivery-service",
       "title": "Design Online Food Delivery Service like Swiggy",
       "type": "ood",
-      "module": "object-oriented-design",
+      "module": "lld-problems",
       "chapter": "lld-problems-hard",
       "difficulty": "advanced",
       "prerequisites": [
@@ -4714,279 +5399,6 @@
       "recommendedPriorKnowledge": [
         "ood-approach"
       ],
-      "related": [],
-      "recommendedNext": [
-        "real-world-architectures"
-      ]
-    },
-    {
-      "id": "real-world-architectures",
-      "title": "Real World Architectures",
-      "type": "lesson",
-      "module": "real-world",
-      "chapter": "architectures",
-      "difficulty": "advanced",
-      "prerequisites": [
-        "sql-or-nosql",
-        "asynchronism-overview"
-      ],
-      "recommendedPriorKnowledge": [
-        "nosql-basics",
-        "sharding",
-        "application-layer"
-      ],
-      "related": [],
-      "recommendedNext": [
-        "company-architectures"
-      ]
-    },
-    {
-      "id": "company-architectures",
-      "title": "Company Architectures",
-      "type": "lesson",
-      "module": "real-world",
-      "chapter": "architectures",
-      "difficulty": "advanced",
-      "prerequisites": [
-        "real-world-architectures"
-      ],
-      "recommendedPriorKnowledge": [
-        "sql-or-nosql",
-        "asynchronism-overview"
-      ],
-      "related": [],
-      "recommendedNext": [
-        "company-engineering-blogs"
-      ]
-    },
-    {
-      "id": "company-engineering-blogs",
-      "title": "Company Engineering Blogs",
-      "type": "lesson",
-      "module": "real-world",
-      "chapter": "architectures",
-      "difficulty": "intermediate",
-      "prerequisites": [],
-      "recommendedPriorKnowledge": [],
-      "related": [],
-      "recommendedNext": [
-        "paper-gfs"
-      ]
-    },
-    {
-      "id": "paper-gfs",
-      "title": "Paper Notes: The Google File System",
-      "type": "lesson",
-      "module": "paper-notes",
-      "chapter": "papers",
-      "difficulty": "intermediate",
-      "prerequisites": [
-        "object-storage",
-        "master-slave-replication",
-        "availability-patterns"
-      ],
-      "recommendedPriorKnowledge": [
-        "rdbms-acid",
-        "cdn",
-        "cap-theorem"
-      ],
-      "related": [],
-      "recommendedNext": [
-        "paper-mapreduce"
-      ]
-    },
-    {
-      "id": "paper-mapreduce",
-      "title": "Paper Notes: MapReduce",
-      "type": "lesson",
-      "module": "paper-notes",
-      "chapter": "papers",
-      "difficulty": "intermediate",
-      "prerequisites": [
-        "batch-stream-processing",
-        "object-storage",
-        "horizontal-scaling"
-      ],
-      "recommendedPriorKnowledge": [
-        "message-task-queues",
-        "event-driven-architecture",
-        "rdbms-acid",
-        "cdn",
-        "load-balancer"
-      ],
-      "related": [],
-      "recommendedNext": [
-        "paper-bigtable"
-      ]
-    },
-    {
-      "id": "paper-bigtable",
-      "title": "Paper Notes: Bigtable",
-      "type": "lesson",
-      "module": "paper-notes",
-      "chapter": "papers",
-      "difficulty": "advanced",
-      "prerequisites": [
-        "wide-column-store",
-        "storage-engines",
-        "sharding"
-      ],
-      "recommendedPriorKnowledge": [
-        "key-value-store",
-        "rdbms-acid",
-        "federation"
-      ],
-      "related": [],
-      "recommendedNext": [
-        "paper-dynamo"
-      ]
-    },
-    {
-      "id": "paper-dynamo",
-      "title": "Paper Notes: Dynamo",
-      "type": "lesson",
-      "module": "paper-notes",
-      "chapter": "papers",
-      "difficulty": "advanced",
-      "prerequisites": [
-        "consistent-hashing",
-        "consensus-quorums",
-        "conflict-resolution"
-      ],
-      "recommendedPriorKnowledge": [
-        "sharding",
-        "master-slave-replication",
-        "cap-theorem",
-        "consistency-patterns",
-        "master-master-replication",
-        "consistency-models"
-      ],
-      "related": [],
-      "recommendedNext": [
-        "paper-cassandra"
-      ]
-    },
-    {
-      "id": "paper-cassandra",
-      "title": "Paper Notes: Cassandra",
-      "type": "lesson",
-      "module": "paper-notes",
-      "chapter": "papers",
-      "difficulty": "advanced",
-      "prerequisites": [
-        "wide-column-store",
-        "consistent-hashing",
-        "storage-engines"
-      ],
-      "recommendedPriorKnowledge": [
-        "key-value-store",
-        "sharding",
-        "rdbms-acid"
-      ],
-      "related": [],
-      "recommendedNext": [
-        "paper-kafka"
-      ]
-    },
-    {
-      "id": "paper-kafka",
-      "title": "Paper Notes: Kafka",
-      "type": "lesson",
-      "module": "paper-notes",
-      "chapter": "papers",
-      "difficulty": "intermediate",
-      "prerequisites": [
-        "event-driven-architecture",
-        "message-task-queues",
-        "back-pressure"
-      ],
-      "recommendedPriorKnowledge": [
-        "asynchronism-overview"
-      ],
-      "related": [],
-      "recommendedNext": [
-        "paper-spanner"
-      ]
-    },
-    {
-      "id": "paper-spanner",
-      "title": "Paper Notes: Spanner",
-      "type": "lesson",
-      "module": "paper-notes",
-      "chapter": "papers",
-      "difficulty": "advanced",
-      "prerequisites": [
-        "consensus-quorums",
-        "distributed-transactions",
-        "consistency-models",
-        "multi-region-dr"
-      ],
-      "recommendedPriorKnowledge": [
-        "master-slave-replication",
-        "cap-theorem",
-        "consistency-patterns",
-        "rdbms-acid",
-        "message-task-queues",
-        "availability-patterns",
-        "replication-tradeoffs",
-        "dns"
-      ],
-      "related": [],
-      "recommendedNext": [
-        "anki-flashcards"
-      ]
-    },
-    {
-      "id": "anki-flashcards",
-      "title": "Anki Flashcards",
-      "type": "lesson",
-      "module": "reference",
-      "chapter": "reference-chapter",
-      "difficulty": "beginner",
-      "prerequisites": [],
-      "recommendedPriorKnowledge": [],
-      "related": [],
-      "recommendedNext": [
-        "under-development"
-      ]
-    },
-    {
-      "id": "under-development",
-      "title": "Topics Under Development",
-      "type": "lesson",
-      "module": "reference",
-      "chapter": "reference-chapter",
-      "difficulty": "advanced",
-      "prerequisites": [],
-      "recommendedPriorKnowledge": [],
-      "related": [],
-      "recommendedNext": [
-        "contributing"
-      ]
-    },
-    {
-      "id": "contributing",
-      "title": "Contributing to the Primer",
-      "type": "lesson",
-      "module": "reference",
-      "chapter": "reference-chapter",
-      "difficulty": "beginner",
-      "prerequisites": [],
-      "recommendedPriorKnowledge": [],
-      "related": [],
-      "recommendedNext": [
-        "credits-license"
-      ]
-    },
-    {
-      "id": "credits-license",
-      "title": "Credits, Contact and License",
-      "type": "lesson",
-      "module": "reference",
-      "chapter": "reference-chapter",
-      "difficulty": "beginner",
-      "prerequisites": [],
-      "recommendedPriorKnowledge": [],
       "related": [],
       "recommendedNext": []
     }

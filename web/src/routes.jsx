@@ -41,6 +41,7 @@ const showCoverage = import.meta.env.DEV || import.meta.env.VITE_ENABLE_COVERAGE
 export const pageRoutes = [
   { index: true, lazy: page(Home) },
   { path: 'roadmap', lazy: page(() => import('./pages/Roadmap.jsx')) },
+  { path: 'roadmap/lld', lazy: page(() => import('./pages/Roadmap.jsx'), { track: 'lld' }) },
   { path: 'paths', lazy: page(() => import('./pages/Paths.jsx')) },
   { path: 'paths/:pathId', lazy: page(() => import('./pages/PathDetail.jsx')) },
   { path: 'learn', lazy: page(() => import('./pages/Learn.jsx')) },

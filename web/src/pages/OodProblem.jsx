@@ -28,7 +28,7 @@ function OodView({ item }) {
   const practice = params.get('practice') === '1' && !pattern;
   const { data, loading, error } = useAsync(() => loadItem(item.id), [item.id]);
   const timer = useStudyTimer(item.id);
-  const { prev, next } = neighbours(item.id, progress.activePath);
+  const { prev, next } = neighbours(item.id, progress);
   useDocumentTitle(item.title);
   useEffect(() => {
     repo.recordVisit(item.id);

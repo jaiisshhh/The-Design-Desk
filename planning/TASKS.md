@@ -77,5 +77,12 @@ Status: `[x]` done · `[~]` in progress · `[ ]` pending. Verification commands 
 - [x] **T-603 In-depth lessons** — 17 lessons in `web/supplementary/topics/` + 68 flashcards.
 - [x] **T-604 Reference implementations** — shown under 3 lessons with notes; 3 corrected versions in `web/supplementary/asdr-code/`.
 - [x] **T-606 Independent review** — five reviewers, 69 findings fixed (TEST_REPORT §14).
+
+## Phase 2f — Two tracks and the remaining interview problems (owner request, D-030, D-031)
+- [x] **T-701 Tracks** — `web/curriculum/tracks.mjs`: every module/item in `system-design` or `lld`; per-track numbering, paths and active path (`activeLldPath`).
+- [x] **T-702 LLD restructure** — three LLD modules (Foundations, Design Patterns, Interview Problems) and the "LLD Interview Essentials" path; URLs unchanged.
+- [x] **T-703 Two roadmaps** — `/roadmap` (System Design) and `/roadmap/lld`; track-aware Home, Learn, LLD hub, Paths, Dashboard, sidebar, nav and selects.
+- [x] **T-704 Nine worked problems** — Spotify, Tinder, Reddit, Shopify, code editor, Zoom, code deployment, parking garage (SD), vending fleet (SD); SD problems grouped by difficulty.
+- [x] **T-705 Review and tests** — independent review of the nine problems; `tests/tracks.test.js` (TEST_REPORT §15).
 - [x] **T-605 Tests and checks** — `tests/topics.test.js`, search per-item cap, axe, mobile, link check (TEST_REPORT §13).
 

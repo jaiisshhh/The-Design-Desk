@@ -243,8 +243,9 @@ export class ProgressRepository {
   }
 
   // ---- misc -----------------------------------------------------------------
-  setActivePath(pathId) {
-    return this.commit({ ...this.state, activePath: pathId });
+  /** Each track (System Design, LLD) remembers its own active path. */
+  setActivePath(pathId, track = 'system-design') {
+    return this.commit({ ...this.state, [track === 'lld' ? 'activeLldPath' : 'activePath']: pathId });
   }
   savePlan(plan) {
     return this.commit({ ...this.state, plan });

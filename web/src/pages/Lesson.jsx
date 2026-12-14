@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef } from 'react';
 import { useParams, Link } from 'react-router';
 import { Focus, Minimize2, Clock } from 'lucide-react';
-import { getItemByRoute, getModule, loadItem, neighbours } from '../content/catalog.js';
+import { getItemByRoute, getModule, loadItem, neighbours, TRACKS } from '../content/catalog.js';
 import { useProgress } from '../context/ProgressContext.jsx';
 import { usePreferences } from '../context/PreferencesContext.jsx';
 import { useUi } from '../context/UiContext.jsx';
@@ -34,7 +34,7 @@ function LessonView({ item }) {
   const { toast } = useUi();
   const mod = getModule(item.moduleId);
   const { data, error, loading } = useAsync(() => loadItem(item.id), [item.id]);
-  const { prev, next, index, total, inPath } = neighbours(item.id, progress.activePath);
+  const { prev, next, index, total, inPath } = neighbours(item.id, progress);
   const lp = progress.lessons[item.id];
   const timer = useStudyTimer(item.id);
   const toc = data?.toc || [];
@@ -149,7 +149,7 @@ function LessonView({ item }) {
       <LearnLayout currentId={item.id} toc={toc} activeHeading={active} rail={rail}>
         <article className="learn-content">
           <header className="lesson-header">
-            <Breadcrumbs trail={[{ label: 'Learn', to: '/learn' }, { label: `${mod.number}. ${mod.title}`, to: `/learn/${mod.slug}` }, { label: item.title }]} />
+            <Breadcrumbs trail={[{ label: TRACKS[mod.track]?.title || 'System Design', to: TRACKS[mod.track]?.home || '/learn' }, { label: `${mod.number}. ${mod.title}`, to: `/learn/${mod.slug}` }, { label: item.title }]} />
             <h1>{item.title}</h1>
             <ItemMetaLine item={item} />
             <div className="lesson-actions">

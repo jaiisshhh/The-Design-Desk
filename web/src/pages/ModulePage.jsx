@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router';
 import { ArrowLeft, ArrowRight, Clock, Target, Sparkles } from 'lucide-react';
-import { modules, getModuleBySlug, getItem } from '../content/catalog.js';
+import { getModuleBySlug, getModule, getItem, modulesOf, TRACKS } from '../content/catalog.js';
 import { useProgress } from '../context/ProgressContext.jsx';
 import { scopeProgress, formatMinutes } from '../services/stats.js';
 import { DifficultyBadge, ProgressBar, Ring, SupplementaryBadge, useDocumentTitle } from '../components/common/ui.jsx';
@@ -15,16 +15,22 @@ export default function ModulePage() {
   const { progress } = useProgress();
   if (!m) return <NotFound what="module" />;
   const pr = scopeProgress(progress, m.itemIds, getItem);
-  const prev = modules[m.number - 1];
-  const next = modules[m.number + 1];
+  // Previous/next module within the same track only (System Design and LLD never mix).
+  const track = TRACKS[m.track] || TRACKS['system-design'];
+  const siblings = modulesOf(track.id);
+  const at = siblings.findIndex((x) => x.id === m.id);
+  const prev = siblings[at - 1];
+  const next = siblings[at + 1];
   const first = m.itemIds.map(getItem).find((it) => progress.lessons[it.id]?.status !== 'completed') || getItem(m.itemIds[0]);
   let counter = 0;
   return (
     <div className="page page-narrow">
-      <Breadcrumbs trail={[{ label: 'Learn', to: '/learn' }, { label: `Module ${m.number}` }]} />
+      <Breadcrumbs trail={[{ label: track.title, to: track.home }, { label: `Module ${m.number}` }]} />
       <header className="module-hero">
         <div style={{ flex: 1, minWidth: 0 }}>
-          <div className="eyebrow">Module {m.number}</div>
+          <div className="eyebrow">
+            {track.title} · Module {m.number}
+          </div>
           <h1>{m.title}</h1>
           <p className="muted" style={{ marginTop: 6, fontSize: 15.5 }}>
             {m.summary}
@@ -75,7 +81,7 @@ export default function ModulePage() {
           <p style={{ marginTop: 12, fontSize: 14 }}>
             <strong>Builds on:</strong>{' '}
             {m.prerequisiteModules.map((id, i) => {
-              const pm = modules.find((x) => x.id === id);
+              const pm = getModule(id);
               return (
                 <span key={id}>
                   {i > 0 && ', '}

@@ -24,12 +24,30 @@ export const lessonItems = items.filter((i) => i.type === 'lesson');
 export const problemItems = items.filter((i) => i.type === 'problem');
 export const oodItems = items.filter((i) => i.type === 'ood');
 
-/** Previous/next within the active path (falls back to curriculum order). */
-export function neighbours(id, pathId) {
-  const p = getPath(pathId);
-  let list = p.lessons.includes(id) ? p.lessons : items.map((i) => i.id);
+// ---- tracks (D-030): System Design and Low-Level Design never mix ----------------
+export const TRACKS = {
+  'system-design': { id: 'system-design', title: 'System Design', short: 'System Design', roadmap: '/roadmap', home: '/learn' },
+  lld: { id: 'lld', title: 'Low-Level Design', short: 'LLD', roadmap: '/roadmap/lld', home: '/ood' },
+};
+export const trackOf = (item) => item?.track || getModule(item?.moduleId)?.track || 'system-design';
+export const modulesOf = (track) => modules.filter((m) => (m.track || 'system-design') === track);
+export const pathsOf = (track) => paths.filter((p) => (p.track || 'system-design') === track);
+export const itemsOf = (track) => items.filter((i) => trackOf(i) === track);
+/** The active learning path of a track (each track remembers its own). */
+export function activePathFor(progress, track = 'system-design') {
+  const id = track === 'lld' ? progress?.activeLldPath : progress?.activePath;
+  return pathsOf(track).find((p) => p.id === id) || pathsOf(track)[0] || paths[0];
+}
+
+/** Previous/next within the item's track: its active path, else that track's curriculum order. */
+export function neighbours(id, progressOrPathId) {
+  const item = getItem(id);
+  const track = trackOf(item);
+  const p = typeof progressOrPathId === 'string' ? getPath(progressOrPathId) : activePathFor(progressOrPathId, track);
+  const inPath = p.lessons.includes(id) && (p.track || 'system-design') === track;
+  const list = inPath ? p.lessons : itemsOf(track).map((i) => i.id);
   const idx = list.indexOf(id);
-  return { prev: idx > 0 ? getItem(list[idx - 1]) : null, next: idx >= 0 && idx < list.length - 1 ? getItem(list[idx + 1]) : null, index: idx, total: list.length, inPath: p.lessons.includes(id) };
+  return { prev: idx > 0 ? getItem(list[idx - 1]) : null, next: idx >= 0 && idx < list.length - 1 ? getItem(list[idx + 1]) : null, index: idx, total: list.length, inPath };
 }
 
 export function dependents(id) {

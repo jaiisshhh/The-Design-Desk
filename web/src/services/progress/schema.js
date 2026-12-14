@@ -20,6 +20,7 @@ export function createEmptyProgress(now = Date.now()) {
     revisionTopics: {},
     lastVisited: null,
     activePath: 'complete',
+    activeLldPath: 'low-level-design',
     plan: null,
     highlights: {},
     pins: [],
@@ -36,6 +37,7 @@ const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
 const num = (v, d = 0) => (typeof v === 'number' && Number.isFinite(v) && v >= 0 ? v : d);
 const str = (v, d = null) => (typeof v === 'string' ? v : d);
 const STATUSES = ['not-started', 'in-progress', 'completed'];
+const LLD_PATHS = new Set(['low-level-design', 'lld-interview']);
 
 function cleanLesson(v) {
   if (!isObj(v)) return null;
@@ -113,7 +115,9 @@ export function normalizeProgress(raw, { aliases = {}, now = Date.now() } = {}) 
     ),
     revisionTopics: cleanMap(doc.revisionTopics, (v) => (num(v, null) !== null ? num(v) : null)),
     lastVisited: isObj(doc.lastVisited) && typeof doc.lastVisited.itemId === 'string' ? { itemId: doc.lastVisited.itemId, at: num(doc.lastVisited.at, now) } : null,
-    activePath: str(doc.activePath, 'complete'),
+    // Before D-030 one active path covered both tracks; an LLD choice moves to its own slot.
+    activePath: LLD_PATHS.has(str(doc.activePath)) ? 'complete' : str(doc.activePath, 'complete'),
+    activeLldPath: str(doc.activeLldPath, LLD_PATHS.has(str(doc.activePath)) ? doc.activePath : 'low-level-design'),
     plan: isObj(doc.plan) ? doc.plan : null,
     highlights: cleanMap(doc.highlights, (list) =>
       Array.isArray(list)

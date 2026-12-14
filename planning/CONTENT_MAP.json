@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:44:29.551Z",
+  "generatedAt": "2026-12-14T17:45:11.483Z",
   "description": "Mapping from every original source section/file to its website destination. Hashes allow change detection on re-ingest.",
   "sections": [
     {
@@ -9639,6 +9639,33 @@
       ]
     },
     {
+      "id": "sd-x-dating-app",
+      "type": "problem",
+      "route": "/interview/dating-app",
+      "sources": [
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/step-1-outline-use-cases-and-constraints",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/step-1-outline-use-cases-and-constraints/use-cases",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/step-1-outline-use-cases-and-constraints/use-cases/well-scope-the-problem-to-handle-only-the-following-use-cases",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/step-1-outline-use-cases-and-constraints/use-cases/out-of-scope",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/step-1-outline-use-cases-and-constraints/constraints-and-assumptions",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/state-assumptions",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/calculate-usage",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/step-2-create-a-high-level-design",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/step-3-design-core-components",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/step-3-design-core-components/use-case-user-creates-a-profile-with-photos",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/step-3-design-core-components/use-case-user-gets-a-stack-of-nearby-candidates",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/step-3-design-core-components/use-case-user-swipes",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/step-3-design-core-components/use-case-service-detects-a-mutual-like-and-notifies-both-users",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/step-3-design-core-components/use-case-never-show-the-same-profile-twice",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/step-4-scale-the-design",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/additional-talking-points",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/additional-talking-points/follow-up-questions",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/additional-talking-points/common-mistakes",
+        "supplementary/problems/dating-app.md#design-a-dating-app-tinder/sources-and-further-reading"
+      ]
+    },
+    {
       "id": "sd-x-hotel-reservation",
       "type": "problem",
       "route": "/interview/hotel-reservation",
@@ -9663,6 +9690,34 @@
         "supplementary/problems/hotel-reservation.md#design-a-hotel-reservation-system/additional-talking-points/follow-up-questions",
         "supplementary/problems/hotel-reservation.md#design-a-hotel-reservation-system/additional-talking-points/common-mistakes",
         "supplementary/problems/hotel-reservation.md#design-a-hotel-reservation-system/sources-and-further-reading"
+      ]
+    },
+    {
+      "id": "sd-x-music-streaming",
+      "type": "problem",
+      "route": "/interview/music-streaming",
+      "sources": [
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/step-1-outline-use-cases-and-constraints",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/step-1-outline-use-cases-and-constraints/use-cases",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/step-1-outline-use-cases-and-constraints/use-cases/well-scope-the-problem-to-handle-only-the-following-use-cases",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/step-1-outline-use-cases-and-constraints/use-cases/out-of-scope",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/step-1-outline-use-cases-and-constraints/constraints-and-assumptions",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/state-assumptions",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/calculate-usage",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/step-2-create-a-high-level-design",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/step-3-design-core-components",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/step-3-design-core-components/use-case-label-delivers-a-release-and-users-search-the-catalog",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/step-3-design-core-components/use-case-user-plays-a-track",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/step-3-design-core-components/use-case-user-downloads-music-for-offline-playback",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/step-3-design-core-components/use-case-user-edits-a-playlist-alone-or-collaboratively",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/step-3-design-core-components/use-case-service-counts-plays-and-reports-royalties",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/step-3-design-core-components/use-case-user-gets-personalised-recommendations",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/step-4-scale-the-design",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/additional-talking-points",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/additional-talking-points/follow-up-questions",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/additional-talking-points/common-mistakes",
+        "supplementary/problems/music-streaming.md#design-a-music-streaming-service-spotify/sources-and-further-reading"
       ]
     },
     {
@@ -9717,6 +9772,33 @@
       ]
     },
     {
+      "id": "sd-x-parking-garage-system",
+      "type": "problem",
+      "route": "/interview/parking-garage-system",
+      "sources": [
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/step-1-outline-use-cases-and-constraints",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/step-1-outline-use-cases-and-constraints/use-cases",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/step-1-outline-use-cases-and-constraints/use-cases/well-scope-the-problem-to-handle-only-the-following-use-cases",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/step-1-outline-use-cases-and-constraints/use-cases/out-of-scope",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/step-1-outline-use-cases-and-constraints/constraints-and-assumptions",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/state-assumptions",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/calculate-usage",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/step-2-create-a-high-level-design",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/step-3-design-core-components",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/step-3-design-core-components/use-case-driver-searches-for-garages-near-a-location",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/step-3-design-core-components/use-case-driver-reserves-a-spot-for-a-time-range-without-double-booking",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/step-3-design-core-components/use-case-driver-pays-exactly-once",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/step-3-design-core-components/use-case-driver-enters-and-exits-through-the-gate-online-or-offline",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/step-3-design-core-components/use-case-operator-views-occupancy-and-revenue",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/step-4-scale-the-design",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/additional-talking-points",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/additional-talking-points/follow-up-questions",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/additional-talking-points/common-mistakes",
+        "supplementary/problems/parking-garage-system.md#design-a-parking-garage-reservation-system/sources-and-further-reading"
+      ]
+    },
+    {
       "id": "sd-x-leaderboard-top-k",
       "type": "problem",
       "route": "/interview/leaderboard-top-k",
@@ -9739,6 +9821,62 @@
         "supplementary/problems/leaderboard-top-k.md#design-a-real-time-leaderboard-and-top-k-service/additional-talking-points/follow-up-questions",
         "supplementary/problems/leaderboard-top-k.md#design-a-real-time-leaderboard-and-top-k-service/additional-talking-points/common-mistakes",
         "supplementary/problems/leaderboard-top-k.md#design-a-real-time-leaderboard-and-top-k-service/sources-and-further-reading"
+      ]
+    },
+    {
+      "id": "sd-x-social-news-site",
+      "type": "problem",
+      "route": "/interview/social-news-site",
+      "sources": [
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/step-1-outline-use-cases-and-constraints",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/step-1-outline-use-cases-and-constraints/use-cases",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/step-1-outline-use-cases-and-constraints/use-cases/well-scope-the-problem-to-handle-only-the-following-use-cases",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/step-1-outline-use-cases-and-constraints/use-cases/out-of-scope",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/step-1-outline-use-cases-and-constraints/constraints-and-assumptions",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/state-assumptions",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/calculate-usage",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/step-2-create-a-high-level-design",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/step-3-design-core-components",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/step-3-design-core-components/use-case-user-submits-a-post-to-a-community",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/step-3-design-core-components/use-case-user-votes-on-a-post-or-comment",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/step-3-design-core-components/use-case-user-views-a-community-sorted-by-hot-new-or-top",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/step-3-design-core-components/use-case-user-views-a-post-with-threaded-comments",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/step-3-design-core-components/use-case-user-views-their-home-feed",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/step-3-design-core-components/use-case-moderators-and-the-service-remove-spam",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/step-4-scale-the-design",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/additional-talking-points",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/additional-talking-points/follow-up-questions",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/additional-talking-points/common-mistakes",
+        "supplementary/problems/social-news-site.md#design-a-social-news-site-reddit/sources-and-further-reading"
+      ]
+    },
+    {
+      "id": "sd-x-vending-machine-fleet",
+      "type": "problem",
+      "route": "/interview/vending-machine-fleet",
+      "sources": [
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/step-1-outline-use-cases-and-constraints",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/step-1-outline-use-cases-and-constraints/use-cases",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/step-1-outline-use-cases-and-constraints/use-cases/well-scope-the-problem-to-handle-only-the-following-use-cases",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/step-1-outline-use-cases-and-constraints/use-cases/out-of-scope",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/step-1-outline-use-cases-and-constraints/constraints-and-assumptions",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/state-assumptions",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/calculate-usage",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/step-2-create-a-high-level-design",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/step-3-design-core-components",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/step-3-design-core-components/use-case-machine-reports-heartbeats-sales-and-inventory-even-while-offline",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/step-3-design-core-components/use-case-operator-updates-prices-and-planograms",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/step-3-design-core-components/use-case-customer-pays-by-card-or-mobile-wallet",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/step-3-design-core-components/use-case-service-alerts-on-faults",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/step-3-design-core-components/use-case-service-plans-restock-routes",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/step-3-design-core-components/use-case-service-authenticates-every-machine",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/step-4-scale-the-design",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/additional-talking-points",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/additional-talking-points/follow-up-questions",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/additional-talking-points/common-mistakes",
+        "supplementary/problems/vending-machine-fleet.md#design-a-vending-machine-fleet-management-system/sources-and-further-reading"
       ]
     },
     {
@@ -9815,6 +9953,34 @@
         "supplementary/problems/chat-system.md#design-a-chat-system-whatsapp--messenger/additional-talking-points/follow-up-questions",
         "supplementary/problems/chat-system.md#design-a-chat-system-whatsapp--messenger/additional-talking-points/common-mistakes",
         "supplementary/problems/chat-system.md#design-a-chat-system-whatsapp--messenger/sources-and-further-reading"
+      ]
+    },
+    {
+      "id": "sd-x-code-deployment-system",
+      "type": "problem",
+      "route": "/interview/code-deployment-system",
+      "sources": [
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/step-1-outline-use-cases-and-constraints",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/step-1-outline-use-cases-and-constraints/use-cases",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/step-1-outline-use-cases-and-constraints/use-cases/well-scope-the-problem-to-handle-only-the-following-use-cases",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/step-1-outline-use-cases-and-constraints/use-cases/out-of-scope",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/step-1-outline-use-cases-and-constraints/constraints-and-assumptions",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/state-assumptions",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/calculate-usage",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/step-2-create-a-high-level-design",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/step-3-design-core-components",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/step-3-design-core-components/use-case-engineer-pushes-a-commit-and-the-service-builds-an-artifact",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/step-3-design-core-components/use-case-service-distributes-the-artifact-to-many-hosts-quickly",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/step-3-design-core-components/use-case-engineer-starts-a-rollout",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/step-3-design-core-components/use-case-service-analyzes-canary-health-and-rolls-back-automatically",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/step-3-design-core-components/use-case-service-keeps-deployment-state-as-a-state-machine",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/step-3-design-core-components/use-case-auditor-views-the-trail",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/step-4-scale-the-design",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/additional-talking-points",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/additional-talking-points/follow-up-questions",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/additional-talking-points/common-mistakes",
+        "supplementary/problems/code-deployment-system.md#design-a-code-deployment-system/sources-and-further-reading"
       ]
     },
     {
@@ -9999,6 +10165,33 @@
       ]
     },
     {
+      "id": "sd-x-multi-tenant-ecommerce",
+      "type": "problem",
+      "route": "/interview/multi-tenant-ecommerce",
+      "sources": [
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/step-1-outline-use-cases-and-constraints",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/step-1-outline-use-cases-and-constraints/use-cases",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/step-1-outline-use-cases-and-constraints/use-cases/well-scope-the-problem-to-handle-only-the-following-use-cases",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/step-1-outline-use-cases-and-constraints/use-cases/out-of-scope",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/step-1-outline-use-cases-and-constraints/constraints-and-assumptions",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/state-assumptions",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/calculate-usage",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/step-2-create-a-high-level-design",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/step-3-design-core-components",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/step-3-design-core-components/use-case-service-isolates-tenants-on-shared-infrastructure",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/step-3-design-core-components/use-case-shopper-checks-out-without-overselling",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/step-3-design-core-components/use-case-shopper-pays-through-an-external-provider",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/step-3-design-core-components/use-case-apps-receive-events-as-webhooks",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/step-3-design-core-components/use-case-merchants-and-apps-call-the-admin-api-within-limits",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/step-4-scale-the-design",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/additional-talking-points",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/additional-talking-points/follow-up-questions",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/additional-talking-points/common-mistakes",
+        "supplementary/problems/multi-tenant-ecommerce.md#design-a-multi-tenant-e-commerce-platform-shopify/sources-and-further-reading"
+      ]
+    },
+    {
       "id": "sd-x-payment-system",
       "type": "problem",
       "route": "/interview/payment-system",
@@ -10050,6 +10243,34 @@
       ]
     },
     {
+      "id": "sd-x-video-conferencing",
+      "type": "problem",
+      "route": "/interview/video-conferencing",
+      "sources": [
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/step-1-outline-use-cases-and-constraints",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/step-1-outline-use-cases-and-constraints/use-cases",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/step-1-outline-use-cases-and-constraints/use-cases/well-scope-the-problem-to-handle-only-the-following-use-cases",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/step-1-outline-use-cases-and-constraints/use-cases/out-of-scope",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/step-1-outline-use-cases-and-constraints/constraints-and-assumptions",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/state-assumptions",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/calculate-usage",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/step-2-create-a-high-level-design",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/step-3-design-core-components",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/step-3-design-core-components/use-case-user-joins-a-meeting-signalling",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/step-3-design-core-components/use-case-participants-connect-media-through-nats-ice-stun-turn",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/step-3-design-core-components/use-case-service-forwards-media-between-participants-topology",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/step-3-design-core-components/use-case-service-adapts-quality-per-receiver-simulcast-and-svc",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/step-3-design-core-components/use-case-screen-sharing-and-chat",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/step-3-design-core-components/use-case-host-records-a-meeting",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/step-4-scale-the-design",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/additional-talking-points",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/additional-talking-points/follow-up-questions",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/additional-talking-points/common-mistakes",
+        "supplementary/problems/video-conferencing.md#design-a-video-conferencing-service-zoom/sources-and-further-reading"
+      ]
+    },
+    {
       "id": "sd-x-video-streaming",
       "type": "problem",
       "route": "/interview/video-streaming",
@@ -10075,11 +10296,220 @@
       ]
     },
     {
+      "id": "sd-x-online-code-editor",
+      "type": "problem",
+      "route": "/interview/online-code-editor",
+      "sources": [
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/step-1-outline-use-cases-and-constraints",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/step-1-outline-use-cases-and-constraints/use-cases",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/step-1-outline-use-cases-and-constraints/use-cases/well-scope-the-problem-to-handle-only-the-following-use-cases",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/step-1-outline-use-cases-and-constraints/use-cases/out-of-scope",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/step-1-outline-use-cases-and-constraints/constraints-and-assumptions",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/state-assumptions",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/step-1-outline-use-cases-and-constraints/constraints-and-assumptions/calculate-usage",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/step-2-create-a-high-level-design",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/step-3-design-core-components",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/step-3-design-core-components/use-case-user-runs-or-submits-code",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/step-3-design-core-components/use-case-service-executes-untrusted-code-in-a-sandbox",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/step-3-design-core-components/use-case-service-judges-against-hidden-test-cases",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/step-3-design-core-components/use-case-user-sees-results-stream-back",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/step-3-design-core-components/use-case-interviewer-and-candidate-edit-together",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/step-4-scale-the-design",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/additional-talking-points",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/additional-talking-points/follow-up-questions",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/additional-talking-points/common-mistakes",
+        "supplementary/problems/online-code-editor.md#design-an-online-code-editor-and-runner/sources-and-further-reading"
+      ]
+    },
+    {
       "id": "additional-questions",
       "type": "lesson",
       "route": "/learn/system-design-problems/additional-interview-questions",
       "sources": [
         "PRIMER.md#the-system-design-primer/appendix/additional-system-design-interview-questions"
+      ]
+    },
+    {
+      "id": "real-world-architectures",
+      "type": "lesson",
+      "route": "/learn/real-world-architectures/real-world-systems",
+      "sources": [
+        "PRIMER.md#the-system-design-primer/appendix/real-world-architectures"
+      ]
+    },
+    {
+      "id": "company-architectures",
+      "type": "lesson",
+      "route": "/learn/real-world-architectures/company-architectures",
+      "sources": [
+        "PRIMER.md#the-system-design-primer/appendix/company-architectures"
+      ]
+    },
+    {
+      "id": "company-engineering-blogs",
+      "type": "lesson",
+      "route": "/learn/real-world-architectures/company-engineering-blogs",
+      "sources": [
+        "PRIMER.md#the-system-design-primer/appendix/company-engineering-blogs",
+        "PRIMER.md#the-system-design-primer/appendix/company-engineering-blogs/sources-and-further-reading"
+      ]
+    },
+    {
+      "id": "paper-gfs",
+      "type": "lesson",
+      "route": "/learn/paper-notes/gfs",
+      "sources": [
+        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system",
+        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system/the-problem-it-solved",
+        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system/key-design-ideas",
+        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system/architecture",
+        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system/consistency-and-availability-choices",
+        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system/what-to-borrow-in-interviews",
+        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system/limitations-and-criticisms",
+        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system/how-it-relates-to-other-topics",
+        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system/sources-and-further-reading"
+      ]
+    },
+    {
+      "id": "paper-mapreduce",
+      "type": "lesson",
+      "route": "/learn/paper-notes/mapreduce",
+      "sources": [
+        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce",
+        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce/the-problem-it-solved",
+        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce/key-design-ideas",
+        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce/architecture",
+        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce/consistency-and-failure-semantics",
+        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce/what-to-borrow-in-interviews",
+        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce/limitations-and-criticisms",
+        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce/how-it-relates-to-other-topics",
+        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce/sources-and-further-reading"
+      ]
+    },
+    {
+      "id": "paper-bigtable",
+      "type": "lesson",
+      "route": "/learn/paper-notes/bigtable",
+      "sources": [
+        "supplementary/papers/3-bigtable.md#paper-notes-bigtable",
+        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/the-problem-it-solved",
+        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/key-design-ideas",
+        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/key-design-ideas/the-data-model",
+        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/key-design-ideas/building-blocks",
+        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/architecture",
+        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/consistency-and-availability-choices",
+        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/what-to-borrow-in-interviews",
+        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/limitations-and-criticisms",
+        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/how-it-relates-to-other-topics",
+        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/sources-and-further-reading"
+      ]
+    },
+    {
+      "id": "paper-dynamo",
+      "type": "lesson",
+      "route": "/learn/paper-notes/dynamo",
+      "sources": [
+        "supplementary/papers/4-dynamo.md#paper-notes-dynamo",
+        "supplementary/papers/4-dynamo.md#paper-notes-dynamo/the-problem-it-solved",
+        "supplementary/papers/4-dynamo.md#paper-notes-dynamo/key-design-ideas",
+        "supplementary/papers/4-dynamo.md#paper-notes-dynamo/architecture",
+        "supplementary/papers/4-dynamo.md#paper-notes-dynamo/consistency-and-availability-choices",
+        "supplementary/papers/4-dynamo.md#paper-notes-dynamo/what-to-borrow-in-interviews",
+        "supplementary/papers/4-dynamo.md#paper-notes-dynamo/limitations-and-criticisms",
+        "supplementary/papers/4-dynamo.md#paper-notes-dynamo/how-it-relates-to-other-topics",
+        "supplementary/papers/4-dynamo.md#paper-notes-dynamo/sources-and-further-reading"
+      ]
+    },
+    {
+      "id": "paper-cassandra",
+      "type": "lesson",
+      "route": "/learn/paper-notes/cassandra",
+      "sources": [
+        "supplementary/papers/5-cassandra.md#paper-notes-cassandra",
+        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/the-problem-it-solved",
+        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/key-design-ideas",
+        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/key-design-ideas/data-model-from-bigtable",
+        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/key-design-ideas/partitioning-from-dynamo-with-a-twist",
+        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/key-design-ideas/replication",
+        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/key-design-ideas/membership-and-failure-detection",
+        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/key-design-ideas/local-persistence-from-bigtables-tablet-design",
+        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/architecture",
+        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/consistency-and-availability-choices",
+        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/what-to-borrow-in-interviews",
+        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/limitations-and-criticisms",
+        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/how-it-relates-to-other-topics",
+        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/sources-and-further-reading"
+      ]
+    },
+    {
+      "id": "paper-kafka",
+      "type": "lesson",
+      "route": "/learn/paper-notes/kafka",
+      "sources": [
+        "supplementary/papers/6-kafka.md#paper-notes-kafka",
+        "supplementary/papers/6-kafka.md#paper-notes-kafka/the-problem-it-solved",
+        "supplementary/papers/6-kafka.md#paper-notes-kafka/key-design-ideas",
+        "supplementary/papers/6-kafka.md#paper-notes-kafka/architecture",
+        "supplementary/papers/6-kafka.md#paper-notes-kafka/architecture/distributed-coordination",
+        "supplementary/papers/6-kafka.md#paper-notes-kafka/architecture/deployment-at-linkedin",
+        "supplementary/papers/6-kafka.md#paper-notes-kafka/consistency-ordering-and-delivery-guarantees",
+        "supplementary/papers/6-kafka.md#paper-notes-kafka/what-to-borrow-in-interviews",
+        "supplementary/papers/6-kafka.md#paper-notes-kafka/limitations-and-criticisms",
+        "supplementary/papers/6-kafka.md#paper-notes-kafka/how-it-relates-to-other-topics",
+        "supplementary/papers/6-kafka.md#paper-notes-kafka/sources-and-further-reading"
+      ]
+    },
+    {
+      "id": "paper-spanner",
+      "type": "lesson",
+      "route": "/learn/paper-notes/spanner",
+      "sources": [
+        "supplementary/papers/7-spanner.md#paper-notes-spanner",
+        "supplementary/papers/7-spanner.md#paper-notes-spanner/the-problem-it-solved",
+        "supplementary/papers/7-spanner.md#paper-notes-spanner/key-design-ideas",
+        "supplementary/papers/7-spanner.md#paper-notes-spanner/architecture",
+        "supplementary/papers/7-spanner.md#paper-notes-spanner/architecture/transaction-types",
+        "supplementary/papers/7-spanner.md#paper-notes-spanner/consistency-and-availability-choices",
+        "supplementary/papers/7-spanner.md#paper-notes-spanner/what-to-borrow-in-interviews",
+        "supplementary/papers/7-spanner.md#paper-notes-spanner/limitations-and-criticisms",
+        "supplementary/papers/7-spanner.md#paper-notes-spanner/how-it-relates-to-other-topics",
+        "supplementary/papers/7-spanner.md#paper-notes-spanner/sources-and-further-reading"
+      ]
+    },
+    {
+      "id": "anki-flashcards",
+      "type": "lesson",
+      "route": "/learn/revision-and-reference/anki-flashcards",
+      "sources": [
+        "PRIMER.md#the-system-design-primer/anki-flashcards",
+        "PRIMER.md#the-system-design-primer/anki-flashcards/coding-resource-interactive-coding-challenges"
+      ]
+    },
+    {
+      "id": "under-development",
+      "type": "lesson",
+      "route": "/learn/revision-and-reference/under-development",
+      "sources": [
+        "PRIMER.md#the-system-design-primer/under-development"
+      ]
+    },
+    {
+      "id": "contributing",
+      "type": "lesson",
+      "route": "/learn/revision-and-reference/contributing",
+      "sources": [
+        "PRIMER.md#the-system-design-primer/contributing"
+      ]
+    },
+    {
+      "id": "credits-license",
+      "type": "lesson",
+      "route": "/learn/revision-and-reference/credits-and-license",
+      "sources": [
+        "PRIMER.md#the-system-design-primer/credits",
+        "PRIMER.md#the-system-design-primer/contact-info",
+        "PRIMER.md#the-system-design-primer/license"
       ]
     },
     {
@@ -11524,188 +11954,6 @@
         "sources/awesome-low-level-design/problems/food-delivery-service.md#designing-an-online-food-delivery-service-like-swiggy/implementations/c-implementation~2",
         "sources/awesome-low-level-design/problems/food-delivery-service.md#designing-an-online-food-delivery-service-like-swiggy/implementations/go-implementation",
         "sources/awesome-low-level-design/problems/food-delivery-service.md#designing-an-online-food-delivery-service-like-swiggy/classes-interfaces-and-enumerations"
-      ]
-    },
-    {
-      "id": "real-world-architectures",
-      "type": "lesson",
-      "route": "/learn/real-world-architectures/real-world-systems",
-      "sources": [
-        "PRIMER.md#the-system-design-primer/appendix/real-world-architectures"
-      ]
-    },
-    {
-      "id": "company-architectures",
-      "type": "lesson",
-      "route": "/learn/real-world-architectures/company-architectures",
-      "sources": [
-        "PRIMER.md#the-system-design-primer/appendix/company-architectures"
-      ]
-    },
-    {
-      "id": "company-engineering-blogs",
-      "type": "lesson",
-      "route": "/learn/real-world-architectures/company-engineering-blogs",
-      "sources": [
-        "PRIMER.md#the-system-design-primer/appendix/company-engineering-blogs",
-        "PRIMER.md#the-system-design-primer/appendix/company-engineering-blogs/sources-and-further-reading"
-      ]
-    },
-    {
-      "id": "paper-gfs",
-      "type": "lesson",
-      "route": "/learn/paper-notes/gfs",
-      "sources": [
-        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system",
-        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system/the-problem-it-solved",
-        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system/key-design-ideas",
-        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system/architecture",
-        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system/consistency-and-availability-choices",
-        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system/what-to-borrow-in-interviews",
-        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system/limitations-and-criticisms",
-        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system/how-it-relates-to-other-topics",
-        "supplementary/papers/1-gfs.md#paper-notes-the-google-file-system/sources-and-further-reading"
-      ]
-    },
-    {
-      "id": "paper-mapreduce",
-      "type": "lesson",
-      "route": "/learn/paper-notes/mapreduce",
-      "sources": [
-        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce",
-        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce/the-problem-it-solved",
-        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce/key-design-ideas",
-        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce/architecture",
-        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce/consistency-and-failure-semantics",
-        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce/what-to-borrow-in-interviews",
-        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce/limitations-and-criticisms",
-        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce/how-it-relates-to-other-topics",
-        "supplementary/papers/2-mapreduce.md#paper-notes-mapreduce/sources-and-further-reading"
-      ]
-    },
-    {
-      "id": "paper-bigtable",
-      "type": "lesson",
-      "route": "/learn/paper-notes/bigtable",
-      "sources": [
-        "supplementary/papers/3-bigtable.md#paper-notes-bigtable",
-        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/the-problem-it-solved",
-        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/key-design-ideas",
-        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/key-design-ideas/the-data-model",
-        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/key-design-ideas/building-blocks",
-        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/architecture",
-        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/consistency-and-availability-choices",
-        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/what-to-borrow-in-interviews",
-        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/limitations-and-criticisms",
-        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/how-it-relates-to-other-topics",
-        "supplementary/papers/3-bigtable.md#paper-notes-bigtable/sources-and-further-reading"
-      ]
-    },
-    {
-      "id": "paper-dynamo",
-      "type": "lesson",
-      "route": "/learn/paper-notes/dynamo",
-      "sources": [
-        "supplementary/papers/4-dynamo.md#paper-notes-dynamo",
-        "supplementary/papers/4-dynamo.md#paper-notes-dynamo/the-problem-it-solved",
-        "supplementary/papers/4-dynamo.md#paper-notes-dynamo/key-design-ideas",
-        "supplementary/papers/4-dynamo.md#paper-notes-dynamo/architecture",
-        "supplementary/papers/4-dynamo.md#paper-notes-dynamo/consistency-and-availability-choices",
-        "supplementary/papers/4-dynamo.md#paper-notes-dynamo/what-to-borrow-in-interviews",
-        "supplementary/papers/4-dynamo.md#paper-notes-dynamo/limitations-and-criticisms",
-        "supplementary/papers/4-dynamo.md#paper-notes-dynamo/how-it-relates-to-other-topics",
-        "supplementary/papers/4-dynamo.md#paper-notes-dynamo/sources-and-further-reading"
-      ]
-    },
-    {
-      "id": "paper-cassandra",
-      "type": "lesson",
-      "route": "/learn/paper-notes/cassandra",
-      "sources": [
-        "supplementary/papers/5-cassandra.md#paper-notes-cassandra",
-        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/the-problem-it-solved",
-        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/key-design-ideas",
-        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/key-design-ideas/data-model-from-bigtable",
-        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/key-design-ideas/partitioning-from-dynamo-with-a-twist",
-        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/key-design-ideas/replication",
-        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/key-design-ideas/membership-and-failure-detection",
-        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/key-design-ideas/local-persistence-from-bigtables-tablet-design",
-        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/architecture",
-        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/consistency-and-availability-choices",
-        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/what-to-borrow-in-interviews",
-        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/limitations-and-criticisms",
-        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/how-it-relates-to-other-topics",
-        "supplementary/papers/5-cassandra.md#paper-notes-cassandra/sources-and-further-reading"
-      ]
-    },
-    {
-      "id": "paper-kafka",
-      "type": "lesson",
-      "route": "/learn/paper-notes/kafka",
-      "sources": [
-        "supplementary/papers/6-kafka.md#paper-notes-kafka",
-        "supplementary/papers/6-kafka.md#paper-notes-kafka/the-problem-it-solved",
-        "supplementary/papers/6-kafka.md#paper-notes-kafka/key-design-ideas",
-        "supplementary/papers/6-kafka.md#paper-notes-kafka/architecture",
-        "supplementary/papers/6-kafka.md#paper-notes-kafka/architecture/distributed-coordination",
-        "supplementary/papers/6-kafka.md#paper-notes-kafka/architecture/deployment-at-linkedin",
-        "supplementary/papers/6-kafka.md#paper-notes-kafka/consistency-ordering-and-delivery-guarantees",
-        "supplementary/papers/6-kafka.md#paper-notes-kafka/what-to-borrow-in-interviews",
-        "supplementary/papers/6-kafka.md#paper-notes-kafka/limitations-and-criticisms",
-        "supplementary/papers/6-kafka.md#paper-notes-kafka/how-it-relates-to-other-topics",
-        "supplementary/papers/6-kafka.md#paper-notes-kafka/sources-and-further-reading"
-      ]
-    },
-    {
-      "id": "paper-spanner",
-      "type": "lesson",
-      "route": "/learn/paper-notes/spanner",
-      "sources": [
-        "supplementary/papers/7-spanner.md#paper-notes-spanner",
-        "supplementary/papers/7-spanner.md#paper-notes-spanner/the-problem-it-solved",
-        "supplementary/papers/7-spanner.md#paper-notes-spanner/key-design-ideas",
-        "supplementary/papers/7-spanner.md#paper-notes-spanner/architecture",
-        "supplementary/papers/7-spanner.md#paper-notes-spanner/architecture/transaction-types",
-        "supplementary/papers/7-spanner.md#paper-notes-spanner/consistency-and-availability-choices",
-        "supplementary/papers/7-spanner.md#paper-notes-spanner/what-to-borrow-in-interviews",
-        "supplementary/papers/7-spanner.md#paper-notes-spanner/limitations-and-criticisms",
-        "supplementary/papers/7-spanner.md#paper-notes-spanner/how-it-relates-to-other-topics",
-        "supplementary/papers/7-spanner.md#paper-notes-spanner/sources-and-further-reading"
-      ]
-    },
-    {
-      "id": "anki-flashcards",
-      "type": "lesson",
-      "route": "/learn/revision-and-reference/anki-flashcards",
-      "sources": [
-        "PRIMER.md#the-system-design-primer/anki-flashcards",
-        "PRIMER.md#the-system-design-primer/anki-flashcards/coding-resource-interactive-coding-challenges"
-      ]
-    },
-    {
-      "id": "under-development",
-      "type": "lesson",
-      "route": "/learn/revision-and-reference/under-development",
-      "sources": [
-        "PRIMER.md#the-system-design-primer/under-development"
-      ]
-    },
-    {
-      "id": "contributing",
-      "type": "lesson",
-      "route": "/learn/revision-and-reference/contributing",
-      "sources": [
-        "PRIMER.md#the-system-design-primer/contributing"
-      ]
-    },
-    {
-      "id": "credits-license",
-      "type": "lesson",
-      "route": "/learn/revision-and-reference/credits-and-license",
-      "sources": [
-        "PRIMER.md#the-system-design-primer/credits",
-        "PRIMER.md#the-system-design-primer/contact-info",
-        "PRIMER.md#the-system-design-primer/license"
       ]
     }
   ],

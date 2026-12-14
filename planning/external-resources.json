@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-14T16:44:29.543Z",
+  "generatedAt": "2026-12-14T17:45:11.475Z",
   "note": "Link status is \"not-checked\": no automated link checking has been performed.",
   "totalLinkOccurrences": 405,
-  "supplementaryLinkOccurrences": 647,
-  "uniqueResources": 799,
+  "supplementaryLinkOccurrences": 745,
+  "uniqueResources": 872,
   "byType": {
     "video": 12,
-    "article": 308,
+    "article": 344,
     "slides": 13,
-    "documentation": 151,
-    "reference": 137,
-    "repository": 47,
-    "paper": 38,
+    "documentation": 168,
+    "reference": 149,
+    "repository": 54,
+    "paper": 39,
     "q&a": 17,
     "architecture": 34,
     "book": 2,
@@ -374,7 +374,8 @@
         "supplementary/topics/design-tradeoffs.md",
         "PRIMER.md",
         "supplementary/topics/messaging-in-depth.md",
-        "supplementary/problems/job-scheduler.md"
+        "supplementary/problems/job-scheduler.md",
+        "supplementary/problems/online-code-editor.md"
       ],
       "associatedTopics": [
         "core-tradeoffs",
@@ -399,6 +400,11 @@
         },
         {
           "owner": "sd-x-job-scheduler",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-online-code-editor",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -1426,7 +1432,7 @@
     },
     {
       "id": "res-c89900ee7e",
-      "title": "RFC 9110: HTTP Semantics",
+      "title": "RFC 9110: HTTP Semantics (range requests)",
       "url": "https://www.rfc-editor.org/rfc/rfc9110",
       "type": "article",
       "host": "rfc-editor.org",
@@ -1435,11 +1441,13 @@
       "sourceFile": [
         "supplementary/topics/http-and-https.md",
         "supplementary/topics/cdn-in-depth.md",
-        "supplementary/api-design-practices.md"
+        "supplementary/api-design-practices.md",
+        "supplementary/problems/music-streaming.md"
       ],
       "associatedTopics": [
         "networking",
-        "apis-security"
+        "apis-security",
+        "system-design-problems"
       ],
       "occurrences": [
         {
@@ -1454,6 +1462,11 @@
         },
         {
           "owner": "api-design-practices",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-music-streaming",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -1647,10 +1660,12 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/topics/http-and-https.md",
-        "supplementary/lessons-extra/url-to-page.md"
+        "supplementary/lessons-extra/url-to-page.md",
+        "supplementary/problems/vending-machine-fleet.md"
       ],
       "associatedTopics": [
-        "networking"
+        "networking",
+        "system-design-problems"
       ],
       "occurrences": [
         {
@@ -1660,6 +1675,11 @@
         },
         {
           "owner": "url-to-page",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-vending-machine-fleet",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -1693,9 +1713,8 @@
       "url": "https://www.rfc-editor.org/rfc/rfc9460",
       "type": "article",
       "host": "rfc-editor.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/topics/http-and-https.md",
         "supplementary/topics/dns-in-depth.md"
@@ -3678,9 +3697,8 @@
       "url": "https://docs.haproxy.org/3.0/configuration.html",
       "type": "documentation",
       "host": "docs.haproxy.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/topics/load-balancing-algorithms.md"
       ],
@@ -4813,9 +4831,8 @@
       "url": "https://www.bittorrent.org/beps/bep_0009.html",
       "type": "article",
       "host": "bittorrent.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/topics/architectural-styles.md"
       ],
@@ -4952,6 +4969,7 @@
         "supplementary/topics/transactions-isolation.md",
         "supplementary/consistency-models-and-pacelc.md",
         "supplementary/problems/hotel-reservation.md",
+        "supplementary/problems/parking-garage-system.md",
         "supplementary/problems/ticket-booking.md"
       ],
       "associatedTopics": [
@@ -4972,6 +4990,11 @@
         },
         {
           "owner": "sd-x-hotel-reservation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-parking-garage-system",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         },
@@ -7244,14 +7267,31 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/geospatial-indexing.md"
+        "supplementary/geospatial-indexing.md",
+        "supplementary/problems/dating-app.md"
       ],
       "associatedTopics": [
-        "nosql"
+        "nosql",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "geospatial-indexing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-dating-app",
+          "section": "Use case: User creates a profile with photos",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-dating-app",
+          "section": "Use case: User gets a stack of nearby candidates",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-dating-app",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -7358,14 +7398,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/probabilistic-data-structures.md"
+        "supplementary/probabilistic-data-structures.md",
+        "supplementary/problems/dating-app.md"
       ],
       "associatedTopics": [
-        "nosql"
+        "nosql",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "probabilistic-data-structures",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-dating-app",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -7777,9 +7824,8 @@
       "url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/Strategies.html",
       "type": "documentation",
       "host": "docs.aws.amazon.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/topics/distributed-caching.md"
       ],
@@ -8196,11 +8242,13 @@
       "sourceFile": [
         "supplementary/topics/messaging-in-depth.md",
         "supplementary/event-driven-architecture.md",
-        "supplementary/papers/6-kafka.md"
+        "supplementary/papers/6-kafka.md",
+        "supplementary/problems/dating-app.md"
       ],
       "associatedTopics": [
         "asynchronism",
-        "paper-notes"
+        "paper-notes",
+        "system-design-problems"
       ],
       "occurrences": [
         {
@@ -8215,6 +8263,11 @@
         },
         {
           "owner": "paper-kafka",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-dating-app",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -8900,9 +8953,8 @@
       "url": "https://docs.datastax.com/en/cassandra-oss/3.x/cassandra/architecture/archGossipAbout.html",
       "type": "documentation",
       "host": "docs.datastax.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/topics/membership-and-discovery.md"
       ],
@@ -10345,14 +10397,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/topics/api-gateway-graphql-webhooks.md"
+        "supplementary/topics/api-gateway-graphql-webhooks.md",
+        "supplementary/problems/parking-garage-system.md"
       ],
       "associatedTopics": [
-        "apis-security"
+        "apis-security",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "api-gateway-graphql-webhooks",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-parking-garage-system",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -10367,14 +10426,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/topics/api-gateway-graphql-webhooks.md"
+        "supplementary/topics/api-gateway-graphql-webhooks.md",
+        "supplementary/problems/parking-garage-system.md"
       ],
       "associatedTopics": [
-        "apis-security"
+        "apis-security",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "api-gateway-graphql-webhooks",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-parking-garage-system",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -10506,14 +10572,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/real-time-communication.md"
+        "supplementary/real-time-communication.md",
+        "supplementary/problems/online-code-editor.md"
       ],
       "associatedTopics": [
-        "apis-security"
+        "apis-security",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "real-time-communication",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-online-code-editor",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -10970,7 +11043,7 @@
       "associatedTopics": [
         "apis-security",
         "system-design-problems",
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -11089,7 +11162,7 @@
       ],
       "associatedTopics": [
         "apis-security",
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -11523,21 +11596,28 @@
     },
     {
       "id": "res-27c87e9005",
-      "title": "BlueGreenDeployment",
+      "title": "Martin Fowler: BlueGreenDeployment",
       "url": "https://martinfowler.com/bliki/BlueGreenDeployment.html",
       "type": "article",
       "host": "martinfowler.com",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/containers-and-orchestration.md"
+        "supplementary/containers-and-orchestration.md",
+        "supplementary/problems/code-deployment-system.md"
       ],
       "associatedTopics": [
-        "reliability-operations"
+        "reliability-operations",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "containers-orchestration",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-code-deployment-system",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -11552,14 +11632,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/containers-and-orchestration.md"
+        "supplementary/containers-and-orchestration.md",
+        "supplementary/problems/code-deployment-system.md"
       ],
       "associatedTopics": [
-        "reliability-operations"
+        "reliability-operations",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "containers-orchestration",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-code-deployment-system",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -12703,910 +12790,6 @@
           "owner": "additional-questions",
           "section": "Additional system design interview questions",
           "role": "inline-reference"
-        }
-      ]
-    },
-    {
-      "id": "res-076e063284",
-      "title": "Object-oriented analysis and design — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Object-oriented_analysis_and_design",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/1-approaching-ood-interviews.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "ood-approach",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-58b5023808",
-      "title": "Class diagram — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Class_diagram",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/1-approaching-ood-interviews.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "ood-approach",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-a11cc428f5",
-      "title": "Object composition — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Object_composition",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/1-approaching-ood-interviews.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "ood-approach",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-97b717f18d",
-      "title": "abc — Abstract Base Classes — Python documentation",
-      "url": "https://docs.python.org/3/library/abc.html",
-      "type": "documentation",
-      "host": "docs.python.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/1-approaching-ood-interviews.md",
-        "supplementary/ood-fundamentals/2-oo-principles.md",
-        "supplementary/lld-patterns/templatemethod.md",
-        "supplementary/lld-patterns/visitor.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "ood-approach",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "oo-principles",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "lld-pattern-templatemethod",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "lld-pattern-visitor",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-1f88915c7e",
-      "title": "SOLID — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/SOLID",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/2-oo-principles.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "oo-principles",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-221ba172d0",
-      "title": "Liskov substitution principle — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Liskov_substitution_principle",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/2-oo-principles.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "oo-principles",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-22000f5285",
-      "title": "Dependency inversion principle — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Dependency_inversion_principle",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/2-oo-principles.md",
-        "supplementary/ood/atm.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "oo-principles",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "ood-x-atm",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-38997b7d2a",
-      "title": "Composition over inheritance — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Composition_over_inheritance",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/2-oo-principles.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "oo-principles",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-164e5fa7ac",
-      "title": "Encapsulation (computer programming) — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/2-oo-principles.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "oo-principles",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-9638432ecf",
-      "title": "Law of Demeter — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Law_of_Demeter",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/2-oo-principles.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "oo-principles",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-e173ba9373",
-      "title": "typing.Protocol — Python documentation",
-      "url": "https://docs.python.org/3/library/typing.html#typing.Protocol",
-      "type": "documentation",
-      "host": "docs.python.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/2-oo-principles.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "oo-principles",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-f2312cbd25",
-      "title": "Design pattern catalog — Refactoring.Guru",
-      "url": "https://refactoring.guru/design-patterns/catalog",
-      "type": "article",
-      "host": "refactoring.guru",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "design-patterns",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-71b02745b6",
-      "title": "Strategy pattern — Refactoring.Guru",
-      "url": "https://refactoring.guru/design-patterns/strategy",
-      "type": "article",
-      "host": "refactoring.guru",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md",
-        "supplementary/lld-patterns/strategy.md",
-        "supplementary/ood/tic-tac-toe.md",
-        "supplementary/ood/library-management.md",
-        "supplementary/ood/elevator-system.md",
-        "supplementary/ood/splitwise.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "design-patterns",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "lld-pattern-strategy",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "ood-x-tic-tac-toe",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "ood-x-library-management",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "ood-x-elevator-system",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "ood-x-splitwise",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-3b85d4911b",
-      "title": "Observer pattern — Refactoring.Guru",
-      "url": "https://refactoring.guru/design-patterns/observer",
-      "type": "article",
-      "host": "refactoring.guru",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md",
-        "supplementary/lld-patterns/observer.md",
-        "supplementary/ood/library-management.md",
-        "supplementary/ood/logger.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "design-patterns",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "lld-pattern-observer",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "ood-x-library-management",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "ood-x-logger",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-d20b95222a",
-      "title": "Factory Method — Refactoring.Guru",
-      "url": "https://refactoring.guru/design-patterns/factory-method",
-      "type": "article",
-      "host": "refactoring.guru",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md",
-        "supplementary/lld-patterns/factory.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "design-patterns",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "lld-pattern-factory",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-b6a65634f6",
-      "title": "Singleton — Refactoring.Guru",
-      "url": "https://refactoring.guru/design-patterns/singleton",
-      "type": "article",
-      "host": "refactoring.guru",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md",
-        "supplementary/lld-patterns/singleton.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "design-patterns",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "lld-pattern-singleton",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-fb1a787134",
-      "title": "State pattern — Refactoring.Guru",
-      "url": "https://refactoring.guru/design-patterns/state",
-      "type": "article",
-      "host": "refactoring.guru",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md",
-        "supplementary/lld-patterns/state.md",
-        "supplementary/ood/vending-machine.md",
-        "supplementary/ood/atm.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "design-patterns",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "lld-pattern-state",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "ood-x-vending-machine",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "ood-x-atm",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-a929735c8e",
-      "title": "Decorator pattern — Refactoring.Guru",
-      "url": "https://refactoring.guru/design-patterns/decorator",
-      "type": "article",
-      "host": "refactoring.guru",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md",
-        "supplementary/lld-patterns/decorator.md",
-        "supplementary/ood/logger.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "design-patterns",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "lld-pattern-decorator",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "ood-x-logger",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-fb68a50af2",
-      "title": "Adapter — Refactoring.Guru",
-      "url": "https://refactoring.guru/design-patterns/adapter",
-      "type": "article",
-      "host": "refactoring.guru",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md",
-        "supplementary/lld-patterns/adapter.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "design-patterns",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "lld-pattern-adapter",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-29dac8e3eb",
-      "title": "Command pattern — Refactoring.Guru",
-      "url": "https://refactoring.guru/design-patterns/command",
-      "type": "article",
-      "host": "refactoring.guru",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md",
-        "supplementary/lld-patterns/command.md",
-        "supplementary/ood/tic-tac-toe.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "design-patterns",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "lld-pattern-command",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "ood-x-tic-tac-toe",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-ae0c01e68a",
-      "title": "Builder — Refactoring.Guru",
-      "url": "https://refactoring.guru/design-patterns/builder",
-      "type": "article",
-      "host": "refactoring.guru",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md",
-        "supplementary/lld-patterns/builder.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "design-patterns",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "lld-pattern-builder",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-d8e037c48c",
-      "title": "Design Patterns (the Gang of Four book) — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Design_Patterns",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "design-patterns",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-b9e4d562a7",
-      "title": "Singleton pattern (criticism section) — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Singleton_pattern",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/3-design-patterns.md",
-        "supplementary/lld-patterns/singleton.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "design-patterns",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "lld-pattern-singleton",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-368d4eb424",
-      "title": "PEP 703",
-      "url": "https://peps.python.org/pep-0703/",
-      "type": "article",
-      "host": "peps.python.org",
-      "priority": "inline-reference",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/4-concurrency-basics.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "concurrency-basics",
-          "section": "The Python GIL caveat",
-          "role": "inline-reference"
-        }
-      ]
-    },
-    {
-      "id": "res-a294dd1dd6",
-      "title": "threading — Python documentation",
-      "url": "https://docs.python.org/3/library/threading.html",
-      "type": "documentation",
-      "host": "docs.python.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/4-concurrency-basics.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "concurrency-basics",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-4dcf6d3ad4",
-      "title": "queue — Python documentation",
-      "url": "https://docs.python.org/3/library/queue.html",
-      "type": "documentation",
-      "host": "docs.python.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/4-concurrency-basics.md",
-        "supplementary/ood/logger.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "concurrency-basics",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "ood-x-logger",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-714503e295",
-      "title": "concurrent.futures — Python documentation",
-      "url": "https://docs.python.org/3/library/concurrent.futures.html",
-      "type": "documentation",
-      "host": "docs.python.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/4-concurrency-basics.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "concurrency-basics",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-4f8695cbda",
-      "title": "Global interpreter lock — Python glossary",
-      "url": "https://docs.python.org/3/glossary.html#term-global-interpreter-lock",
-      "type": "documentation",
-      "host": "docs.python.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/4-concurrency-basics.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "concurrency-basics",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-456332047b",
-      "title": "Python support for free threading — Python documentation",
-      "url": "https://docs.python.org/3/howto/free-threading-python.html",
-      "type": "documentation",
-      "host": "docs.python.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/4-concurrency-basics.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "concurrency-basics",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-ac9dbbd81b",
-      "title": "What's new in Python 3.14 (free-threaded Python officially supported) — Python documentation",
-      "url": "https://docs.python.org/3/whatsnew/3.14.html",
-      "type": "documentation",
-      "host": "docs.python.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/4-concurrency-basics.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "concurrency-basics",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-4b2bcee4c6",
-      "title": "Race condition — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Race_condition",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/4-concurrency-basics.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "concurrency-basics",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-bb7b506222",
-      "title": "Deadlock — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Deadlock",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/4-concurrency-basics.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "concurrency-basics",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-18af0ad127",
-      "title": "Producer–consumer problem — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/4-concurrency-basics.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "concurrency-basics",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-c97a345c3e",
-      "title": "Double-checked locking — Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Double-checked_locking",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood-fundamentals/4-concurrency-basics.md",
-        "supplementary/lld-patterns/singleton.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "concurrency-basics",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        },
-        {
-          "owner": "lld-pattern-singleton",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
         }
       ]
     },
@@ -15870,7 +15053,7 @@
       ],
       "associatedTopics": [
         "reference",
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -15907,6 +15090,929 @@
           "owner": "ood-online-chat",
           "section": "(preamble before first heading)",
           "role": "inline-reference"
+        }
+      ]
+    },
+    {
+      "id": "res-076e063284",
+      "title": "Object-oriented analysis and design — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Object-oriented_analysis_and_design",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/1-approaching-ood-interviews.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "ood-approach",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-58b5023808",
+      "title": "Class diagram — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Class_diagram",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/1-approaching-ood-interviews.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "ood-approach",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-a11cc428f5",
+      "title": "Object composition — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Object_composition",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/1-approaching-ood-interviews.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "ood-approach",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-97b717f18d",
+      "title": "abc — Abstract Base Classes — Python documentation",
+      "url": "https://docs.python.org/3/library/abc.html",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/1-approaching-ood-interviews.md",
+        "supplementary/ood-fundamentals/2-oo-principles.md",
+        "supplementary/lld-patterns/templatemethod.md",
+        "supplementary/lld-patterns/visitor.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design",
+        "lld-design-patterns"
+      ],
+      "occurrences": [
+        {
+          "owner": "ood-approach",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "oo-principles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-templatemethod",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-visitor",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-1f88915c7e",
+      "title": "SOLID — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SOLID",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/2-oo-principles.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "oo-principles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-221ba172d0",
+      "title": "Liskov substitution principle — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Liskov_substitution_principle",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/2-oo-principles.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "oo-principles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-22000f5285",
+      "title": "Dependency inversion principle — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dependency_inversion_principle",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/2-oo-principles.md",
+        "supplementary/ood/atm.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design",
+        "lld-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "oo-principles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-atm",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-38997b7d2a",
+      "title": "Composition over inheritance — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Composition_over_inheritance",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/2-oo-principles.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "oo-principles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-164e5fa7ac",
+      "title": "Encapsulation (computer programming) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/2-oo-principles.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "oo-principles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-9638432ecf",
+      "title": "Law of Demeter — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Law_of_Demeter",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/2-oo-principles.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "oo-principles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-e173ba9373",
+      "title": "typing.Protocol — Python documentation",
+      "url": "https://docs.python.org/3/library/typing.html#typing.Protocol",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/2-oo-principles.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "oo-principles",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-f2312cbd25",
+      "title": "Design pattern catalog — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/catalog",
+      "type": "article",
+      "host": "refactoring.guru",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/3-design-patterns.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-71b02745b6",
+      "title": "Strategy pattern — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/strategy",
+      "type": "article",
+      "host": "refactoring.guru",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/strategy.md",
+        "supplementary/ood/tic-tac-toe.md",
+        "supplementary/ood/library-management.md",
+        "supplementary/ood/elevator-system.md",
+        "supplementary/ood/splitwise.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design",
+        "lld-design-patterns",
+        "lld-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-strategy",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-tic-tac-toe",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-library-management",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-elevator-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-splitwise",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-3b85d4911b",
+      "title": "Observer pattern — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/observer",
+      "type": "article",
+      "host": "refactoring.guru",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/observer.md",
+        "supplementary/ood/library-management.md",
+        "supplementary/ood/logger.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design",
+        "lld-design-patterns",
+        "lld-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-observer",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-library-management",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-logger",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d20b95222a",
+      "title": "Factory Method — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/factory-method",
+      "type": "article",
+      "host": "refactoring.guru",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/factory.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design",
+        "lld-design-patterns"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-factory",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b6a65634f6",
+      "title": "Singleton — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/singleton",
+      "type": "article",
+      "host": "refactoring.guru",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/singleton.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design",
+        "lld-design-patterns"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-singleton",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-fb1a787134",
+      "title": "State pattern — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/state",
+      "type": "article",
+      "host": "refactoring.guru",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/state.md",
+        "supplementary/ood/vending-machine.md",
+        "supplementary/ood/atm.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design",
+        "lld-design-patterns",
+        "lld-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-state",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-vending-machine",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-atm",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-a929735c8e",
+      "title": "Decorator pattern — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/decorator",
+      "type": "article",
+      "host": "refactoring.guru",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/decorator.md",
+        "supplementary/ood/logger.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design",
+        "lld-design-patterns",
+        "lld-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-decorator",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-logger",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-fb68a50af2",
+      "title": "Adapter — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/adapter",
+      "type": "article",
+      "host": "refactoring.guru",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/adapter.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design",
+        "lld-design-patterns"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-adapter",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-29dac8e3eb",
+      "title": "Command pattern — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/command",
+      "type": "article",
+      "host": "refactoring.guru",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/command.md",
+        "supplementary/ood/tic-tac-toe.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design",
+        "lld-design-patterns",
+        "lld-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-command",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-tic-tac-toe",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ae0c01e68a",
+      "title": "Builder — Refactoring.Guru",
+      "url": "https://refactoring.guru/design-patterns/builder",
+      "type": "article",
+      "host": "refactoring.guru",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/builder.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design",
+        "lld-design-patterns"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-builder",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d8e037c48c",
+      "title": "Design Patterns (the Gang of Four book) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Design_Patterns",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/3-design-patterns.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b9e4d562a7",
+      "title": "Singleton pattern (criticism section) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Singleton_pattern",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/3-design-patterns.md",
+        "supplementary/lld-patterns/singleton.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design",
+        "lld-design-patterns"
+      ],
+      "occurrences": [
+        {
+          "owner": "design-patterns",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-singleton",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-368d4eb424",
+      "title": "PEP 703",
+      "url": "https://peps.python.org/pep-0703/",
+      "type": "article",
+      "host": "peps.python.org",
+      "priority": "inline-reference",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/4-concurrency-basics.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "concurrency-basics",
+          "section": "The Python GIL caveat",
+          "role": "inline-reference"
+        }
+      ]
+    },
+    {
+      "id": "res-a294dd1dd6",
+      "title": "threading — Python documentation",
+      "url": "https://docs.python.org/3/library/threading.html",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/4-concurrency-basics.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "concurrency-basics",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-4dcf6d3ad4",
+      "title": "queue — Python documentation",
+      "url": "https://docs.python.org/3/library/queue.html",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/4-concurrency-basics.md",
+        "supplementary/ood/logger.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design",
+        "lld-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "concurrency-basics",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-logger",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-714503e295",
+      "title": "concurrent.futures — Python documentation",
+      "url": "https://docs.python.org/3/library/concurrent.futures.html",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/4-concurrency-basics.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "concurrency-basics",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-4f8695cbda",
+      "title": "Global interpreter lock — Python glossary",
+      "url": "https://docs.python.org/3/glossary.html#term-global-interpreter-lock",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/4-concurrency-basics.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "concurrency-basics",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-456332047b",
+      "title": "Python support for free threading — Python documentation",
+      "url": "https://docs.python.org/3/howto/free-threading-python.html",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/4-concurrency-basics.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "concurrency-basics",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ac9dbbd81b",
+      "title": "What's new in Python 3.14 (free-threaded Python officially supported) — Python documentation",
+      "url": "https://docs.python.org/3/whatsnew/3.14.html",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/4-concurrency-basics.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "concurrency-basics",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-4b2bcee4c6",
+      "title": "Race condition — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Race_condition",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/4-concurrency-basics.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "concurrency-basics",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-bb7b506222",
+      "title": "Deadlock — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Deadlock",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/4-concurrency-basics.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "concurrency-basics",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-18af0ad127",
+      "title": "Producer–consumer problem — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/4-concurrency-basics.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "concurrency-basics",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c97a345c3e",
+      "title": "Double-checked locking — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Double-checked_locking",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/ood-fundamentals/4-concurrency-basics.md",
+        "supplementary/lld-patterns/singleton.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design",
+        "lld-design-patterns"
+      ],
+      "occurrences": [
+        {
+          "owner": "concurrency-basics",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-singleton",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
         }
       ]
     },
@@ -16228,6 +16334,131 @@
       ]
     },
     {
+      "id": "res-f86159a396",
+      "title": "Elasticsearch geo queries",
+      "url": "https://www.elastic.co/docs/reference/query-languages/query-dsl/geo-queries",
+      "type": "documentation",
+      "host": "elastic.co",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/dating-app.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-dating-app",
+          "section": "Use case: User gets a stack of nearby candidates",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-dating-app",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0240201abe",
+      "title": "Elo rating system",
+      "url": "https://en.wikipedia.org/wiki/Elo_rating_system",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/dating-app.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-dating-app",
+          "section": "Use case: User gets a stack of nearby candidates",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-dating-app",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-3d996808b1",
+      "title": "Tinder Tech Blog: Geosharded Recommendations Part 1: Sharding Approach",
+      "url": "https://medium.com/tinder/geosharded-recommendations-part-1-sharding-approach-d5d54e0ec77a",
+      "type": "article",
+      "host": "medium.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/dating-app.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-dating-app",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-045e2879a2",
+      "title": "Tinder Tech Blog: Geosharded Recommendations Part 2: Architecture",
+      "url": "https://medium.com/tinder/geosharded-recommendations-part-2-architecture-3396a8a7efb",
+      "type": "article",
+      "host": "medium.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/dating-app.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-dating-app",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b84b8d1cf5",
+      "title": "Tinder Tech Blog: Geosharded Recommendations Part 3: Consistency",
+      "url": "https://medium.com/tinder/geosharded-recommendations-part-3-consistency-2d2cb2f0594b",
+      "type": "article",
+      "host": "medium.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/dating-app.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-dating-app",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
       "id": "res-e94cf8cea5",
       "title": "Optimistic concurrency control",
       "url": "https://en.wikipedia.org/wiki/Optimistic_concurrency_control",
@@ -16277,6 +16508,213 @@
       "occurrences": [
         {
           "owner": "sd-x-hotel-reservation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b63f89e50e",
+      "title": "Spotify Support: Audio quality",
+      "url": "https://support.spotify.com/us/article/audio-quality/",
+      "type": "article",
+      "host": "support.spotify.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/music-streaming.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-music-streaming",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-8d69f702fd",
+      "title": "Loud & Clear by Spotify: How royalties work",
+      "url": "https://loudandclear.byspotify.com/process",
+      "type": "article",
+      "host": "loudandclear.byspotify.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/music-streaming.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-music-streaming",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-82988794ac",
+      "title": "Loud & Clear by Spotify: How is streamshare calculated?",
+      "url": "https://loudandclear.byspotify.com/faqs/how-is-streamshare-calculated/",
+      "type": "article",
+      "host": "loudandclear.byspotify.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/music-streaming.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-music-streaming",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-4ef08c3d99",
+      "title": "DDEX: music industry metadata standards",
+      "url": "https://ddex.net/",
+      "type": "article",
+      "host": "ddex.net",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/music-streaming.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-music-streaming",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d9aa2e4100",
+      "title": "W3C Encrypted Media Extensions",
+      "url": "https://www.w3.org/TR/encrypted-media/",
+      "type": "article",
+      "host": "w3.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/music-streaming.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-music-streaming",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-8f79b0d3ee",
+      "title": "RFC 6716: The Opus audio codec",
+      "url": "https://www.rfc-editor.org/rfc/rfc6716",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/music-streaming.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-music-streaming",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-3a41d00222",
+      "title": "Vorbis",
+      "url": "https://en.wikipedia.org/wiki/Vorbis",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/music-streaming.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-music-streaming",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0704103732",
+      "title": "Figma: Realtime editing of ordered sequences (fractional indexing)",
+      "url": "https://www.figma.com/blog/realtime-editing-of-ordered-sequences/",
+      "type": "article",
+      "host": "figma.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/music-streaming.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-music-streaming",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-8b0d4c043c",
+      "title": "Collaborative filtering",
+      "url": "https://en.wikipedia.org/wiki/Collaborative_filtering",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/music-streaming.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-music-streaming",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -16442,6 +16880,132 @@
       ]
     },
     {
+      "id": "res-ed5db7acf3",
+      "title": "Stripe API: Idempotent requests",
+      "url": "https://docs.stripe.com/api/idempotent_requests",
+      "type": "documentation",
+      "host": "docs.stripe.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/parking-garage-system.md",
+        "supplementary/problems/multi-tenant-ecommerce.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-parking-garage-system",
+          "section": "Use case: Driver pays exactly once",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-parking-garage-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-multi-tenant-ecommerce",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-bd2735999f",
+      "title": "PostgreSQL: range types and exclusion constraints",
+      "url": "https://www.postgresql.org/docs/current/rangetypes.html",
+      "type": "documentation",
+      "host": "postgresql.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/parking-garage-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-parking-garage-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d6834a7287",
+      "title": "btree_gist",
+      "url": "https://www.postgresql.org/docs/current/btree-gist.html",
+      "type": "documentation",
+      "host": "postgresql.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/parking-garage-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-parking-garage-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0bbb9ace6b",
+      "title": "Automatic number-plate recognition",
+      "url": "https://en.wikipedia.org/wiki/Automatic_number-plate_recognition",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/parking-garage-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-parking-garage-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-7feac282aa",
+      "title": "Interval scheduling",
+      "url": "https://en.wikipedia.org/wiki/Interval_scheduling",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/parking-garage-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-parking-garage-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
       "id": "res-9148ee4537",
       "title": "Redis ZADD command (GT/LT options)",
       "url": "https://redis.io/docs/latest/commands/zadd/",
@@ -16480,6 +17044,361 @@
       "occurrences": [
         {
           "owner": "sd-x-leaderboard-top-k",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-6094aacf08",
+      "title": "Evan Miller: How Not To Sort By Average Rating",
+      "url": "https://www.evanmiller.org/how-not-to-sort-by-average-rating.html",
+      "type": "article",
+      "host": "evanmiller.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/social-news-site.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-social-news-site",
+          "section": "Use case: User views a post with threaded comments",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-social-news-site",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-1050b1a105",
+      "title": "Reddit's open-sourced ranking code (_sorts.pyx, hot and confidence sorts)",
+      "url": "https://github.com/reddit-archive/reddit/blob/master/r2/r2/lib/db/_sorts.pyx",
+      "type": "repository",
+      "host": "github.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/social-news-site.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-social-news-site",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5352101c19",
+      "title": "Binomial proportion confidence interval (Wilson score interval)",
+      "url": "https://en.wikipedia.org/wiki/Binomial_proportion_confidence_interval",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/social-news-site.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-social-news-site",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-712cf6daf3",
+      "title": "Redis sorted sets",
+      "url": "https://redis.io/docs/latest/develop/data-types/sorted-sets/",
+      "type": "documentation",
+      "host": "redis.io",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/social-news-site.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-social-news-site",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-89f1d80596",
+      "title": "PostgreSQL ltree (materialized paths)",
+      "url": "https://www.postgresql.org/docs/current/ltree.html",
+      "type": "documentation",
+      "host": "postgresql.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/social-news-site.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-social-news-site",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-46cd873773",
+      "title": "MQTT Version 5.0 (OASIS standard)",
+      "url": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html",
+      "type": "documentation",
+      "host": "docs.oasis-open.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/vending-machine-fleet.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-vending-machine-fleet",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b71be27eaf",
+      "title": "MQTT on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/MQTT",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/vending-machine-fleet.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-vending-machine-fleet",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-4dbd7057de",
+      "title": "AWS IoT Device Shadow service",
+      "url": "https://docs.aws.amazon.com/iot/latest/developerguide/iot-device-shadows.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/vending-machine-fleet.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-vending-machine-fleet",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-975b28a058",
+      "title": "Azure IoT Hub device twins",
+      "url": "https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-device-twins",
+      "type": "article",
+      "host": "learn.microsoft.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/vending-machine-fleet.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-vending-machine-fleet",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-aa2826f580",
+      "title": "AWS IoT X.509 client certificates",
+      "url": "https://docs.aws.amazon.com/iot/latest/developerguide/x509-client-certs.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/vending-machine-fleet.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-vending-machine-fleet",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-bb46798b1f",
+      "title": "PCI Security Standards Council (PCI DSS, P2PE)",
+      "url": "https://www.pcisecuritystandards.org/",
+      "type": "article",
+      "host": "pcisecuritystandards.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/problems/vending-machine-fleet.md",
+        "supplementary/problems/payment-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-vending-machine-fleet",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-payment-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c2a7cfe591",
+      "title": "Google OR-Tools: vehicle routing",
+      "url": "https://developers.google.com/optimization/routing",
+      "type": "article",
+      "host": "developers.google.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/vending-machine-fleet.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-vending-machine-fleet",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-bc77846498",
+      "title": "Vehicle routing problem",
+      "url": "https://en.wikipedia.org/wiki/Vehicle_routing_problem",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/vending-machine-fleet.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-vending-machine-fleet",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-8817288a23",
+      "title": "Planogram",
+      "url": "https://en.wikipedia.org/wiki/Planogram",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/vending-machine-fleet.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-vending-machine-fleet",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5374beee14",
+      "title": "Exponential smoothing",
+      "url": "https://en.wikipedia.org/wiki/Exponential_smoothing",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/vending-machine-fleet.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-vending-machine-fleet",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -16639,6 +17558,284 @@
       "occurrences": [
         {
           "owner": "sd-x-chat-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-97497d66a0",
+      "title": "content-addressable storage",
+      "url": "https://en.wikipedia.org/wiki/Content-addressable_storage",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/code-deployment-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-code-deployment-system",
+          "section": "Use case: Engineer pushes a commit and the service builds an artifact",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-code-deployment-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-dc6b44d58b",
+      "title": "SLSA build provenance",
+      "url": "https://slsa.dev/",
+      "type": "article",
+      "host": "slsa.dev",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/code-deployment-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-code-deployment-system",
+          "section": "Use case: Engineer pushes a commit and the service builds an artifact",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-code-deployment-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-2a41a4b06c",
+      "title": "Canarying releases (Google SRE Workbook)",
+      "url": "https://sre.google/workbook/canarying-releases/",
+      "type": "article",
+      "host": "sre.google",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/code-deployment-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-code-deployment-system",
+          "section": "Use case: Service analyzes canary health and rolls back automatically",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-code-deployment-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-4e2288126c",
+      "title": "Automated canary analysis at Netflix with Kayenta",
+      "url": "https://netflixtechblog.com/automated-canary-analysis-at-netflix-with-kayenta-3260bc7acc69",
+      "type": "article",
+      "host": "netflixtechblog.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/code-deployment-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-code-deployment-system",
+          "section": "Use case: Service analyzes canary health and rolls back automatically",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-code-deployment-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-117dd093fb",
+      "title": "Bazel remote caching",
+      "url": "https://bazel.build/remote/caching",
+      "type": "article",
+      "host": "bazel.build",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/code-deployment-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-code-deployment-system",
+          "section": "Step 4: Scale the design",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-code-deployment-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b99d4e21b1",
+      "title": "Kubernetes Deployments (rolling updates and rollback)",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+      "type": "documentation",
+      "host": "kubernetes.io",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/code-deployment-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-code-deployment-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-273ff524fd",
+      "title": "Uber Kraken: peer-to-peer Docker registry",
+      "url": "https://github.com/uber/kraken",
+      "type": "repository",
+      "host": "github.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/code-deployment-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-code-deployment-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-f541994f50",
+      "title": "Twitter Murder: BitTorrent deploys",
+      "url": "https://github.com/lg/murder",
+      "type": "repository",
+      "host": "github.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/code-deployment-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-code-deployment-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-f410a921cc",
+      "title": "OCI image specification (content-addressed layers)",
+      "url": "https://github.com/opencontainers/image-spec",
+      "type": "repository",
+      "host": "github.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/code-deployment-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-code-deployment-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-853b281d0d",
+      "title": "Mann-Whitney U test",
+      "url": "https://en.wikipedia.org/wiki/Mann%E2%80%93Whitney_U_test",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/code-deployment-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-code-deployment-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-3f965ea418",
+      "title": "Amazon S3 Object Lock",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/code-deployment-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-code-deployment-system",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -17002,6 +18199,98 @@
       ]
     },
     {
+      "id": "res-7d1fb816b8",
+      "title": "Shopify Engineering: A Pods Architecture To Allow Shopify To Scale",
+      "url": "https://shopify.engineering/a-pods-architecture-to-allow-shopify-to-scale",
+      "type": "article",
+      "host": "shopify.engineering",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/multi-tenant-ecommerce.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-multi-tenant-ecommerce",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-393eb1ee6e",
+      "title": "Shopify Engineering: Shard Balancing: Moving Shops Confidently with Zero-Downtime at Terabyte-scale",
+      "url": "https://shopify.engineering/mysql-database-shard-balancing-terabyte-scale",
+      "type": "article",
+      "host": "shopify.engineering",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/multi-tenant-ecommerce.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-multi-tenant-ecommerce",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-eb93e4c369",
+      "title": "Ghostferry (Shopify, open source)",
+      "url": "https://github.com/Shopify/ghostferry",
+      "type": "repository",
+      "host": "github.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/multi-tenant-ecommerce.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-multi-tenant-ecommerce",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-9aae6a8d0a",
+      "title": "Shopify API limits",
+      "url": "https://shopify.dev/docs/api/usage/rate-limits",
+      "type": "documentation",
+      "host": "shopify.dev",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/multi-tenant-ecommerce.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-multi-tenant-ecommerce",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
       "id": "res-1aad355c3d",
       "title": "Double-entry bookkeeping",
       "url": "https://en.wikipedia.org/wiki/Double-entry_bookkeeping",
@@ -17029,28 +18318,6 @@
       "url": "https://en.wikipedia.org/wiki/Payment_service_provider",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/problems/payment-system.md"
-      ],
-      "associatedTopics": [
-        "system-design-problems"
-      ],
-      "occurrences": [
-        {
-          "owner": "sd-x-payment-system",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-bb46798b1f",
-      "title": "PCI Security Standards Council",
-      "url": "https://www.pcisecuritystandards.org/",
-      "type": "article",
-      "host": "pcisecuritystandards.org",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
@@ -17108,7 +18375,7 @@
       ],
       "associatedTopics": [
         "system-design-problems",
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -17118,6 +18385,420 @@
         },
         {
           "owner": "ood-x-vending-machine",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d5e7386ef9",
+      "title": "RFC 8445: Interactive Connectivity Establishment (ICE)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8445",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-cbd774d414",
+      "title": "RFC 8489: Session Traversal Utilities for NAT (STUN)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8489",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-356b2c10a8",
+      "title": "RFC 8656: Traversal Using Relays around NAT (TURN)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8656",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-a11c45a599",
+      "title": "RFC 8838: Trickle ICE",
+      "url": "https://www.rfc-editor.org/rfc/rfc8838",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-786ff7ba85",
+      "title": "RFC 4787: NAT behavioral requirements for UDP",
+      "url": "https://www.rfc-editor.org/rfc/rfc4787",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b91e2c60c1",
+      "title": "RFC 3550: RTP",
+      "url": "https://www.rfc-editor.org/rfc/rfc3550",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-cac15bad6b",
+      "title": "RFC 3711: SRTP",
+      "url": "https://www.rfc-editor.org/rfc/rfc3711",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-bcc43c33e4",
+      "title": "RFC 5764: DTLS-SRTP",
+      "url": "https://www.rfc-editor.org/rfc/rfc5764",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-3da09aaa8d",
+      "title": "RFC 3264: The offer/answer model with SDP",
+      "url": "https://www.rfc-editor.org/rfc/rfc3264",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-400c1137f7",
+      "title": "RFC 8866: SDP",
+      "url": "https://www.rfc-editor.org/rfc/rfc8866",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c82d24a9e8",
+      "title": "RFC 4585: RTCP-based feedback (NACK, PLI)",
+      "url": "https://www.rfc-editor.org/rfc/rfc4585",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-24c8eb0802",
+      "title": "RFC 6464: Client-to-mixer audio level",
+      "url": "https://www.rfc-editor.org/rfc/rfc6464",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b641696d1d",
+      "title": "RFC 8853: Using simulcast in SDP and RTP sessions",
+      "url": "https://www.rfc-editor.org/rfc/rfc8853",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-e70e1d0d15",
+      "title": "W3C: Scalable Video Coding (SVC) extension for WebRTC",
+      "url": "https://www.w3.org/TR/webrtc-svc/",
+      "type": "article",
+      "host": "w3.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d07d9b5a22",
+      "title": "RFC 9605: Secure Frame (SFrame)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9605",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-a47bc9e643",
+      "title": "ITU-T G.114: One-way transmission time",
+      "url": "https://www.itu.int/rec/T-REC-G.114",
+      "type": "article",
+      "host": "itu.int",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b4a033c94a",
+      "title": "MDN: WebRTC API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API",
+      "type": "documentation",
+      "host": "developer.mozilla.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5d0a5f9870",
+      "title": "Jitsi Videobridge, an open-source SFU",
+      "url": "https://github.com/jitsi/jitsi-videobridge",
+      "type": "repository",
+      "host": "github.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/video-conferencing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-video-conferencing",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -17244,6 +18925,167 @@
       ]
     },
     {
+      "id": "res-4d05660ec5",
+      "title": "Firecracker",
+      "url": "https://firecracker-microvm.github.io/",
+      "type": "article",
+      "host": "firecracker-microvm.github.io",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/online-code-editor.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-online-code-editor",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-1c01e2470c",
+      "title": "Firecracker: Lightweight Virtualization for Serverless Applications (NSDI 2020)",
+      "url": "https://www.usenix.org/conference/nsdi20/presentation/agache",
+      "type": "paper",
+      "host": "usenix.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/online-code-editor.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-online-code-editor",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-228d671b50",
+      "title": "gVisor documentation",
+      "url": "https://gvisor.dev/docs/",
+      "type": "documentation",
+      "host": "gvisor.dev",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/online-code-editor.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-online-code-editor",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d1ac248bf3",
+      "title": "Linux kernel: Seccomp BPF",
+      "url": "https://www.kernel.org/doc/html/latest/userspace-api/seccomp_filter.html",
+      "type": "documentation",
+      "host": "kernel.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/online-code-editor.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-online-code-editor",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c9cac0e0a4",
+      "title": "Linux kernel: Control Group v2",
+      "url": "https://docs.kernel.org/admin-guide/cgroup-v2.html",
+      "type": "documentation",
+      "host": "docs.kernel.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/online-code-editor.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-online-code-editor",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d209581e2d",
+      "title": "Docker: Seccomp security profiles",
+      "url": "https://docs.docker.com/engine/security/seccomp/",
+      "type": "documentation",
+      "host": "docs.docker.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/online-code-editor.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-online-code-editor",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-f2e52df7b3",
+      "title": "isolate, the sandbox used by the International Olympiad in Informatics",
+      "url": "https://github.com/ioi/isolate",
+      "type": "repository",
+      "host": "github.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/online-code-editor.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-online-code-editor",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
       "id": "res-2f10cd2b91",
       "title": "Factory method pattern — Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Factory_method_pattern",
@@ -17255,7 +19097,7 @@
         "supplementary/lld-patterns/factory.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17277,7 +19119,7 @@
         "supplementary/lld-patterns/abstractfactory.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17299,7 +19141,7 @@
         "supplementary/lld-patterns/abstractfactory.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17321,7 +19163,7 @@
         "supplementary/lld-patterns/builder.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17344,7 +19186,7 @@
         "supplementary/lld-patterns/flyweight.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17371,7 +19213,7 @@
         "supplementary/lld-patterns/builder.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17393,7 +19235,7 @@
         "supplementary/lld-patterns/builder.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17415,7 +19257,7 @@
         "supplementary/lld-patterns/prototype.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17437,7 +19279,7 @@
         "supplementary/lld-patterns/prototype.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17459,7 +19301,7 @@
         "supplementary/lld-patterns/prototype.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17481,7 +19323,7 @@
         "supplementary/lld-patterns/singleton.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17503,7 +19345,7 @@
         "supplementary/lld-patterns/singleton.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17525,7 +19367,7 @@
         "supplementary/lld-patterns/singleton.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17547,7 +19389,7 @@
         "supplementary/lld-patterns/singleton.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17569,7 +19411,7 @@
         "supplementary/lld-patterns/adapter.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17591,7 +19433,7 @@
         "supplementary/lld-patterns/bridge.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17613,7 +19455,7 @@
         "supplementary/lld-patterns/bridge.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17635,7 +19477,7 @@
         "supplementary/lld-patterns/composite.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17657,7 +19499,7 @@
         "supplementary/lld-patterns/composite.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17679,7 +19521,7 @@
         "supplementary/lld-patterns/composite.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17701,7 +19543,7 @@
         "supplementary/lld-patterns/decorator.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17723,7 +19565,7 @@
         "supplementary/lld-patterns/decorator.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17745,7 +19587,7 @@
         "supplementary/lld-patterns/facade.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17767,7 +19609,7 @@
         "supplementary/lld-patterns/facade.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17789,7 +19631,7 @@
         "supplementary/lld-patterns/flyweight.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17811,7 +19653,7 @@
         "supplementary/lld-patterns/flyweight.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17833,7 +19675,7 @@
         "supplementary/lld-patterns/flyweight.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17855,7 +19697,7 @@
         "supplementary/lld-patterns/proxy.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17877,7 +19719,7 @@
         "supplementary/lld-patterns/proxy.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17900,7 +19742,8 @@
         "supplementary/ood/atm.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns",
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -17927,7 +19770,7 @@
         "supplementary/lld-patterns/chainofresponsibility.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17949,7 +19792,7 @@
         "supplementary/lld-patterns/chainofresponsibility.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17971,7 +19814,7 @@
         "supplementary/lld-patterns/command.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -17994,7 +19837,8 @@
         "supplementary/ood/circular-array.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns",
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18026,7 +19870,7 @@
         "supplementary/lld-patterns/iterator.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -18048,7 +19892,7 @@
         "supplementary/lld-patterns/iterator.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -18070,7 +19914,7 @@
         "supplementary/lld-patterns/iterator.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -18092,7 +19936,7 @@
         "supplementary/lld-patterns/mediator.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -18114,7 +19958,7 @@
         "supplementary/lld-patterns/mediator.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -18136,7 +19980,7 @@
         "supplementary/lld-patterns/memento.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -18158,7 +20002,7 @@
         "supplementary/lld-patterns/memento.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -18180,7 +20024,7 @@
         "supplementary/lld-patterns/observer.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -18202,7 +20046,7 @@
         "supplementary/lld-patterns/observer.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -18225,7 +20069,8 @@
         "supplementary/ood/vending-machine.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns",
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18253,7 +20098,8 @@
         "supplementary/ood/elevator-system.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns",
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18280,7 +20126,7 @@
         "supplementary/lld-patterns/templatemethod.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -18302,7 +20148,7 @@
         "supplementary/lld-patterns/templatemethod.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -18324,7 +20170,7 @@
         "supplementary/lld-patterns/templatemethod.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -18346,7 +20192,7 @@
         "supplementary/lld-patterns/templatemethod.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -18368,7 +20214,7 @@
         "supplementary/lld-patterns/visitor.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -18390,7 +20236,7 @@
         "supplementary/lld-patterns/visitor.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -18412,7 +20258,7 @@
         "supplementary/lld-patterns/visitor.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-design-patterns"
       ],
       "occurrences": [
         {
@@ -18434,7 +20280,7 @@
         "supplementary/ood/circular-array.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18456,7 +20302,7 @@
         "supplementary/ood/circular-array.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18478,7 +20324,7 @@
         "supplementary/ood/circular-array.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18500,7 +20346,7 @@
         "supplementary/ood/tic-tac-toe.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18522,7 +20368,7 @@
         "supplementary/ood/tic-tac-toe.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18544,7 +20390,7 @@
         "supplementary/ood/library-management.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18566,7 +20412,7 @@
         "supplementary/ood/library-management.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18588,7 +20434,7 @@
         "supplementary/ood/logger.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18610,7 +20456,7 @@
         "supplementary/ood/logger.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18632,7 +20478,7 @@
         "supplementary/ood/logger.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18654,7 +20500,7 @@
         "supplementary/ood/rate-limiter-lld.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18676,7 +20522,7 @@
         "supplementary/ood/rate-limiter-lld.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18698,7 +20544,7 @@
         "supplementary/ood/rate-limiter-lld.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18720,7 +20566,7 @@
         "supplementary/ood/vending-machine.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18742,7 +20588,7 @@
         "supplementary/ood/atm.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18764,7 +20610,7 @@
         "supplementary/ood/atm.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18786,7 +20632,7 @@
         "supplementary/ood/atm.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18808,7 +20654,7 @@
         "supplementary/ood/elevator-system.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18830,7 +20676,7 @@
         "supplementary/ood/splitwise.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18852,7 +20698,7 @@
         "supplementary/ood/splitwise.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
@@ -18874,7 +20720,7 @@
         "supplementary/ood/splitwise.md"
       ],
       "associatedTopics": [
-        "object-oriented-design"
+        "lld-problems"
       ],
       "occurrences": [
         {
