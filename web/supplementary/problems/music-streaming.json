@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-music-streaming",
+  "title": "Design a Music Streaming Service (Spotify)",
+  "difficulty": "intermediate",
+  "solvingMinutes": 45,
+  "prerequisites": ["cdn-in-depth", "object-storage", "batch-stream-processing", "messaging-in-depth", "distributed-caching", "conflict-resolution"],
+  "takeaways": [
+    "Audio reuses the video CDN design, but the client reads small per-bitrate files with byte ranges, prefetches the next track and caches heavily, so start and skip feel instant.",
+    "Encrypt each file once and release keys through a licence server; offline downloads get expiring, device-bound licences, and offline plays arrive as late events.",
+    "Play events carry a client-generated id, flow through a log to stream jobs for live counts and to a date-partitioned warehouse, and royalties are computed in batch from raw events with deduplication, a qualifying threshold and pro-rata shares.",
+    "Collaborative playlists are an ordered operation log per playlist, owned by one shard, with fractional-index position keys so concurrent inserts never renumber or overwrite each other."
+  ]
+}

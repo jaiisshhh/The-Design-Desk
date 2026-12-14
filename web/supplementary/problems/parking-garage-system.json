@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-parking-garage-system",
+  "title": "Design a Parking Garage Reservation System",
+  "difficulty": "intermediate",
+  "solvingMinutes": 45,
+  "prerequisites": ["geospatial-indexing", "transactions-isolation", "rdbms-acid", "distributed-transactions", "cache-aside", "batch-stream-processing"],
+  "takeaways": [
+    "Model reservable capacity as virtual units and reservations as half-open time ranges; two ranges overlap exactly when each starts before the other ends.",
+    "Let the database prevent double-booking (an exclusion constraint, a per-garage lock, SERIALIZABLE or slot counters); cached search availability is only an estimate.",
+    "Use a client-generated reservation id as the idempotency key for both the booking and the payment provider, with hold expiry and refunds as saga compensations.",
+    "Gates decide locally from a synced allowlist and self-verifying signed QR passes, buffer events with unique ids while offline, and upload them idempotently later."
+  ]
+}

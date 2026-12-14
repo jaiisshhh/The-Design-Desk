@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-video-conferencing",
+  "title": "Design a Video Conferencing Service (Zoom)",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["networking-fundamentals", "udp", "real-time-communication", "load-balancing-algorithms", "multi-region-dr", "cdn-in-depth"],
+  "takeaways": [
+    "Separate signalling (WebSocket, room state, offer/answer) from media (RTP/SRTP over UDP); media bandwidth dominates every other number.",
+    "ICE finds a path through NATs using host, STUN server-reflexive and TURN relayed candidates; with a public SFU, TURN is mainly the fallback when UDP is blocked.",
+    "An SFU forwards without decoding, so each client uploads once; simulcast or SVC plus per-receiver layer selection keeps every downlink within its bandwidth.",
+    "For global meetings, connect each participant to the nearest SFU and cascade SFUs over the backbone; serve huge webinars through an SFU tree or HLS on a CDN, trading latency for scale."
+  ]
+}

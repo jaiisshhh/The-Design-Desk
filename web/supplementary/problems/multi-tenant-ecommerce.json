@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-multi-tenant-ecommerce",
+  "title": "Design a Multi-Tenant E-commerce Platform (Shopify)",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["partitioning-in-depth", "cdn-in-depth", "distributed-caching", "rate-limiting", "distributed-transactions", "api-gateway-graphql-webhooks", "resilience-patterns"],
+  "takeaways": [
+    "Group shops into self-contained pods with shop_id leading every primary key; a small routing table maps each shop to its pod, and every query is scoped by shop in one data-access layer.",
+    "Prevent overselling with a conditional decrement (available >= qty) plus an expiring reservation row in one transaction; protect the hot row with edge caching, a waiting room and a Redis stock gate that filters but is never the source of truth.",
+    "Charge through external providers with an idempotency key per checkout attempt and a unique order per checkout; accept the provider's synchronous answer or its webhook, whichever arrives first.",
+    "Contain noisy neighbours with per-shop and per-(app, shop) limits, bulkheaded pods and job queues, and priority load shedding; move a big shop by copying its rows, tailing the binlog, then cutting over under a brief write lock."
+  ]
+}

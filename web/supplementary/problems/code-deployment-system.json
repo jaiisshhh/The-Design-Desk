@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-code-deployment-system",
+  "title": "Design a Code Deployment System",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["containers-orchestration", "reliability-fault-tolerance", "consensus-quorums", "cdn-in-depth", "message-task-queues", "object-storage", "observability"],
+  "takeaways": [
+    "Build each commit once into an immutable, content-addressed artifact: chunks named by their hash give deduplication, exact rollback targets and integrity checks wherever the bytes come from.",
+    "Separate staging (download) from activation (switch); move large artifacts through regional pull-through caches and, for the biggest fleets, peer-to-peer swarms with rack-aware peers.",
+    "Roll out in waves ordered by blast radius, gate each wave on canary-versus-baseline analysis, and make rollback a fast, pre-staged path that triggers automatically.",
+    "Keep each deployment as a state machine with compare-and-set transitions in a strongly consistent store, write the audit event in the same transaction, and fail static when coordination is lost."
+  ]
+}

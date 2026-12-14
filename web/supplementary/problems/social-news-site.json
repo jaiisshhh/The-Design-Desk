@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-social-news-site",
+  "title": "Design a Social News Site (Reddit)",
+  "difficulty": "intermediate",
+  "solvingMinutes": 45,
+  "prerequisites": ["distributed-caching", "messaging-in-depth", "partitioning-in-depth", "cache-eviction-failures", "rate-limiting", "sd-twitter"],
+  "takeaways": [
+    "Record each vote once per (user, item) and derive the score delta from the votes store's change stream (old and new vote) or a transactional outbox, so a repeated vote yields no delta, a failed publish cannot lose one, and the vote path never touches the post row.",
+    "Absorb vote volume with batched counters fed by a log partitioned by item (or sharded counters), accepting counts and rankings that lag by seconds.",
+    "A hot score built from log10(net votes) plus creation time / 45,000 changes only when votes arrive, so hot, new and top can be precomputed sorted sets per community, merged at read time for home feeds.",
+    "Load deep comment trees from a cached (id, parent, rank) skeleton: pick the first 200 visible comments with a depth limit, then fetch only those bodies; split shared thread data from per-user state so hot threads cache well."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-dating-app",
+  "title": "Design a Dating App (Tinder)",
+  "difficulty": "intermediate",
+  "solvingMinutes": 45,
+  "prerequisites": ["geospatial-indexing", "probabilistic-data-structures", "partitioning-in-depth", "messaging-in-depth", "wide-column-store", "distributed-caching"],
+  "takeaways": [
+    "Shard the candidate index geographically by groups of cells balanced by load, not area, and filter on both users' preferences by indexing each candidate's own preferences.",
+    "Keep the swipe path thin: update the seen filter, append to a durable log and return; storage and match detection happen in consumers.",
+    "Partition swipes by the unordered pair so both directions of a pair are processed serially by one consumer, which makes match detection race-free and spreads likes for popular profiles; a like is final, but a pass expires and can later become a like.",
+    "A per-user Bloom filter fits 'never show twice' because it has no false negatives; use exact tables for matches and blocks, where a false positive would be a real error."
+  ]
+}

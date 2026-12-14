@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-vending-machine-fleet",
+  "title": "Design a Vending Machine Fleet Management System",
+  "difficulty": "intermediate",
+  "solvingMinutes": 45,
+  "prerequisites": ["membership-and-discovery", "messaging-in-depth", "authentication-authorization", "distributed-transactions", "resilience-patterns", "back-pressure"],
+  "takeaways": [
+    "Devices are intermittently connected: journal events on the device with a per-machine sequence number, send them at least once over MQTT QoS 1, delete them only after the cloud confirms, and make the cloud idempotent on (machine_id, boot_epoch, seq).",
+    "Manage prices and planograms as immutable, versioned config documents with desired and reported state, retained messages for offline machines, staged rollout and rollback by generation.",
+    "Cashless payments are authorise, vend, then capture with a device-generated idempotency key; offline acceptance is allowed only within per-sale and per-machine limits that cap the loss.",
+    "Give every machine its own certificate in a secure element and scope it to its own topics; plan for reconnect storms with jittered backoff and a durable event log rather than for average load."
+  ]
+}

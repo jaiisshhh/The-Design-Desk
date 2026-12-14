@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-online-code-editor",
+  "title": "Design an Online Code Editor and Runner",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["containers-orchestration", "security", "messaging-in-depth", "rate-limiting", "real-time-communication", "scaling-in-depth"],
+  "takeaways": [
+    "Treat every submission as hostile: a shared-kernel container is not enough, so isolate each run in a microVM (or gVisor) with defence in depth, no network device and hosts that hold no credentials.",
+    "Enforce CPU time, wall time, memory, process, disk, output and compile limits at several layers, and never reuse a sandbox across submissions.",
+    "Return a submission id at once, queue jobs per language and priority, and hide cold starts behind per-language warm pools sized at arrival rate x refill time.",
+    "Keep expected outputs on the trusted host side, compare there, reveal only verdicts for hidden tests, and stream progress to the browser over SSE with replayable event ids."
+  ]
+}
