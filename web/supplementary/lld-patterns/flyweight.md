@@ -18,7 +18,7 @@ Share fine-grained objects instead of duplicating them. A flyweight factory cach
 * Callers now carry the extrinsic state, which complicates code.
 * The cache can grow without limit and needs locking if threads share it.
 
-Python already does some of this for you: small integers and many strings are shared, `sys.intern()` shares strings explicitly, and `__slots__` cuts per-object overhead. A cached function makes a perfectly good flyweight factory:
+Python already does some of this for you: small integers and many strings are shared, `sys.intern()` shares strings explicitly, and `__slots__` cuts per-object overhead. A cached function makes a perfectly good flyweight factory (the example below uses an explicit factory class instead):
 
 ```python
 @functools.cache
@@ -28,16 +28,17 @@ def glyph(symbol, font, size, color):
 
 ## How the example works
 
-* `CharacterFlyweight` (`character_flyweight.py`) is the flyweight interface. Its `draw(x, y)` receives the extrinsic position as arguments.
-* `CharacterGlyph` (`character_glyph.py`) stores the intrinsic state — symbol, font family, font size and colour — and prints it together with the position it is drawn at.
-* `flyweight_demo.py` adds "Hello" in 12-point black Arial and "World" in 14-point blue Times New Roman through `TextEditorClient.add_character(...)`, renders everything, and prints the number of unique flyweights.
+The page shows upstream's example (`design-patterns/python/flyweight/`) followed by a corrected version written for this site, `flyweight.py`; this section walks through the corrected one.
 
-**Important:** in the upstream repository `character_flyweight_factory.py` and `text_editor_client.py` are empty, and `__init__.py` imports classes from both, so the package and the demo fail with an `ImportError`. The two missing pieces are exactly the heart of the pattern:
+* `CharacterFlyweight` is the flyweight interface. Its `draw(x, y)` receives the extrinsic position as arguments.
+* `CharacterGlyph` stores the intrinsic state — symbol, font family, font size and colour — and prints it together with the position it is drawn at. It is a dataclass declared with `frozen=True`, so assigning to a field raises `FrozenInstanceError`, and `slots=True`, which keeps each instance small.
+* `CharacterFlyweightFactory.get_flyweight()` looks up a dict keyed by `(symbol, font_family, font_size, color)` and creates a glyph only on the first request; `get_flyweight_count()` reports how many exist.
+* `TextEditorClient` holds the extrinsic state: `add_character()` asks its factory for a glyph and appends `(glyph, x, y)` to `characters`, and `render()` calls `glyph.draw(x, y)` for each entry.
+* `main()` renders "Hello" in 12-point black Arial and "World" in 14-point blue Times New Roman and asserts 9 flyweights for 10 characters: only the two `l`s in "Hello" share one (checked with `is`). It also checks immutability and that 10,000 characters of "Hello" need only 4 flyweights — the savings only matter at scale.
 
-* a factory holding a dict keyed by `(symbol, font, size, color)` that returns the cached glyph or creates and stores a new one;
-* a client that keeps a list of `(glyph, x, y)` entries and, in `render()`, calls `glyph.draw(x, y)` for each.
+### The upstream example
 
-With the demo's data that would mean 9 flyweights for 10 characters (only the two `l`s in "Hello" share one, because "World" uses another font) — a reminder that the savings only matter at scale.
+Upstream ships the interface, `CharacterGlyph` and a demo, but the factory and client modules — the heart of the pattern — are empty, and `__init__.py` imports from both, so the demo fails with an `ImportError`. Its `CharacterGlyph` also has mutable attributes, so one caller could restyle every character sharing a glyph. The "What changed" list in the corrected version gives every fix.
 
 ## In interviews
 
@@ -58,3 +59,4 @@ With the demo's data that would mean 9 flyweights for 10 characters (only the tw
 * [Flyweight — Refactoring.Guru](https://refactoring.guru/design-patterns/flyweight)
 * [Flyweight pattern — Wikipedia](https://en.wikipedia.org/wiki/Flyweight_pattern)
 * [sys.intern — Python documentation](https://docs.python.org/3/library/sys.html#sys.intern)
+* [dataclasses (frozen and slots) — Python documentation](https://docs.python.org/3/library/dataclasses.html)

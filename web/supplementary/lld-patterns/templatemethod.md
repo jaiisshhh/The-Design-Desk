@@ -27,13 +27,18 @@ In Python, `abc.ABC` with `@abstractmethod` enforces the required steps — a su
 
 ## How the example works
 
-* `ReportData` (`report_data.py`) stores rows as dictionaries and takes the column headers from the first row's keys. `get_data()` and `get_headers()` return copies, and `get_row_count()` counts rows.
-* `AbstractReportExporter` (`abstract_report_exporter.py`) defines `export_report(data, filename)`, which calls `_prepare_export()` (hook), `_write_header()` (abstract), `_write_data()` (abstract), `_write_footer()` (hook that prints the row count) and `_finalize_export()` (abstract).
-* `CsvReportExporter` writes comma-separated lines and keeps both default hooks.
-* `PdfReportExporter` and `ExcelReportExporter` override `_prepare_export()` and extend `_write_footer()` by calling `super()` and adding their own line; Excel prints cell addresses for each value.
-* `report_app_template_method.py` builds four employee rows and exports them in all three formats.
+The page shows upstream's example (`design-patterns/python/templatemethod/`) followed by a corrected version written for this site, `templatemethod.py`; this section walks through the corrected one.
 
-Flaws: everything is printed, no file is written. In `ExcelReportExporter` the header cells are labelled A1, A2, A3 — down one column — while data rows use columns A, B, C; the header should be A1, B1, C1. Keys that first appear in later rows are silently ignored.
+* `ReportData` stores row dictionaries; its headers are every key seen, in first-seen order.
+* `AbstractReportExporter.export_report(data, out)` is the `@final` template method. It calls `_prepare_export()`, `_write_header()`, `_write_data()`, `_write_footer()` and `_finalize_export()`, passing each the data and the text stream `out`. The header and data steps are abstract; the others are hooks, and the default footer writes `Total rows: N`.
+* `CsvReportExporter` uses `csv.writer`, which quotes values containing commas, and overrides the footer hook to write nothing, since a summary line would break the CSV.
+* `PdfReportExporter` writes a plain-text page standing in for a PDF and extends the footer with `super()`.
+* `ExcelReportExporter` writes one `ADDRESS: value` line per cell — headers across row 1 (A1, B1, C1), data from row 2 — plus a `=SUM(C2:C5)` totals row.
+* The `__main__` demo exports four employee rows into `io.StringIO` buffers in all three formats and asserts on the text, including commas, late-appearing keys and a subclass that misses an abstract step.
+
+### The upstream example
+
+Upstream's exporters only print messages describing the work, so no report is ever produced. The Excel header cells run A1, A2, A3 down one column while data rows use columns A, B, C. See the "What changed" list under the corrected version for every fix.
 
 ## In interviews
 
@@ -54,3 +59,5 @@ Flaws: everything is printed, no file is written. In `ExcelReportExporter` the h
 * [Template Method — Refactoring.Guru](https://refactoring.guru/design-patterns/template-method)
 * [Template method pattern — Wikipedia](https://en.wikipedia.org/wiki/Template_method_pattern)
 * [abc — Abstract Base Classes, Python documentation](https://docs.python.org/3/library/abc.html)
+* [typing.final, Python documentation](https://docs.python.org/3/library/typing.html#typing.final)
+* [csv — CSV File Reading and Writing, Python documentation](https://docs.python.org/3/library/csv.html)

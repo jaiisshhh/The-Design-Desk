@@ -25,13 +25,16 @@ Define a one-to-many dependency so that when one object changes, all its dependa
 
 ## How the example works
 
-* `FitnessDataObserver` (`fitness_data_observer.py`) declares `update(fitness_data)`.
-* `FitnessDataSubject` (`fitness_data_subject.py`) declares `register_observer()`, `remove_observer()` and `notify_observers()`.
-* `FitnessData` (`fitness_data.py`) is the concrete subject. It stores steps, calories and distance plus a list of observers; `set_fitness_data()` updates the values and notifies everyone, and observers read the values back through read-only properties.
-* The observers are `LiveActivityDisplay` (prints current values), `ProgressLogger` (logs them) and `GoalNotifier` (congratulates when step or calorie goals are reached).
-* `fitness_app_observer_demo.py` registers all three, sends two updates, removes the logger and sends a third.
+The page shows upstream's example (`design-patterns/python/observer/`) followed by a corrected version written for this site, `observer.py`; this section walks through the corrected one.
 
-Flaws: `fitness_data_subject.py` imports `FitnessData`, which it never uses, while `fitness_data.py` imports `FitnessDataSubject`. That circular import makes the demo fail with an `ImportError` as shipped; deleting the unused import fixes it. `GoalNotifier` repeats its congratulations on every update once a goal has been passed, where a real notifier would remember it already fired. `notify_observers()` loops over the live list, so an observer that unsubscribes during notification can cause another to be skipped — iterate over a copy.
+* `FitnessDataObserver` declares `update(fitness_data)`; `FitnessDataSubject` declares `register_observer()`, `remove_observer()` and `notify_observers()`.
+* `FitnessData` is the concrete subject. It stores steps, calories and distance plus a list of observers, and `register_observer()` ignores an observer that is already in the list. `set_fitness_data()` updates the values and calls `notify_observers()`, which loops over a copy of the list, so an observer can unsubscribe while being notified without causing the next one to be skipped. Observers read the values back through read-only properties.
+* `LiveActivityDisplay` shows the latest values and keeps them in `last_shown`; `ProgressLogger` appends each update to `entries`; `GoalNotifier` congratulates once per goal, remembering which goals have fired until `reset()` starts a new day.
+* `fitness_app_observer_demo()` registers all three, sends two updates, removes the logger and sends a third, asserting what each observer received. `check_edge_cases()` covers duplicate registration and an observer removing itself mid-notification.
+
+### The upstream example
+
+Upstream's demo fails with an `ImportError` as shipped: `fitness_data_subject.py` imports `FitnessData`, which it never uses, while `fitness_data.py` imports `FitnessDataSubject`. Past that circular import, `GoalNotifier` repeats its congratulations on every update once a goal has been passed, and `notify_observers()` loops over the live list. The "What changed" list in the corrected version gives every fix.
 
 ## In interviews
 

@@ -21,23 +21,28 @@ Wrap a request, its receiver and its parameters behind a uniform interface, usua
 
 ## How the example works
 
-* `Command` (`command.py`) is the interface with `execute()` and `undo()`.
-* `Light` (`light.py`) is the receiver, with `turn_on()`, `turn_off()` and an `is_on` property.
-* `LightOnCommand` and `LightOffCommand` each hold a `Light`. `execute()` calls one method and `undo()` calls the opposite.
-* `RemoteControl` is a simple invoker: `set_command()` stores a command and `press_button()` executes it.
-* `RemoteControlWithUndo` also remembers the last executed command, and `press_undo()` calls its `undo()`.
-* `command_pattern_demo.py` creates two lights and four commands, drives the simple remote, then shows undo and switching commands on the undo-capable remote.
+The page shows upstream's example (`design-patterns/python/command/`) followed by a corrected version written for this site, `command.py`; this section walks through the corrected one.
 
-Two simplifications: the undo history is a single slot that is never cleared, so pressing undo twice reverses the same command twice (the light toggles back). Real undo uses a stack you pop from, plus a redo stack that is cleared when a new command runs. Also, `LightOnCommand.undo()` always turns the light off, even if it was already on before the command ran; storing the previous state inside the command fixes that.
+* `Command` is the interface with `execute()` and `undo()`. `Light` is the receiver, with `turn_on()`, `turn_off()` and an `is_on` property.
+* `LightOnCommand` and `LightOffCommand` share a base class, `LightCommand`. `execute()` records whether the light was on, and `undo()` restores exactly that state:
 
 ```python
-def execute(self):
-    self._was_on = self._light.is_on
-    self._light.turn_on()
-def undo(self):
-    if not self._was_on:
-        self._light.turn_off()
+class LightOnCommand(LightCommand):
+    """Concrete Command - turn light on."""
+
+    def execute(self) -> None:
+        self._was_on = self._light.is_on
+        self._light.turn_on()
 ```
+
+* `RemoteControl` is a simple invoker: `set_command()` stores a command and `press_button()` executes it.
+* `RemoteControlWithUndo` keeps two stacks. `press_button()` executes a *copy* of the current command, pushes it onto the history and clears the redo stack. `press_undo()` pops, undoes and moves the command to the redo stack; `press_redo()` does the reverse. Both return `False` when there is nothing to do.
+* The copy matters because each command holds per-execution state (`_was_on`); pressing the same object twice would otherwise overwrite it. GoF advises copying a command before putting it on the history list.
+* The `__main__` demo replays upstream's story and asserts both lights after every step: two undos reverse two different commands, empty undo is safe, a new command clears redo, and a command pressed twice undoes correctly.
+
+### The upstream example
+
+Upstream's `RemoteControlWithUndo` keeps the last command in a single slot that is never cleared, so pressing undo twice reverses the same command twice. Its `LightOnCommand.undo()` always turns the light off, even if it was on before, which its own demo hits with the bedroom light. There is no redo. See "What changed" under the corrected version for each fix.
 
 ## In interviews
 

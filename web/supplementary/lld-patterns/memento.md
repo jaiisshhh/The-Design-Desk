@@ -22,24 +22,29 @@ Because only the originator reads or writes mementos, it can change its internal
 
 * Large state saved on every change uses a lot of memory. Store diffs, or use [commands](supp:lld-patterns/command) that know how to reverse themselves.
 * Mutable state must be deep-copied into the memento; a shallow snapshot shares lists or dicts with the live object and is silently corrupted later.
-* The caretaker needs a size limit, or history grows forever.
+* The caretaker needs a size limit, or history grows forever (the example here has none, to stay short).
 * Python has no truly private fields, so "the caretaker never looks inside" is a convention rather than something the language enforces.
 
 ## How the example works
 
-* `TextEditor` (`text_editor.py`) holds `content`. `type()` appends text, `save()` returns a `TextEditorMemento` of the current content, and `restore()` copies a memento's state back.
-* `TextEditorMemento` (`text_editor_memento.py`) is a one-field dataclass holding the saved string. Strings are immutable, so storing one is safe.
-* `TextEditorUndoManager` (`text_editor_undo_manager.py`) keeps a list of mementos; `save(editor)` appends one, and `undo(editor)` pops the newest and restores it, or prints "Nothing to undo."
-* `text_editor_naive.py` shows the editor without undo. `text_editor_undo_v1.py` types three pieces of text, saving after each, then undoes four times. `text_editor_undo_v2.py` undoes, types something different, and undoes repeatedly.
+The page shows upstream's example (`design-patterns/python/memento/`) followed by a corrected version written for this site, `memento.py`; this section walks through the corrected one.
 
-**Flaw:** snapshots are taken *after* each change, so the newest memento equals the current text. In v1 the first undo leaves "Hello World!" unchanged, the next two give "Hello World" and "Hello", and the empty document can never be restored. Saving *before* each change gives the expected behaviour:
+* `TextEditor` holds `content`. `type()` appends text, `save()` returns a `TextEditorMemento` of the current content, and `restore()` copies a memento's state back.
+* `TextEditorMemento` is a frozen dataclass with one field, so a stored snapshot cannot be changed later. Strings are immutable, so no copy is needed.
+* `TextEditorUndoManager` keeps two lists. `save(editor)` pushes a snapshot onto `history` and clears `redo_stack`; it must be called *before* each change. `undo(editor)` saves the current state for redo, then pops and restores the newest snapshot. `redo(editor)` does the reverse. Both return `False` (and print a message) when there is nothing to do.
+* The demo functions mirror upstream's three scripts: `naive_demo()` without undo, `undo_v1_demo()` and `undo_v2_demo()`, each snapshotting first:
 
 ```python
-undo_manager.save(editor)   # snapshot first
-editor.type(" World")       # then change
+for text in ("Hello", " World", "!"):
+    undo_manager.save(editor)  # snapshot first...
+    editor.type(text)  # ...then change
 ```
 
-There is also no redo stack.
+* The `__main__` block asserts the content after every step: in v1, undo goes "Hello World" → "Hello" → "" (the empty document), a fourth undo is a safe no-op, and redo replays all three steps. In v2, a new change after an undo clears the redo stack.
+
+### The upstream example
+
+Upstream's demos call `undo_manager.save(editor)` *after* each `type()`, so the newest memento equals the current text. In v1 the first undo leaves "Hello World!" unchanged, the next two give "Hello World" and "Hello", and the empty document can never be restored. There is no redo stack. The "What changed" list under the corrected version covers each fix.
 
 ## In interviews
 

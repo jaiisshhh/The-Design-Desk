@@ -26,12 +26,19 @@ settings = Settings()   # in settings.py; every importer gets this one object
 
 ## How the example works
 
-* `EagerSingleton` caches the instance in `__new__` and guards `__init__` with an `_initialized` flag, so calling the class again does not reset state. The module-level line `_eager_instance = EagerSingleton()` is what makes it eager: the instance exists as soon as the module is imported.
-* `LazySingleton` checks and creates in `__new__` with no lock. Two threads can both see `None` and create two instances.
-* `ThreadSafeSingleton` and `DoubleCheckedSingleton` both check, take a class-level `threading.Lock`, and check again. The two files are effectively identical; a simpler "thread-safe" version would just take the lock every time.
-* `BillPughSingleton` imitates a Java idiom that relies on the JVM loading a nested holder class lazily. Python has no such mechanism, so this is ordinary lazy initialisation without a lock, and `get_instance()` returns a `_SingletonHelper` object rather than a `BillPughSingleton`.
-* `EnumSingleton` imitates Java's enum singleton. Enum members are indeed single instances in Python, but this class's `__init__` assigns `self.value`, which `Enum` treats as read-only. In current CPython (checked on 3.12) that raises `AttributeError` when the class is defined, so `singleton_demo.py`, which imports it, fails before printing anything.
-* `singleton_demo.py` calls each variant twice and prints whether both calls returned one object.
+The page shows upstream's example (`design-patterns/python/singleton/`) followed by a corrected version written for this site, `singleton.py`; this section walks through the corrected one.
+
+* `EagerSingleton` is created once, at import, by a line below the class; `__new__` returns it.
+* `LazySingleton` creates the instance on first use, with no lock, so it is safe only in single-threaded code.
+* `ThreadSafeSingleton` takes a class-level `threading.Lock` on every call. `DoubleCheckedSingleton` checks, locks and checks again, and assigns `cls._instance` only once the object is fully built.
+* `BillPughSingleton` keeps Java's nested `_SingletonHelper` holder, but Python runs a nested class body with the outer class, so it gives no laziness or thread safety; `get_instance()` adds a lock.
+* `EnumSingleton.INSTANCE` is created with the class, and unpickling returns that same member. `Enum` defines `value` as a read-only property, so `__init__` must not assign it.
+* The idiomatic Python choices close the file: a module-level instance (`app_config`), or a `functools.cache` function (`get_app_config()`) for lazy creation. The cache is thread-safe, but the docs warn the function may be called more than once if two threads call it before the first call completes; add a lock if needed.
+* The `__main__` demo asserts one object per variant; for the thread-safe ones, 32 threads released by a `threading.Barrier` must get one object, constructed once.
+
+### The upstream example
+
+Upstream's `enum_singleton.py` assigns `self.value`, which raises `AttributeError` when the class is defined (checked on CPython 3.12), so `singleton_demo.py` fails before printing anything. Its thread-safe and double-checked files are effectively identical, and its "Bill Pugh" version is unlocked and returns a `_SingletonHelper`. See "What changed" under the corrected version for every fix.
 
 ## In interviews
 
@@ -52,3 +59,5 @@ settings = Settings()   # in settings.py; every importer gets this one object
 * [Singleton pattern — Wikipedia](https://en.wikipedia.org/wiki/Singleton_pattern)
 * [Double-checked locking — Wikipedia](https://en.wikipedia.org/wiki/Double-checked_locking)
 * [How do I share global variables across modules? — Python FAQ](https://docs.python.org/3/faq/programming.html#how-do-i-share-global-variables-across-modules)
+* [functools.cache — Python docs](https://docs.python.org/3/library/functools.html#functools.cache)
+* [enum.property](https://docs.python.org/3/library/enum.html#enum.property) and [Enum.value](https://docs.python.org/3/library/enum.html#enum.Enum.value) — Python docs

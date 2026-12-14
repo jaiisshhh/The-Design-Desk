@@ -20,12 +20,18 @@ Represent each mode as an object with the same interface. The *context* holds th
 
 ## How the example works
 
-* `MachineState` (`machine_state.py`) declares `insert_coin`, `select_item`, `dispense_item` and `cancel_transaction`, each receiving the `VendingMachine`.
-* `VendingMachine` (`vending_machine.py`) is the context. It holds the current state, the money inserted and a fixed price of 1.50, forwards each public method to the state, and offers helpers such as `has_sufficient_money()` and `return_money()`.
-* `IdleState` moves to `ItemSelectedState` when a coin arrives. `ItemSelectedState` checks the money on selection: enough moves to `DispensingState` and dispenses; too little moves to `HasMoneyState`, which accepts more coins and checks again. `DispensingState` refuses input and returns to `IdleState` once the item is out. Cancelling refunds and returns to idle.
-* `vending_machine_app.py` runs five scenarios: underpaying then topping up, cancelling, exact change, overpaying, and input during dispensing.
+The page shows upstream's example (`design-patterns/python/state/`) followed by a corrected version written for this site, `state.py`; this section walks through the corrected one.
 
-Flaws: inserting a coin moves to `ItemSelectedState` although no item has been chosen, so the names mislead. Money handling lives in the context, outside the states: `insert_coin()` adds the money *before* asking the state, so a coin "rejected" while dispensing is still kept, and `dispense_item()` deducts the price whenever enough money is present, even if the state refused to dispense. Dispensing finishes synchronously, so scenario 5 actually runs in the idle state and never exercises the rejection branch. Money is also stored as a float.
+* `MachineState` declares `insert_coin(machine, amount)`, `select_item`, `dispense_item` and `cancel_transaction`, each receiving the `VendingMachine`.
+* `VendingMachine` is the context. It forwards each public method to the current state, keeps money in integer cents (`insert_coin(150)` is $1.50, the price), and records `sales`, `items_dispensed` and a `coin_return` list. States update it through helpers such as `add_money()`, `start_dispensing()` and `return_money()`.
+* `IdleState` accepts a coin and moves to `HasMoneyState` (money in, no item yet). There, selecting with enough money calls `start_dispensing()`; too little moves to `ItemSelectedState`, which takes more coins and starts dispensing as soon as the item is paid for.
+* `start_dispensing()` charges the price exactly once, returns any change, and moves to `DispensingState`. An explicit `dispense_item()` call, the "item has dropped" event, returns to `IdleState`; until then coins are handed straight back and selecting or cancelling is refused.
+* Cancelling in `HasMoneyState` or `ItemSelectedState` refunds everything and returns to idle.
+* The `__main__` demo runs upstream's five scenarios and asserts state, balance, sales and coin return after each step, plus that every cent inserted became a sale or came back out.
+
+### The upstream example
+
+Upstream moves to `ItemSelectedState` when a coin is inserted, before anything is selected. Its context adds each coin before asking the state, so a coin "rejected" while dispensing is kept, and deducts the price whenever enough money is present, even if the state refused to dispense. Dispensing finishes inside `select_item()`, so scenario 5 actually runs in the idle state. Money is a float. See "What changed" under the corrected version for each fix.
 
 ## In interviews
 

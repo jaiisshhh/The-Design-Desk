@@ -670,7 +670,7 @@ function buildLldOod(it) {
   it.notebook = null;
   it.diagrams = [...suppCtx.images, ...srcCtx.images].map((i) => ({ src: i.src, sectionTitle: i.sectionTitle, resolution: i.resolution }));
   itemPayloads.set(it.id, { id: it.id, attribution: [], intro, constraints, other, files: out, fixed, toc: tocOf(other) });
-  searchDocs.push({ id: it.id, kind: 'ood', itemId: it.id, title: it.title, section: '', route: it.route, origin: LLD_ORIGIN, ...(it.supplementary ? { supplementary: true } : {}), text: [...intro, ...constraints, ...other].map(plainText).join(' ').slice(0, 4000) + ' ' + classes.map((c) => c.name).join(' ') });
+  searchDocs.push({ id: it.id, kind: 'ood', itemId: it.id, title: it.title, section: '', route: it.route, origin: LLD_ORIGIN, ...(it.supplementary ? { supplementary: true } : {}), text: [...intro, ...constraints, ...other].map(plainText).join(' ').slice(0, 4000) + ' ' + [...classes.map((c) => c.name), ...(fixed?.classes || [])].join(' ') });
 }
 
 for (const it of items.filter((i) => i.type === 'ood')) {

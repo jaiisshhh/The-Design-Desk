@@ -17,24 +17,31 @@ Separate *how* an object is assembled from the object itself. The builder collec
 * In Python, keyword arguments with defaults plus a frozen dataclass solve most "too many parameters" problems with no extra class:
 
 ```python
-@dataclass(frozen=True)
+@dataclass(frozen=True, repr=False)
 class HttpRequest:
     url: str
     method: str = "GET"
-    timeout_ms: int = 30_000
+    headers: Mapping[str, str] = field(default_factory=dict)
+    query_params: Mapping[str, str] = field(default_factory=dict)
+    body: str | None = None
+    timeout: int = 30_000  # milliseconds
 ```
 
-* A builder duplicates every field (once in the builder, once in the product), so there is more code to keep in sync. Reach for it when validation or step-by-step assembly is the real problem.
+* A builder duplicates every field (once in the builder, once in the product), so there is more code to keep in sync. Reach for it when step-by-step assembly is the real problem; validation can live in the product, as it does here.
 
 ## How the example works
 
-* `HttpRequestTelescoping` (`http_request_telescoping.py`) shows the problem: a six-parameter constructor plus class methods such as `with_url()` and `with_body()` that imitate Java's overloaded constructors. `http_app_telescoping.py` has to pass `None, None` to reach the body.
-* `HttpRequest` (`http_request.py`) is the product, with a nested `HttpRequest.Builder`. The builder's constructor requires a URL (raising `ValueError` if it is empty) and sets defaults: `GET`, no headers, no body, a 30-second timeout.
-* `method()`, `header()`, `query_param()`, `body()` and `timeout()` each return the builder, so calls chain. `build()` warns when a POST or PUT has no body, then calls `HttpRequest(self)`.
-* `HttpRequest` copies the builder's dictionaries and exposes read-only properties; `headers` and `query_params` return copies, so callers cannot mutate the request.
-* `http_app_builder.py` builds a GET, a POST with headers and a query parameter, a request with only defaults, a PUT without a body (which triggers the warning), and finally an empty URL to show the error.
+The page shows upstream's example (`design-patterns/python/builder/`) followed by a corrected version written for this site, `builder.py`; this section walks through the corrected one.
 
-Flaws worth knowing: the telescoping demo is unfair to Python, because that constructor already accepts keyword arguments (`HttpRequestTelescoping(url, method="POST", body=...)` needs no placeholders). The "private constructor" and immutability are conventions only. `build()` merely prints a warning, whereas a real builder should raise.
+* `HttpRequest` is the frozen dataclass above, so `HttpRequest(url, method="POST", body=...)` works with plain keyword arguments. Its `__post_init__` enforces every rule — an absolute http(s) URL, a known method, a body for POST and PUT, a positive timeout, no empty header or query values — and stores `headers` and `query_params` as read-only `MappingProxyType` copies.
+* `full_url` appends the query parameters, and `__str__` shows sensitive headers such as `X-Auth-Token` as `***`.
+* `HttpRequest.Builder(url)` starts from the same defaults. `method()`, `header()`, `query_param()`, `body()` and `timeout()` each return the builder; `build()` creates the `HttpRequest`, so an invalid combination raises `ValueError` there. Later builder calls do not change a request already built.
+* `with_auth(builder, token)` adds a header from separate code, only when there is a token — the step-by-step assembly a builder is for.
+* The `__main__` demo builds upstream's requests both ways, then asserts that fields and headers cannot be changed, that the token is never printed, and that each invalid input raises.
+
+### The upstream example
+
+Upstream contrasts `HttpRequestTelescoping`, a six-parameter constructor with Java-style class methods, against an `HttpRequest` built by a nested `Builder`. The telescoping demo passes `None, None` to reach the body although keyword arguments would do. The product's immutability is a convention only, and `build()` merely prints a warning for a PUT without a body. See the "What changed" list under the corrected version for every fix.
 
 ## In interviews
 
@@ -54,3 +61,5 @@ Flaws worth knowing: the telescoping demo is unfair to Python, because that cons
 * [Builder — Refactoring.Guru](https://refactoring.guru/design-patterns/builder)
 * [Builder pattern — Wikipedia](https://en.wikipedia.org/wiki/Builder_pattern)
 * [dataclasses — Python documentation](https://docs.python.org/3/library/dataclasses.html)
+* [types.MappingProxyType, Python documentation](https://docs.python.org/3/library/types.html#types.MappingProxyType)
+* [urllib.parse.urlencode, Python documentation](https://docs.python.org/3/library/urllib.parse.html#urllib.parse.urlencode)

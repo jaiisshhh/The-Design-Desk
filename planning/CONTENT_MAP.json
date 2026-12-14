@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:18:10.393Z",
+  "generatedAt": "2026-12-14T13:54:12.478Z",
   "description": "Mapping from every original source section/file to its website destination. Hashes allow change detection on re-ingest.",
   "sections": [
     {
@@ -9964,6 +9964,7 @@
         "supplementary/lld-patterns/builder.md#builder-pattern/when-to-use-it",
         "supplementary/lld-patterns/builder.md#builder-pattern/when-not-to-use-it",
         "supplementary/lld-patterns/builder.md#builder-pattern/how-the-example-works",
+        "supplementary/lld-patterns/builder.md#builder-pattern/how-the-example-works/the-upstream-example",
         "supplementary/lld-patterns/builder.md#builder-pattern/in-interviews",
         "supplementary/lld-patterns/builder.md#builder-pattern/related-patterns",
         "supplementary/lld-patterns/builder.md#builder-pattern/sources-and-further-reading"
@@ -9994,6 +9995,7 @@
         "supplementary/lld-patterns/singleton.md#singleton-pattern/when-to-use-it",
         "supplementary/lld-patterns/singleton.md#singleton-pattern/when-not-to-use-it",
         "supplementary/lld-patterns/singleton.md#singleton-pattern/how-the-example-works",
+        "supplementary/lld-patterns/singleton.md#singleton-pattern/how-the-example-works/the-upstream-example",
         "supplementary/lld-patterns/singleton.md#singleton-pattern/in-interviews",
         "supplementary/lld-patterns/singleton.md#singleton-pattern/related-patterns",
         "supplementary/lld-patterns/singleton.md#singleton-pattern/sources-and-further-reading"
@@ -10051,6 +10053,7 @@
         "supplementary/lld-patterns/composite.md#composite-pattern/when-to-use-it",
         "supplementary/lld-patterns/composite.md#composite-pattern/when-not-to-use-it",
         "supplementary/lld-patterns/composite.md#composite-pattern/how-the-example-works",
+        "supplementary/lld-patterns/composite.md#composite-pattern/how-the-example-works/the-upstream-example",
         "supplementary/lld-patterns/composite.md#composite-pattern/in-interviews",
         "supplementary/lld-patterns/composite.md#composite-pattern/related-patterns",
         "supplementary/lld-patterns/composite.md#composite-pattern/sources-and-further-reading"
@@ -10096,6 +10099,7 @@
         "supplementary/lld-patterns/flyweight.md#flyweight-pattern/when-to-use-it",
         "supplementary/lld-patterns/flyweight.md#flyweight-pattern/when-not-to-use-it",
         "supplementary/lld-patterns/flyweight.md#flyweight-pattern/how-the-example-works",
+        "supplementary/lld-patterns/flyweight.md#flyweight-pattern/how-the-example-works/the-upstream-example",
         "supplementary/lld-patterns/flyweight.md#flyweight-pattern/in-interviews",
         "supplementary/lld-patterns/flyweight.md#flyweight-pattern/related-patterns",
         "supplementary/lld-patterns/flyweight.md#flyweight-pattern/sources-and-further-reading"
@@ -10126,6 +10130,7 @@
         "supplementary/lld-patterns/chainofresponsibility.md#chain-of-responsibility-pattern/when-to-use-it",
         "supplementary/lld-patterns/chainofresponsibility.md#chain-of-responsibility-pattern/when-not-to-use-it",
         "supplementary/lld-patterns/chainofresponsibility.md#chain-of-responsibility-pattern/how-the-example-works",
+        "supplementary/lld-patterns/chainofresponsibility.md#chain-of-responsibility-pattern/how-the-example-works/the-upstream-example",
         "supplementary/lld-patterns/chainofresponsibility.md#chain-of-responsibility-pattern/in-interviews",
         "supplementary/lld-patterns/chainofresponsibility.md#chain-of-responsibility-pattern/related-patterns",
         "supplementary/lld-patterns/chainofresponsibility.md#chain-of-responsibility-pattern/sources-and-further-reading"
@@ -10141,6 +10146,7 @@
         "supplementary/lld-patterns/command.md#command-pattern/when-to-use-it",
         "supplementary/lld-patterns/command.md#command-pattern/when-not-to-use-it",
         "supplementary/lld-patterns/command.md#command-pattern/how-the-example-works",
+        "supplementary/lld-patterns/command.md#command-pattern/how-the-example-works/the-upstream-example",
         "supplementary/lld-patterns/command.md#command-pattern/in-interviews",
         "supplementary/lld-patterns/command.md#command-pattern/related-patterns",
         "supplementary/lld-patterns/command.md#command-pattern/sources-and-further-reading"
@@ -10156,6 +10162,7 @@
         "supplementary/lld-patterns/iterator.md#iterator-pattern/when-to-use-it",
         "supplementary/lld-patterns/iterator.md#iterator-pattern/when-not-to-use-it",
         "supplementary/lld-patterns/iterator.md#iterator-pattern/how-the-example-works",
+        "supplementary/lld-patterns/iterator.md#iterator-pattern/how-the-example-works/the-upstream-example",
         "supplementary/lld-patterns/iterator.md#iterator-pattern/in-interviews",
         "supplementary/lld-patterns/iterator.md#iterator-pattern/related-patterns",
         "supplementary/lld-patterns/iterator.md#iterator-pattern/sources-and-further-reading"
@@ -10171,6 +10178,7 @@
         "supplementary/lld-patterns/mediator.md#mediator-pattern/when-to-use-it",
         "supplementary/lld-patterns/mediator.md#mediator-pattern/when-not-to-use-it",
         "supplementary/lld-patterns/mediator.md#mediator-pattern/how-the-example-works",
+        "supplementary/lld-patterns/mediator.md#mediator-pattern/how-the-example-works/the-upstream-example",
         "supplementary/lld-patterns/mediator.md#mediator-pattern/in-interviews",
         "supplementary/lld-patterns/mediator.md#mediator-pattern/related-patterns",
         "supplementary/lld-patterns/mediator.md#mediator-pattern/sources-and-further-reading"
@@ -10186,6 +10194,7 @@
         "supplementary/lld-patterns/memento.md#memento-pattern/when-to-use-it",
         "supplementary/lld-patterns/memento.md#memento-pattern/when-not-to-use-it",
         "supplementary/lld-patterns/memento.md#memento-pattern/how-the-example-works",
+        "supplementary/lld-patterns/memento.md#memento-pattern/how-the-example-works/the-upstream-example",
         "supplementary/lld-patterns/memento.md#memento-pattern/in-interviews",
         "supplementary/lld-patterns/memento.md#memento-pattern/related-patterns",
         "supplementary/lld-patterns/memento.md#memento-pattern/sources-and-further-reading"
@@ -10201,6 +10210,7 @@
         "supplementary/lld-patterns/observer.md#observer-pattern/when-to-use-it",
         "supplementary/lld-patterns/observer.md#observer-pattern/when-not-to-use-it",
         "supplementary/lld-patterns/observer.md#observer-pattern/how-the-example-works",
+        "supplementary/lld-patterns/observer.md#observer-pattern/how-the-example-works/the-upstream-example",
         "supplementary/lld-patterns/observer.md#observer-pattern/in-interviews",
         "supplementary/lld-patterns/observer.md#observer-pattern/related-patterns",
         "supplementary/lld-patterns/observer.md#observer-pattern/sources-and-further-reading"
@@ -10216,6 +10226,7 @@
         "supplementary/lld-patterns/state.md#state-pattern/when-to-use-it",
         "supplementary/lld-patterns/state.md#state-pattern/when-not-to-use-it",
         "supplementary/lld-patterns/state.md#state-pattern/how-the-example-works",
+        "supplementary/lld-patterns/state.md#state-pattern/how-the-example-works/the-upstream-example",
         "supplementary/lld-patterns/state.md#state-pattern/in-interviews",
         "supplementary/lld-patterns/state.md#state-pattern/related-patterns",
         "supplementary/lld-patterns/state.md#state-pattern/sources-and-further-reading"
@@ -10246,6 +10257,7 @@
         "supplementary/lld-patterns/templatemethod.md#template-method-pattern/when-to-use-it",
         "supplementary/lld-patterns/templatemethod.md#template-method-pattern/when-not-to-use-it",
         "supplementary/lld-patterns/templatemethod.md#template-method-pattern/how-the-example-works",
+        "supplementary/lld-patterns/templatemethod.md#template-method-pattern/how-the-example-works/the-upstream-example",
         "supplementary/lld-patterns/templatemethod.md#template-method-pattern/in-interviews",
         "supplementary/lld-patterns/templatemethod.md#template-method-pattern/related-patterns",
         "supplementary/lld-patterns/templatemethod.md#template-method-pattern/sources-and-further-reading"

@@ -213,8 +213,8 @@ function tocEntries(item, lld, pattern) {
 // Known problems in an upstream LLD example (the pattern note explains each one). The code is never modified.
 const ISSUE_TEXT = {
   missing: 'The upstream repository has no example code for this pattern.',
-  broken: 'This upstream example does not run as published (the note above says what fails and how to fix it). It is shown unmodified.',
-  flawed: 'This upstream example runs but has flaws that the note above points out. It is shown unmodified.',
+  broken: 'This upstream example does not run as published (the note above explains what fails). It is shown unmodified.',
+  flawed: 'This upstream example runs but has flaws, which the note above explains. It is shown unmodified.',
 };
 function KnownIssues({ item }) {
   const kind = item.lld?.knownIssues;

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T13:18:10.386Z",
+  "generatedAt": "2026-12-14T13:54:12.471Z",
   "note": "Link status is \"not-checked\": no automated link checking has been performed.",
   "totalLinkOccurrences": 405,
-  "supplementaryLinkOccurrences": 408,
-  "uniqueResources": 609,
+  "supplementaryLinkOccurrences": 420,
+  "uniqueResources": 618,
   "byType": {
     "video": 12,
     "article": 197,
@@ -11,7 +11,7 @@
     "repository": 38,
     "q&a": 17,
     "reference": 124,
-    "documentation": 99,
+    "documentation": 108,
     "paper": 34,
     "architecture": 33,
     "book": 2,
@@ -8401,7 +8401,7 @@
     },
     {
       "id": "res-97b717f18d",
-      "title": "abc — Abstract Base Classes, Python documentation",
+      "title": "abc — Abstract Base Classes — Python documentation",
       "url": "https://docs.python.org/3/library/abc.html",
       "type": "documentation",
       "host": "docs.python.org",
@@ -8410,7 +8410,8 @@
       "sourceFile": [
         "supplementary/ood-fundamentals/1-approaching-ood-interviews.md",
         "supplementary/ood-fundamentals/2-oo-principles.md",
-        "supplementary/lld-patterns/templatemethod.md"
+        "supplementary/lld-patterns/templatemethod.md",
+        "supplementary/lld-patterns/visitor.md"
       ],
       "associatedTopics": [
         "object-oriented-design"
@@ -8428,6 +8429,11 @@
         },
         {
           "owner": "lld-pattern-templatemethod",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-visitor",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -12964,9 +12970,8 @@
       "url": "https://en.wikipedia.org/wiki/Factory_method_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/factory.md"
       ],
@@ -12987,9 +12992,8 @@
       "url": "https://refactoring.guru/design-patterns/abstract-factory",
       "type": "article",
       "host": "refactoring.guru",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/abstractfactory.md"
       ],
@@ -13010,9 +13014,8 @@
       "url": "https://en.wikipedia.org/wiki/Abstract_factory_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/abstractfactory.md"
       ],
@@ -13033,9 +13036,8 @@
       "url": "https://en.wikipedia.org/wiki/Builder_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/builder.md"
       ],
@@ -13052,13 +13054,62 @@
     },
     {
       "id": "res-092c4b4ee2",
-      "title": "dataclasses — Python documentation",
+      "title": "dataclasses (frozen and slots) — Python documentation",
       "url": "https://docs.python.org/3/library/dataclasses.html",
       "type": "documentation",
       "host": "docs.python.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/lld-patterns/builder.md",
+        "supplementary/lld-patterns/flyweight.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-builder",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "lld-pattern-flyweight",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5f4f8eb301",
+      "title": "types.MappingProxyType, Python documentation",
+      "url": "https://docs.python.org/3/library/types.html#types.MappingProxyType",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/lld-patterns/builder.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-builder",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-f85b201769",
+      "title": "urllib.parse.urlencode, Python documentation",
+      "url": "https://docs.python.org/3/library/urllib.parse.html#urllib.parse.urlencode",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/builder.md"
       ],
@@ -13079,9 +13130,8 @@
       "url": "https://refactoring.guru/design-patterns/prototype",
       "type": "article",
       "host": "refactoring.guru",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/prototype.md"
       ],
@@ -13102,9 +13152,8 @@
       "url": "https://en.wikipedia.org/wiki/Prototype_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/prototype.md"
       ],
@@ -13125,9 +13174,8 @@
       "url": "https://docs.python.org/3/library/copy.html",
       "type": "documentation",
       "host": "docs.python.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/prototype.md"
       ],
@@ -13148,9 +13196,74 @@
       "url": "https://docs.python.org/3/faq/programming.html#how-do-i-share-global-variables-across-modules",
       "type": "documentation",
       "host": "docs.python.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/lld-patterns/singleton.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-singleton",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-96effe5811",
+      "title": "functools.cache — Python docs",
+      "url": "https://docs.python.org/3/library/functools.html#functools.cache",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/lld-patterns/singleton.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-singleton",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-33c542502e",
+      "title": "enum.property",
+      "url": "https://docs.python.org/3/library/enum.html#enum.property",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/lld-patterns/singleton.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-singleton",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-6ce8521138",
+      "title": "Enum.value",
+      "url": "https://docs.python.org/3/library/enum.html#enum.Enum.value",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/singleton.md"
       ],
@@ -13171,9 +13284,8 @@
       "url": "https://en.wikipedia.org/wiki/Adapter_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/adapter.md"
       ],
@@ -13194,9 +13306,8 @@
       "url": "https://refactoring.guru/design-patterns/bridge",
       "type": "article",
       "host": "refactoring.guru",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/bridge.md"
       ],
@@ -13217,9 +13328,8 @@
       "url": "https://en.wikipedia.org/wiki/Bridge_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/bridge.md"
       ],
@@ -13240,9 +13350,8 @@
       "url": "https://refactoring.guru/design-patterns/composite",
       "type": "article",
       "host": "refactoring.guru",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/composite.md"
       ],
@@ -13263,9 +13372,30 @@
       "url": "https://en.wikipedia.org/wiki/Composite_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/lld-patterns/composite.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-composite",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-eb1dbff53f",
+      "title": "Yield expressions (including yield from), Python documentation",
+      "url": "https://docs.python.org/3/reference/expressions.html#yield-expressions",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/composite.md"
       ],
@@ -13286,9 +13416,8 @@
       "url": "https://en.wikipedia.org/wiki/Decorator_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/decorator.md"
       ],
@@ -13309,9 +13438,8 @@
       "url": "https://peps.python.org/pep-0318/",
       "type": "article",
       "host": "peps.python.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/decorator.md"
       ],
@@ -13332,9 +13460,8 @@
       "url": "https://refactoring.guru/design-patterns/facade",
       "type": "article",
       "host": "refactoring.guru",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/facade.md"
       ],
@@ -13355,9 +13482,8 @@
       "url": "https://en.wikipedia.org/wiki/Facade_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/facade.md"
       ],
@@ -13378,9 +13504,8 @@
       "url": "https://refactoring.guru/design-patterns/flyweight",
       "type": "article",
       "host": "refactoring.guru",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/flyweight.md"
       ],
@@ -13401,9 +13526,8 @@
       "url": "https://en.wikipedia.org/wiki/Flyweight_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/flyweight.md"
       ],
@@ -13424,9 +13548,8 @@
       "url": "https://docs.python.org/3/library/sys.html#sys.intern",
       "type": "documentation",
       "host": "docs.python.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/flyweight.md"
       ],
@@ -13447,9 +13570,8 @@
       "url": "https://refactoring.guru/design-patterns/proxy",
       "type": "article",
       "host": "refactoring.guru",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/proxy.md"
       ],
@@ -13470,9 +13592,8 @@
       "url": "https://en.wikipedia.org/wiki/Proxy_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/proxy.md"
       ],
@@ -13521,9 +13642,30 @@
       "url": "https://en.wikipedia.org/wiki/Chain-of-responsibility_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/lld-patterns/chainofresponsibility.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-chainofresponsibility",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-6ee36c1a9d",
+      "title": "collections.Counter, Python documentation",
+      "url": "https://docs.python.org/3/library/collections.html#collections.Counter",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/chainofresponsibility.md"
       ],
@@ -13544,9 +13686,8 @@
       "url": "https://en.wikipedia.org/wiki/Command_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/command.md"
       ],
@@ -13567,9 +13708,8 @@
       "url": "https://refactoring.guru/design-patterns/iterator",
       "type": "article",
       "host": "refactoring.guru",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/iterator.md"
       ],
@@ -13590,9 +13730,8 @@
       "url": "https://docs.python.org/3/glossary.html#term-iterator",
       "type": "documentation",
       "host": "docs.python.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/iterator.md"
       ],
@@ -13608,14 +13747,41 @@
       ]
     },
     {
+      "id": "res-7eb2073444",
+      "title": "Iterator types — Python documentation",
+      "url": "https://docs.python.org/3/library/stdtypes.html#iterator-types",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/lld-patterns/iterator.md",
+        "supplementary/ood/circular-array.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-iterator",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "ood-x-circular-array",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
       "id": "res-e3702b6d73",
       "title": "PEP 255 — Simple Generators",
       "url": "https://peps.python.org/pep-0255/",
       "type": "article",
       "host": "peps.python.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/iterator.md"
       ],
@@ -13636,9 +13802,8 @@
       "url": "https://refactoring.guru/design-patterns/mediator",
       "type": "article",
       "host": "refactoring.guru",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/mediator.md"
       ],
@@ -13659,9 +13824,8 @@
       "url": "https://en.wikipedia.org/wiki/Mediator_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/mediator.md"
       ],
@@ -13682,9 +13846,8 @@
       "url": "https://refactoring.guru/design-patterns/memento",
       "type": "article",
       "host": "refactoring.guru",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/memento.md"
       ],
@@ -13705,9 +13868,8 @@
       "url": "https://en.wikipedia.org/wiki/Memento_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/memento.md"
       ],
@@ -13728,9 +13890,8 @@
       "url": "https://en.wikipedia.org/wiki/Observer_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/observer.md"
       ],
@@ -13751,9 +13912,8 @@
       "url": "https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/observer.md"
       ],
@@ -13830,9 +13990,8 @@
       "url": "https://refactoring.guru/design-patterns/template-method",
       "type": "article",
       "host": "refactoring.guru",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/templatemethod.md"
       ],
@@ -13853,9 +14012,52 @@
       "url": "https://en.wikipedia.org/wiki/Template_method_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/lld-patterns/templatemethod.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-templatemethod",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-87f98b847c",
+      "title": "typing.final, Python documentation",
+      "url": "https://docs.python.org/3/library/typing.html#typing.final",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/lld-patterns/templatemethod.md"
+      ],
+      "associatedTopics": [
+        "object-oriented-design"
+      ],
+      "occurrences": [
+        {
+          "owner": "lld-pattern-templatemethod",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c2830b9059",
+      "title": "csv — CSV File Reading and Writing, Python documentation",
+      "url": "https://docs.python.org/3/library/csv.html",
+      "type": "documentation",
+      "host": "docs.python.org",
+      "priority": "further-reading",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/templatemethod.md"
       ],
@@ -13876,9 +14078,8 @@
       "url": "https://refactoring.guru/design-patterns/visitor",
       "type": "article",
       "host": "refactoring.guru",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/visitor.md"
       ],
@@ -13899,9 +14100,8 @@
       "url": "https://en.wikipedia.org/wiki/Visitor_pattern",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/visitor.md"
       ],
@@ -13922,9 +14122,8 @@
       "url": "https://docs.python.org/3/library/functools.html#functools.singledispatch",
       "type": "documentation",
       "host": "docs.python.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/lld-patterns/visitor.md"
       ],
@@ -13987,28 +14186,6 @@
       "id": "res-ee602504f8",
       "title": "Binary arithmetic operations (the % operator) — Python language reference",
       "url": "https://docs.python.org/3/reference/expressions.html#binary-arithmetic-operations",
-      "type": "documentation",
-      "host": "docs.python.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/ood/circular-array.md"
-      ],
-      "associatedTopics": [
-        "object-oriented-design"
-      ],
-      "occurrences": [
-        {
-          "owner": "ood-x-circular-array",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-7eb2073444",
-      "title": "Iterator types — Python documentation",
-      "url": "https://docs.python.org/3/library/stdtypes.html#iterator-types",
       "type": "documentation",
       "host": "docs.python.org",
       "priority": "further-reading",

@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-11T14:22:59.621Z",
-  "total": 570,
+  "checkedAt": "2026-12-14T13:53:47.404Z",
+  "total": 618,
   "summary": {
-    "ok": 471,
+    "ok": 519,
     "blocked": 44,
     "redirected": 41,
     "not-found": 7,
@@ -2549,6 +2549,210 @@
     "https://web.archive.org/web/20180929181117/http://www.indieflashblog.com/how-to-create-an-asynchronous-multiplayer-game.html": {
       "status": "blocked",
       "httpStatus": 429
+    },
+    "https://peps.python.org/pep-0318/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/dataclasses.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://peps.python.org/pep-0255/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Factory_method_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/types.html#types.MappingProxyType": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/library/types.html"
+    },
+    "https://en.wikipedia.org/wiki/Abstract_factory_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/urllib.parse.html#urllib.parse.urlencode": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/library/urllib.parse.html"
+    },
+    "https://en.wikipedia.org/wiki/Builder_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/copy.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Prototype_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/faq/programming.html#how-do-i-share-global-variables-across-modules": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/faq/programming.html"
+    },
+    "https://en.wikipedia.org/wiki/Adapter_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/functools.html#functools.cache": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/library/functools.html"
+    },
+    "https://docs.python.org/3/library/enum.html#enum.property": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/library/enum.html"
+    },
+    "https://en.wikipedia.org/wiki/Bridge_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/enum.html#enum.Enum.value": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/library/enum.html"
+    },
+    "https://en.wikipedia.org/wiki/Composite_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://refactoring.guru/design-patterns/abstract-factory": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/reference/expressions.html#yield-expressions": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/reference/expressions.html"
+    },
+    "https://refactoring.guru/design-patterns/prototype": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Decorator_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/sys.html#sys.intern": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/library/sys.html"
+    },
+    "https://refactoring.guru/design-patterns/bridge": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Facade_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/collections.html#collections.Counter": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/library/collections.html"
+    },
+    "https://refactoring.guru/design-patterns/composite": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Flyweight_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/glossary.html#term-iterator": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/glossary.html"
+    },
+    "https://refactoring.guru/design-patterns/facade": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Proxy_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://refactoring.guru/design-patterns/flyweight": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Chain-of-responsibility_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/typing.html#typing.final": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/library/typing.html"
+    },
+    "https://refactoring.guru/design-patterns/proxy": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Command_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/csv.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Mediator_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.python.org/3/library/functools.html#functools.singledispatch": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://docs.python.org/3/library/functools.html"
+    },
+    "https://refactoring.guru/design-patterns/iterator": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Memento_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://refactoring.guru/design-patterns/mediator": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Observer_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://refactoring.guru/design-patterns/memento": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://refactoring.guru/design-patterns/template-method": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://refactoring.guru/design-patterns/visitor": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Template_method_pattern": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Visitor_pattern": {
+      "status": "ok",
+      "httpStatus": 200
     }
   }
 }

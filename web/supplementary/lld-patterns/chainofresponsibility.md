@@ -7,7 +7,7 @@ Chain of Responsibility is a **behavioral** pattern that passes a request along 
 Decouple whoever sends a request from whoever handles it by linking handler objects, each of which knows only its successor. Two flavours exist:
 
 * **Classic:** the first handler able to handle the request does so and the chain stops (escalation, event bubbling).
-* **Pipeline / middleware:** every handler runs its check and forwards the request unless it rejects it. This folder uses this flavour.
+* **Pipeline / middleware:** every handler runs its check and forwards the request unless it rejects it. Both the upstream example and the corrected file use this flavour.
 
 ## When to use it
 
@@ -17,7 +17,7 @@ Decouple whoever sends a request from whoever handles it by linking handler obje
 
 ## When not to use it
 
-* Nothing guarantees a request is handled; it can fall off the end silently unless you add a final catch-all.
+* Nothing guarantees a request is handled; it can fall off the end silently unless you add a final catch-all (the corrected file returns an explicit "not handled" result).
 * Control flow is spread across many classes, which makes debugging harder.
 * For a short, fixed sequence, a list of functions and a loop is simpler and avoids wiring mistakes (a forgotten `set_next`, an accidental cycle):
 
@@ -29,12 +29,25 @@ for check in (authenticate, authorize, rate_limit, validate):
 
 ## How the example works
 
-* `Request` (`request.py`) is a dataclass with `user`, `user_role`, `request_count` and `payload`.
-* `RequestHandler` is the abstract interface (`set_next`, `handle`). `BaseHandler` stores the successor and offers `_forward()`, which calls the next handler if there is one.
-* The concrete handlers each check one thing and either stop or forward: `AuthHandler` (a user is present), `AuthorizationHandler` (role is `"admin"`), `RateLimitHandler` (no more than 100 requests), `ValidationHandler` (payload not empty) and `BusinessLogicHandler` (does the work).
-* `main.py` is the demo. It links the five handlers with `set_next()`, sends a valid request that passes every check, then an invalid one that stops at authorization.
+The page shows upstream's example (`design-patterns/python/chainofresponsibility/`) followed by a corrected version written for this site, `chainofresponsibility.py`; this section walks through the corrected one.
 
-Limitations: because the invalid request fails at the second link, the rate-limit and validation rejections are never exercised. Handlers report failure only by printing, so the caller cannot tell what happened; real handlers return a result or raise. `BaseHandler.handle()` is a silent no-op rather than abstract, and the "rate limit" is just a number carried on the request.
+* `Request` is a frozen dataclass (`user`, `user_role`, `payload`). `handle()` returns a `HandlerResult`: `accepted`, the name of the deciding `handler` (or `None`), and a `message`.
+* `RequestHandler` is the abstract interface. `BaseHandler` stores the successor; `_forward()` passes the request on, or returns a "not handled" result when there is no successor, and `_reject()` builds a rejection. `handle()` stays abstract, so `BaseHandler` cannot be instantiated.
+* `AuthHandler` (a user is present), `AuthorizationHandler` (role is `"admin"`), `RateLimitHandler` (counts requests per user in a `Counter`, rejecting once a user exceeds `limit`) and `ValidationHandler` (payload not empty) each reject or forward. `BusinessLogicHandler` ends the chain and accepts.
+* `set_next()` returns its argument, so the chain is wired in one expression:
+
+```python
+(auth.set_next(AuthorizationHandler())
+     .set_next(rate_limit)
+     .set_next(ValidationHandler())
+     .set_next(BusinessLogicHandler()))
+```
+
+* The `__main__` demo sends one request per outcome and asserts which handler decided each: acceptance, every rejection (including a fourth request over a limit of 3), and a chain with no terminal handler.
+
+### The upstream example
+
+Upstream's handlers print a message and return `None`, so the caller cannot tell what happened. Its invalid request fails at the second link, so the rate-limit and validation rejections never run, and the "rate limit" compares a `request_count` the caller supplies. See the "What changed" list under the corrected version for every fix.
 
 ## In interviews
 
@@ -55,3 +68,4 @@ Limitations: because the invalid request fails at the second link, the rate-limi
 * Gamma, Helm, Johnson and Vlissides, *Design Patterns: Elements of Reusable Object-Oriented Software* (Addison-Wesley, 1994) — "Chain of Responsibility".
 * [Chain of Responsibility — Refactoring.Guru](https://refactoring.guru/design-patterns/chain-of-responsibility)
 * [Chain-of-responsibility pattern — Wikipedia](https://en.wikipedia.org/wiki/Chain-of-responsibility_pattern)
+* [collections.Counter, Python documentation](https://docs.python.org/3/library/collections.html#collections.Counter)

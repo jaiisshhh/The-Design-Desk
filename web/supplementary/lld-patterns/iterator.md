@@ -6,7 +6,7 @@ Iterator is a **behavioral** pattern that lets clients step through the elements
 
 Move traversal out of the collection into a separate iterator object that remembers its position. The collection can then offer several traversal orders, and several traversals can run at once.
 
-Python's version is the **iterator protocol**: an *iterable* has `__iter__()` returning an iterator; an *iterator* has `__next__()`, which raises `StopIteration` when done, plus an `__iter__()` that returns itself. A generator function (one that uses `yield`) builds such an iterator for you:
+Python's version is the **iterator protocol**: an *iterable* has `__iter__()` returning an iterator; an *iterator* has `__next__()`, which raises `StopIteration` when done, plus an `__iter__()` that returns itself. A generator function (one that uses `yield`) builds such an iterator for you. This sketch, shorter than the example's classes, gives a playlist the same `for`-loop support without a separate iterator class:
 
 ```python
 class Playlist:
@@ -30,14 +30,18 @@ class Playlist:
 
 ## How the example works
 
-* `Iterator` (`iterator.py`) is a generic abstract class with `has_next()` and `next()`.
-* `IterableCollection` (`iterable_collection.py`) declares `create_iterator()`.
-* `Playlist` stores song titles in a list and offers `add_song()`, `get_song_at()`, `get_size()` and `create_iterator()`, which returns a `PlaylistIterator`.
-* `PlaylistIterator` keeps an index into its playlist and reads songs through `get_song_at()` and `get_size()`, so it never touches the list directly.
-* `MusicPlayer` wraps a playlist; `play_all()` loops `while iterator.has_next()`.
-* `iterator_demo.py` adds five songs and plays them all.
+The page shows upstream's example (`design-patterns/python/iterator/`) followed by a corrected version written for this site, `iterator.py`; this section walks through the corrected one.
 
-Flaws: `playlist.py` and `playlist_iterator.py` import each other at module level, a circular import that makes importing the package fail with an `ImportError` before the demo runs (a `TYPE_CHECKING` guard or a string annotation would fix it). The classes also skip `__iter__`/`__next__`, so `for song in playlist` does not work.
+* `Iterator` is a generic abstract class that follows the iterator protocol: subclasses implement `__next__()`, and the base class supplies an `__iter__()` that returns the iterator itself.
+* `IterableCollection` declares the factory method `create_iterator()` and implements `__iter__()` by calling it, so every `for` loop gets a fresh iterator.
+* `Playlist` stores song titles in a list and offers `add_song()`, `get_song_at()`, `get_size()` and `create_iterator()`, which returns a `PlaylistIterator`.
+* `PlaylistIterator` keeps its own index and reads songs through `get_song_at()` and `get_size()`, and raises `StopIteration` at the end.
+* `MusicPlayer` wraps a playlist; `play_all()` is a plain `for song in self.playlist` loop.
+* `main()` plays five songs, then asserts that the playlist works with `list()`, `zip()` and `iter()`/`next()`, stays exhausted after `StopIteration`, supports two independent iterators, and yields nothing when empty.
+
+### The upstream example
+
+Upstream's `Iterator` declares Java-style `has_next()` and `next()`, and `play_all()` loops `while iterator.has_next()`; without `__iter__`, `for song in playlist` raises `TypeError`. The package does not even import: `playlist.py` and `playlist_iterator.py` import each other at module level, a circular import that fails with an `ImportError`. The "What changed" list in the corrected version gives every fix.
 
 ## In interviews
 
@@ -58,4 +62,5 @@ Flaws: `playlist.py` and `playlist_iterator.py` import each other at module leve
 * Gamma, Helm, Johnson and Vlissides, *Design Patterns: Elements of Reusable Object-Oriented Software* (Addison-Wesley, 1994) — "Iterator".
 * [Iterator — Refactoring.Guru](https://refactoring.guru/design-patterns/iterator)
 * [Iterator — Python glossary](https://docs.python.org/3/glossary.html#term-iterator)
+* [Iterator types — Python documentation](https://docs.python.org/3/library/stdtypes.html#iterator-types)
 * [PEP 255 — Simple Generators](https://peps.python.org/pep-0255/)

@@ -21,14 +21,18 @@ Encapsulate how a set of objects interact. The components (often called *colleag
 
 ## How the example works
 
-* `UIMediator` (`ui_mediator.py`) declares `component_changed(component)`.
-* `UIComponent` (`ui_component.py`) is the colleague base class: it stores its mediator and offers `notify_mediator()`.
-* `TextField` notifies the mediator whenever its `text` is set; `Button` notifies it on `click()` if enabled; `Label` simply holds text to display.
-* `FormMediator` (`form_mediator.py`) holds the username field, password field, login button and status label. When either field changes, it enables the button only if both have text. When the button is clicked, it compares the credentials with a hard-coded `admin`/`1234` and writes a success or failure message to the label. No component refers to any other.
+The page shows upstream's example (`design-patterns/python/mediator/`) followed by a corrected version written for this site, `mediator.py`; this section walks through the corrected one.
 
-Flaws: `mediator_app.py`, the intended demo, is empty upstream, so there is nothing to run. Worse, `ui_component.py` and `ui_mediator.py` import each other at module level; that circular import makes the package fail with an `ImportError` (removing the import from `ui_mediator.py` and using a string annotation would fix it). The button also starts *enabled*, so it can be clicked before anything is typed. The hard-coded password is for illustration only.
+* `UIMediator` declares `component_changed(component)`. `UIComponent` is the colleague base class: it stores its mediator and offers `notify_mediator()`.
+* `TextField` notifies the mediator whenever its `text` is set; `Button` notifies it on `click()`, but only while enabled; `Label` simply holds text to display.
+* `FormMediator` holds the username field, password field, login button and status label. The setters for the two fields and the button call `_update_login_button()`, which enables the button only when both fields have text, so the button starts disabled. `component_changed()` re-applies that rule when a field changes and calls `_attempt_login()` when the button is clicked; it compares the credentials with a hard-coded `admin`/`1234` (for illustration only) and writes "Login successful!" or "Invalid credentials." to the label. No component refers to any other.
+* `main()` wires the form through `RecordingFormMediator`, a test helper that records which component reported each change. It asserts that the button starts disabled, typing only changes the button, clicking only changes the label, and no component holds a reference to another.
 
-Wiring the form would look like this:
+### The upstream example
+
+Upstream's `mediator_app.py`, the intended demo, is empty, so there is nothing to run, and `ui_component.py` and `ui_mediator.py` import each other at module level, a circular import that makes the package fail with an `ImportError`. Its login button also starts enabled, so it can be clicked before anything is typed. The "What changed" list in the corrected version gives every fix.
+
+Wiring one field looks like this; `main()` does the same for all four components:
 
 ```python
 form = FormMediator()

@@ -21,24 +21,34 @@ Keep a stable family of element classes closed for modification while making it 
 
 ## How the example works
 
-**There is no upstream example code for this pattern.** In the upstream repository, `design-patterns/python/visitor/` contains only an empty `__init__.py`. The example below this note (`visitor.py`) was written for this site: `Circle` and `Rect` accept an `AreaVisitor`, a `PerimeterVisitor` and a `JsonExportVisitor`.
+**There is no upstream example code for this pattern**: in the upstream repository, `design-patterns/python/visitor/` contains only an empty `__init__.py`. The example below this note, `visitor.py`, was written for this site.
 
-A typical implementation has three parts:
+* `ShapeVisitor` is the abstract visitor, generic in its result type, with one abstract method per element type: `visit_circle(c)` and `visit_rect(r)`. Because both are abstract, a visitor that leaves one out cannot be instantiated; Python raises `TypeError`.
+* `Shape` is the element interface with `accept(visitor)`. `Circle(r)` and `Rect(w, h)` are frozen dataclasses whose `accept()` calls `visitor.visit_circle(self)` or `visitor.visit_rect(self)` — the element's half of double dispatch.
+* `AreaVisitor` and `PerimeterVisitor` return floats; `JsonExportVisitor` returns a dict per shape, ready for `json.dumps()`.
+* `apply(visitor, shapes)` is the client: it calls `accept` on each shape and collects the results.
+* `main()` runs all three visitors over two circles and a rectangle, asserts the areas, perimeters and exported JSON, and checks that an incomplete visitor cannot be created.
 
-* An *element* interface with `accept(visitor)`, implemented by each concrete element so that it calls the visitor method for its own type.
-* A *visitor* class per operation, with one `visit_<element>` method per concrete element.
-* A client that walks the structure and calls `accept` on each element with the chosen visitor.
+The core, from `visitor.py`:
 
 ```python
-class AreaVisitor:
-    def visit_circle(self, c): return math.pi * c.r ** 2
-    def visit_rect(self, r): return r.w * r.h
+@dataclass(frozen=True)
+class Circle(Shape):
+    r: float
 
-class Circle:
-    def accept(self, visitor): return visitor.visit_circle(self)
+    def accept(self, visitor: ShapeVisitor[R]) -> R:
+        return visitor.visit_circle(self)
+
+
+class AreaVisitor(ShapeVisitor[float]):
+    def visit_circle(self, c: Circle) -> float:
+        return math.pi * c.r ** 2
+
+    def visit_rect(self, r: Rect) -> float:
+        return r.w * r.h
 ```
 
-Adding a perimeter calculation means writing one new `PerimeterVisitor`; `Circle` and `Rect` stay untouched.
+Adding an operation means writing one new visitor, as `PerimeterVisitor` and `JsonExportVisitor` do; `Circle` and `Rect` stay untouched.
 
 ## In interviews
 
@@ -59,3 +69,4 @@ Adding a perimeter calculation means writing one new `PerimeterVisitor`; `Circle
 * [Visitor — Refactoring.Guru](https://refactoring.guru/design-patterns/visitor)
 * [Visitor pattern — Wikipedia](https://en.wikipedia.org/wiki/Visitor_pattern)
 * [functools.singledispatch — Python documentation](https://docs.python.org/3/library/functools.html#functools.singledispatch)
+* [abc — Abstract Base Classes — Python documentation](https://docs.python.org/3/library/abc.html)
