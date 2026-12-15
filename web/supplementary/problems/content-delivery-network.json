@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-content-delivery-network",
+  "title": "Design a Content Delivery Network",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["cdn-in-depth", "dns-in-depth", "consistent-hashing", "http-and-https", "messaging-in-depth", "reliability-fault-tolerance"],
+  "takeaways": [
+    "Route with anycast for fast failover and attack spreading, and layer DNS steering between regional anycast groups on top for fine-grained control of where traffic lands.",
+    "Inside a PoP, any server terminates TLS but each cache key has one owner by consistent hashing, so capacity adds up; hot objects are replicated, and regional tiers plus an origin shield with request collapsing protect origins.",
+    "Separate the control plane from the data plane: changes flow through a replicated distribution log and relays to PoP agents within seconds, PoPs keep serving on last-known-good config, and platform-wide changes roll out in stages.",
+    "Delete a purged URL on its one owner server and purge tags lazily, comparing purge sequence numbers rather than clocks; passing the newest purge upstream on a refill stops tiers re-serving stale copies. Aggregate logs at the PoP rather than shipping every record."
+  ]
+}

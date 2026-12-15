@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-photo-sharing",
+  "title": "Design a Photo Sharing Service (Instagram)",
+  "difficulty": "intermediate",
+  "solvingMinutes": 45,
+  "prerequisites": ["object-storage", "cdn-in-depth", "messaging-in-depth", "partitioning-in-depth", "distributed-caching", "sd-twitter"],
+  "takeaways": [
+    "Upload media and create the post in separate, idempotent steps: resumable chunked uploads end up in object storage, never in a database, and the post is published only when its media are processed.",
+    "Image workers decode and validate the file, apply the EXIF orientation and then strip the metadata, and write fixed-size renditions to deterministic, immutable keys so retries are safe and the CDN can cache them indefinitely.",
+    "Image egress and storage dominate: serve renditions through a CDN with an origin shield, keep originals in an infrequent-access class that still reads instantly (never an archive tier that lazy renditions would need restored), and pack small files for efficient storage.",
+    "Reuse Twitter's hybrid push/pull feed, make likes idempotent with a conditional insert partitioned by the liker, derive counts from the likes store's change stream batched per post, and enforce story expiry on every read, with signed URLs that expire with the story, rather than relying on TTL cleanup."
+  ]
+}

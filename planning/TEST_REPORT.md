@@ -313,3 +313,40 @@ Site: https://the-design-desk-sd.vercel.app (Vercel; `/api` proxied to the Cloud
 - 96 unit tests pass.
 - The production build passes.
 - 73 new URLs checked: 69 OK; 4 are on Medium or the Netflix blog, which block automated checks.
+
+## 16. Fifteen dedicated problems for prompts covered by related material (2026-12-15, D-032)
+
+**What was added.** Fifteen problems: Instagram, Facebook feed, Google Search, Amazon marketplace, flight booking, DoorDash, UPI, digital wallet, Google Maps, CDN, load balancer, distributed cache, authentication/SSO, S3 and a lock service.
+
+**Writing.** Five writers produced the problems. Each writer checked its own diagrams, ran its code under `python -I` and confirmed its links resolve.
+
+**Review.**
+- Five independent reviewers took three problems each. Every reviewer:
+  - redid all the arithmetic;
+  - ran every code block, adding probes to find failing cases;
+  - checked claims against primary sources: the NPCI UPI circular (section by section), RFCs 6238/6749/7636/9000/9700, the OWASP cheat sheets, the Maglev NSDI 2016 paper, the Chubby and ZooKeeper papers, Redis and etcd docs, S3 docs, Meta's 2021 feed-ranking post, TAO, Percolator, Brin & Page, Uber DeepETA, Stripe docs, and the Cloudflare 2019 and Fastly 2021 post-mortems.
+- They made 93 numbered findings (12 + 23 + 18 + 23 + 17), and all were applied. Where a fixer found a review suggestion itself inaccurate, it corrected the suggestion and said so. Examples: a signing-rate estimate (≈15,000/s, not 10,000), a durability ratio (≈870×, not 1000×), replica sizing, and committing the stock line by line across separate databases.
+
+**Correctness and safety bugs fixed.**
+- UPI: a "deemed" reversal could credit money twice. The beneficiary bank now marks the credit as returned (RET) before the debit is reversed, and an assert checks that the money total is conserved.
+- Wallet: a lost reply made the saga release the hold, which created money. Now only a definitive rejection releases it.
+- Marketplace: a confirmed order's stock hold could expire and be resold, and a multi-line reservation leaked its holds when a later line failed.
+- Auth: a forged old-generation token could revoke a whole token family. The MAC is now checked before any revocation.
+- News feed: a story could leak a post the viewer is not allowed to see.
+- CDN: clock skew could serve stale content after a purge. Purges now use sequence numbers, and the freshness bound is passed upstream.
+- Load balancer: the claim that flows survive when membership changes was too strong, and the QUIC connection-ID claim was wrong.
+- Maps: probes were partitioned by cell, which breaks map matching. A closed road crashed the ETA code.
+
+**Fixed for accuracy.** Many other points: S3's 5 MiB minimum part size, archive tiers versus lazy renditions, BM25 statistics across tiers, the flight-fare TTL estimator (which oscillated), the pickup-time formula, Kafka-style partitioning, Chubby's traffic mix, follower reads in etcd, an epoch on disaster-recovery restore, AZ-outage placement, and certificate lifetimes, which shrink in 2027–28.
+
+**Difficulty changes.** The distributed cache and the load balancer were re-rated to advanced.
+
+**Lesson consistency.** The distributed-locking lesson, its takeaway and a flashcard now name the creation zxid as the ZooKeeper fencing token, matching the lock-service problem.
+
+**Final checks.**
+- `check-supplementary`: 238 files, no issues.
+- validate: 0 problems.
+- Unit tests: 96 passed.
+- The production build passes.
+- The topic map points 129 of its 141 links at material on this site, and every interview prompt has its own worked problem.
+- 71 newly cited URLs were checked. 68 are OK. Three (Uber's DeepETA post, the DoorDash dispatch post and Stanford's IR book site) refuse automated checks. Writers confirmed the first two through other means, and the third is linked from the primer.

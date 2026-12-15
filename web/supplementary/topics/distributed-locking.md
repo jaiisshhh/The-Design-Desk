@@ -119,7 +119,7 @@ WHERE  id = :id AND fence <= :token;  -- 0 rows updated means a stale holder
 
 Where tokens come from:
 
-* In **ZooKeeper**, the sequence number of the lock node, or the zxid of its creation, increases with each grant.
+* In **ZooKeeper**, the creation zxid (`czxid`) of the lock node increases with each grant. It is safer than the node's sequence number, which is a per-parent counter that restarts if the lock directory is recreated.
 * In **etcd**, the revision at which the lock key was created serves as the token.
 * In **Chubby**, the lock holder can request a **sequencer**, a string that includes the lock's generation number, and pass it to servers to check.
 
@@ -169,7 +169,7 @@ To release the lock, delete your node.
 
 Two caveats:
 
-* The ZooKeeper session is itself a lease. A client that pauses longer than the session timeout loses its ephemeral node, and the lock, without knowing. It still needs fencing, and the sequence number is a convenient token.
+* The ZooKeeper session is itself a lease. A client that pauses longer than the session timeout loses its ephemeral node, and the lock, without knowing. It still needs fencing, and the creation zxid (`czxid`) of its node is a safer token than the sequence number, which restarts if the lock directory is recreated.
 * If the create request succeeds but the response is lost, the client does not know its node's name. Libraries such as Apache Curator embed a unique id in the node name so they can find and reclaim it.
 
 ### etcd leases
@@ -204,7 +204,7 @@ The best lock is often no lock.
 |---|---|---|---|---|---|
 | Single Redis `SET NX PX` | No (async replica may lose the lock) | No | Sub-millisecond | Lock lost on failover; lease expiry while paused | Efficiency locks, de-duplicating jobs |
 | Redlock (5 Redis masters) | Yes, a minority | No | A few round trips | Timing assumptions (pauses, clock jumps) | Contested; prefer one of the neighbours |
-| ZooKeeper recipe | Yes (Zab) | Yes (sequence number or zxid) | A consensus write | Session expiry while paused; operational weight | Correctness locks, leader election |
+| ZooKeeper recipe | Yes (Zab) | Yes (creation zxid) | A consensus write | Session expiry while paused; operational weight | Correctness locks, leader election |
 | etcd lease lock | Yes (Raft) | Yes (key revision) | A consensus write | Same as ZooKeeper | Correctness locks, Kubernetes-native systems |
 | DB row / advisory lock | Only as well as the database | Row version can act as one | One DB round trip | Poolers; locks lost on DB failover | Data that lives in the same database |
 | Optimistic CAS / conditional write | Inherits the store's guarantees | The version number is the check | One conditional write | Retry storms under high contention | Low-contention updates |

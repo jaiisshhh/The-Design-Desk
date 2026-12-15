@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-object-storage-service",
+  "title": "Design an Object Storage Service (S3)",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["object-storage", "partitioning-in-depth", "consensus-quorums", "replication-in-depth", "multi-region-dr", "storage-engines"],
+  "takeaways": [
+    "Separate a small, range-partitioned, consensus-replicated metadata service (key to current version and data locations) from huge, immutable, erasure-coded data on storage nodes.",
+    "Write all fragments first and commit the metadata row last: that commit is the linearization point, which gives strong read-after-write consistency for GET and LIST when reads go to range leaders.",
+    "Reed-Solomon (6, 3) stores data at 1.5x overhead and survives any 3 lost fragments; place fragments across racks and AZs, pack small objects into sealed extents, and remember that for RS(6, 3) loss risk grows with the cube of the repair window (the power equals the number of tolerated losses).",
+    "Background systems keep it healthy: prioritized, declustered repair; periodic scrubbing; and garbage collection that deletes bytes only after the metadata change commits and a grace period passes."
+  ]
+}

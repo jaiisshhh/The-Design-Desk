@@ -142,3 +142,9 @@ Owner request (2026-12-14): "add worked solutions for the uncovered interview pr
 - the 7 topic-map problems that had no lesson: Spotify (music streaming), Tinder (dating app), Reddit (social news site), Shopify (multi-tenant e-commerce), online code editor/runner, Zoom (video conferencing) and code deployment;
 - system design versions of the two prompts that had been mapped to LLD class-design problems: a parking garage reservation system and a vending machine fleet management system.
 The topic map now teaches 129 of its 141 links. Each problem was independently reviewed (TEST_REPORT §15).
+
+### D-032 — Dedicated worked problems for prompts covered only by related material
+Owner request (2026-12-15): "Write the related problems". Fifteen interview prompts on the topic map were answered only by a related problem or by a lesson. Each now has its own worked problem (`web/supplementary/problems/`, section A format, original writing):
+- Previously answered by a related problem: Instagram (`photo-sharing`), Facebook's ranked feed (`news-feed`), Google Search (`web-search-engine`), an Amazon-style marketplace (`ecommerce-marketplace`), flight booking, DoorDash (`food-delivery`), UPI (`upi-payments`) and digital wallets.
+- Previously taught only by a lesson: Google Maps (`maps-navigation`), CDN (`content-delivery-network`), load balancer, distributed cache (`distributed-cache-service`), authentication/SSO (`authentication-service`), S3 (`object-storage-service`) and a distributed lock service.
+The topic map lists the dedicated problem first and keeps the related problem or lesson after it. Each problem links to its related material for shared building blocks rather than repeating it. All 15 were independently reviewed (TEST_REPORT §16).

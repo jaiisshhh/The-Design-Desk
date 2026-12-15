@@ -84,5 +84,6 @@ Status: `[x]` done · `[~]` in progress · `[ ]` pending. Verification commands 
 - [x] **T-703 Two roadmaps** — `/roadmap` (System Design) and `/roadmap/lld`; track-aware Home, Learn, LLD hub, Paths, Dashboard, sidebar, nav and selects.
 - [x] **T-704 Nine worked problems** — Spotify, Tinder, Reddit, Shopify, code editor, Zoom, code deployment, parking garage (SD), vending fleet (SD); SD problems grouped by difficulty.
 - [x] **T-705 Review and tests** — independent review of the nine problems; `tests/tracks.test.js` (TEST_REPORT §15).
+- [x] **T-706 Fifteen dedicated problems** — the prompts previously answered by a related problem or lesson (D-032), independently reviewed (TEST_REPORT §16).
 - [x] **T-605 Tests and checks** — `tests/topics.test.js`, search per-item cap, axe, mobile, link check (TEST_REPORT §13).
 

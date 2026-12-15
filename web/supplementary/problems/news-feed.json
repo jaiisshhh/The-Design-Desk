@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-news-feed",
+  "title": "Design a Ranked News Feed (Facebook)",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["scatter-gather", "distributed-caching", "batch-stream-processing", "resilience-patterns", "probabilistic-data-structures", "sd-twitter", "sd-social-graph"],
+  "takeaways": [
+    "A ranked feed pulls candidates at read time from per-author activity lists, because ranking discards any precomputed order and old posts can be revived by new activity.",
+    "Rank in a funnel: a cheap first pass over about 1,500 candidates, batched feature fetch and a heavy model over about 500 under a time budget, then contextual rules such as author diversity. Merge activity on the same object into one story before ranking.",
+    "Rank once per session and store the list: an opaque, signed cursor points into it, so later pages are cheap and have no duplicates or gaps. Track seen (not merely served) items with a compact per-user filter.",
+    "Check privacy at read time for every story and every actor, fail closed, and treat tail latency as a design input: per-stage deadlines, partial results, hedged requests and graceful fallbacks."
+  ]
+}

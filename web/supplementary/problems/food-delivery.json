@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-food-delivery",
+  "title": "Design a Food Delivery Platform (DoorDash)",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["geospatial-indexing", "real-time-communication", "event-driven-architecture", "messaging-in-depth", "partitioning-in-depth", "batch-stream-processing"],
+  "takeaways": [
+    "Food delivery is ride-hailing with a kitchen in the middle: dispatch against a predicted ready time, not at order time, so couriers neither wait at the counter nor arrive late.",
+    "Dispatch per zone in rounds: form batches only when no order is delayed much, score courier-batch pairs on food lateness and courier idle time, then match and reserve atomically.",
+    "Keep order and delivery as separate state machines driven by idempotent events, and give every failure (rejection, silence, missing item, courier unassign, a delivery that fails after pickup) an explicit transition.",
+    "Quote ETAs as a range built from prep, pickup, travel and drop-off, and manage the dinner peak with a per-zone supply-demand loop: incentives, fees, ETAs, radius and restaurant throttling."
+  ]
+}

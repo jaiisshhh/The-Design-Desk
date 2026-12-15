@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:45:11.489Z",
+  "generatedAt": "2026-12-15T08:49:39.526Z",
   "note": "Generated from web/curriculum/curriculum.mjs. \"prerequisites\" are mandatory; \"related\" and \"recommendedNext\" are recommended.",
   "topics": [
     {
@@ -230,7 +230,10 @@
         "resilience-patterns"
       ],
       "recommendedNext": [
-        "sd-x-code-deployment-system"
+        "sd-x-code-deployment-system",
+        "sd-x-content-delivery-network",
+        "sd-x-load-balancer",
+        "sd-x-upi-payments"
       ]
     },
     {
@@ -272,6 +275,7 @@
         "powers-of-two"
       ],
       "recommendedNext": [
+        "sd-x-load-balancer",
         "sd-x-video-conferencing"
       ]
     },
@@ -322,7 +326,8 @@
         "lb-layer-4-7"
       ],
       "recommendedNext": [
-        "tcp"
+        "sd-x-content-delivery-network",
+        "sd-x-load-balancer"
       ]
     },
     {
@@ -412,7 +417,7 @@
         "multi-region-dr"
       ],
       "recommendedNext": [
-        "cdn"
+        "sd-x-content-delivery-network"
       ]
     },
     {
@@ -459,7 +464,10 @@
       ],
       "recommendedNext": [
         "sd-x-music-streaming",
+        "sd-x-photo-sharing",
         "sd-x-code-deployment-system",
+        "sd-x-content-delivery-network",
+        "sd-x-maps-navigation",
         "sd-x-multi-tenant-ecommerce",
         "sd-x-video-conferencing"
       ]
@@ -560,6 +568,7 @@
         "consistent-hashing"
       ],
       "recommendedNext": [
+        "sd-x-load-balancer",
         "sd-x-video-conferencing"
       ]
     },
@@ -724,6 +733,7 @@
         "sd-pastebin",
         "sd-mint",
         "sd-sales-rank",
+        "sd-x-digital-wallet",
         "sd-x-hotel-reservation",
         "sd-x-parking-garage-system",
         "sd-x-file-sync",
@@ -751,6 +761,7 @@
         "consistency-models"
       ],
       "recommendedNext": [
+        "sd-x-digital-wallet",
         "sd-x-parking-garage-system"
       ]
     },
@@ -846,7 +857,11 @@
         "consensus-quorums"
       ],
       "recommendedNext": [
-        "federation"
+        "sd-x-digital-wallet",
+        "sd-x-authentication-service",
+        "sd-x-distributed-cache-service",
+        "sd-x-distributed-lock-service",
+        "sd-x-object-storage-service"
       ]
     },
     {
@@ -930,8 +945,17 @@
       ],
       "recommendedNext": [
         "sd-x-dating-app",
+        "sd-x-digital-wallet",
+        "sd-x-photo-sharing",
         "sd-x-social-news-site",
-        "sd-x-multi-tenant-ecommerce"
+        "sd-x-distributed-cache-service",
+        "sd-x-food-delivery",
+        "sd-x-maps-navigation",
+        "sd-x-multi-tenant-ecommerce",
+        "sd-x-upi-payments",
+        "sd-x-web-search-engine",
+        "sd-x-ecommerce-marketplace",
+        "sd-x-object-storage-service"
       ]
     },
     {
@@ -952,7 +976,10 @@
         "distributed-caching",
         "sd-x-chat-system",
         "sd-x-collaborative-editor",
+        "sd-x-content-delivery-network",
+        "sd-x-distributed-cache-service",
         "sd-x-distributed-key-value-store",
+        "sd-x-load-balancer",
         "paper-dynamo",
         "paper-cassandra"
       ]
@@ -994,7 +1021,9 @@
       "recommendedNext": [
         "sd-x-nearby-places",
         "sd-x-leaderboard-top-k",
-        "sd-x-metrics-monitoring"
+        "sd-x-metrics-monitoring",
+        "sd-x-news-feed",
+        "sd-x-web-search-engine"
       ]
     },
     {
@@ -1081,7 +1110,8 @@
         "sd-query-cache",
         "sd-x-leaderboard-top-k",
         "sd-x-api-rate-limiter",
-        "sd-x-distributed-key-value-store"
+        "sd-x-distributed-key-value-store",
+        "sd-x-ecommerce-marketplace"
       ]
     },
     {
@@ -1190,6 +1220,8 @@
         "probabilistic-data-structures",
         "sd-x-distributed-key-value-store",
         "sd-x-metrics-monitoring",
+        "sd-x-web-search-engine",
+        "sd-x-object-storage-service",
         "paper-bigtable",
         "paper-cassandra"
       ]
@@ -1212,11 +1244,13 @@
       "related": [],
       "recommendedNext": [
         "sd-x-music-streaming",
+        "sd-x-photo-sharing",
         "sd-x-code-deployment-system",
         "sd-x-collaborative-editor",
         "sd-x-file-sync",
         "sd-x-metrics-monitoring",
         "sd-x-video-streaming",
+        "sd-x-object-storage-service",
         "paper-gfs",
         "paper-mapreduce"
       ]
@@ -1243,6 +1277,8 @@
         "sd-x-dating-app",
         "sd-x-nearby-places",
         "sd-x-parking-garage-system",
+        "sd-x-food-delivery",
+        "sd-x-maps-navigation",
         "sd-x-ride-hailing"
       ]
     },
@@ -1267,7 +1303,8 @@
         "sd-x-dating-app",
         "sd-x-leaderboard-top-k",
         "sd-x-typeahead-autocomplete",
-        "sd-x-file-sync"
+        "sd-x-file-sync",
+        "sd-x-news-feed"
       ]
     },
     {
@@ -1451,9 +1488,16 @@
       ],
       "recommendedNext": [
         "sd-x-dating-app",
+        "sd-x-flight-booking",
         "sd-x-music-streaming",
+        "sd-x-photo-sharing",
         "sd-x-social-news-site",
-        "sd-x-multi-tenant-ecommerce"
+        "sd-x-authentication-service",
+        "sd-x-distributed-cache-service",
+        "sd-x-multi-tenant-ecommerce",
+        "sd-x-news-feed",
+        "sd-x-web-search-engine",
+        "sd-x-ecommerce-marketplace"
       ]
     },
     {
@@ -1472,7 +1516,9 @@
       ],
       "related": [],
       "recommendedNext": [
-        "sd-x-social-news-site"
+        "sd-x-flight-booking",
+        "sd-x-social-news-site",
+        "sd-x-distributed-cache-service"
       ]
     },
     {
@@ -1552,8 +1598,14 @@
       "recommendedNext": [
         "sd-x-dating-app",
         "sd-x-music-streaming",
+        "sd-x-photo-sharing",
         "sd-x-social-news-site",
         "sd-x-vending-machine-fleet",
+        "sd-x-content-delivery-network",
+        "sd-x-food-delivery",
+        "sd-x-maps-navigation",
+        "sd-x-upi-payments",
+        "sd-x-ecommerce-marketplace",
         "sd-x-online-code-editor"
       ]
     },
@@ -1597,7 +1649,9 @@
       "related": [],
       "recommendedNext": [
         "batch-stream-processing",
+        "sd-x-digital-wallet",
         "sd-x-distributed-message-queue",
+        "sd-x-food-delivery",
         "sd-x-payment-system",
         "sd-x-ride-hailing",
         "paper-kafka"
@@ -1623,7 +1677,11 @@
         "sd-x-parking-garage-system",
         "sd-x-leaderboard-top-k",
         "sd-x-typeahead-autocomplete",
+        "sd-x-food-delivery",
+        "sd-x-maps-navigation",
+        "sd-x-news-feed",
         "sd-x-video-streaming",
+        "sd-x-web-search-engine",
         "paper-mapreduce"
       ]
     },
@@ -1653,7 +1711,9 @@
         "sd-x-collaborative-editor",
         "sd-x-job-scheduler",
         "sd-x-distributed-key-value-store",
+        "sd-x-distributed-lock-service",
         "sd-x-distributed-message-queue",
+        "sd-x-object-storage-service",
         "paper-dynamo",
         "paper-spanner"
       ]
@@ -1683,7 +1743,9 @@
         "containers-orchestration"
       ],
       "recommendedNext": [
-        "sd-x-vending-machine-fleet"
+        "sd-x-vending-machine-fleet",
+        "sd-x-distributed-lock-service",
+        "sd-x-load-balancer"
       ]
     },
     {
@@ -1705,6 +1767,7 @@
       "recommendedNext": [
         "conflict-resolution",
         "sd-x-hotel-reservation",
+        "sd-x-distributed-lock-service",
         "sd-x-ticket-booking",
         "paper-spanner"
       ]
@@ -1727,6 +1790,8 @@
       "related": [],
       "recommendedNext": [
         "distributed-locking",
+        "sd-x-digital-wallet",
+        "sd-x-flight-booking",
         "sd-x-hotel-reservation",
         "sd-x-notification-system",
         "sd-x-parking-garage-system",
@@ -1736,7 +1801,9 @@
         "sd-x-ticket-booking",
         "sd-x-multi-tenant-ecommerce",
         "sd-x-payment-system",
+        "sd-x-upi-payments",
         "sd-x-ride-hailing",
+        "sd-x-ecommerce-marketplace",
         "paper-spanner"
       ]
     },
@@ -1764,7 +1831,7 @@
       ],
       "related": [],
       "recommendedNext": [
-        "conflict-resolution"
+        "sd-x-distributed-lock-service"
       ]
     },
     {
@@ -1789,6 +1856,7 @@
         "sd-x-collaborative-editor",
         "sd-x-distributed-key-value-store",
         "sd-x-file-sync",
+        "sd-x-ecommerce-marketplace",
         "paper-dynamo"
       ]
     },
@@ -1923,6 +1991,8 @@
         "sd-x-chat-system",
         "sd-x-collaborative-editor",
         "sd-x-file-sync",
+        "sd-x-food-delivery",
+        "sd-x-maps-navigation",
         "sd-x-ride-hailing",
         "sd-x-video-conferencing",
         "sd-x-online-code-editor"
@@ -1964,7 +2034,8 @@
       ],
       "related": [],
       "recommendedNext": [
-        "sd-x-vending-machine-fleet"
+        "sd-x-vending-machine-fleet",
+        "sd-x-authentication-service"
       ]
     },
     {
@@ -1987,11 +2058,15 @@
       ],
       "related": [],
       "recommendedNext": [
+        "sd-x-flight-booking",
         "sd-x-notification-system",
         "sd-x-social-news-site",
         "sd-x-api-rate-limiter",
+        "sd-x-authentication-service",
+        "sd-x-distributed-cache-service",
         "sd-x-ticket-booking",
         "sd-x-multi-tenant-ecommerce",
+        "sd-x-upi-payments",
         "sd-x-online-code-editor"
       ]
     },
@@ -2012,12 +2087,16 @@
       ],
       "related": [],
       "recommendedNext": [
+        "sd-x-flight-booking",
         "sd-x-notification-system",
         "sd-x-vending-machine-fleet",
         "sd-x-api-rate-limiter",
+        "sd-x-authentication-service",
         "sd-x-job-scheduler",
         "sd-x-multi-tenant-ecommerce",
-        "sd-x-payment-system"
+        "sd-x-payment-system",
+        "sd-x-news-feed",
+        "sd-x-upi-payments"
       ]
     },
     {
@@ -2080,7 +2159,10 @@
       "related": [],
       "recommendedNext": [
         "sd-x-api-rate-limiter",
+        "sd-x-authentication-service",
+        "sd-x-distributed-lock-service",
         "sd-x-video-conferencing",
+        "sd-x-object-storage-service",
         "paper-spanner"
       ]
     },
@@ -2352,7 +2434,7 @@
         "dns"
       ],
       "recommendedNext": [
-        "sd-web-crawler"
+        "sd-x-news-feed"
       ]
     },
     {
@@ -2385,7 +2467,7 @@
         "dns"
       ],
       "recommendedNext": [
-        "sd-twitter"
+        "sd-x-web-search-engine"
       ]
     },
     {
@@ -2420,7 +2502,9 @@
         "rest"
       ],
       "recommendedNext": [
-        "sd-x-social-news-site"
+        "sd-x-photo-sharing",
+        "sd-x-social-news-site",
+        "sd-x-news-feed"
       ]
     },
     {
@@ -2524,6 +2608,83 @@
         "probabilistic-data-structures",
         "object-storage",
         "scatter-gather"
+      ],
+      "recommendedNext": [
+        "sd-x-digital-wallet"
+      ]
+    },
+    {
+      "id": "sd-x-digital-wallet",
+      "title": "Design a Digital Wallet",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-intermediate",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "transactions-isolation",
+        "distributed-transactions",
+        "rdbms-acid",
+        "partitioning-in-depth",
+        "event-driven-architecture",
+        "replication-in-depth"
+      ],
+      "recommendedPriorKnowledge": [
+        "consistency-patterns",
+        "message-task-queues",
+        "start-here",
+        "sharding",
+        "federation",
+        "master-slave-replication",
+        "master-master-replication",
+        "replication-tradeoffs"
+      ],
+      "related": [
+        "transactions-isolation",
+        "partitioning-in-depth",
+        "distributed-transactions",
+        "replication-in-depth",
+        "distributed-caching",
+        "resilience-patterns"
+      ],
+      "recommendedNext": [
+        "sd-x-flight-booking"
+      ]
+    },
+    {
+      "id": "sd-x-flight-booking",
+      "title": "Design a Flight Booking System",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-intermediate",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "distributed-caching",
+        "distributed-transactions",
+        "resilience-patterns",
+        "rate-limiting",
+        "cache-eviction-failures"
+      ],
+      "recommendedPriorKnowledge": [
+        "cache-fundamentals",
+        "cache-aside",
+        "write-through",
+        "consistent-hashing",
+        "master-slave-replication",
+        "rdbms-acid",
+        "message-task-queues",
+        "back-pressure",
+        "availability-patterns",
+        "load-balancer",
+        "http",
+        "refresh-ahead"
+      ],
+      "related": [
+        "resilience-patterns",
+        "distributed-transactions",
+        "rate-limiting",
+        "real-time-communication",
+        "distributed-caching",
+        "cache-eviction-failures"
       ],
       "recommendedNext": [
         "sd-x-hotel-reservation"
@@ -2714,6 +2875,51 @@
         "master-slave-replication"
       ],
       "recommendedNext": [
+        "sd-x-photo-sharing"
+      ]
+    },
+    {
+      "id": "sd-x-photo-sharing",
+      "title": "Design a Photo Sharing Service (Instagram)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-intermediate",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "object-storage",
+        "cdn-in-depth",
+        "messaging-in-depth",
+        "partitioning-in-depth",
+        "distributed-caching",
+        "sd-twitter"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid",
+        "cdn",
+        "http",
+        "dns",
+        "message-task-queues",
+        "consistency-patterns",
+        "sharding",
+        "federation",
+        "master-slave-replication",
+        "cache-fundamentals",
+        "cache-aside",
+        "write-through",
+        "consistent-hashing",
+        "interview-design-steps",
+        "asynchronism-overview",
+        "sql-or-nosql"
+      ],
+      "related": [
+        "object-storage",
+        "cdn-in-depth",
+        "partitioning-in-depth",
+        "message-task-queues",
+        "distributed-caching",
+        "cache-eviction-failures"
+      ],
+      "recommendedNext": [
         "sd-x-leaderboard-top-k"
       ]
     },
@@ -2870,6 +3076,48 @@
         "sharding",
         "conflict-resolution",
         "multi-region-dr"
+      ],
+      "recommendedNext": [
+        "sd-x-authentication-service"
+      ]
+    },
+    {
+      "id": "sd-x-authentication-service",
+      "title": "Design an Authentication and Single Sign-On Service",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-intermediate",
+      "difficulty": "intermediate",
+      "prerequisites": [
+        "authentication-authorization",
+        "rate-limiting",
+        "distributed-caching",
+        "multi-region-dr",
+        "replication-in-depth",
+        "resilience-patterns"
+      ],
+      "recommendedPriorKnowledge": [
+        "security",
+        "http",
+        "load-balancer",
+        "back-pressure",
+        "cache-fundamentals",
+        "cache-aside",
+        "write-through",
+        "consistent-hashing",
+        "master-slave-replication",
+        "availability-patterns",
+        "replication-tradeoffs",
+        "dns",
+        "master-master-replication"
+      ],
+      "related": [
+        "resilience-patterns",
+        "multi-region-dr",
+        "authentication-authorization",
+        "rate-limiting",
+        "partitioning-in-depth",
+        "distributed-caching"
       ],
       "recommendedNext": [
         "sd-x-typeahead-autocomplete"
@@ -3030,6 +3278,85 @@
         "consensus-quorums"
       ],
       "recommendedNext": [
+        "sd-x-content-delivery-network"
+      ]
+    },
+    {
+      "id": "sd-x-content-delivery-network",
+      "title": "Design a Content Delivery Network",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-advanced",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "cdn-in-depth",
+        "dns-in-depth",
+        "consistent-hashing",
+        "http-and-https",
+        "messaging-in-depth",
+        "reliability-fault-tolerance"
+      ],
+      "recommendedPriorKnowledge": [
+        "cdn",
+        "http",
+        "dns",
+        "udp",
+        "sharding",
+        "message-task-queues",
+        "consistency-patterns",
+        "availability-patterns",
+        "availability-in-numbers"
+      ],
+      "related": [
+        "cdn-in-depth",
+        "rate-limiting",
+        "consistent-hashing",
+        "probabilistic-data-structures",
+        "messaging-in-depth",
+        "reliability-fault-tolerance"
+      ],
+      "recommendedNext": [
+        "sd-x-distributed-cache-service"
+      ]
+    },
+    {
+      "id": "sd-x-distributed-cache-service",
+      "title": "Design a Distributed Cache Service",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-advanced",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "distributed-caching",
+        "cache-eviction-failures",
+        "partitioning-in-depth",
+        "replication-in-depth",
+        "consistent-hashing",
+        "rate-limiting"
+      ],
+      "recommendedPriorKnowledge": [
+        "cache-fundamentals",
+        "cache-aside",
+        "write-through",
+        "master-slave-replication",
+        "refresh-ahead",
+        "sharding",
+        "federation",
+        "master-master-replication",
+        "replication-tradeoffs",
+        "load-balancer",
+        "back-pressure",
+        "http"
+      ],
+      "related": [
+        "distributed-caching",
+        "cache-eviction-failures",
+        "partitioning-in-depth",
+        "membership-and-discovery",
+        "replication-in-depth",
+        "probabilistic-data-structures"
+      ],
+      "recommendedNext": [
         "sd-x-job-scheduler"
       ]
     },
@@ -3104,6 +3431,47 @@
         "load-balancer"
       ],
       "recommendedNext": [
+        "sd-x-distributed-lock-service"
+      ]
+    },
+    {
+      "id": "sd-x-distributed-lock-service",
+      "title": "Design a Distributed Lock Service (Chubby / ZooKeeper)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-advanced",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "distributed-locking",
+        "consensus-quorums",
+        "membership-and-discovery",
+        "replication-in-depth",
+        "consistency-models",
+        "multi-region-dr"
+      ],
+      "recommendedPriorKnowledge": [
+        "distributed-transactions",
+        "key-value-store",
+        "rdbms-acid",
+        "master-slave-replication",
+        "cap-theorem",
+        "consistency-patterns",
+        "microservices",
+        "dns",
+        "load-balancer",
+        "master-master-replication",
+        "replication-tradeoffs",
+        "availability-patterns"
+      ],
+      "related": [
+        "distributed-locking",
+        "consensus-quorums",
+        "multi-region-dr",
+        "membership-and-discovery",
+        "consistency-models",
+        "resilience-patterns"
+      ],
+      "recommendedNext": [
         "sd-x-distributed-message-queue"
       ]
     },
@@ -3176,6 +3544,125 @@
         "sharding",
         "master-slave-replication",
         "cache-aside"
+      ],
+      "recommendedNext": [
+        "sd-x-food-delivery"
+      ]
+    },
+    {
+      "id": "sd-x-food-delivery",
+      "title": "Design a Food Delivery Platform (DoorDash)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-advanced",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "geospatial-indexing",
+        "real-time-communication",
+        "event-driven-architecture",
+        "messaging-in-depth",
+        "partitioning-in-depth",
+        "batch-stream-processing"
+      ],
+      "recommendedPriorKnowledge": [
+        "sharding",
+        "storage-engines",
+        "http",
+        "tcp",
+        "load-balancer",
+        "message-task-queues",
+        "consistency-patterns",
+        "federation",
+        "master-slave-replication"
+      ],
+      "related": [
+        "real-time-communication",
+        "geospatial-indexing",
+        "distributed-transactions",
+        "partitioning-in-depth",
+        "batch-stream-processing",
+        "distributed-caching"
+      ],
+      "recommendedNext": [
+        "sd-x-load-balancer"
+      ]
+    },
+    {
+      "id": "sd-x-load-balancer",
+      "title": "Design a Load Balancer Service",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-advanced",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "load-balancing-algorithms",
+        "consistent-hashing",
+        "networking-fundamentals",
+        "http-and-https",
+        "membership-and-discovery",
+        "reliability-fault-tolerance"
+      ],
+      "recommendedPriorKnowledge": [
+        "load-balancer",
+        "lb-layer-4-7",
+        "availability-patterns",
+        "sharding",
+        "communication-osi",
+        "latency-vs-throughput",
+        "http",
+        "consensus-quorums",
+        "microservices",
+        "dns",
+        "availability-in-numbers"
+      ],
+      "related": [
+        "load-balancing-algorithms",
+        "resilience-patterns",
+        "reliability-fault-tolerance",
+        "rate-limiting",
+        "observability",
+        "consistent-hashing"
+      ],
+      "recommendedNext": [
+        "sd-x-maps-navigation"
+      ]
+    },
+    {
+      "id": "sd-x-maps-navigation",
+      "title": "Design a Maps and Navigation Service (Google Maps)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-advanced",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "geospatial-indexing",
+        "cdn-in-depth",
+        "batch-stream-processing",
+        "messaging-in-depth",
+        "partitioning-in-depth",
+        "real-time-communication"
+      ],
+      "recommendedPriorKnowledge": [
+        "sharding",
+        "storage-engines",
+        "cdn",
+        "http",
+        "dns",
+        "message-task-queues",
+        "event-driven-architecture",
+        "consistency-patterns",
+        "federation",
+        "master-slave-replication",
+        "tcp",
+        "load-balancer"
+      ],
+      "related": [
+        "cdn-in-depth",
+        "batch-stream-processing",
+        "partitioning-in-depth",
+        "geospatial-indexing",
+        "messaging-in-depth",
+        "real-time-communication"
       ],
       "recommendedNext": [
         "sd-x-metrics-monitoring"
@@ -3335,6 +3822,93 @@
         "sharding"
       ],
       "recommendedNext": [
+        "sd-x-news-feed"
+      ]
+    },
+    {
+      "id": "sd-x-news-feed",
+      "title": "Design a Ranked News Feed (Facebook)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-advanced",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "scatter-gather",
+        "distributed-caching",
+        "batch-stream-processing",
+        "resilience-patterns",
+        "probabilistic-data-structures",
+        "sd-twitter",
+        "sd-social-graph"
+      ],
+      "recommendedPriorKnowledge": [
+        "sharding",
+        "microservices",
+        "cache-fundamentals",
+        "cache-aside",
+        "write-through",
+        "consistent-hashing",
+        "master-slave-replication",
+        "message-task-queues",
+        "event-driven-architecture",
+        "back-pressure",
+        "availability-patterns",
+        "key-value-store",
+        "storage-engines",
+        "interview-design-steps",
+        "asynchronism-overview",
+        "sql-or-nosql",
+        "graph-database"
+      ],
+      "related": [
+        "scatter-gather",
+        "distributed-caching",
+        "probabilistic-data-structures",
+        "resilience-patterns",
+        "batch-stream-processing",
+        "cache-eviction-failures"
+      ],
+      "recommendedNext": [
+        "sd-x-upi-payments"
+      ]
+    },
+    {
+      "id": "sd-x-upi-payments",
+      "title": "Design a Real-Time Payments Network (UPI)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-advanced",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "distributed-transactions",
+        "resilience-patterns",
+        "partitioning-in-depth",
+        "reliability-fault-tolerance",
+        "messaging-in-depth",
+        "rate-limiting"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid",
+        "message-task-queues",
+        "back-pressure",
+        "availability-patterns",
+        "sharding",
+        "federation",
+        "master-slave-replication",
+        "availability-in-numbers",
+        "consistency-patterns",
+        "load-balancer",
+        "http"
+      ],
+      "related": [
+        "resilience-patterns",
+        "rate-limiting",
+        "distributed-transactions",
+        "unique-id-generation",
+        "partitioning-in-depth",
+        "replication-in-depth"
+      ],
+      "recommendedNext": [
         "sd-x-ride-hailing"
       ]
     },
@@ -3444,6 +4018,134 @@
         "back-pressure",
         "cache-aside",
         "master-slave-replication"
+      ],
+      "recommendedNext": [
+        "sd-x-web-search-engine"
+      ]
+    },
+    {
+      "id": "sd-x-web-search-engine",
+      "title": "Design a Web Search Engine (Google Search)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-advanced",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "storage-engines",
+        "scatter-gather",
+        "batch-stream-processing",
+        "partitioning-in-depth",
+        "distributed-caching",
+        "sd-web-crawler"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid",
+        "key-value-store",
+        "wide-column-store",
+        "sharding",
+        "microservices",
+        "message-task-queues",
+        "event-driven-architecture",
+        "federation",
+        "master-slave-replication",
+        "cache-fundamentals",
+        "cache-aside",
+        "write-through",
+        "consistent-hashing",
+        "interview-design-steps",
+        "nosql-basics"
+      ],
+      "related": [
+        "storage-engines",
+        "batch-stream-processing",
+        "scatter-gather",
+        "distributed-caching",
+        "cache-eviction-failures",
+        "multi-region-dr"
+      ],
+      "recommendedNext": [
+        "sd-x-ecommerce-marketplace"
+      ]
+    },
+    {
+      "id": "sd-x-ecommerce-marketplace",
+      "title": "Design an E-commerce Marketplace (Amazon)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-advanced",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "distributed-transactions",
+        "messaging-in-depth",
+        "distributed-caching",
+        "partitioning-in-depth",
+        "conflict-resolution",
+        "key-value-store"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid",
+        "message-task-queues",
+        "consistency-patterns",
+        "cache-fundamentals",
+        "cache-aside",
+        "write-through",
+        "consistent-hashing",
+        "master-slave-replication",
+        "sharding",
+        "federation",
+        "master-master-replication",
+        "consistency-models",
+        "nosql-basics"
+      ],
+      "related": [
+        "messaging-in-depth",
+        "distributed-transactions",
+        "resilience-patterns",
+        "paper-dynamo",
+        "microservices",
+        "scatter-gather"
+      ],
+      "recommendedNext": [
+        "sd-x-object-storage-service"
+      ]
+    },
+    {
+      "id": "sd-x-object-storage-service",
+      "title": "Design an Object Storage Service (S3)",
+      "type": "problem",
+      "module": "system-design-problems",
+      "chapter": "sd-supp-advanced",
+      "difficulty": "advanced",
+      "prerequisites": [
+        "object-storage",
+        "partitioning-in-depth",
+        "consensus-quorums",
+        "replication-in-depth",
+        "multi-region-dr",
+        "storage-engines"
+      ],
+      "recommendedPriorKnowledge": [
+        "rdbms-acid",
+        "cdn",
+        "sharding",
+        "federation",
+        "master-slave-replication",
+        "cap-theorem",
+        "consistency-patterns",
+        "master-master-replication",
+        "replication-tradeoffs",
+        "availability-patterns",
+        "dns",
+        "key-value-store",
+        "wide-column-store"
+      ],
+      "related": [
+        "object-storage",
+        "multi-region-dr",
+        "partitioning-in-depth",
+        "consensus-quorums",
+        "observability",
+        "messaging-in-depth"
       ],
       "recommendedNext": [
         "sd-x-online-code-editor"

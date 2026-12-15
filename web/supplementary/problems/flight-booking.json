@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-flight-booking",
+  "title": "Design a Flight Booking System",
+  "difficulty": "intermediate",
+  "solvingMinutes": 45,
+  "prerequisites": ["distributed-caching", "distributed-transactions", "resilience-patterns", "rate-limiting", "cache-eviction-failures"],
+  "takeaways": [
+    "When airlines own the inventory, provider calls are slow, rate-limited and paid for, so a fare cache with route- and date-aware TTLs, request coalescing and stale-while-revalidate decides both latency and cost.",
+    "Search prices are advisory: re-price the exact itinerary into a short-lived offer, and book only against that offer.",
+    "Hold seats (PNR), authorize payment, issue tickets and only then capture, as a saga with compensations; respect the ticketing time limit with durable timers.",
+    "After a timeout, look up the reservation by your own reference before retrying, and reconcile PNRs regularly so duplicates and orphans are cancelled."
+  ]
+}

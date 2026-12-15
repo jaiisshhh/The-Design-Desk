@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-maps-navigation",
+  "title": "Design a Maps and Navigation Service (Google Maps)",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["geospatial-indexing", "cdn-in-depth", "batch-stream-processing", "messaging-in-depth", "partitioning-in-depth", "real-time-communication"],
+  "takeaways": [
+    "Serve the map as a pre-built pyramid of vector tiles under immutable, versioned URLs behind a CDN; rebuild only the tiles an edit touches, and keep traffic in its own short-TTL layer.",
+    "Dijkstra and A* are far too slow on a continental road graph; preprocessing (contraction hierarchies, or Customizable Route Planning when weights change every minute) makes each query explore only a tiny part of the graph.",
+    "Live traffic is a stream pipeline: GPS probes partitioned by session so each trip is map-matched in order with a hidden Markov model, then re-keyed by segment, aggregated in sliding windows and blended with historical quarter-hour profiles.",
+    "An ETA sums each segment's travel time at the moment the car reaches it; re-routing is triggered by traffic changes on the segments ahead, while the device detects leaving the route itself."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-digital-wallet",
+  "title": "Design a Digital Wallet",
+  "difficulty": "intermediate",
+  "solvingMinutes": 45,
+  "prerequisites": ["transactions-isolation", "distributed-transactions", "rdbms-acid", "partitioning-in-depth", "event-driven-architecture", "replication-in-depth"],
+  "takeaways": [
+    "The append-only double-entry ledger is the source of truth; the cached balance is updated in the same transaction as the postings and can always be rebuilt from them.",
+    "Prevent negative balances with row locks taken in a fixed order, a guarded UPDATE or a version check inside the transaction, never with a check in application code followed by a separate write.",
+    "Within one shard a transfer is one local transaction; across shards use a saga that holds funds on the sender, credits the receiver through a clearing account, then captures, with an idempotency key on every step; release the hold only on a definitive rejection, and retry with the same key after a timeout.",
+    "Credit top-ups only on provider confirmation, keep withdrawal holds until the payout outcome is known, and reconcile daily: provider files, bank statements, clearing accounts and total customer balances against safeguarded funds."
+  ]
+}

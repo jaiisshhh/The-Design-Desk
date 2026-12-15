@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-load-balancer",
+  "title": "Design a Load Balancer Service",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["load-balancing-algorithms", "consistent-hashing", "networking-fundamentals", "http-and-https", "membership-and-discovery", "reliability-fault-tolerance"],
+  "takeaways": [
+    "Split the data plane into an L4 tier with only soft per-node state (routers spread packets by ECMP; Maglev-style consistent-hash tables plus per-node connection tables keep each flow on its proxy, and replies bypass it) and an L7 proxy tier that terminates TLS and balances requests.",
+    "Separate the control plane from the data plane: desired state is reconciled into per-node config and streamed incrementally, and nodes keep serving on their last good config if the control plane fails.",
+    "Health-check from a dedicated fleet with several vantage points and majority votes, publish only state changes, add passive outlier detection in the proxies, and fail open when the checks themselves look broken.",
+    "Isolate tenants with cells and shuffle shards, drain targets and proxies with deadlines, GOAWAY and connection tables, and size every tier to survive losing a whole availability zone."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-upi-payments",
+  "title": "Design a Real-Time Payments Network (UPI)",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["distributed-transactions", "resilience-patterns", "partitioning-in-depth", "reliability-fault-tolerance", "messaging-in-depth", "rate-limiting"],
+  "takeaways": [
+    "A central switch gives N participants one connection each instead of N² bilateral links; PSPs own addresses and apps, banks own money and PIN verification, the switch owns routing and transaction state.",
+    "A payer-generated transaction id carried by every message, plus banks that apply each (txn_id, leg) at most once, turns at-least-once messaging into exactly-once business effects.",
+    "Debit then credit: a declined credit is reversed, an unknown debit is reversed with a keyed 'undo if you made it' request, but an unknown credit is never auto-reversed; it is resolved by status checks and reconciliation, and the debit is refunded only after the beneficiary has returned the credit (RET) and will refuse it if it arrives late.",
+    "Protect the network from its weakest member with per-bank bulkheads, health-driven circuit breakers and pre-debit health checks, and prioritise user payments over status and background traffic at peak."
+  ]
+}

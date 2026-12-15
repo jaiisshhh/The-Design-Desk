@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-14T17:45:11.475Z",
+  "generatedAt": "2026-12-15T08:49:39.512Z",
   "note": "Link status is \"not-checked\": no automated link checking has been performed.",
   "totalLinkOccurrences": 405,
-  "supplementaryLinkOccurrences": 745,
-  "uniqueResources": 872,
+  "supplementaryLinkOccurrences": 869,
+  "uniqueResources": 944,
   "byType": {
     "video": 12,
-    "article": 344,
+    "article": 366,
     "slides": 13,
-    "documentation": 168,
-    "reference": 149,
-    "repository": 54,
-    "paper": 39,
+    "documentation": 184,
+    "reference": 170,
+    "repository": 57,
+    "paper": 49,
     "q&a": 17,
     "architecture": 34,
     "book": 2,
@@ -375,6 +375,7 @@
         "PRIMER.md",
         "supplementary/topics/messaging-in-depth.md",
         "supplementary/problems/job-scheduler.md",
+        "supplementary/problems/food-delivery.md",
         "supplementary/problems/online-code-editor.md"
       ],
       "associatedTopics": [
@@ -400,6 +401,11 @@
         },
         {
           "owner": "sd-x-job-scheduler",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-food-delivery",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         },
@@ -856,14 +862,21 @@
       "priority": "further-reading",
       "status": "redirected",
       "sourceFile": [
-        "supplementary/topics/reliability-fault-tolerance.md"
+        "supplementary/topics/reliability-fault-tolerance.md",
+        "supplementary/problems/load-balancer.md"
       ],
       "associatedTopics": [
-        "core-tradeoffs"
+        "core-tradeoffs",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "reliability-fault-tolerance",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-load-balancer",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -1532,10 +1545,12 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/topics/http-and-https.md",
-        "supplementary/lessons-extra/url-to-page.md"
+        "supplementary/lessons-extra/url-to-page.md",
+        "supplementary/problems/load-balancer.md"
       ],
       "associatedTopics": [
-        "networking"
+        "networking",
+        "system-design-problems"
       ],
       "occurrences": [
         {
@@ -1545,6 +1560,11 @@
         },
         {
           "owner": "url-to-page",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-load-balancer",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -1795,14 +1815,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/topics/http-and-https.md"
+        "supplementary/topics/http-and-https.md",
+        "supplementary/problems/content-delivery-network.md"
       ],
       "associatedTopics": [
-        "networking"
+        "networking",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "http-and-https",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-content-delivery-network",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -2239,11 +2266,13 @@
       "sourceFile": [
         "PRIMER.md",
         "supplementary/topics/distributed-caching.md",
-        "supplementary/cache-eviction-and-failures.md"
+        "supplementary/cache-eviction-and-failures.md",
+        "supplementary/problems/distributed-cache-service.md"
       ],
       "associatedTopics": [
         "networking",
-        "caching"
+        "caching",
+        "system-design-problems"
       ],
       "occurrences": [
         {
@@ -2258,6 +2287,11 @@
         },
         {
           "owner": "cache-eviction-failures",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-distributed-cache-service",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -2752,10 +2786,12 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/topics/dns-in-depth.md",
-        "supplementary/topics/cdn-in-depth.md"
+        "supplementary/topics/cdn-in-depth.md",
+        "supplementary/problems/content-delivery-network.md"
       ],
       "associatedTopics": [
-        "networking"
+        "networking",
+        "system-design-problems"
       ],
       "occurrences": [
         {
@@ -2765,6 +2801,11 @@
         },
         {
           "owner": "cdn-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-content-delivery-network",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -3270,14 +3311,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/topics/cdn-in-depth.md"
+        "supplementary/topics/cdn-in-depth.md",
+        "supplementary/problems/content-delivery-network.md"
       ],
       "associatedTopics": [
-        "networking"
+        "networking",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "cdn-in-depth",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-content-delivery-network",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -3722,14 +3770,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/topics/load-balancing-algorithms.md"
+        "supplementary/topics/load-balancing-algorithms.md",
+        "supplementary/problems/load-balancer.md"
       ],
       "associatedTopics": [
-        "web-tier"
+        "web-tier",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "load-balancing-algorithms",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-load-balancer",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -3781,21 +3836,28 @@
     },
     {
       "id": "res-200c5e4c69",
-      "title": "Maglev: A Fast and Reliable Software Network Load Balancer (NSDI 2016)",
+      "title": "Daniel E. Eisenbud et al., \"Maglev: A Fast and Reliable Software Network Load Balancer\", NSDI 2016",
       "url": "https://www.usenix.org/conference/nsdi16/technical-sessions/presentation/eisenbud",
       "type": "paper",
       "host": "usenix.org",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/topics/load-balancing-algorithms.md"
+        "supplementary/topics/load-balancing-algorithms.md",
+        "supplementary/problems/load-balancer.md"
       ],
       "associatedTopics": [
-        "web-tier"
+        "web-tier",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "load-balancing-algorithms",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-load-balancer",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -3854,14 +3916,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/topics/load-balancing-algorithms.md"
+        "supplementary/topics/load-balancing-algorithms.md",
+        "supplementary/problems/load-balancer.md"
       ],
       "associatedTopics": [
-        "web-tier"
+        "web-tier",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "load-balancing-algorithms",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-load-balancer",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -3943,11 +4012,14 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/topics/scaling-in-depth.md",
-        "supplementary/scatter-gather.md"
+        "supplementary/scatter-gather.md",
+        "supplementary/problems/news-feed.md",
+        "supplementary/problems/web-search-engine.md"
       ],
       "associatedTopics": [
         "web-tier",
-        "relational-databases"
+        "relational-databases",
+        "system-design-problems"
       ],
       "occurrences": [
         {
@@ -3957,6 +4029,16 @@
         },
         {
           "owner": "scatter-gather",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-news-feed",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-web-search-engine",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -5021,6 +5103,7 @@
       "sourceFile": [
         "supplementary/topics/transactions-isolation.md",
         "supplementary/topics/distributed-locking.md",
+        "supplementary/problems/digital-wallet.md",
         "supplementary/problems/hotel-reservation.md",
         "supplementary/problems/ticket-booking.md"
       ],
@@ -5037,6 +5120,11 @@
         },
         {
           "owner": "distributed-locking",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-digital-wallet",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         },
@@ -5665,11 +5753,13 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/topics/partitioning-in-depth.md",
-        "supplementary/topics/distributed-caching.md"
+        "supplementary/topics/distributed-caching.md",
+        "supplementary/problems/distributed-cache-service.md"
       ],
       "associatedTopics": [
         "relational-databases",
-        "caching"
+        "caching",
+        "system-design-problems"
       ],
       "occurrences": [
         {
@@ -5679,6 +5769,11 @@
         },
         {
           "owner": "distributed-caching",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-distributed-cache-service",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -7071,11 +7166,14 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/blob-and-object-storage.md",
-        "PRIMER.md"
+        "PRIMER.md",
+        "supplementary/problems/photo-sharing.md",
+        "supplementary/problems/object-storage-service.md"
       ],
       "associatedTopics": [
         "nosql",
-        "real-world"
+        "real-world",
+        "system-design-problems"
       ],
       "occurrences": [
         {
@@ -7087,6 +7185,16 @@
           "owner": "company-architectures",
           "section": "Company architectures",
           "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-photo-sharing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-object-storage-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
         }
       ]
     },
@@ -7099,14 +7207,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/blob-and-object-storage.md"
+        "supplementary/blob-and-object-storage.md",
+        "supplementary/problems/object-storage-service.md"
       ],
       "associatedTopics": [
-        "nosql"
+        "nosql",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "object-storage",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-object-storage-service",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -7165,14 +7280,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/blob-and-object-storage.md"
+        "supplementary/blob-and-object-storage.md",
+        "supplementary/problems/photo-sharing.md"
       ],
       "associatedTopics": [
-        "nosql"
+        "nosql",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "object-storage",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-photo-sharing",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -7187,14 +7309,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/blob-and-object-storage.md"
+        "supplementary/blob-and-object-storage.md",
+        "supplementary/problems/object-storage-service.md"
       ],
       "associatedTopics": [
-        "nosql"
+        "nosql",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "object-storage",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-object-storage-service",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -7959,14 +8088,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/cache-eviction-and-failures.md"
+        "supplementary/cache-eviction-and-failures.md",
+        "supplementary/problems/distributed-cache-service.md"
       ],
       "associatedTopics": [
-        "caching"
+        "caching",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "cache-eviction-failures",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-distributed-cache-service",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -8872,7 +9008,7 @@
     },
     {
       "id": "res-1a72ec39b2",
-      "title": "The Chubby lock service for loosely-coupled distributed systems",
+      "title": "The Chubby lock service for loosely-coupled distributed systems (Burrows, OSDI 2006)",
       "url": "http://static.googleusercontent.com/external_content/untrusted_dlcp/research.google.com/en/us/archive/chubby-osdi06.pdf",
       "type": "paper",
       "host": "static.googleusercontent.com",
@@ -8882,12 +9018,14 @@
         "supplementary/consensus-and-quorums.md",
         "supplementary/topics/distributed-locking.md",
         "PRIMER.md",
-        "supplementary/papers/3-bigtable.md"
+        "supplementary/papers/3-bigtable.md",
+        "supplementary/problems/distributed-lock-service.md"
       ],
       "associatedTopics": [
         "distributed-systems",
         "real-world",
-        "paper-notes"
+        "paper-notes",
+        "system-design-problems"
       ],
       "occurrences": [
         {
@@ -8909,6 +9047,11 @@
           "owner": "paper-bigtable",
           "section": "Source(s) and further reading",
           "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-distributed-lock-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
         }
       ]
     },
@@ -8923,7 +9066,8 @@
       "sourceFile": [
         "supplementary/consensus-and-quorums.md",
         "supplementary/topics/distributed-locking.md",
-        "supplementary/problems/job-scheduler.md"
+        "supplementary/problems/job-scheduler.md",
+        "supplementary/problems/distributed-lock-service.md"
       ],
       "associatedTopics": [
         "distributed-systems",
@@ -8942,6 +9086,11 @@
         },
         {
           "owner": "sd-x-job-scheduler",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-distributed-lock-service",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -9139,14 +9288,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/topics/membership-and-discovery.md"
+        "supplementary/topics/membership-and-discovery.md",
+        "supplementary/problems/distributed-lock-service.md"
       ],
       "associatedTopics": [
-        "distributed-systems"
+        "distributed-systems",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "membership-and-discovery",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-distributed-lock-service",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -9381,7 +9537,7 @@
     },
     {
       "id": "res-1275599ca8",
-      "title": "Pattern: Saga",
+      "title": "Pattern: Saga (microservices.io)",
       "url": "https://microservices.io/patterns/data/saga.html",
       "type": "article",
       "host": "microservices.io",
@@ -9389,7 +9545,10 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/distributed-transactions-and-idempotency.md",
-        "supplementary/problems/hotel-reservation.md"
+        "supplementary/problems/digital-wallet.md",
+        "supplementary/problems/flight-booking.md",
+        "supplementary/problems/hotel-reservation.md",
+        "supplementary/problems/ecommerce-marketplace.md"
       ],
       "associatedTopics": [
         "distributed-systems",
@@ -9402,7 +9561,27 @@
           "role": "further-reading"
         },
         {
+          "owner": "sd-x-digital-wallet",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-flight-booking",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
           "owner": "sd-x-hotel-reservation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-ecommerce-marketplace",
+          "section": "Follow-up questions",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-ecommerce-marketplace",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -9447,6 +9626,7 @@
       "status": "ok",
       "sourceFile": [
         "supplementary/distributed-transactions-and-idempotency.md",
+        "supplementary/problems/digital-wallet.md",
         "supplementary/problems/notification-system.md",
         "supplementary/problems/ticket-booking.md",
         "supplementary/problems/payment-system.md"
@@ -9458,6 +9638,11 @@
       "occurrences": [
         {
           "owner": "distributed-transactions",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-digital-wallet",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         },
@@ -10881,14 +11066,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/authentication-and-authorization.md"
+        "supplementary/authentication-and-authorization.md",
+        "supplementary/problems/authentication-service.md"
       ],
       "associatedTopics": [
-        "apis-security"
+        "apis-security",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "authentication-authorization",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-authentication-service",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -10925,14 +11117,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/authentication-and-authorization.md"
+        "supplementary/authentication-and-authorization.md",
+        "supplementary/problems/authentication-service.md"
       ],
       "associatedTopics": [
-        "apis-security"
+        "apis-security",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "authentication-authorization",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-authentication-service",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -10940,21 +11139,28 @@
     },
     {
       "id": "res-e16a280096",
-      "title": "RFC 7636: PKCE",
+      "title": "RFC 7636: Proof Key for Code Exchange (PKCE)",
       "url": "https://www.rfc-editor.org/rfc/rfc7636",
       "type": "article",
       "host": "rfc-editor.org",
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/authentication-and-authorization.md"
+        "supplementary/authentication-and-authorization.md",
+        "supplementary/problems/authentication-service.md"
       ],
       "associatedTopics": [
-        "apis-security"
+        "apis-security",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "authentication-authorization",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-authentication-service",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -10969,14 +11175,21 @@
       "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "supplementary/authentication-and-authorization.md"
+        "supplementary/authentication-and-authorization.md",
+        "supplementary/problems/authentication-service.md"
       ],
       "associatedTopics": [
-        "apis-security"
+        "apis-security",
+        "system-design-problems"
       ],
       "occurrences": [
         {
           "owner": "authentication-authorization",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-authentication-service",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -12065,7 +12278,7 @@
     },
     {
       "id": "res-c9c0be715c",
-      "title": "stanford.edu",
+      "title": "The Anatomy of a Large-Scale Hypertextual Web Search Engine (Brin and Page, 1998)",
       "url": "http://infolab.stanford.edu/~backrub/google.html",
       "type": "paper",
       "host": "infolab.stanford.edu",
@@ -12073,10 +12286,11 @@
         "url": "https://web.archive.org/web/20261019213708/http://infolab.stanford.edu/~backrub/google.html",
         "timestamp": "20261019213708"
       },
-      "priority": "inline-reference",
+      "priority": "further-reading",
       "status": "unreachable",
       "sourceFile": [
-        "PRIMER.md"
+        "PRIMER.md",
+        "supplementary/problems/web-search-engine.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -12086,6 +12300,11 @@
           "owner": "additional-questions",
           "section": "Additional system design interview questions",
           "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-web-search-engine",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
         }
       ]
     },
@@ -12157,14 +12376,15 @@
     },
     {
       "id": "res-db02ea51d7",
-      "title": "allthingsdistributed.com",
+      "title": "Dynamo: Amazon's Highly Available Key-value Store (DeCandia et al., SOSP 2007)",
       "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
       "type": "paper",
       "host": "allthingsdistributed.com",
-      "priority": "inline-reference",
+      "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "PRIMER.md"
+        "PRIMER.md",
+        "supplementary/problems/ecommerce-marketplace.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -12174,6 +12394,11 @@
           "owner": "additional-questions",
           "section": "Additional system design interview questions",
           "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-ecommerce-marketplace",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
         }
       ]
     },
@@ -12301,14 +12526,15 @@
     },
     {
       "id": "res-8c0c9f8939",
-      "title": "14 million users, terabytes of photos",
+      "title": "Instagram architecture: 14 million users, terabytes of photos",
       "url": "http://highscalability.com/blog/2011/12/6/instagram-architecture-14-million-users-terabytes-of-photos.html",
       "type": "architecture",
       "host": "highscalability.com",
-      "priority": "inline-reference",
+      "priority": "further-reading",
       "status": "ok",
       "sourceFile": [
-        "PRIMER.md"
+        "PRIMER.md",
+        "supplementary/problems/photo-sharing.md"
       ],
       "associatedTopics": [
         "system-design-problems",
@@ -12324,6 +12550,11 @@
           "owner": "company-architectures",
           "section": "Company architectures",
           "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-photo-sharing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
         }
       ]
     },
@@ -16339,9 +16570,8 @@
       "url": "https://www.elastic.co/docs/reference/query-languages/query-dsl/geo-queries",
       "type": "documentation",
       "host": "elastic.co",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/dating-app.md"
       ],
@@ -16367,9 +16597,8 @@
       "url": "https://en.wikipedia.org/wiki/Elo_rating_system",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/dating-app.md"
       ],
@@ -16395,9 +16624,12 @@
       "url": "https://medium.com/tinder/geosharded-recommendations-part-1-sharding-approach-d5d54e0ec77a",
       "type": "article",
       "host": "medium.com",
-      "archived": false,
+      "archived": {
+        "url": "https://web.archive.org/web/20260723124358/https://medium.com/tinder/geosharded-recommendations-part-1-sharding-approach-d5d54e0ec77a",
+        "timestamp": "20260723124358"
+      },
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "unreachable",
       "sourceFile": [
         "supplementary/problems/dating-app.md"
       ],
@@ -16418,9 +16650,8 @@
       "url": "https://medium.com/tinder/geosharded-recommendations-part-2-architecture-3396a8a7efb",
       "type": "article",
       "host": "medium.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "blocked",
       "sourceFile": [
         "supplementary/problems/dating-app.md"
       ],
@@ -16441,9 +16672,8 @@
       "url": "https://medium.com/tinder/geosharded-recommendations-part-3-consistency-2d2cb2f0594b",
       "type": "article",
       "host": "medium.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "blocked",
       "sourceFile": [
         "supplementary/problems/dating-app.md"
       ],
@@ -16453,6 +16683,206 @@
       "occurrences": [
         {
           "owner": "sd-x-dating-app",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-1aad355c3d",
+      "title": "Double-entry bookkeeping (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Double-entry_bookkeeping",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/problems/digital-wallet.md",
+        "supplementary/problems/payment-system.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-digital-wallet",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-payment-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c93e4e3044",
+      "title": "Digital wallet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Digital_wallet",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/digital-wallet.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-digital-wallet",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-1a7033f8cb",
+      "title": "Know your customer (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Know_your_customer",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/digital-wallet.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-digital-wallet",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-9983b585c2",
+      "title": "Passenger name record (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Passenger_name_record",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/flight-booking.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-flight-booking",
+          "section": "Use case: The service holds seats and receives a PNR",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-flight-booking",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-259f205426",
+      "title": "Global distribution system (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Global_distribution_system",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/flight-booking.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-flight-booking",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5434067401",
+      "title": "IATA: Distribution with Offers & Orders (NDC)",
+      "url": "https://www.iata.org/en/programs/airline-distribution/retailing/ndc/",
+      "type": "article",
+      "host": "iata.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/flight-booking.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-flight-booking",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-8b60bae1b9",
+      "title": "Electronic ticket (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Electronic_ticket",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/flight-booking.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-flight-booking",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-1db4532875",
+      "title": "Making retries safe with idempotent APIs (Amazon Builders' Library)",
+      "url": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
+      "type": "article",
+      "host": "aws.amazon.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/flight-booking.md",
+        "supplementary/problems/ecommerce-marketplace.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-flight-booking",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-ecommerce-marketplace",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -16519,9 +16949,8 @@
       "url": "https://support.spotify.com/us/article/audio-quality/",
       "type": "article",
       "host": "support.spotify.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/music-streaming.md"
       ],
@@ -16542,9 +16971,8 @@
       "url": "https://loudandclear.byspotify.com/process",
       "type": "article",
       "host": "loudandclear.byspotify.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/music-streaming.md"
       ],
@@ -16565,9 +16993,8 @@
       "url": "https://loudandclear.byspotify.com/faqs/how-is-streamshare-calculated/",
       "type": "article",
       "host": "loudandclear.byspotify.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/music-streaming.md"
       ],
@@ -16588,9 +17015,8 @@
       "url": "https://ddex.net/",
       "type": "article",
       "host": "ddex.net",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/music-streaming.md"
       ],
@@ -16611,9 +17037,8 @@
       "url": "https://www.w3.org/TR/encrypted-media/",
       "type": "article",
       "host": "w3.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/music-streaming.md"
       ],
@@ -16634,9 +17059,8 @@
       "url": "https://www.rfc-editor.org/rfc/rfc6716",
       "type": "article",
       "host": "rfc-editor.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/music-streaming.md"
       ],
@@ -16657,9 +17081,8 @@
       "url": "https://en.wikipedia.org/wiki/Vorbis",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/music-streaming.md"
       ],
@@ -16680,9 +17103,8 @@
       "url": "https://www.figma.com/blog/realtime-editing-of-ordered-sequences/",
       "type": "article",
       "host": "figma.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/music-streaming.md"
       ],
@@ -16703,9 +17125,8 @@
       "url": "https://en.wikipedia.org/wiki/Collaborative_filtering",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/music-streaming.md"
       ],
@@ -16885,12 +17306,12 @@
       "url": "https://docs.stripe.com/api/idempotent_requests",
       "type": "documentation",
       "host": "docs.stripe.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/parking-garage-system.md",
-        "supplementary/problems/multi-tenant-ecommerce.md"
+        "supplementary/problems/multi-tenant-ecommerce.md",
+        "supplementary/problems/ecommerce-marketplace.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -16910,6 +17331,11 @@
           "owner": "sd-x-multi-tenant-ecommerce",
           "section": "Source(s) and further reading",
           "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-ecommerce-marketplace",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
         }
       ]
     },
@@ -16919,9 +17345,8 @@
       "url": "https://www.postgresql.org/docs/current/rangetypes.html",
       "type": "documentation",
       "host": "postgresql.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/parking-garage-system.md"
       ],
@@ -16942,9 +17367,8 @@
       "url": "https://www.postgresql.org/docs/current/btree-gist.html",
       "type": "documentation",
       "host": "postgresql.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/parking-garage-system.md"
       ],
@@ -16965,9 +17389,8 @@
       "url": "https://en.wikipedia.org/wiki/Automatic_number-plate_recognition",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/parking-garage-system.md"
       ],
@@ -16988,9 +17411,8 @@
       "url": "https://en.wikipedia.org/wiki/Interval_scheduling",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/parking-garage-system.md"
       ],
@@ -17000,6 +17422,52 @@
       "occurrences": [
         {
           "owner": "sd-x-parking-garage-system",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d1dd9d6efc",
+      "title": "tus resumable upload protocol",
+      "url": "https://tus.io/protocols/resumable-upload",
+      "type": "article",
+      "host": "tus.io",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/photo-sharing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-photo-sharing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-58e914f4ab",
+      "title": "Exif (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Exif",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/photo-sharing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-photo-sharing",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -17055,9 +17523,8 @@
       "url": "https://www.evanmiller.org/how-not-to-sort-by-average-rating.html",
       "type": "article",
       "host": "evanmiller.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/social-news-site.md"
       ],
@@ -17083,9 +17550,8 @@
       "url": "https://github.com/reddit-archive/reddit/blob/master/r2/r2/lib/db/_sorts.pyx",
       "type": "repository",
       "host": "github.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/social-news-site.md"
       ],
@@ -17106,9 +17572,8 @@
       "url": "https://en.wikipedia.org/wiki/Binomial_proportion_confidence_interval",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/social-news-site.md"
       ],
@@ -17129,9 +17594,8 @@
       "url": "https://redis.io/docs/latest/develop/data-types/sorted-sets/",
       "type": "documentation",
       "host": "redis.io",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/social-news-site.md"
       ],
@@ -17152,9 +17616,8 @@
       "url": "https://www.postgresql.org/docs/current/ltree.html",
       "type": "documentation",
       "host": "postgresql.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/social-news-site.md"
       ],
@@ -17175,9 +17638,8 @@
       "url": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html",
       "type": "documentation",
       "host": "docs.oasis-open.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/vending-machine-fleet.md"
       ],
@@ -17198,9 +17660,8 @@
       "url": "https://en.wikipedia.org/wiki/MQTT",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/vending-machine-fleet.md"
       ],
@@ -17221,9 +17682,8 @@
       "url": "https://docs.aws.amazon.com/iot/latest/developerguide/iot-device-shadows.html",
       "type": "documentation",
       "host": "docs.aws.amazon.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/vending-machine-fleet.md"
       ],
@@ -17244,9 +17704,8 @@
       "url": "https://learn.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide-device-twins",
       "type": "article",
       "host": "learn.microsoft.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/vending-machine-fleet.md"
       ],
@@ -17267,9 +17726,8 @@
       "url": "https://docs.aws.amazon.com/iot/latest/developerguide/x509-client-certs.html",
       "type": "documentation",
       "host": "docs.aws.amazon.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/vending-machine-fleet.md"
       ],
@@ -17318,9 +17776,8 @@
       "url": "https://developers.google.com/optimization/routing",
       "type": "article",
       "host": "developers.google.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/vending-machine-fleet.md"
       ],
@@ -17337,15 +17794,15 @@
     },
     {
       "id": "res-bc77846498",
-      "title": "Vehicle routing problem",
+      "title": "Vehicle routing problem (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Vehicle_routing_problem",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
-        "supplementary/problems/vending-machine-fleet.md"
+        "supplementary/problems/vending-machine-fleet.md",
+        "supplementary/problems/food-delivery.md"
       ],
       "associatedTopics": [
         "system-design-problems"
@@ -17353,6 +17810,16 @@
       "occurrences": [
         {
           "owner": "sd-x-vending-machine-fleet",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-food-delivery",
+          "section": "Use case: Service dispatches couriers, batching orders and timing arrival",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-food-delivery",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -17364,9 +17831,8 @@
       "url": "https://en.wikipedia.org/wiki/Planogram",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/vending-machine-fleet.md"
       ],
@@ -17387,9 +17853,8 @@
       "url": "https://en.wikipedia.org/wiki/Exponential_smoothing",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/vending-machine-fleet.md"
       ],
@@ -17465,6 +17930,167 @@
       "occurrences": [
         {
           "owner": "sd-x-api-rate-limiter",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5b2a117bfd",
+      "title": "AWS KMS's default",
+      "url": "https://docs.aws.amazon.com/kms/latest/developerguide/requests-per-second.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "archived": false,
+      "priority": "inline-reference",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/authentication-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-authentication-service",
+          "section": "Step 4: Scale the design",
+          "role": "inline-reference"
+        }
+      ]
+    },
+    {
+      "id": "res-31364b82b8",
+      "title": "OWASP Credential Stuffing Prevention Cheat Sheet",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html",
+      "type": "article",
+      "host": "cheatsheetseries.owasp.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/authentication-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-authentication-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d6c90b0c1b",
+      "title": "OpenID Connect Core 1.0",
+      "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+      "type": "article",
+      "host": "openid.net",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/authentication-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-authentication-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-32bdac76c8",
+      "title": "RFC 7517: JSON Web Key (JWK)",
+      "url": "https://www.rfc-editor.org/rfc/rfc7517",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/authentication-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-authentication-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-aa95b50463",
+      "title": "RFC 6238: TOTP",
+      "url": "https://www.rfc-editor.org/rfc/rfc6238",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/authentication-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-authentication-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5f3e54f340",
+      "title": "RFC 4226: HOTP",
+      "url": "https://www.rfc-editor.org/rfc/rfc4226",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/authentication-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-authentication-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c94071c115",
+      "title": "RFC 8628: OAuth 2.0 Device Authorization Grant",
+      "url": "https://www.rfc-editor.org/rfc/rfc8628",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/authentication-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-authentication-service",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -17569,9 +18195,8 @@
       "url": "https://en.wikipedia.org/wiki/Content-addressable_storage",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/code-deployment-system.md"
       ],
@@ -17597,9 +18222,8 @@
       "url": "https://slsa.dev/",
       "type": "article",
       "host": "slsa.dev",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/code-deployment-system.md"
       ],
@@ -17625,9 +18249,8 @@
       "url": "https://sre.google/workbook/canarying-releases/",
       "type": "article",
       "host": "sre.google",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/code-deployment-system.md"
       ],
@@ -17653,9 +18276,8 @@
       "url": "https://netflixtechblog.com/automated-canary-analysis-at-netflix-with-kayenta-3260bc7acc69",
       "type": "article",
       "host": "netflixtechblog.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "blocked",
       "sourceFile": [
         "supplementary/problems/code-deployment-system.md"
       ],
@@ -17681,9 +18303,8 @@
       "url": "https://bazel.build/remote/caching",
       "type": "article",
       "host": "bazel.build",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/code-deployment-system.md"
       ],
@@ -17709,9 +18330,8 @@
       "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
       "type": "documentation",
       "host": "kubernetes.io",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/code-deployment-system.md"
       ],
@@ -17732,9 +18352,8 @@
       "url": "https://github.com/uber/kraken",
       "type": "repository",
       "host": "github.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/code-deployment-system.md"
       ],
@@ -17755,9 +18374,8 @@
       "url": "https://github.com/lg/murder",
       "type": "repository",
       "host": "github.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/code-deployment-system.md"
       ],
@@ -17778,9 +18396,8 @@
       "url": "https://github.com/opencontainers/image-spec",
       "type": "repository",
       "host": "github.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/code-deployment-system.md"
       ],
@@ -17801,9 +18418,8 @@
       "url": "https://en.wikipedia.org/wiki/Mann%E2%80%93Whitney_U_test",
       "type": "reference",
       "host": "en.wikipedia.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/code-deployment-system.md"
       ],
@@ -17824,9 +18440,8 @@
       "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html",
       "type": "documentation",
       "host": "docs.aws.amazon.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/code-deployment-system.md"
       ],
@@ -17930,6 +18545,265 @@
       ]
     },
     {
+      "id": "res-e250650870",
+      "title": "RFC 9773: ACME Renewal Information (ARI) Extension",
+      "url": "https://www.rfc-editor.org/rfc/rfc9773",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/content-delivery-network.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-content-delivery-network",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-87262d8f9a",
+      "title": "Let's Encrypt: FAQ",
+      "url": "https://letsencrypt.org/docs/faq/",
+      "type": "documentation",
+      "host": "letsencrypt.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/content-delivery-network.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-content-delivery-network",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-4ef718e8c2",
+      "title": "Decreasing Certificate Lifetimes to 45 Days",
+      "url": "https://letsencrypt.org/2025/12/02/from-90-to-45.html",
+      "type": "article",
+      "host": "letsencrypt.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/content-delivery-network.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-content-delivery-network",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-699f3dee0a",
+      "title": "Rate Limits",
+      "url": "https://letsencrypt.org/docs/rate-limits/",
+      "type": "documentation",
+      "host": "letsencrypt.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/content-delivery-network.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-content-delivery-network",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-3fbbd682b0",
+      "title": "Cloudflare: Details of the Cloudflare outage on July 2, 2019",
+      "url": "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/",
+      "type": "article",
+      "host": "blog.cloudflare.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/content-delivery-network.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-content-delivery-network",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-a23420b109",
+      "title": "Fastly: Summary of June 8 outage",
+      "url": "https://www.fastly.com/blog/summary-of-june-8-outage",
+      "type": "article",
+      "host": "fastly.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/content-delivery-network.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-content-delivery-network",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-2a86724ebb",
+      "title": "SYN cookies",
+      "url": "https://en.wikipedia.org/wiki/SYN_cookies",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/content-delivery-network.md",
+        "supplementary/problems/load-balancer.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-content-delivery-network",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-load-balancer",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-a59be77e04",
+      "title": "Redis EXPIRE and how Redis expires keys",
+      "url": "https://redis.io/docs/latest/commands/expire/",
+      "type": "documentation",
+      "host": "redis.io",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/distributed-cache-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-distributed-cache-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-709b85ca90",
+      "title": "Redis persistence",
+      "url": "https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/",
+      "type": "documentation",
+      "host": "redis.io",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/distributed-cache-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-distributed-cache-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-7334bc731c",
+      "title": "Redis client-side caching reference",
+      "url": "https://redis.io/docs/latest/develop/reference/client-side-caching/",
+      "type": "documentation",
+      "host": "redis.io",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/distributed-cache-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-distributed-cache-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-1cc14bae7f",
+      "title": "Memcached internals (slabs, pages, chunks)",
+      "url": "https://github.com/memcached/memcached/wiki/UserInternals",
+      "type": "repository",
+      "host": "github.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/distributed-cache-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-distributed-cache-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
       "id": "res-927306557a",
       "title": "cron",
       "url": "https://en.wikipedia.org/wiki/Cron",
@@ -17968,6 +18842,97 @@
       "occurrences": [
         {
           "owner": "sd-x-job-scheduler",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-796a5da730",
+      "title": "ZooKeeper: Wait-free coordination for Internet-scale systems (Hunt et al., USENIX ATC 2010)",
+      "url": "https://www.usenix.org/legacy/event/usenix10/tech/full_papers/Hunt.pdf",
+      "type": "paper",
+      "host": "usenix.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/problems/distributed-lock-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-distributed-lock-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-35c47f6e7c",
+      "title": "ZooKeeper Observers",
+      "url": "https://zookeeper.apache.org/doc/r3.9.3/zookeeperObservers.html",
+      "type": "documentation",
+      "host": "zookeeper.apache.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/distributed-lock-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-distributed-lock-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-a519c2d0f7",
+      "title": "etcd system limits",
+      "url": "https://etcd.io/docs/v3.5/dev-guide/limit/",
+      "type": "documentation",
+      "host": "etcd.io",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/distributed-lock-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-distributed-lock-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-afa43df2e4",
+      "title": "etcd API guarantees (linearizable vs serializable reads)",
+      "url": "https://etcd.io/docs/v3.5/learning/api_guarantees/",
+      "type": "documentation",
+      "host": "etcd.io",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/distributed-lock-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-distributed-lock-service",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -18089,6 +19054,474 @@
       ]
     },
     {
+      "id": "res-e1db4164d9",
+      "title": "Hungarian algorithm (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_algorithm",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "priority": "further-reading",
+      "status": "ok",
+      "sourceFile": [
+        "supplementary/problems/food-delivery.md",
+        "supplementary/problems/ride-hailing.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-food-delivery",
+          "section": "Use case: Service dispatches couriers, batching orders and timing arrival",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-food-delivery",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-ride-hailing",
+          "section": "Step 4: Scale the design",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-ride-hailing",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-829c1b05f9",
+      "title": "DeepETA: How Uber Predicts Arrival Times Using Deep Learning (Uber Engineering)",
+      "url": "https://www.uber.com/blog/deepeta-how-uber-predicts-arrival-times/",
+      "type": "article",
+      "host": "uber.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/food-delivery.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-food-delivery",
+          "section": "Use case: Customer sees an ETA and tracks the order",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-food-delivery",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-80cfb1ac1f",
+      "title": "Next-Generation Optimization for Dasher Dispatch at DoorDash (DoorDash Engineering)",
+      "url": "https://careersatdoordash.com/blog/next-generation-optimization-for-dasher-dispatch-at-doordash/",
+      "type": "article",
+      "host": "careersatdoordash.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/food-delivery.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-food-delivery",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-85969ed7be",
+      "title": "Stripe: Place a hold on a payment method",
+      "url": "https://docs.stripe.com/payments/place-a-hold-on-a-payment-method",
+      "type": "documentation",
+      "host": "docs.stripe.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/food-delivery.md",
+        "supplementary/problems/ecommerce-marketplace.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-food-delivery",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        },
+        {
+          "owner": "sd-x-ecommerce-marketplace",
+          "section": "Use case: Shopper places an order (the checkout saga)",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-ecommerce-marketplace",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-96376f4c60",
+      "title": "Vladimir Olteanu et al., \"Stateless Datacenter Load-balancing with Beamer\", NSDI 2018",
+      "url": "https://www.usenix.org/conference/nsdi18/presentation/olteanu",
+      "type": "paper",
+      "host": "usenix.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/load-balancer.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-load-balancer",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-53b8e108f6",
+      "title": "Cloudflare: Unimog, Cloudflare's edge load balancer",
+      "url": "https://blog.cloudflare.com/unimog-cloudflares-edge-load-balancer/",
+      "type": "article",
+      "host": "blog.cloudflare.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/load-balancer.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-load-balancer",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-d728233d6f",
+      "title": "IETF draft: QUIC-LB, Generating Routable QUIC Connection IDs",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-quic-load-balancers/",
+      "type": "documentation",
+      "host": "datatracker.ietf.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/load-balancer.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-load-balancer",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-af2b720bf1",
+      "title": "Envoy xDS protocol",
+      "url": "https://www.envoyproxy.io/docs/envoy/latest/api-docs/xds_protocol",
+      "type": "documentation",
+      "host": "envoyproxy.io",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/load-balancer.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-load-balancer",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-9a12a4af0a",
+      "title": "RFC 5880: Bidirectional Forwarding Detection",
+      "url": "https://www.rfc-editor.org/rfc/rfc5880",
+      "type": "article",
+      "host": "rfc-editor.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/load-balancer.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-load-balancer",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-884acd4a12",
+      "title": "Equal-cost multi-path routing",
+      "url": "https://en.wikipedia.org/wiki/Equal-cost_multi-path_routing",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/load-balancer.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-load-balancer",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-75ac390670",
+      "title": "OpenStreetMap wiki: Slippy map tilenames",
+      "url": "https://wiki.openstreetmap.org/wiki/Slippy_map_tilenames",
+      "type": "article",
+      "host": "wiki.openstreetmap.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/maps-navigation.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-maps-navigation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-74915ef983",
+      "title": "Zoom levels",
+      "url": "https://wiki.openstreetmap.org/wiki/Zoom_levels",
+      "type": "article",
+      "host": "wiki.openstreetmap.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/maps-navigation.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-maps-navigation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b5c2d7b9a4",
+      "title": "Web Mercator projection",
+      "url": "https://en.wikipedia.org/wiki/Web_Mercator_projection",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/maps-navigation.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-maps-navigation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-dd82348caa",
+      "title": "Mapbox Vector Tile specification",
+      "url": "https://github.com/mapbox/vector-tile-spec",
+      "type": "repository",
+      "host": "github.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/maps-navigation.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-maps-navigation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-956dd156db",
+      "title": "Dijkstra's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/maps-navigation.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-maps-navigation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-266f67cc11",
+      "title": "A* search algorithm",
+      "url": "https://en.wikipedia.org/wiki/A*_search_algorithm",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/maps-navigation.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-maps-navigation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-9ffea36fbb",
+      "title": "Contraction hierarchies",
+      "url": "https://en.wikipedia.org/wiki/Contraction_hierarchies",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/maps-navigation.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-maps-navigation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-f115786916",
+      "title": "Map matching",
+      "url": "https://en.wikipedia.org/wiki/Map_matching",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/maps-navigation.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-maps-navigation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-613690e22f",
+      "title": "OSRM (Open Source Routing Machine)",
+      "url": "https://github.com/Project-OSRM/osrm-backend",
+      "type": "repository",
+      "host": "github.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/maps-navigation.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-maps-navigation",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
       "id": "res-64bb053378",
       "title": "Gorilla: a fast, scalable, in-memory time series database (VLDB 2015)",
       "url": "https://www.vldb.org/pvldb/vol8/p1816-teller.pdf",
@@ -18204,9 +19637,8 @@
       "url": "https://shopify.engineering/a-pods-architecture-to-allow-shopify-to-scale",
       "type": "article",
       "host": "shopify.engineering",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/multi-tenant-ecommerce.md"
       ],
@@ -18227,9 +19659,8 @@
       "url": "https://shopify.engineering/mysql-database-shard-balancing-terabyte-scale",
       "type": "article",
       "host": "shopify.engineering",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/multi-tenant-ecommerce.md"
       ],
@@ -18250,9 +19681,8 @@
       "url": "https://github.com/Shopify/ghostferry",
       "type": "repository",
       "host": "github.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/multi-tenant-ecommerce.md"
       ],
@@ -18273,9 +19703,8 @@
       "url": "https://shopify.dev/docs/api/usage/rate-limits",
       "type": "documentation",
       "host": "shopify.dev",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/multi-tenant-ecommerce.md"
       ],
@@ -18285,28 +19714,6 @@
       "occurrences": [
         {
           "owner": "sd-x-multi-tenant-ecommerce",
-          "section": "Source(s) and further reading",
-          "role": "further-reading"
-        }
-      ]
-    },
-    {
-      "id": "res-1aad355c3d",
-      "title": "Double-entry bookkeeping",
-      "url": "https://en.wikipedia.org/wiki/Double-entry_bookkeeping",
-      "type": "reference",
-      "host": "en.wikipedia.org",
-      "priority": "further-reading",
-      "status": "ok",
-      "sourceFile": [
-        "supplementary/problems/payment-system.md"
-      ],
-      "associatedTopics": [
-        "system-design-problems"
-      ],
-      "occurrences": [
-        {
-          "owner": "sd-x-payment-system",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -18335,27 +19742,161 @@
       ]
     },
     {
-      "id": "res-e1db4164d9",
-      "title": "Hungarian algorithm",
-      "url": "https://en.wikipedia.org/wiki/Hungarian_algorithm",
-      "type": "reference",
-      "host": "en.wikipedia.org",
+      "id": "res-9ae5bc042a",
+      "title": "How machine learning powers Facebook's News Feed ranking algorithm (Meta Engineering, 2021)",
+      "url": "https://engineering.fb.com/2021/01/26/core-infra/news-feed-ranking/",
+      "type": "article",
+      "host": "engineering.fb.com",
+      "archived": false,
       "priority": "further-reading",
-      "status": "ok",
+      "status": "not-checked",
       "sourceFile": [
-        "supplementary/problems/ride-hailing.md"
+        "supplementary/problems/news-feed.md"
       ],
       "associatedTopics": [
         "system-design-problems"
       ],
       "occurrences": [
         {
-          "owner": "sd-x-ride-hailing",
-          "section": "Step 4: Scale the design",
-          "role": "inline-reference"
-        },
+          "owner": "sd-x-news-feed",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-9b714e3992",
+      "title": "TAO: Facebook's Distributed Data Store for the Social Graph (USENIX ATC 2013)",
+      "url": "https://www.usenix.org/conference/atc13/technical-sessions/presentation/bronson",
+      "type": "paper",
+      "host": "usenix.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/news-feed.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
         {
-          "owner": "sd-x-ride-hailing",
+          "owner": "sd-x-news-feed",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c965bf5162",
+      "title": "Scaling Memcache at Facebook (NSDI 2013)",
+      "url": "https://www.usenix.org/conference/nsdi13/technical-sessions/presentation/nishtala",
+      "type": "paper",
+      "host": "usenix.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/news-feed.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-news-feed",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-df4cd6d242",
+      "title": "NPCI: UPI Consolidated Circular, version 1.0 (18 September 2026)",
+      "url": "https://www.npci.org.in/uploads/UPI_Consolidated_Circular_f9c023a0ef.pdf",
+      "type": "paper",
+      "host": "npci.org.in",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/upi-payments.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-upi-payments",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-827ee72008",
+      "title": "Unified Payments Interface (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Unified_Payments_Interface",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/upi-payments.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-upi-payments",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-e1d922907a",
+      "title": "Immediate Payment Service (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Immediate_Payment_Service",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/upi-payments.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-upi-payments",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-c2780ef811",
+      "title": "Real-time gross settlement (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Real-time_gross_settlement",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/upi-payments.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-upi-payments",
           "section": "Source(s) and further reading",
           "role": "further-reading"
         }
@@ -18396,9 +19937,8 @@
       "url": "https://www.rfc-editor.org/rfc/rfc8445",
       "type": "article",
       "host": "rfc-editor.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18419,9 +19959,8 @@
       "url": "https://www.rfc-editor.org/rfc/rfc8489",
       "type": "article",
       "host": "rfc-editor.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18442,9 +19981,8 @@
       "url": "https://www.rfc-editor.org/rfc/rfc8656",
       "type": "article",
       "host": "rfc-editor.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18465,9 +20003,8 @@
       "url": "https://www.rfc-editor.org/rfc/rfc8838",
       "type": "article",
       "host": "rfc-editor.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18488,9 +20025,8 @@
       "url": "https://www.rfc-editor.org/rfc/rfc4787",
       "type": "article",
       "host": "rfc-editor.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18511,9 +20047,8 @@
       "url": "https://www.rfc-editor.org/rfc/rfc3550",
       "type": "article",
       "host": "rfc-editor.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18534,9 +20069,8 @@
       "url": "https://www.rfc-editor.org/rfc/rfc3711",
       "type": "article",
       "host": "rfc-editor.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18557,9 +20091,8 @@
       "url": "https://www.rfc-editor.org/rfc/rfc5764",
       "type": "article",
       "host": "rfc-editor.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18580,9 +20113,8 @@
       "url": "https://www.rfc-editor.org/rfc/rfc3264",
       "type": "article",
       "host": "rfc-editor.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18603,9 +20135,8 @@
       "url": "https://www.rfc-editor.org/rfc/rfc8866",
       "type": "article",
       "host": "rfc-editor.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18626,9 +20157,8 @@
       "url": "https://www.rfc-editor.org/rfc/rfc4585",
       "type": "article",
       "host": "rfc-editor.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18649,9 +20179,8 @@
       "url": "https://www.rfc-editor.org/rfc/rfc6464",
       "type": "article",
       "host": "rfc-editor.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18672,9 +20201,8 @@
       "url": "https://www.rfc-editor.org/rfc/rfc8853",
       "type": "article",
       "host": "rfc-editor.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18695,9 +20223,8 @@
       "url": "https://www.w3.org/TR/webrtc-svc/",
       "type": "article",
       "host": "w3.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18718,9 +20245,8 @@
       "url": "https://www.rfc-editor.org/rfc/rfc9605",
       "type": "article",
       "host": "rfc-editor.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18741,9 +20267,8 @@
       "url": "https://www.itu.int/rec/T-REC-G.114",
       "type": "article",
       "host": "itu.int",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18764,9 +20289,8 @@
       "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API",
       "type": "documentation",
       "host": "developer.mozilla.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18787,9 +20311,8 @@
       "url": "https://github.com/jitsi/jitsi-videobridge",
       "type": "repository",
       "host": "github.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/video-conferencing.md"
       ],
@@ -18925,14 +20448,406 @@
       ]
     },
     {
+      "id": "res-312aa5ec3f",
+      "title": "search_type parameter",
+      "url": "https://www.elastic.co/guide/en/elasticsearch/reference/current/search-search.html",
+      "type": "article",
+      "host": "elastic.co",
+      "archived": false,
+      "priority": "inline-reference",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/web-search-engine.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-web-search-engine",
+          "section": "Use case: Service builds the inverted index",
+          "role": "inline-reference"
+        }
+      ]
+    },
+    {
+      "id": "res-a71cb0a800",
+      "title": "Google Research",
+      "url": "https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/",
+      "type": "paper",
+      "host": "research.google",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/web-search-engine.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-web-search-engine",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-55ba44d667",
+      "title": "Large-scale Incremental Processing Using Distributed Transactions and Notifications (Percolator, OSDI 2010)",
+      "url": "https://research.google/pubs/large-scale-incremental-processing-using-distributed-transactions-and-notifications/",
+      "type": "paper",
+      "host": "research.google",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/web-search-engine.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-web-search-engine",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-2ca67ad074",
+      "title": "Introduction to Information Retrieval (Manning, Raghavan and Schütze), free online",
+      "url": "https://nlp.stanford.edu/IR-book/",
+      "type": "paper",
+      "host": "nlp.stanford.edu",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/web-search-engine.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-web-search-engine",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-da69a5a069",
+      "title": "Okapi BM25 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Okapi_BM25",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/web-search-engine.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-web-search-engine",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-297eb33b1e",
+      "title": "PageRank (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/PageRank",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/web-search-engine.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-web-search-engine",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-e110803908",
+      "title": "SimHash (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/SimHash",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/web-search-engine.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-web-search-engine",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-1d4fd0f6a8",
+      "title": "Wilson score interval (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Binomial_proportion_confidence_interval#Wilson_score_interval",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/ecommerce-marketplace.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-ecommerce-marketplace",
+          "section": "Use case: Shopper reads and writes reviews",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-ecommerce-marketplace",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-3b7176ee5b",
+      "title": "Amazon S3 now delivers strong read-after-write consistency (AWS announcement, December 1, 2020)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2020/12/amazon-s3-now-delivers-strong-read-after-write-consistency-automatically-for-all-applications/",
+      "type": "article",
+      "host": "aws.amazon.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/object-storage-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-object-storage-service",
+          "section": "Use case: User puts, gets and deletes an object",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-object-storage-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-5ba1d42999",
+      "title": "Amazon S3 multipart upload limits",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/qfacts.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/object-storage-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-object-storage-service",
+          "section": "Use case: User uploads a large object in parts",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-object-storage-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-a56a11f346",
+      "title": "Data protection in Amazon S3 (durability, three or more AZs)",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/DataDurability.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/object-storage-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-object-storage-service",
+          "section": "Use case: Service stores data durably and repairs it",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-object-storage-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-a13d11917e",
+      "title": "Optimizing Amazon S3 performance (per-prefix request rates, 503 Slow Down)",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/optimizing-performance.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/object-storage-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-object-storage-service",
+          "section": "Step 4: Scale the design",
+          "role": "inline-reference"
+        },
+        {
+          "owner": "sd-x-object-storage-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-b459d54d5b",
+      "title": "ListObjectsV2 API reference",
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/API/API_ListObjectsV2.html",
+      "type": "documentation",
+      "host": "docs.aws.amazon.com",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/object-storage-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-object-storage-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-0cd9eb5074",
+      "title": "Erasure Coding in Windows Azure Storage (USENIX ATC 2012)",
+      "url": "https://www.usenix.org/conference/atc12/technical-sessions/presentation/huang",
+      "type": "paper",
+      "host": "usenix.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/object-storage-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-object-storage-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-ad3b6f6036",
+      "title": "f4: Facebook's Warm BLOB Storage System (OSDI 2014)",
+      "url": "https://www.usenix.org/conference/osdi14/technical-sessions/presentation/muralidhar",
+      "type": "paper",
+      "host": "usenix.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/object-storage-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-object-storage-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
+      "id": "res-53e1e82e30",
+      "title": "Reed–Solomon error correction",
+      "url": "https://en.wikipedia.org/wiki/Reed%E2%80%93Solomon_error_correction",
+      "type": "reference",
+      "host": "en.wikipedia.org",
+      "archived": false,
+      "priority": "further-reading",
+      "status": "not-checked",
+      "sourceFile": [
+        "supplementary/problems/object-storage-service.md"
+      ],
+      "associatedTopics": [
+        "system-design-problems"
+      ],
+      "occurrences": [
+        {
+          "owner": "sd-x-object-storage-service",
+          "section": "Source(s) and further reading",
+          "role": "further-reading"
+        }
+      ]
+    },
+    {
       "id": "res-4d05660ec5",
       "title": "Firecracker",
       "url": "https://firecracker-microvm.github.io/",
       "type": "article",
       "host": "firecracker-microvm.github.io",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/online-code-editor.md"
       ],
@@ -18953,9 +20868,8 @@
       "url": "https://www.usenix.org/conference/nsdi20/presentation/agache",
       "type": "paper",
       "host": "usenix.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/online-code-editor.md"
       ],
@@ -18976,9 +20890,8 @@
       "url": "https://gvisor.dev/docs/",
       "type": "documentation",
       "host": "gvisor.dev",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/online-code-editor.md"
       ],
@@ -18999,9 +20912,8 @@
       "url": "https://www.kernel.org/doc/html/latest/userspace-api/seccomp_filter.html",
       "type": "documentation",
       "host": "kernel.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/online-code-editor.md"
       ],
@@ -19022,9 +20934,8 @@
       "url": "https://docs.kernel.org/admin-guide/cgroup-v2.html",
       "type": "documentation",
       "host": "docs.kernel.org",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/online-code-editor.md"
       ],
@@ -19045,9 +20956,8 @@
       "url": "https://docs.docker.com/engine/security/seccomp/",
       "type": "documentation",
       "host": "docs.docker.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/online-code-editor.md"
       ],
@@ -19068,9 +20978,8 @@
       "url": "https://github.com/ioi/isolate",
       "type": "repository",
       "host": "github.com",
-      "archived": false,
       "priority": "further-reading",
-      "status": "not-checked",
+      "status": "ok",
       "sourceFile": [
         "supplementary/problems/online-code-editor.md"
       ],

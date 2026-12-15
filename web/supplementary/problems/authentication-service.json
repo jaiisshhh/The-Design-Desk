@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-authentication-service",
+  "title": "Design an Authentication and Single Sign-On Service",
+  "difficulty": "intermediate",
+  "solvingMinutes": 45,
+  "prerequisites": ["authentication-authorization", "rate-limiting", "distributed-caching", "multi-region-dr", "replication-in-depth", "resilience-patterns"],
+  "takeaways": [
+    "SSO is the identity provider's own session: the authorization code flow with PKCE, exact redirect URI matching and single-use, short-lived codes lets every app reuse one login.",
+    "Short-lived signed access tokens verified locally against a cached JWKS keep the IdP off the request path; rotate signing keys by pre-publishing, switching, then retiring after the last token expires.",
+    "Rotate refresh tokens on every use and track them per family with a generation number, so replay of an old token revokes the family without storing every token ever issued.",
+    "Put cheap defences (edge rate limits, risk scoring, per-account delays) in front of the deliberately expensive Argon2id hash, require MFA with replay-safe TOTP, and never let account recovery bypass MFA."
+  ]
+}

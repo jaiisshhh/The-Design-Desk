@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-distributed-cache-service",
+  "title": "Design a Distributed Cache Service",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["distributed-caching", "cache-eviction-failures", "partitioning-in-depth", "replication-in-depth", "consistent-hashing", "rate-limiting"],
+  "takeaways": [
+    "Size a cache cluster by memory, throughput, network and connections; with ~1 KB values memory usually decides the shard count, and each node needs RAM reserved for fork copy-on-write, replication buffers and fragmentation.",
+    "Inside a node: an incrementally rehashed hash table, sampled (approximate) LRU or LFU eviction under a byte budget, size-class allocation, and expiry that is both lazy on reads and active in the background, with the primary sending DELs to replicas.",
+    "Partition with hash slots and a versioned cluster map that smart clients cache (MOVED/ASK redirects); replicate asynchronously, fail over with leases and epochs, and accept a small write-loss window.",
+    "Handle hot keys with detection plus client near caches and copied keys, let tenants choose no persistence, snapshots or an append-only log, and enforce per-tenant memory and rate quotas so one tenant cannot evict another."
+  ]
+}

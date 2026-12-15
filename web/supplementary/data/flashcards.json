@@ -1034,7 +1034,7 @@
   {
     "id": "sx-distributed-locking-3",
     "front": "What is a fencing token, and who checks it?",
-    "back": "A number that **strictly increases** with each lock grant. The client sends it with every write, and the **storage** rejects any write with a token lower than the highest it has seen. This stops a client that paused past its lease from overwriting a newer holder's work. ZooKeeper sequence numbers or zxids and etcd revisions can serve as tokens.",
+    "back": "A number that **strictly increases** with each lock grant. The client sends it with every write, and the **storage** rejects any write with a token lower than the highest it has seen. This stops a client that paused past its lease from overwriting a newer holder's work. a ZooKeeper node's creation zxid (czxid) or an etcd revision can serve as the token (the per-parent sequence number restarts if the lock directory is recreated).",
     "lessonId": "distributed-locking"
   },
   {

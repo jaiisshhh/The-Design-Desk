@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-distributed-lock-service",
+  "title": "Design a Distributed Lock Service (Chubby / ZooKeeper)",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["distributed-locking", "consensus-quorums", "membership-and-discovery", "replication-in-depth", "consistency-models", "multi-region-dr"],
+  "takeaways": [
+    "A coordination service is a small replicated state machine: a 5-replica cell commits every write through a leader to a majority log, holds the whole namespace in memory on each replica, and orders all changes with an increasing zxid (epoch plus counter).",
+    "Sessions are leases kept alive by keep-alives; their expiry is a replicated log entry that deletes ephemeral nodes everywhere at once, and a new leader grants a grace period instead of expiring everyone.",
+    "Locks combine ephemeral sequential nodes, predecessor-only watches (no herd) and a fencing token such as the node's creation zxid that protected resources must check; restoring from backup must bump the epoch so tokens never go backwards.",
+    "Scale reads with follower or observer reads (possibly stale, use sync or linearizable read-index reads when freshness matters), Chubby-style invalidated client caches and proxies; scale writes with more cells, never more voters, and respect the published limits on data and request size."
+  ]
+}

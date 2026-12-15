@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-ecommerce-marketplace",
+  "title": "Design an E-commerce Marketplace (Amazon)",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["distributed-transactions", "messaging-in-depth", "distributed-caching", "partitioning-in-depth", "conflict-resolution", "key-value-store"],
+  "takeaways": [
+    "Model products separately from sellers' offers, and recompute the featured offer when offers change (coalesced per product), never on page reads.",
+    "Keep the cart in an always-writable key-value store and merge versions per item with last-writer-wins and tombstones, an idempotent merge that also handles guest-to-user login.",
+    "Run checkout as an orchestrated saga (create order, reserve stock one step per line, authorize payment, commit the holds and confirm) with idempotent participants and an outbox; charge each shipment as it leaves, by a capture where multiple captures are supported or a new charge otherwise, and re-authorize before the authorization expires.",
+    "Treat sales days as capacity planning: pre-scale, queue order intake behind 202 responses, gate hot deals, and shed non-essential features first."
+  ]
+}

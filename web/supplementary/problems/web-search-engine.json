@@ -1,0 +1,13 @@
+{
+  "id": "sd-x-web-search-engine",
+  "title": "Design a Web Search Engine (Google Search)",
+  "difficulty": "advanced",
+  "solvingMinutes": 50,
+  "prerequisites": ["storage-engines", "scatter-gather", "batch-stream-processing", "partitioning-in-depth", "distributed-caching", "sd-web-crawler"],
+  "takeaways": [
+    "The inverted index maps each term to a sorted posting list, compressed as doc-id gaps with a variable-byte or block codec. Build the base index in batch as immutable segments, and use the same tokenizer at index and query time.",
+    "Shard by document rather than by term: load stays even and a lost shard degrades results gracefully, but every query becomes scatter-gather. Ship global BM25 statistics with each index generation so scores stay comparable across deliberately skewed tiers.",
+    "Serve in two phases: a cheap first pass on each leaf (BM25 plus a static prior such as PageRank, with dynamic pruning), then a learned re-rank at the root of the merged few hundred results, using richer features the leaves computed for their local top hits, and query-dependent snippets for the final ten.",
+    "Control cost and freshness with tiers: a top-quality tier is expected to answer most queries (an assumption to check against logs), and a minutes-fresh incremental tier with deletion bitmaps sits over the batch-built base. Cache results keyed by index generation, and accept partial results to protect tail latency."
+  ]
+}

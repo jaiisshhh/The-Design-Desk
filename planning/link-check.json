@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-14T17:48:45.464Z",
-  "total": 966,
+  "checkedAt": "2026-12-15T08:51:19.668Z",
+  "total": 1037,
   "summary": {
-    "ok": 848,
-    "blocked": 54,
+    "ok": 916,
+    "blocked": 55,
     "redirected": 45,
     "not-found": 10,
-    "unreachable": 8,
-    "error": 1
+    "unreachable": 9,
+    "error": 2
   },
   "results": {
     "http://www.slideshare.net/jboner/scalability-availability-stability-patterns/": {
@@ -4231,6 +4231,306 @@
       "status": "ok",
       "httpStatus": 200,
       "finalUrl": "https://www.rfc-editor.org/info/rfc9605/"
+    },
+    "https://redis.io/docs/latest/commands/expire/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Digital_wallet": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.aws.amazon.com/kms/latest/developerguide/requests-per-second.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://letsencrypt.org/docs/faq/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/memcached/memcached/wiki/UserInternals": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.usenix.org/conference/nsdi18/presentation/olteanu": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc7517": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc7517/"
+    },
+    "https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Know_your_customer": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://letsencrypt.org/2025/12/02/from-90-to-45.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.aws.amazon.com/AmazonS3/latest/userguide/qfacts.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://aws.amazon.com/about-aws/whats-new/2020/12/amazon-s3-now-delivers-strong-read-after-write-consistency-automatically-for-all-applications/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/mapbox/vector-tile-spec": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Passenger_name_record": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://redis.io/docs/latest/develop/reference/client-side-caching/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.usenix.org/conference/atc13/technical-sessions/presentation/bronson": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://letsencrypt.org/docs/rate-limits/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://blog.cloudflare.com/unimog-cloudflares-edge-load-balancer/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.aws.amazon.com/AmazonS3/latest/userguide/DataDurability.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://etcd.io/docs/v3.5/dev-guide/limit/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Global_distribution_system": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://wiki.openstreetmap.org/wiki/Slippy_map_tilenames": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://github.com/Project-OSRM/osrm-backend": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.aws.amazon.com/AmazonS3/latest/userguide/optimizing-performance.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://etcd.io/docs/v3.5/learning/api_guarantees/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc6238": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc6238/"
+    },
+    "https://www.usenix.org/conference/nsdi13/technical-sessions/presentation/nishtala": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Electronic_ticket": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://tus.io/protocols/resumable-upload": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://wiki.openstreetmap.org/wiki/Zoom_levels": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.iata.org/en/programs/airline-distribution/retailing/ndc/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://openid.net/specs/openid-connect-core-1_0.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://research.google/pubs/large-scale-incremental-processing-using-distributed-transactions-and-notifications/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.aws.amazon.com/AmazonS3/latest/API/API_ListObjectsV2.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://zookeeper.apache.org/doc/r3.9.3/zookeeperObservers.html": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://careersatdoordash.com/blog/next-generation-optimization-for-dasher-dispatch-at-doordash/": {
+      "status": "blocked",
+      "httpStatus": 403
+    },
+    "https://www.fastly.com/blog/summary-of-june-8-outage": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://datatracker.ietf.org/doc/draft-ietf-quic-load-balancers/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://engineering.fb.com/2021/01/26/core-infra/news-feed-ranking/": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.npci.org.in/uploads/UPI_Consolidated_Circular_f9c023a0ef.pdf": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.uber.com/blog/deepeta-how-uber-predicts-arrival-times/": {
+      "status": "error",
+      "httpStatus": 406,
+      "archived": {
+        "url": "https://web.archive.org/web/20260214071427/https://www.uber.com/blog/deepeta-how-uber-predicts-arrival-times/",
+        "timestamp": "20260214071427"
+      }
+    },
+    "https://en.wikipedia.org/wiki/Exif": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://docs.stripe.com/payments/place-a-hold-on-a-payment-method": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.envoyproxy.io/docs/envoy/latest/api-docs/xds_protocol": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.elastic.co/guide/en/elasticsearch/reference/current/search-search.html": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.elastic.co/docs/api/elasticsearch/operation/operation-search"
+    },
+    "https://www.usenix.org/conference/atc12/technical-sessions/presentation/huang": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/SYN_cookies": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.usenix.org/conference/osdi14/technical-sessions/presentation/muralidhar": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Equal-cost_multi-path_routing": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Web_Mercator_projection": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/A*_search_algorithm": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Contraction_hierarchies": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Map_matching": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://nlp.stanford.edu/IR-book/": {
+      "status": "unreachable",
+      "error": "UND_ERR_CONNECT_TIMEOUT",
+      "archived": {
+        "url": "https://web.archive.org/web/20260819152418/https://nlp.stanford.edu/IR-book/",
+        "timestamp": "20260819152418"
+      }
+    },
+    "https://en.wikipedia.org/wiki/Unified_Payments_Interface": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Immediate_Payment_Service": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Real-time_gross_settlement": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Okapi_BM25": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/PageRank": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/SimHash": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://en.wikipedia.org/wiki/Binomial_proportion_confidence_interval#Wilson_score_interval": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://en.wikipedia.org/wiki/Binomial_proportion_confidence_interval"
+    },
+    "https://en.wikipedia.org/wiki/Reed%E2%80%93Solomon_error_correction": {
+      "status": "ok",
+      "httpStatus": 200
+    },
+    "https://www.rfc-editor.org/rfc/rfc4226": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc4226/"
+    },
+    "https://www.rfc-editor.org/rfc/rfc8628": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc8628/"
+    },
+    "https://www.rfc-editor.org/rfc/rfc9773": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc9773/"
+    },
+    "https://www.rfc-editor.org/rfc/rfc5880": {
+      "status": "ok",
+      "httpStatus": 200,
+      "finalUrl": "https://www.rfc-editor.org/info/rfc5880/"
     }
   }
 }

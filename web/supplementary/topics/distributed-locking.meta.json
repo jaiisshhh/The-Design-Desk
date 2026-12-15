@@ -8,7 +8,7 @@
     "Decide first whether a lock is for efficiency (an overlap only wastes work) or correctness (an overlap corrupts data); the required safety, and the tool, follow from that.",
     "A single Redis lock is SET key token NX PX ttl, released by an atomic check-and-delete script so a client never deletes a lock that now belongs to someone else.",
     "Every auto-expiring lock can be lost silently: a GC pause, VM suspension or clock jump lets the lease expire while the holder still believes it holds the lock.",
-    "Fencing tokens fix this by making the storage reject writes carrying a token lower than the highest it has seen; ZooKeeper sequence numbers and etcd revisions provide such tokens, while Redlock does not.",
+    "Fencing tokens fix this by making the storage reject writes carrying a token lower than the highest it has seen; ZooKeeper creation zxids (czxid) and etcd revisions provide such tokens, while Redlock does not.",
     "Often the best lock is none: database row locks, compare-and-set, idempotency keys or single-writer partitioning avoid a separate lock service."
   ],
   "checks": [
